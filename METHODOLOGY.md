@@ -81,7 +81,8 @@ Pair selection for A1, in order:
 
 Tokens for disabled states are excluded, as WCAG exempts inactive components.
 If a system has no semantic layer to pair, A1 is `not_measurable`. The pairs
-used for each system are stored with the result.
+used for each system, and which of the two rules produced them, are stored
+with the result.
 
 APCA lightness contrast (Lc) is computed for the same pairs and reported
 separately. It is not part of the score.
@@ -120,7 +121,7 @@ Points = 100 x patterns covered / 60.
 | ID | Sub-score | Points | How it is measured |
 |---|---|---|---|
 | D1 | Licence | 15 | 15: OSI-approved licence. 8: custom or source-available licence. 0: no licence found. |
-| D2 | Releases in the last 12 months | 20 | Stable releases of the main package from 2025-11-12 to the capture date. 12 or more: 20. 4 to 11: 15. 1 to 3: 10. Commits but no release: 5. |
+| D2 | Release cadence | 20 | How often the main package ships, not how healthy the project is: stable releases from 2025-11-12 to the capture date. 12 or more: 20. 4 to 11: 15. 1 to 3: 10. Commits but no release: 5. |
 | D3 | Versioning | 15 | 15: valid semantic versions and a stated versioning policy. 10: valid semantic versions, no stated policy. 0: neither. |
 | D4 | Changelog | 15 | 15: changelog or release notes cover the latest stable release. 8: a changelog exists but does not cover it. 0: none. |
 | D5 | Contribution guide | 15 | 15: a contribution guide in the repository or documentation. 0: none found. |
@@ -166,6 +167,10 @@ together, the whole group is re-measured.
   internal tooling, private repositories or how a system is used in products.
 - Token contrast is a property of token values, not of every way a team can
   combine them.
+- A1 pairs come from two different rules: pairs the system declares, or pairs
+  derived from its semantic text and background tokens. The two are not
+  strictly comparable. The rule used for each system is stored with its result
+  (`pair_rule`: `declared` or `derived`) and shown wherever A1 is reported.
 - Presence checks (A2, A4, D5, D6, E3 to E5) report what was found. "None
   found" is not proof of absence.
 - Coverage counts names. It does not measure the quality of a component.

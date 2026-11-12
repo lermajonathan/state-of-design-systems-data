@@ -21,3 +21,5 @@ Decisiones tomadas durante el trabajo, con una línea de motivo.
 | 15 | 2026-11-12 | Los commits de este repo van sin firma criptográfica. | El entorno traía activada una firma con una llave ajena a Jonathan. |
 | 16 | 2026-11-12 | El primer commit se subió directo a `main`; el resto del trabajo va en la rama `audit/measurement`. Decidido por Jonathan. | El repo estaba vacío y no admitía PR. |
 | 17 | 2026-11-12 | Pajamas y Atlassian se miden desde npm y su documentación. | GitLab.com y Bitbucket no son alcanzables desde el entorno. |
+| 18 | 2026-11-12 | D2 pasa a llamarse «Release cadence» (cadencia de releases). Pedido por Jonathan, antes de medir. | Cuenta cada cuánto se publica, no la salud del proyecto. La escala de puntos no cambia. |
+| 19 | 2026-11-12 | En Limits se declara que los pares de A1 salen de dos reglas distintas (declarados o derivados) y se guarda cuál se usó en cada sistema (`pair_rule`). Pedido por Jonathan, antes de medir. | Las dos reglas no son estrictamente comparables y el lector debe poder verlo. |
