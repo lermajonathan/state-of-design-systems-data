@@ -13,6 +13,7 @@
       "packages": [
         "@material/web"
       ],
+      "main_package": "@material/web",
       "head_seen": "37aa14b 2026-11-10",
       "npm_latest_seen": "2.5.0 2026-07-15",
       "note": "README states maintenance mode pending new maintainers"
@@ -27,6 +28,7 @@
         "@fluentui/react-components",
         "@fluentui/tokens"
       ],
+      "main_package": "@fluentui/react-components",
       "head_seen": "f9720c3 2026-11-12",
       "npm_latest_seen": "9.75.2 2026-11-10",
       "note": ""
@@ -41,6 +43,7 @@
         "@carbon/react",
         "@carbon/themes"
       ],
+      "main_package": "@carbon/react",
       "head_seen": "1e17b61 2026-11-12",
       "npm_latest_seen": "1.120.0 2026-11-04",
       "note": ""
@@ -55,6 +58,7 @@
         "@primer/react",
         "@primer/primitives"
       ],
+      "main_package": "@primer/react",
       "head_seen": "29cb99f 2026-11-12",
       "npm_latest_seen": "38.45.0 2026-11-06",
       "note": "tokens in primer/primitives"
@@ -68,6 +72,7 @@
       "packages": [
         "@react-spectrum/s2"
       ],
+      "main_package": "@react-spectrum/s2",
       "head_seen": "2c042da 2026-11-12",
       "npm_latest_seen": "1.8.2 2026-10-15",
       "note": "tokens in adobe/spectrum-design-data"
@@ -82,6 +87,7 @@
         "@atlaskit/tokens",
         "@atlaskit/button"
       ],
+      "main_package": "@atlaskit/button",
       "head_seen": null,
       "npm_latest_seen": "@atlaskit/tokens 20.11.0 2026-11-09",
       "note": "source on Bitbucket mirror; measured from npm packages and docs"
@@ -95,6 +101,7 @@
       "packages": [
         "@salesforce-ux/design-system"
       ],
+      "main_package": "@salesforce-ux/design-system",
       "head_seen": "9bc6a40 2026-06-02",
       "npm_latest_seen": "2.264.3 2026-10-22",
       "note": ""
@@ -109,6 +116,7 @@
         "@cloudscape-design/components",
         "@cloudscape-design/design-tokens"
       ],
+      "main_package": "@cloudscape-design/components",
       "head_seen": "1695595 2026-11-12",
       "npm_latest_seen": "3.0.1413 2026-11-11",
       "note": ""
@@ -123,6 +131,7 @@
         "gestalt",
         "gestalt-design-tokens"
       ],
+      "main_package": "gestalt",
       "head_seen": "7c1f32c 2026-10-05",
       "npm_latest_seen": "177.0.12 2025-12-09",
       "note": ""
@@ -137,6 +146,7 @@
         "@twilio-paste/core",
         "@twilio-paste/design-tokens"
       ],
+      "main_package": "@twilio-paste/core",
       "head_seen": "080ab85 2026-08-20",
       "npm_latest_seen": "21.5.0 2025-08-25",
       "note": "passes criterion 2 on commits; no npm release of core in window"
@@ -151,6 +161,7 @@
         "@clr/angular",
         "@cds/core"
       ],
+      "main_package": "@clr/angular",
       "head_seen": "9d223a9 2026-11-12",
       "npm_latest_seen": "18.5.0 2026-11-04",
       "note": ""
@@ -165,6 +176,7 @@
         "@kiwicom/orbit-components",
         "@kiwicom/orbit-design-tokens"
       ],
+      "main_package": "@kiwicom/orbit-components",
       "head_seen": "126c406 2026-01-23",
       "npm_latest_seen": "27.7.1-alpha.0 2025-11-25",
       "note": "last commit January 2026"
@@ -178,6 +190,7 @@
       "packages": [
         "@skyscanner/backpack-web"
       ],
+      "main_package": "@skyscanner/backpack-web",
       "head_seen": "2445895 2026-08-05",
       "npm_latest_seen": "43.19.0 2026-08-04",
       "note": ""
@@ -191,6 +204,7 @@
       "packages": [
         "@blueprintjs/core"
       ],
+      "main_package": "@blueprintjs/core",
       "head_seen": "348b743 2026-11-12",
       "npm_latest_seen": "6.22.0 2026-11-02",
       "note": ""
@@ -204,6 +218,7 @@
       "packages": [
         "@elastic/eui"
       ],
+      "main_package": "@elastic/eui",
       "head_seen": "08ad013 2026-11-12",
       "npm_latest_seen": "123.4.0 2026-11-09",
       "note": ""
@@ -218,6 +233,7 @@
         "@patternfly/react-core",
         "@patternfly/react-tokens"
       ],
+      "main_package": "@patternfly/react-core",
       "head_seen": "75b6b80 2026-11-02",
       "npm_latest_seen": "6.7.0 2026-10-15",
       "note": "styles and tokens in patternfly/patternfly"
@@ -231,6 +247,7 @@
       "packages": [
         "baseui"
       ],
+      "main_package": "baseui",
       "head_seen": "ed21081 2026-09-25",
       "npm_latest_seen": "18.2.0 2026-07-02",
       "note": ""
@@ -244,6 +261,7 @@
       "packages": [
         "@khanacademy/wonder-blocks-*"
       ],
+      "main_package": "@khanacademy/wonder-blocks-button",
       "head_seen": "8a9b4c1 2026-11-10",
       "npm_latest_seen": "button 11.7.13 2026-10-21",
       "note": "one npm package per component"
@@ -257,6 +275,7 @@
       "packages": [
         "@gitlab/ui"
       ],
+      "main_package": "@gitlab/ui",
       "head_seen": null,
       "npm_latest_seen": "140.0.2 2026-11-11",
       "note": "source on GitLab.com, not reachable from the audit environment; measured from the npm package and docs"
@@ -270,6 +289,7 @@
       "packages": [
         "@zendeskgarden/react-*"
       ],
+      "main_package": "@zendeskgarden/react-buttons",
       "head_seen": "2bdc8f8 2026-11-10",
       "npm_latest_seen": "buttons 9.16.1 2026-09-25",
       "note": ""
@@ -283,6 +303,7 @@
       "packages": [
         "@wix/design-system"
       ],
+      "main_package": "@wix/design-system",
       "head_seen": null,
       "npm_latest_seen": "1.350.0 2026-11-12",
       "note": "no public repository found; measured from npm package and docs"
@@ -297,6 +318,7 @@
         "@salt-ds/core",
         "@salt-ds/theme"
       ],
+      "main_package": "@salt-ds/core",
       "head_seen": "c69bf46 2026-11-12",
       "npm_latest_seen": "1.75.0 2026-11-11",
       "note": ""
@@ -312,6 +334,7 @@
         "@nordhealth/tokens",
         "@nordhealth/css"
       ],
+      "main_package": "@nordhealth/components",
       "head_seen": null,
       "npm_latest_seen": "5.5.2 2026-11-05",
       "note": "maintained by a company under a custom licence; no public repository reachable; measured from npm packages and docs"
@@ -325,6 +348,7 @@
       "packages": [
         "govuk-frontend"
       ],
+      "main_package": "govuk-frontend",
       "head_seen": "a11bd33 2026-11-12",
       "npm_latest_seen": "6.6.0 2026-10-15",
       "note": ""
@@ -338,6 +362,7 @@
       "packages": [
         "@uswds/uswds"
       ],
+      "main_package": "@uswds/uswds",
       "head_seen": "029d6d7 2026-10-09",
       "npm_latest_seen": "3.14.0 2026-08-18",
       "note": ""
@@ -351,6 +376,7 @@
       "packages": [
         "@ag.ds-next/react"
       ],
+      "main_package": "@ag.ds-next/react",
       "head_seen": "07dd5a6 2026-10-23",
       "npm_latest_seen": "1.36.0 2026-10-23",
       "note": "replaces the decommissioned Australian Government Design System"
@@ -365,6 +391,7 @@
         "@gcds-core/components",
         "@gcds-core/tokens"
       ],
+      "main_package": "@gcds-core/components",
       "head_seen": "79a0d28 2026-11-10",
       "npm_latest_seen": "1.7.0 2026-10-21",
       "note": ""
@@ -379,6 +406,7 @@
         "@utrecht/component-library-css",
         "@utrecht/design-tokens"
       ],
+      "main_package": "@utrecht/component-library-css",
       "head_seen": "4deae95 2026-11-12",
       "npm_latest_seen": "9.0.16 2026-11-02",
       "note": "federated system; the Utrecht library is its largest implementation"
@@ -392,6 +420,7 @@
       "packages": [
         "@cmsgov/design-system"
       ],
+      "main_package": "@cmsgov/design-system",
       "head_seen": "269a1ab 2026-11-10",
       "npm_latest_seen": "18.2.0 2026-11-04",
       "note": ""
@@ -405,6 +434,7 @@
       "packages": [
         "@gouvfr/dsfr"
       ],
+      "main_package": "@gouvfr/dsfr",
       "head_seen": "f18688f 2026-10-12",
       "npm_latest_seen": "1.15.4 2026-10-12",
       "note": "substitute, not in the original candidate list; code under Etalab 2.0, but its README restricts use to French State websites"
@@ -418,6 +448,7 @@
       "packages": [
         "@mui/material"
       ],
+      "main_package": "@mui/material",
       "head_seen": "eae02e6 2026-11-12",
       "npm_latest_seen": "9.5.0 2026-10-09",
       "note": ""
@@ -431,6 +462,7 @@
       "packages": [
         "antd"
       ],
+      "main_package": "antd",
       "head_seen": "94ae623 2026-11-12",
       "npm_latest_seen": "6.7.0 2026-11-04",
       "note": ""
@@ -444,6 +476,7 @@
       "packages": [
         "@chakra-ui/react"
       ],
+      "main_package": "@chakra-ui/react",
       "head_seen": "4d3fda5 2026-11-11",
       "npm_latest_seen": "3.38.0 2026-11-03",
       "note": ""
@@ -457,6 +490,7 @@
       "packages": [
         "@radix-ui/themes"
       ],
+      "main_package": "@radix-ui/themes",
       "head_seen": "1faff10 2026-04-11",
       "npm_latest_seen": "3.3.0 2026-01-31",
       "note": ""
@@ -470,6 +504,7 @@
       "packages": [
         "shadcn"
       ],
+      "main_package": "shadcn",
       "head_seen": "dd41d19 2026-11-11",
       "npm_latest_seen": "4.23.0 2026-10-27",
       "note": "distributed as copied source through a CLI, not as a component package"
@@ -483,6 +518,7 @@
       "packages": [
         "@mantine/core"
       ],
+      "main_package": "@mantine/core",
       "head_seen": "17172b2 2026-11-12",
       "npm_latest_seen": "9.8.0 2026-11-09",
       "note": ""
@@ -496,6 +532,7 @@
       "packages": [
         "bootstrap"
       ],
+      "main_package": "bootstrap",
       "head_seen": "f9a7a89 2026-11-12",
       "npm_latest_seen": "5.3.9 2026-11-11",
       "note": ""
@@ -509,6 +546,7 @@
       "packages": [
         "@heroui/react"
       ],
+      "main_package": "@heroui/react",
       "head_seen": "8037a01 2026-11-09",
       "npm_latest_seen": "3.2.7 2026-10-28",
       "note": ""
@@ -522,6 +560,7 @@
       "packages": [
         "primereact"
       ],
+      "main_package": "primereact",
       "head_seen": "5cd9b14 2026-09-24",
       "npm_latest_seen": "11.2.3 2026-11-11",
       "note": "public repo is security-fixes only; v11 is developed elsewhere under a custom licence; measured from the npm package"
@@ -535,6 +574,7 @@
       "packages": [
         "@awesome.me/webawesome"
       ],
+      "main_package": "@awesome.me/webawesome",
       "head_seen": "1828b39 2026-11-12",
       "npm_latest_seen": "3.14.0 2026-09-24",
       "note": ""
@@ -550,6 +590,7 @@
       "@pance/tokens",
       "@pance/mcp"
     ],
+    "main_package": "@pance/react",
     "head_seen": "300b4b0 2026-11-03",
     "npm_latest_seen": "1.6.0 2026-11-03",
     "note": "measured with the same rubric, reported separately, excluded from all distributions"

@@ -1,0 +1,25 @@
+{
+  "id": "eui",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/elastic/eui",
+  "commit": "08ad0130bd9be0545bc2c6495c9008ba33e03e8b",
+  "main_package": "@elastic/eui",
+  "version": "123.4.0",
+  "version_published": "2026-11-09T21:48:04.281Z",
+  "licence_field": "SEE LICENSE IN LICENSE.txt",
+  "licence_class": "review",
+  "stable_releases_in_window": 40,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 45477850,
+  "file_count": 11446,
+  "tarball_bytes": 8290888,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@elastic%2feui",
+    "tarball": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz",
+    "repository": "https://github.com/elastic/eui"
+  }
+}

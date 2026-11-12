@@ -1,0 +1,20 @@
+{
+  "summary": {
+    "systems_scored": 0,
+    "systems_expected": 40,
+    "ai_readiness": {
+      "llms_txt": 0,
+      "mcp": 0,
+      "skill": 0,
+      "any": 0
+    },
+    "dimension_medians": {
+      "A": null,
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": null
+    }
+  },
+  "systems": []
+}

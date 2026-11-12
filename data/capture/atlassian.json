@@ -1,0 +1,25 @@
+{
+  "id": "atlassian",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": null,
+  "commit": null,
+  "main_package": "@atlaskit/button",
+  "version": "25.8.1",
+  "version_published": "2026-11-11T07:38:10.420Z",
+  "licence_field": "Apache-2.0",
+  "licence_class": "open",
+  "stable_releases_in_window": 81,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 640177,
+  "file_count": 271,
+  "tarball_bytes": 93793,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@atlaskit%2fbutton",
+    "tarball": "https://registry.npmjs.org/@atlaskit/button/-/button-25.8.1.tgz",
+    "repository": null
+  }
+}

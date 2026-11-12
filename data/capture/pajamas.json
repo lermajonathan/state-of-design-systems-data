@@ -1,0 +1,25 @@
+{
+  "id": "pajamas",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": null,
+  "commit": null,
+  "main_package": "@gitlab/ui",
+  "version": "140.0.2",
+  "version_published": "2026-11-11T13:52:00.921Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 153,
+  "valid_semver": true,
+  "esm": true,
+  "types": "none",
+  "has_javascript": true,
+  "unpacked_bytes": 10949972,
+  "file_count": 1004,
+  "tarball_bytes": 1272962,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@gitlab%2fui",
+    "tarball": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
+    "repository": null
+  }
+}

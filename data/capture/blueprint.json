@@ -1,0 +1,25 @@
+{
+  "id": "blueprint",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/palantir/blueprint",
+  "commit": "348b743ebd53005fff7cc7cbe07ba54fa2b3cf88",
+  "main_package": "@blueprintjs/core",
+  "version": "6.22.0",
+  "version_published": "2026-11-02T17:02:04.897Z",
+  "licence_field": "Apache-2.0",
+  "licence_class": "open",
+  "stable_releases_in_window": 30,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 9918983,
+  "file_count": 2012,
+  "tarball_bytes": 1494747,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@blueprintjs%2fcore",
+    "tarball": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz",
+    "repository": "https://github.com/palantir/blueprint"
+  }
+}

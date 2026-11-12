@@ -1,0 +1,25 @@
+{
+  "id": "mantine",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/mantinedev/mantine",
+  "commit": "17172b23e8f1b7d201e4e77a3e1e58ba361858f9",
+  "main_package": "@mantine/core",
+  "version": "9.8.0",
+  "version_published": "2026-11-09T07:20:01.334Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 39,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 10674440,
+  "file_count": 4015,
+  "tarball_bytes": 1736912,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@mantine%2fcore",
+    "tarball": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz",
+    "repository": "https://github.com/mantinedev/mantine"
+  }
+}

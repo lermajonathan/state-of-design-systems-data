@@ -1,0 +1,25 @@
+{
+  "id": "orbit",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/kiwicom/orbit",
+  "commit": "126c4060f5897f88dec3c7c96f54675f6bf1af4d",
+  "main_package": "@kiwicom/orbit-components",
+  "version": "27.7.0",
+  "version_published": "2025-10-31T08:43:29.473Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 0,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 9904588,
+  "file_count": 5066,
+  "tarball_bytes": 2946074,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@kiwicom%2forbit-components",
+    "tarball": "https://registry.npmjs.org/@kiwicom/orbit-components/-/orbit-components-27.7.0.tgz",
+    "repository": "https://github.com/kiwicom/orbit"
+  }
+}

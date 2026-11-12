@@ -1,0 +1,25 @@
+{
+  "id": "heroui",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/heroui-inc/heroui",
+  "commit": "8037a0198427faf1c1d09c6eb9e7bd09290ea3e2",
+  "main_package": "@heroui/react",
+  "version": "3.2.7",
+  "version_published": "2026-10-28T19:35:57.743Z",
+  "licence_field": "Apache-2.0",
+  "licence_class": "open",
+  "stable_releases_in_window": 20,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 958220,
+  "file_count": 438,
+  "tarball_bytes": 161638,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@heroui%2freact",
+    "tarball": "https://registry.npmjs.org/@heroui/react/-/react-3.2.7.tgz",
+    "repository": "https://github.com/heroui-inc/heroui"
+  }
+}

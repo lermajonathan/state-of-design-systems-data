@@ -1,0 +1,25 @@
+{
+  "id": "zendesk-garden",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/zendeskgarden/react-components",
+  "commit": "2bdc8f86f0eb1db10f97c252f14dee353a0a842c",
+  "main_package": "@zendeskgarden/react-buttons",
+  "version": "9.16.1",
+  "version_published": "2026-09-25T06:50:02.208Z",
+  "licence_field": "Apache-2.0",
+  "licence_class": "open",
+  "stable_releases_in_window": 20,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 86449,
+  "file_count": 43,
+  "tarball_bytes": 17575,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@zendeskgarden%2freact-buttons",
+    "tarball": "https://registry.npmjs.org/@zendeskgarden/react-buttons/-/react-buttons-9.16.1.tgz",
+    "repository": "https://github.com/zendeskgarden/react-components"
+  }
+}

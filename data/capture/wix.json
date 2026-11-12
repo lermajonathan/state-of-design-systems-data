@@ -1,0 +1,25 @@
+{
+  "id": "wix",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": null,
+  "commit": null,
+  "main_package": "@wix/design-system",
+  "version": "1.350.0",
+  "version_published": "2026-11-12T14:49:56.037Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 142,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 103992204,
+  "file_count": 17400,
+  "tarball_bytes": 14464428,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@wix%2fdesign-system",
+    "tarball": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+    "repository": null
+  }
+}

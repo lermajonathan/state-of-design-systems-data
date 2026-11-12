@@ -1,0 +1,25 @@
+{
+  "id": "backpack",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/Skyscanner/backpack",
+  "commit": "2445895e69e4dcff1e2a09d6afb772faf6cb109a",
+  "main_package": "@skyscanner/backpack-web",
+  "version": "43.19.0",
+  "version_published": "2026-08-04T08:19:34.604Z",
+  "licence_field": "Apache-2.0",
+  "licence_class": "open",
+  "stable_releases_in_window": 92,
+  "valid_semver": true,
+  "esm": false,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 2562869,
+  "file_count": 1824,
+  "tarball_bytes": 487304,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@skyscanner%2fbackpack-web",
+    "tarball": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz",
+    "repository": "https://github.com/Skyscanner/backpack"
+  }
+}

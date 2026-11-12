@@ -1,0 +1,25 @@
+{
+  "id": "pance",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/lermajonathan/pance-ds",
+  "commit": "300b4b0f7fb73762b198567a143ef1714698980b",
+  "main_package": "@pance/react",
+  "version": "1.6.0",
+  "version_published": "2026-11-03T18:17:20.963Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 7,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 901469,
+  "file_count": 30,
+  "tarball_bytes": 197883,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@pance%2freact",
+    "tarball": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz",
+    "repository": "https://github.com/lermajonathan/pance-ds"
+  }
+}

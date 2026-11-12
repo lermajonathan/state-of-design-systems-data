@@ -1,0 +1,25 @@
+{
+  "id": "mui",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/mui/material-ui",
+  "commit": "eae02e6d007340a01bb7edf6b225d278c08421ce",
+  "main_package": "@mui/material",
+  "version": "9.5.0",
+  "version_published": "2026-10-09T09:12:59.956Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 16,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 8503169,
+  "file_count": 2738,
+  "tarball_bytes": 1288366,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@mui%2fmaterial",
+    "tarball": "https://registry.npmjs.org/@mui/material/-/material-9.5.0.tgz",
+    "repository": "https://github.com/mui/material-ui"
+  }
+}

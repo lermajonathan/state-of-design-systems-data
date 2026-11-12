@@ -1,0 +1,25 @@
+{
+  "id": "uswds",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/uswds/uswds",
+  "commit": "029d6d792241b3b4107a630590a27ee951a152b5",
+  "main_package": "@uswds/uswds",
+  "version": "3.14.0",
+  "version_published": "2026-08-18T18:47:46.784Z",
+  "licence_field": "SEE LICENSE IN LICENSE.md",
+  "licence_class": "review",
+  "stable_releases_in_window": 1,
+  "valid_semver": true,
+  "esm": true,
+  "types": "separate",
+  "has_javascript": true,
+  "unpacked_bytes": 18463910,
+  "file_count": 4205,
+  "tarball_bytes": 9044606,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@uswds%2fuswds",
+    "tarball": "https://registry.npmjs.org/@uswds/uswds/-/uswds-3.14.0.tgz",
+    "repository": "https://github.com/uswds/uswds"
+  }
+}

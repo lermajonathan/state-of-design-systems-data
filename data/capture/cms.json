@@ -1,0 +1,25 @@
+{
+  "id": "cms",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/CMSgov/design-system",
+  "commit": "269a1abeb3159824800e134064db8a7b35821ccd",
+  "main_package": "@cmsgov/design-system",
+  "version": "18.2.0",
+  "version_published": "2026-11-04T19:53:41.031Z",
+  "licence_field": "SEE LICENSE IN LICENSE.md",
+  "licence_class": "review",
+  "stable_releases_in_window": 11,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 16339819,
+  "file_count": 1980,
+  "tarball_bytes": 3925067,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@cmsgov%2fdesign-system",
+    "tarball": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz",
+    "repository": "https://github.com/CMSgov/design-system"
+  }
+}

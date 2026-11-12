@@ -1,0 +1,25 @@
+{
+  "id": "lightning",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/salesforce-ux/design-system",
+  "commit": "9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2",
+  "main_package": "@salesforce-ux/design-system",
+  "version": "2.264.3",
+  "version_published": "2026-10-22T07:49:16.084Z",
+  "licence_field": "BSD-3-Clause",
+  "licence_class": "open",
+  "stable_releases_in_window": 14,
+  "valid_semver": true,
+  "esm": false,
+  "types": "none",
+  "has_javascript": true,
+  "unpacked_bytes": 42987222,
+  "file_count": 7010,
+  "tarball_bytes": 10460506,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@salesforce-ux%2fdesign-system",
+    "tarball": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz",
+    "repository": "https://github.com/salesforce-ux/design-system"
+  }
+}

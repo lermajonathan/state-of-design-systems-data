@@ -1,0 +1,25 @@
+{
+  "id": "nord",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": null,
+  "commit": null,
+  "main_package": "@nordhealth/components",
+  "version": "5.5.2",
+  "version_published": "2026-11-05T09:33:31.212Z",
+  "licence_field": "SEE LICENSE IN LICENSE.md",
+  "licence_class": "review",
+  "stable_releases_in_window": 50,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 8211433,
+  "file_count": 956,
+  "tarball_bytes": 1934843,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@nordhealth%2fcomponents",
+    "tarball": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz",
+    "repository": null
+  }
+}
