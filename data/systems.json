@@ -1,5 +1,5 @@
 {
-  "status": "proposed",
+  "status": "confirmed",
   "verified": "2026-11-12",
   "window_start": "2025-11-12",
   "note": "head_seen and npm_latest_seen are what was observed when the list was verified. The measured commit and version are pinned per system when measurement starts.",
@@ -259,7 +259,7 @@
       ],
       "head_seen": null,
       "npm_latest_seen": "140.0.2 2026-11-11",
-      "note": "source on GitLab.com; reachability from the audit environment to be confirmed"
+      "note": "source on GitLab.com, not reachable from the audit environment; measured from the npm package and docs"
     },
     {
       "id": "zendesk-garden",
@@ -314,7 +314,7 @@
       ],
       "head_seen": null,
       "npm_latest_seen": "5.5.2 2026-11-05",
-      "note": "brief listed it under libraries; maintained by a company, custom licence; no public repository reachable"
+      "note": "maintained by a company under a custom licence; no public repository reachable; measured from npm packages and docs"
     },
     {
       "id": "govuk",
@@ -395,6 +395,19 @@
       "head_seen": "269a1ab 2026-11-10",
       "npm_latest_seen": "18.2.0 2026-11-04",
       "note": ""
+    },
+    {
+      "id": "dsfr",
+      "name": "Système de Design de l'État (DSFR)",
+      "group": "government",
+      "maintainer": "Service d'information du Gouvernement (France)",
+      "repository": "https://github.com/GouvernementFR/dsfr",
+      "packages": [
+        "@gouvfr/dsfr"
+      ],
+      "head_seen": "f18688f 2026-10-12",
+      "npm_latest_seen": "1.15.4 2026-10-12",
+      "note": "substitute, not in the original candidate list; code under Etalab 2.0, but its README restricts use to French State websites"
     },
     {
       "id": "mui",
@@ -525,19 +538,6 @@
       "head_seen": "1828b39 2026-11-12",
       "npm_latest_seen": "3.14.0 2026-09-24",
       "note": ""
-    },
-    {
-      "id": "vuetify",
-      "name": "Vuetify",
-      "group": "library",
-      "maintainer": "Vuetify community",
-      "repository": "https://github.com/vuetifyjs/vuetify",
-      "packages": [
-        "vuetify"
-      ],
-      "head_seen": "4932ba8 2026-11-12",
-      "npm_latest_seen": "4.3.3 2026-11-09",
-      "note": "substitute, not in the original candidate list"
     }
   ],
   "reference": {
@@ -595,5 +595,6 @@
       "group": "library",
       "reason": "Fails criterion 4. White-label components with no tokens or theme in the package."
     }
-  ]
+  ],
+  "confirmed": "2026-11-12"
 }
