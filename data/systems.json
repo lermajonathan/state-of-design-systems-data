@@ -1,0 +1,599 @@
+{
+  "status": "proposed",
+  "verified": "2026-11-12",
+  "window_start": "2025-11-12",
+  "note": "head_seen and npm_latest_seen are what was observed when the list was verified. The measured commit and version are pinned per system when measurement starts.",
+  "systems": [
+    {
+      "id": "material-3",
+      "name": "Material 3 (Material Web)",
+      "group": "company",
+      "maintainer": "Google",
+      "repository": "https://github.com/material-components/material-web",
+      "packages": [
+        "@material/web"
+      ],
+      "head_seen": "37aa14b 2026-11-10",
+      "npm_latest_seen": "2.5.0 2026-07-15",
+      "note": "README states maintenance mode pending new maintainers"
+    },
+    {
+      "id": "fluent-2",
+      "name": "Fluent 2",
+      "group": "company",
+      "maintainer": "Microsoft",
+      "repository": "https://github.com/microsoft/fluentui",
+      "packages": [
+        "@fluentui/react-components",
+        "@fluentui/tokens"
+      ],
+      "head_seen": "f9720c3 2026-11-12",
+      "npm_latest_seen": "9.75.2 2026-11-10",
+      "note": ""
+    },
+    {
+      "id": "carbon",
+      "name": "Carbon",
+      "group": "company",
+      "maintainer": "IBM",
+      "repository": "https://github.com/carbon-design-system/carbon",
+      "packages": [
+        "@carbon/react",
+        "@carbon/themes"
+      ],
+      "head_seen": "1e17b61 2026-11-12",
+      "npm_latest_seen": "1.120.0 2026-11-04",
+      "note": ""
+    },
+    {
+      "id": "primer",
+      "name": "Primer",
+      "group": "company",
+      "maintainer": "GitHub",
+      "repository": "https://github.com/primer/react",
+      "packages": [
+        "@primer/react",
+        "@primer/primitives"
+      ],
+      "head_seen": "29cb99f 2026-11-12",
+      "npm_latest_seen": "38.45.0 2026-11-06",
+      "note": "tokens in primer/primitives"
+    },
+    {
+      "id": "spectrum",
+      "name": "Spectrum",
+      "group": "company",
+      "maintainer": "Adobe",
+      "repository": "https://github.com/adobe/react-spectrum",
+      "packages": [
+        "@react-spectrum/s2"
+      ],
+      "head_seen": "2c042da 2026-11-12",
+      "npm_latest_seen": "1.8.2 2026-10-15",
+      "note": "tokens in adobe/spectrum-design-data"
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian Design System",
+      "group": "company",
+      "maintainer": "Atlassian",
+      "repository": null,
+      "packages": [
+        "@atlaskit/tokens",
+        "@atlaskit/button"
+      ],
+      "head_seen": null,
+      "npm_latest_seen": "@atlaskit/tokens 20.11.0 2026-11-09",
+      "note": "source on Bitbucket mirror; measured from npm packages and docs"
+    },
+    {
+      "id": "lightning",
+      "name": "Lightning Design System",
+      "group": "company",
+      "maintainer": "Salesforce",
+      "repository": "https://github.com/salesforce-ux/design-system",
+      "packages": [
+        "@salesforce-ux/design-system"
+      ],
+      "head_seen": "9bc6a40 2026-06-02",
+      "npm_latest_seen": "2.264.3 2026-10-22",
+      "note": ""
+    },
+    {
+      "id": "cloudscape",
+      "name": "Cloudscape",
+      "group": "company",
+      "maintainer": "Amazon Web Services",
+      "repository": "https://github.com/cloudscape-design/components",
+      "packages": [
+        "@cloudscape-design/components",
+        "@cloudscape-design/design-tokens"
+      ],
+      "head_seen": "1695595 2026-11-12",
+      "npm_latest_seen": "3.0.1413 2026-11-11",
+      "note": ""
+    },
+    {
+      "id": "gestalt",
+      "name": "Gestalt",
+      "group": "company",
+      "maintainer": "Pinterest",
+      "repository": "https://github.com/pinterest/gestalt",
+      "packages": [
+        "gestalt",
+        "gestalt-design-tokens"
+      ],
+      "head_seen": "7c1f32c 2026-10-05",
+      "npm_latest_seen": "177.0.12 2025-12-09",
+      "note": ""
+    },
+    {
+      "id": "paste",
+      "name": "Paste",
+      "group": "company",
+      "maintainer": "Twilio",
+      "repository": "https://github.com/twilio-labs/paste",
+      "packages": [
+        "@twilio-paste/core",
+        "@twilio-paste/design-tokens"
+      ],
+      "head_seen": "080ab85 2026-08-20",
+      "npm_latest_seen": "21.5.0 2025-08-25",
+      "note": "passes criterion 2 on commits; no npm release of core in window"
+    },
+    {
+      "id": "clarity",
+      "name": "Clarity",
+      "group": "company",
+      "maintainer": "VMware by Broadcom",
+      "repository": "https://github.com/vmware-clarity/ng-clarity",
+      "packages": [
+        "@clr/angular",
+        "@cds/core"
+      ],
+      "head_seen": "9d223a9 2026-11-12",
+      "npm_latest_seen": "18.5.0 2026-11-04",
+      "note": ""
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit",
+      "group": "company",
+      "maintainer": "Kiwi.com",
+      "repository": "https://github.com/kiwicom/orbit",
+      "packages": [
+        "@kiwicom/orbit-components",
+        "@kiwicom/orbit-design-tokens"
+      ],
+      "head_seen": "126c406 2026-01-23",
+      "npm_latest_seen": "27.7.1-alpha.0 2025-11-25",
+      "note": "last commit January 2026"
+    },
+    {
+      "id": "backpack",
+      "name": "Backpack",
+      "group": "company",
+      "maintainer": "Skyscanner",
+      "repository": "https://github.com/Skyscanner/backpack",
+      "packages": [
+        "@skyscanner/backpack-web"
+      ],
+      "head_seen": "2445895 2026-08-05",
+      "npm_latest_seen": "43.19.0 2026-08-04",
+      "note": ""
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint",
+      "group": "company",
+      "maintainer": "Palantir",
+      "repository": "https://github.com/palantir/blueprint",
+      "packages": [
+        "@blueprintjs/core"
+      ],
+      "head_seen": "348b743 2026-11-12",
+      "npm_latest_seen": "6.22.0 2026-11-02",
+      "note": ""
+    },
+    {
+      "id": "eui",
+      "name": "Elastic UI",
+      "group": "company",
+      "maintainer": "Elastic",
+      "repository": "https://github.com/elastic/eui",
+      "packages": [
+        "@elastic/eui"
+      ],
+      "head_seen": "08ad013 2026-11-12",
+      "npm_latest_seen": "123.4.0 2026-11-09",
+      "note": ""
+    },
+    {
+      "id": "patternfly",
+      "name": "PatternFly",
+      "group": "company",
+      "maintainer": "Red Hat",
+      "repository": "https://github.com/patternfly/patternfly-react",
+      "packages": [
+        "@patternfly/react-core",
+        "@patternfly/react-tokens"
+      ],
+      "head_seen": "75b6b80 2026-11-02",
+      "npm_latest_seen": "6.7.0 2026-10-15",
+      "note": "styles and tokens in patternfly/patternfly"
+    },
+    {
+      "id": "base-web",
+      "name": "Base Web",
+      "group": "company",
+      "maintainer": "Uber",
+      "repository": "https://github.com/uber/baseweb",
+      "packages": [
+        "baseui"
+      ],
+      "head_seen": "ed21081 2026-09-25",
+      "npm_latest_seen": "18.2.0 2026-07-02",
+      "note": ""
+    },
+    {
+      "id": "wonder-blocks",
+      "name": "Wonder Blocks",
+      "group": "company",
+      "maintainer": "Khan Academy",
+      "repository": "https://github.com/Khan/wonder-blocks",
+      "packages": [
+        "@khanacademy/wonder-blocks-*"
+      ],
+      "head_seen": "8a9b4c1 2026-11-10",
+      "npm_latest_seen": "button 11.7.13 2026-10-21",
+      "note": "one npm package per component"
+    },
+    {
+      "id": "pajamas",
+      "name": "Pajamas",
+      "group": "company",
+      "maintainer": "GitLab",
+      "repository": null,
+      "packages": [
+        "@gitlab/ui"
+      ],
+      "head_seen": null,
+      "npm_latest_seen": "140.0.2 2026-11-11",
+      "note": "source on GitLab.com; reachability from the audit environment to be confirmed"
+    },
+    {
+      "id": "zendesk-garden",
+      "name": "Zendesk Garden",
+      "group": "company",
+      "maintainer": "Zendesk",
+      "repository": "https://github.com/zendeskgarden/react-components",
+      "packages": [
+        "@zendeskgarden/react-*"
+      ],
+      "head_seen": "2bdc8f8 2026-11-10",
+      "npm_latest_seen": "buttons 9.16.1 2026-09-25",
+      "note": ""
+    },
+    {
+      "id": "wix",
+      "name": "Wix Design System",
+      "group": "company",
+      "maintainer": "Wix",
+      "repository": null,
+      "packages": [
+        "@wix/design-system"
+      ],
+      "head_seen": null,
+      "npm_latest_seen": "1.350.0 2026-11-12",
+      "note": "no public repository found; measured from npm package and docs"
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "group": "company",
+      "maintainer": "J.P. Morgan",
+      "repository": "https://github.com/jpmorganchase/salt-ds",
+      "packages": [
+        "@salt-ds/core",
+        "@salt-ds/theme"
+      ],
+      "head_seen": "c69bf46 2026-11-12",
+      "npm_latest_seen": "1.75.0 2026-11-11",
+      "note": ""
+    },
+    {
+      "id": "nord",
+      "name": "Nord",
+      "group": "company",
+      "maintainer": "Nordhealth",
+      "repository": null,
+      "packages": [
+        "@nordhealth/components",
+        "@nordhealth/tokens",
+        "@nordhealth/css"
+      ],
+      "head_seen": null,
+      "npm_latest_seen": "5.5.2 2026-11-05",
+      "note": "brief listed it under libraries; maintained by a company, custom licence; no public repository reachable"
+    },
+    {
+      "id": "govuk",
+      "name": "GOV.UK Design System",
+      "group": "government",
+      "maintainer": "Government Digital Service (UK)",
+      "repository": "https://github.com/alphagov/govuk-frontend",
+      "packages": [
+        "govuk-frontend"
+      ],
+      "head_seen": "a11bd33 2026-11-12",
+      "npm_latest_seen": "6.6.0 2026-10-15",
+      "note": ""
+    },
+    {
+      "id": "uswds",
+      "name": "U.S. Web Design System",
+      "group": "government",
+      "maintainer": "General Services Administration (US)",
+      "repository": "https://github.com/uswds/uswds",
+      "packages": [
+        "@uswds/uswds"
+      ],
+      "head_seen": "029d6d7 2026-10-09",
+      "npm_latest_seen": "3.14.0 2026-08-18",
+      "note": ""
+    },
+    {
+      "id": "agds",
+      "name": "Agriculture Design System (AgDS)",
+      "group": "government",
+      "maintainer": "Department of Agriculture, Fisheries and Forestry (Australia)",
+      "repository": "https://github.com/agriculturegovau/agds-next",
+      "packages": [
+        "@ag.ds-next/react"
+      ],
+      "head_seen": "07dd5a6 2026-10-23",
+      "npm_latest_seen": "1.36.0 2026-10-23",
+      "note": "replaces the decommissioned Australian Government Design System"
+    },
+    {
+      "id": "gcds",
+      "name": "GC Design System",
+      "group": "government",
+      "maintainer": "Canadian Digital Service",
+      "repository": "https://github.com/cds-snc/gcds-components",
+      "packages": [
+        "@gcds-core/components",
+        "@gcds-core/tokens"
+      ],
+      "head_seen": "79a0d28 2026-11-10",
+      "npm_latest_seen": "1.7.0 2026-10-21",
+      "note": ""
+    },
+    {
+      "id": "nlds",
+      "name": "NL Design System (Utrecht component library)",
+      "group": "government",
+      "maintainer": "NL Design System community / Gemeente Utrecht",
+      "repository": "https://github.com/nl-design-system/utrecht",
+      "packages": [
+        "@utrecht/component-library-css",
+        "@utrecht/design-tokens"
+      ],
+      "head_seen": "4deae95 2026-11-12",
+      "npm_latest_seen": "9.0.16 2026-11-02",
+      "note": "federated system; the Utrecht library is its largest implementation"
+    },
+    {
+      "id": "cms",
+      "name": "CMS Design System",
+      "group": "government",
+      "maintainer": "Centers for Medicare & Medicaid Services (US)",
+      "repository": "https://github.com/CMSgov/design-system",
+      "packages": [
+        "@cmsgov/design-system"
+      ],
+      "head_seen": "269a1ab 2026-11-10",
+      "npm_latest_seen": "18.2.0 2026-11-04",
+      "note": ""
+    },
+    {
+      "id": "mui",
+      "name": "MUI (Material UI)",
+      "group": "library",
+      "maintainer": "MUI",
+      "repository": "https://github.com/mui/material-ui",
+      "packages": [
+        "@mui/material"
+      ],
+      "head_seen": "eae02e6 2026-11-12",
+      "npm_latest_seen": "9.5.0 2026-10-09",
+      "note": ""
+    },
+    {
+      "id": "antd",
+      "name": "Ant Design",
+      "group": "library",
+      "maintainer": "Ant Group and community",
+      "repository": "https://github.com/ant-design/ant-design",
+      "packages": [
+        "antd"
+      ],
+      "head_seen": "94ae623 2026-11-12",
+      "npm_latest_seen": "6.7.0 2026-11-04",
+      "note": ""
+    },
+    {
+      "id": "chakra",
+      "name": "Chakra UI",
+      "group": "library",
+      "maintainer": "Chakra UI community",
+      "repository": "https://github.com/chakra-ui/chakra-ui",
+      "packages": [
+        "@chakra-ui/react"
+      ],
+      "head_seen": "4d3fda5 2026-11-11",
+      "npm_latest_seen": "3.38.0 2026-11-03",
+      "note": ""
+    },
+    {
+      "id": "radix-themes",
+      "name": "Radix Themes",
+      "group": "library",
+      "maintainer": "WorkOS",
+      "repository": "https://github.com/radix-ui/themes",
+      "packages": [
+        "@radix-ui/themes"
+      ],
+      "head_seen": "1faff10 2026-04-11",
+      "npm_latest_seen": "3.3.0 2026-01-31",
+      "note": ""
+    },
+    {
+      "id": "shadcn",
+      "name": "shadcn/ui",
+      "group": "library",
+      "maintainer": "shadcn and community",
+      "repository": "https://github.com/shadcn-ui/ui",
+      "packages": [
+        "shadcn"
+      ],
+      "head_seen": "dd41d19 2026-11-11",
+      "npm_latest_seen": "4.23.0 2026-10-27",
+      "note": "distributed as copied source through a CLI, not as a component package"
+    },
+    {
+      "id": "mantine",
+      "name": "Mantine",
+      "group": "library",
+      "maintainer": "Mantine community",
+      "repository": "https://github.com/mantinedev/mantine",
+      "packages": [
+        "@mantine/core"
+      ],
+      "head_seen": "17172b2 2026-11-12",
+      "npm_latest_seen": "9.8.0 2026-11-09",
+      "note": ""
+    },
+    {
+      "id": "bootstrap",
+      "name": "Bootstrap",
+      "group": "library",
+      "maintainer": "Bootstrap team",
+      "repository": "https://github.com/twbs/bootstrap",
+      "packages": [
+        "bootstrap"
+      ],
+      "head_seen": "f9a7a89 2026-11-12",
+      "npm_latest_seen": "5.3.9 2026-11-11",
+      "note": ""
+    },
+    {
+      "id": "heroui",
+      "name": "HeroUI",
+      "group": "library",
+      "maintainer": "HeroUI Inc.",
+      "repository": "https://github.com/heroui-inc/heroui",
+      "packages": [
+        "@heroui/react"
+      ],
+      "head_seen": "8037a01 2026-11-09",
+      "npm_latest_seen": "3.2.7 2026-10-28",
+      "note": ""
+    },
+    {
+      "id": "primereact",
+      "name": "PrimeReact",
+      "group": "library",
+      "maintainer": "PrimeTek",
+      "repository": "https://github.com/primefaces/primereact",
+      "packages": [
+        "primereact"
+      ],
+      "head_seen": "5cd9b14 2026-09-24",
+      "npm_latest_seen": "11.2.3 2026-11-11",
+      "note": "public repo is security-fixes only; v11 is developed elsewhere under a custom licence; measured from the npm package"
+    },
+    {
+      "id": "webawesome",
+      "name": "Web Awesome",
+      "group": "library",
+      "maintainer": "Font Awesome",
+      "repository": "https://github.com/shoelace-style/webawesome",
+      "packages": [
+        "@awesome.me/webawesome"
+      ],
+      "head_seen": "1828b39 2026-11-12",
+      "npm_latest_seen": "3.14.0 2026-09-24",
+      "note": ""
+    },
+    {
+      "id": "vuetify",
+      "name": "Vuetify",
+      "group": "library",
+      "maintainer": "Vuetify community",
+      "repository": "https://github.com/vuetifyjs/vuetify",
+      "packages": [
+        "vuetify"
+      ],
+      "head_seen": "4932ba8 2026-11-12",
+      "npm_latest_seen": "4.3.3 2026-11-09",
+      "note": "substitute, not in the original candidate list"
+    }
+  ],
+  "reference": {
+    "id": "pance",
+    "name": "Pance",
+    "maintainer": "Jonathan Lerma (author of this audit)",
+    "repository": "https://github.com/lermajonathan/pance-ds",
+    "packages": [
+      "@pance/react",
+      "@pance/tokens",
+      "@pance/mcp"
+    ],
+    "head_seen": "300b4b0 2026-11-03",
+    "npm_latest_seen": "1.6.0 2026-11-03",
+    "note": "measured with the same rubric, reported separately, excluded from all distributions"
+  },
+  "excluded": [
+    {
+      "name": "Polaris",
+      "group": "company",
+      "reason": "Fails criterion 2. The public React repository is archived (README) and @shopify/polaris was last published 2025-03-26. The current Polaris web components are served from Shopify's CDN with no public repository or package found."
+    },
+    {
+      "name": "Geist",
+      "group": "company",
+      "reason": "Fails criterion 1. Documentation is public, but the component packages it names (@vercel/geistcn) are not on the public npm registry. Only the typeface is open."
+    },
+    {
+      "name": "Australian Government Design System",
+      "group": "government",
+      "reason": "Fails criterion 2. Decommissioned by the DTA in 2021; govau/design-system-components last commit 2021-08-20. Replaced by the Agriculture Design System."
+    },
+    {
+      "name": "Sistema de Diseno GOV.CO",
+      "group": "government",
+      "reason": "Criteria 1 and 2 not met on available evidence. No public repository found; npm package govco-collection-webcomponents last published 2020-04-01; latest design kit found is Kit UI 9.2 (August 2025). The CDN could not be opened from the audit environment."
+    },
+    {
+      "name": "React Aria",
+      "group": "library",
+      "reason": "Fails criterion 4. Unstyled components with no tokens or theme."
+    },
+    {
+      "name": "Base UI",
+      "group": "library",
+      "reason": "Fails criterion 4. Unstyled components with no tokens or theme."
+    },
+    {
+      "name": "Ark UI",
+      "group": "library",
+      "reason": "Fails criterion 4. Unstyled components with no tokens or theme."
+    },
+    {
+      "name": "Lion",
+      "group": "library",
+      "reason": "Fails criterion 4. White-label components with no tokens or theme in the package."
+    }
+  ]
+}

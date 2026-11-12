@@ -1,0 +1,171 @@
+# Methodology
+
+State of Design Systems 2026 measures 40 public design systems against one
+rubric. This file is that rubric. It was committed before any system was
+measured, and the git history of this file is the record of that.
+
+- Capture window: November 2026.
+- Author: Jonathan Lerma.
+- Corrections: open an issue in this repository with the system, the data
+  point, and a source. Confirmed errors are fixed and logged in `CHANGELOG.md`.
+
+## 1. What gets measured
+
+Each system is measured from a fixed snapshot:
+
+- the commit at the head of the default branch of its public repository on the
+  capture date, and
+- the latest stable version of its main package(s) on the npm registry on the
+  capture date.
+
+The repository, packages, commit, version and capture date for every system are
+recorded in `data/systems.json`. Every data point carries its own source URL.
+Systems whose source is not on a reachable public repository are measured from
+their published packages and documentation only.
+
+Pance, the author's own design system, is measured with the same rubric and
+reported separately. It is excluded from every distribution, count and
+comparison.
+
+## 2. Inclusion criteria
+
+A system is included only if all five hold on the capture date:
+
+1. Public documentation, and code or a published package that can be inspected.
+2. At least one release or commit in the previous 12 months
+   (on or after 2025-11-12).
+3. At least 20 components.
+4. Inspectable tokens or theme (CSS custom properties, JSON, Sass variables or
+   equivalent).
+5. An identifiable maintainer (company, government body or community).
+
+Candidates that fail are replaced and the reason is logged in `DECISIONES.md`.
+
+## 3. Rules that apply to every data point
+
+- A value that cannot be measured is recorded as `not_measurable` with a
+  reason. It is never recorded as zero and never imputed.
+- A sub-score that does not apply to a system (for example, TypeScript types in
+  a CSS-only package) is recorded as `not_applicable`.
+- A dimension score is `points earned / points measurable x 100`, rounded to
+  the nearest integer. `not_measurable` and `not_applicable` sub-scores are
+  left out of both sides. If fewer than half of a dimension's points are
+  measurable, the dimension is reported as `not_measurable`.
+- There is no overall score and no overall ranking. Results are reported as
+  per-dimension profiles and distributions.
+- Nothing outside this rubric is measured. If the rubric has to change after
+  measurement starts, the change is made in a new commit, logged in
+  `DECISIONES.md`, and applied to all systems.
+- No code or tokens from the audited systems are copied into this repository.
+  Only measurements are stored.
+
+## 4. Dimensions
+
+### A. Accessibility (100 points)
+
+| ID | Sub-score | Points | How it is measured |
+|---|---|---|---|
+| A1 | Contrast of semantic token pairs | 40 | Share of text/background and non-text/background pairs that meet WCAG 2.2 AA (4.5:1 for text, 3:1 for non-text UI such as input borders, icons and focus indicators), computed from the token values in the snapshot. Light and dark are computed separately and averaged. A system with no dark mode is scored on light only. |
+| A2 | Automated accessibility tests in CI | 20 | 20: an accessibility test tool (axe-core, jest-axe, vitest-axe, @axe-core/playwright, pa11y, IBM accessibility-checker, Storybook a11y test runner or equivalent) is present and is run by a CI workflow in the repository. 10: the tool is present but no CI workflow runs it. 0: none found. `not_measurable` when the repository or its CI configuration is not public. |
+| A3 | Accessibility guidance per component | 20 | For a fixed sample of 10 components (Button, Checkbox, Modal, Tabs, Select, Tooltip, Accordion, Text input, Table, Toast), the share of those the system ships whose documentation page has accessibility guidance (keyboard interaction, ARIA or screen-reader notes). Points = 20 x share. |
+| A4 | User preference media features | 20 | Presence in the shipped styles or component source of: `prefers-reduced-motion` (8), `color-scheme` or `prefers-color-scheme` (6), `forced-colors` or a documented high-contrast mode (6). |
+
+Pair selection for A1, in order:
+
+1. Pairs the system itself declares (for example `on-primary` on `primary`,
+   documented pairing tables, or foreground/background tokens of the same
+   component).
+2. Otherwise, each semantic text token (default, secondary or muted, link,
+   on-accent, status text) against the default page background and the default
+   surface token.
+
+Tokens for disabled states are excluded, as WCAG exempts inactive components.
+If a system has no semantic layer to pair, A1 is `not_measurable`. The pairs
+used for each system are stored with the result.
+
+APCA lightness contrast (Lc) is computed for the same pairs and reported
+separately. It is not part of the score.
+
+### B. Token architecture (100 points)
+
+| ID | Sub-score | Points | How it is measured |
+|---|---|---|---|
+| B1 | Format | 20 | 20: tokens authored in the Design Tokens Community Group format (`$value`, `$type`). 15: another structured source (JSON, YAML or typed objects) transformed by Style Dictionary or an equivalent build. 10: hand-authored CSS custom properties or Sass variables only. 0: no tokens. |
+| B2 | Layers | 30 | 10 each for a primitive (raw values), semantic (purpose-named aliases) and component (per-component) layer. |
+| B3 | Modes | 20 | Light and dark (8), high contrast (4), density or size (4), multiple brands or themes (4). |
+| B4 | Categories | 20 | 2 each for: colour, typography, spacing, sizing, radius, border width, shadow or elevation, motion, z-index, breakpoints. |
+| B5 | Source of truth | 10 | 10: one declared source from which platform outputs are generated. 5: tokens exist in code without a generation step. `not_measurable` when the source is not public. |
+
+### C. Component coverage (100 points)
+
+Coverage is the share of the 60 reference patterns in
+`data/reference/component-patterns.json` that the system provides.
+The pattern names and aliases come from The Component Gallery
+(component.gallery, by Iain Bean), captured on 2026-11-12.
+
+- A pattern is covered when the system ships a stable, documented component
+  that matches the pattern name or one of its aliases. Matching ignores case,
+  spacing and hyphenation.
+- Deprecated components do not count. Experimental, beta or "labs" components
+  are counted separately and are not part of the score.
+- A new alias found during measurement is added to the reference file in its
+  own commit, logged in `DECISIONES.md`, and re-applied to every system.
+- The total number of components each system ships is reported next to the
+  score. It is not part of the score.
+
+Points = 100 x patterns covered / 60.
+
+### D. Health and governance (100 points)
+
+| ID | Sub-score | Points | How it is measured |
+|---|---|---|---|
+| D1 | Licence | 15 | 15: OSI-approved licence. 8: custom or source-available licence. 0: no licence found. |
+| D2 | Releases in the last 12 months | 20 | Stable releases of the main package from 2025-11-12 to the capture date. 12 or more: 20. 4 to 11: 15. 1 to 3: 10. Commits but no release: 5. |
+| D3 | Versioning | 15 | 15: valid semantic versions and a stated versioning policy. 10: valid semantic versions, no stated policy. 0: neither. |
+| D4 | Changelog | 15 | 15: changelog or release notes cover the latest stable release. 8: a changelog exists but does not cover it. 0: none. |
+| D5 | Contribution guide | 15 | 15: a contribution guide in the repository or documentation. 0: none found. |
+| D6 | Public decision records | 20 | 20: public records with rationale (ADRs, RFCs, a decision log). 10: a public roadmap or proposal process without recorded decisions. 0: none found. |
+
+### E. Developer experience and AI readiness (100 points)
+
+| ID | Sub-score | Points | How it is measured |
+|---|---|---|---|
+| E1 | ES modules | 20 | The main package ships ES modules (`exports`, `module` or `"type": "module"`). `not_applicable` for packages with no JavaScript. |
+| E2 | TypeScript types | 20 | 20: types bundled in the package. 10: types through a separate `@types` package. 0: none. `not_applicable` for packages with no JavaScript. |
+| E3 | Right-to-left support | 15 | 15: RTL support is documented. 8: not documented, but logical properties or RTL styles are present in the shipped styles. 0: none found. |
+| E4 | Localisation of built-in text | 15 | 15: a documented way to translate the strings components ship with (locale provider, message bundles). 8: strings can only be replaced one prop at a time. 0: none found. `not_applicable` when components ship no built-in strings. |
+| E5 | AI readiness | 30 | 10 each for: an `llms.txt` served by the documentation site, an official MCP server, an official agent skill or agent instructions file. |
+
+Package size (tarball and unpacked bytes from `npm pack`) is reported for the
+main package. It is not part of the score, because size depends on how many
+components a package contains.
+
+AI readiness is also reported as a plain count: how many of the 40 systems have
+an `llms.txt`, an MCP server, or an agent skill.
+
+## 5. Rendered measurements
+
+Token arithmetic cannot show what a browser paints. For a sample of 9 systems
+(4 companies, 2 governments, 3 libraries, drawn by `scripts/sample.mjs` with
+the fixed seed `sods-2026`), the documentation examples of Button, Text input,
+Link, Checkbox and Tabs are opened in a browser to record the computed text
+contrast and whether a focus indicator is visible and meets 3:1.
+These results are reported next to the token results. They are not part of any
+score.
+
+## 6. Cross-verification
+
+A second, independent pass re-measures 10 systems drawn with the seed
+`sods-2026-verify`. Discrepancy is the share of sub-score values that differ
+between the two passes. If it is above 5% for a group of systems measured
+together, the whole group is re-measured.
+
+## 7. Limits
+
+- Scores describe public artefacts on the capture date. They say nothing about
+  internal tooling, private repositories or how a system is used in products.
+- Token contrast is a property of token values, not of every way a team can
+  combine them.
+- Presence checks (A2, A4, D5, D6, E3 to E5) report what was found. "None
+  found" is not proof of absence.
+- Coverage counts names. It does not measure the quality of a component.

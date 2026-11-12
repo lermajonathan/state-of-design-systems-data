@@ -1,0 +1,11 @@
+# State of Design Systems 2026 — data
+
+Measurements of 40 public design systems against a rubric registered before
+any measurement was taken.
+
+- `METHODOLOGY.md` — the rubric and the rules for every data point.
+- `data/systems.json` — the systems, with the commit and version measured.
+- `data/reference/component-patterns.json` — the 60 reference patterns.
+- `DECISIONES.md` and `PROGRESS.md` — working logs (in Spanish).
+
+By Jonathan Lerma. Data: CC BY 4.0. Code: MIT.
