@@ -356,5 +356,27 @@
     },
     "names_seen": 497,
     "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://ant.design/changelog",
+        "note": "Changelog page: «antd follows Semantic Versioning 2.0.0», with a release schedule (weekly patch, monthly minor, major outside the schedule)."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "documentation site"
+  },
+  "E5_site": {
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "evidence": [
+      {
+        "url": "https://ant.design/changelog",
+        "note": "Documentation navigation has an «AI» section listing For Agents, design.md, LLMs.txt, MCP Server and CLI."
+      }
+    ]
   }
 }

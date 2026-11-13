@@ -316,5 +316,17 @@
     },
     "names_seen": 348,
     "source": "https://registry.npmjs.org/gestalt/-/gestalt-177.0.12.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/v1/get_started/developers/releases",
+        "note": "Releases page: versioning guidelines follow semver.org, with what counts as patch, minor and major."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "documentation site"
   }
 }
