@@ -451,8 +451,12 @@
       {
         "url": "https://blueprintjs.com/",
         "note": "Search restricted to blueprintjs.com returned no page mentioning llms.txt; llms.txt exists only as a file in the repository root. Not opened on the site."
+      },
+      {
+        "url": "https://blueprintjs.com/llms.txt",
+        "note": "Opened in the browser: HTTP 404 (GitHub Pages). The file exists in the repository root only."
       }
     ],
-    "llms_served": "not_found"
+    "llms_served": "none_at_root"
   }
 }

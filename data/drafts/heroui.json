@@ -453,8 +453,12 @@
       {
         "url": "https://heroui.com/en/docs/react/getting-started/llms-txt",
         "note": "Documentation page lists /llms.txt, /react/llms.txt and related files; the file itself was not opened."
+      },
+      {
+        "url": "https://heroui.com/llms.txt",
+        "note": "Opened in the browser: returns an llms.txt with an overview of HeroUI v3."
       }
     ],
-    "llms_served": "documented"
+    "llms_served": "seen"
   }
 }

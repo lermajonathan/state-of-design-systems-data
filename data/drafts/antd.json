@@ -383,9 +383,13 @@
       {
         "url": "https://ant.design/docs/react/llms/",
         "note": "Documentation page lists llms.txt (navigation file) and llms-full.txt as served files; the file itself was not opened."
+      },
+      {
+        "url": "https://ant.design/llms.txt",
+        "note": "Opened in the browser: returns an llms.txt index (title, navigation, docs list)."
       }
     ],
-    "llms_served": "documented"
+    "llms_served": "seen"
   },
   "A3": {
     "components": {

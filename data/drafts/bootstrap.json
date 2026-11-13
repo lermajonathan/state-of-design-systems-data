@@ -447,8 +447,12 @@
       {
         "url": "https://getbootstrap.com/docs/6.0/getting-started/ai/",
         "note": "v6.0 documentation lists /llms.txt and /llms-full.txt; the file itself was not opened. Version-specific: the page is under the v6.0 docs."
+      },
+      {
+        "url": "https://getbootstrap.com/llms.txt",
+        "note": "Opened in the browser: returns an llms.txt that links to the v6.0 docs and llms-full.txt."
       }
     ],
-    "llms_served": "documented"
+    "llms_served": "seen"
   }
 }
