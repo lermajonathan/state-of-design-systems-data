@@ -89,3 +89,71 @@ export function detectChangelog(files, version) {
   if (files.length > 0) return { level: 'exists', file: files[0].path };
   return { level: 'none', file: null };
 }
+
+const STYLE_FILE = /\.(css|scss|sass|less)$/;
+const CATEGORY_NAMES = {
+  colour: /colou?r|palette/,
+  typography: /font|line-height|letter-spacing|typeface|typography/,
+  spacing: /(^|-)(space|spacing|gap)(-|$)/,
+  sizing: /(^|-)(size|sizes|sizing|width|height)(-|$)/,
+  radius: /radius|rounded|corner/,
+  border_width: /border-width|stroke-width|outline-width|border-(size|thickness)/,
+  shadow: /shadow|elevation/,
+  motion: /duration|easing|transition|motion|animation|timing/,
+  z_index: /(^|-)z(-index)?(-|$)|zindex/,
+  breakpoints: /breakpoint|(^|-)screen(-|$)|(^|-)bp(-|$)/,
+};
+const NOT_SIZING = /font-size|border-width|line-height|stroke-width|outline-width/;
+const COLOUR_WORDS = 'gray|grey|blue|red|green|yellow|orange|purple|pink|teal|cyan|slate|neutral|indigo|violet|amber|lime|emerald|rose|sky|zinc|stone|brown|black|white';
+const PRIMITIVE = new RegExp(`(^|-)(${COLOUR_WORDS})-?\\d{1,3}$`);
+const SEMANTIC = /(colou?r|text|surface|background|foreground)-(text|surface|background|bg|border|foreground|fg|primary|secondary|default|muted|subtle|strong|inverse|disabled|danger|success|warning|error|info|accent|brand|on)(-|$)/;
+const COMPONENT_WORDS = 'button|input|card|modal|dialog|tabs?|select|checkbox|radio|badge|alert|table|menu|tooltip|accordion|toast|tag|chip|avatar|switch|popover|drawer|toggle|link|textarea|breadcrumb|pagination|slider|progress';
+const COMPONENT = new RegExp(`^--(?:([a-z0-9]{1,8})-)?(${COMPONENT_WORDS})-`);
+const NOT_A_PREFIX = /^(color|colour|font|space|spacing|size|radius|shadow|text|border|z|duration|surface|background)$/;
+const MODES = {
+  dark: /prefers-color-scheme\s*:\s*dark|\.dark(?![\w-])|\[data-[\w-]*(?:mode|theme|scheme)\s*=\s*["']?dark|\.theme-dark/,
+  high_contrast: /forced-colors|prefers-contrast|high-contrast|highcontrast/i,
+  density: /density|\.compact(?![\w-])|comfortable|cozy/i,
+};
+
+/** B2 to B4: what the custom properties in the shipped style files are called. Names only, never values. */
+export function detectTokenFacts(files) {
+  const styles = files.filter((f) => STYLE_FILE.test(f.path));
+  const names = [...new Set(styles.flatMap((f) => [...f.text.matchAll(/(--[A-Za-z0-9_-]+)\s*:/g)].map((m) => m[1])))];
+  const categories = {};
+  for (const [category, pattern] of Object.entries(CATEGORY_NAMES)) {
+    const hits = names.filter((n) => {
+      const lower = n.slice(2).toLowerCase();
+      return pattern.test(lower) && !(category === 'sizing' && NOT_SIZING.test(lower));
+    });
+    categories[category] = { found: hits.length > 0, examples: hits.slice(0, 2) };
+  }
+  const components = names.filter((n) => {
+    const m = COMPONENT.exec(n.toLowerCase());
+    return m && !NOT_A_PREFIX.test(m[1] ?? '');
+  });
+  const layers = {
+    primitive: names.some((n) => PRIMITIVE.test(n.slice(2).toLowerCase())),
+    semantic: names.some((n) => SEMANTIC.test(n.slice(2).toLowerCase())),
+    component: components.length >= 3,
+  };
+  const all = styles.map((f) => f.text).join('\n');
+  const modes = Object.fromEntries(Object.entries(MODES).map(([mode, pattern]) => [mode, pattern.test(all)]));
+  return { custom_properties: names.length, categories, layers, modes };
+}
+
+const LOGICAL = {
+  logical_property: /(?:margin|padding|border|inset)-(?:inline|block)(?:-(?:start|end))?(?![\w-])|text-align\s*:\s*(?:start|end)\b|float\s*:\s*inline-(?:start|end)|border-(?:start|end)-(?:start|end)-radius|(?:margin|padding|inset)(?:Inline|Block)(?:Start|End)?\b/,
+  direction_selector: /\[dir\s*=\s*["']?(?:rtl|ltr)|:dir\(|\.rtl(?![\w-])/,
+};
+
+/** E3: logical properties and direction selectors in the shipped styles. */
+export function detectLogicalProperties(files) {
+  const kinds = new Set();
+  const hits = [];
+  for (const f of files) {
+    const own = Object.entries(LOGICAL).filter(([, pattern]) => pattern.test(f.text)).map(([kind]) => kind);
+    if (own.length > 0) { hits.push(f.path); own.forEach((k) => kinds.add(k)); }
+  }
+  return { present: hits.length > 0, files: hits, kinds: [...kinds].sort() };
+}

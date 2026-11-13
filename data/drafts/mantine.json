@@ -44,7 +44,8 @@
   },
   "review": [
     "A2: inferred ci (jest-axe imported in packages/@mantine-tests/core/src/axe.tsx, tests run by .github/workflows/npm_test.yml); confirm that file runs in that workflow",
-    "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.8.0"
+    "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.8.0",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "exists",
@@ -73,5 +74,321 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "E3": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/apps/mantine.dev/src/pages/styles/rtl.mdx",
+        "note": "Documentation page on RTL."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 1023,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--mantine-color-white",
+          "--mantine-color-black"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--mantine-webkit-font-smoothing",
+          "--mantine-moz-font-smoothing"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--mantine-spacing-xs",
+          "--mantine-spacing-sm"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--scrollarea-scrollbar-size",
+          "--loader-size-xs"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--mantine-radius-default",
+          "--mantine-radius-xs"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--ai-border-width",
+          "--badge-border-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--mantine-shadow-xs",
+          "--mantine-shadow-sm"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--transition-duration",
+          "--app-shell-transition-duration"
+        ]
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--mantine-z-index-app",
+          "--mantine-z-index-modal"
+        ]
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--mantine-breakpoint-xs",
+          "--mantine-breakpoint-sm"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "styles.css",
+      "styles.layer.css",
+      "styles/Accordion.css"
+    ],
+    "source": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz"
+  },
+  "C_names": {
+    "covered": 42,
+    "points": 70,
+    "mapping": {
+      "Accordion": {
+        "component": "Accordion",
+        "path": "styles/Accordion.css"
+      },
+      "Alert": {
+        "component": "Alert",
+        "path": "styles/Alert.css"
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "path": "styles/Avatar.css"
+      },
+      "Badge": {
+        "component": "Badge",
+        "path": "styles/Badge.css"
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "path": "styles/Breadcrumbs.css"
+      },
+      "Button": {
+        "component": "Button",
+        "path": "styles/Button.css"
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "path": "cjs/components/Button/ButtonGroup"
+      },
+      "Card": {
+        "component": "Card",
+        "path": "styles/Card.css"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "Checkbox",
+        "path": "styles/Checkbox.css"
+      },
+      "Color picker": {
+        "component": "ColorPicker",
+        "path": "styles/ColorPicker.css"
+      },
+      "Combobox": {
+        "component": "Combobox",
+        "path": "styles/Combobox.css"
+      },
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": {
+        "component": "Drawer",
+        "path": "styles/Drawer.css"
+      },
+      "Dropdown menu": null,
+      "Empty state": {
+        "component": "EmptyState",
+        "path": "styles/EmptyState.css"
+      },
+      "Fieldset": {
+        "component": "Fieldset",
+        "path": "styles/Fieldset.css"
+      },
+      "File": null,
+      "File upload": {
+        "component": "FileInput",
+        "path": "cjs/components/FileInput"
+      },
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": {
+        "component": "Image",
+        "path": "styles/Image.css"
+      },
+      "Label": null,
+      "Link": {
+        "component": "Anchor",
+        "path": "styles/Anchor.css"
+      },
+      "List": {
+        "component": "List",
+        "path": "styles/List.css"
+      },
+      "Modal": {
+        "component": "Modal",
+        "path": "styles/Modal.css"
+      },
+      "Navigation": {
+        "component": "Menu",
+        "path": "styles/Menu.css"
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "path": "styles/Pagination.css"
+      },
+      "Popover": {
+        "component": "Popover",
+        "path": "styles/Popover.css"
+      },
+      "Progress bar": {
+        "component": "Progress",
+        "path": "styles/Progress.css"
+      },
+      "Progress indicator": {
+        "component": "Timeline",
+        "path": "styles/Timeline.css"
+      },
+      "Quote": {
+        "component": "Blockquote",
+        "path": "styles/Blockquote.css"
+      },
+      "Radio button": {
+        "component": "Radio",
+        "path": "styles/Radio.css"
+      },
+      "Rating": {
+        "component": "Rating",
+        "path": "styles/Rating.css"
+      },
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "path": "styles/SegmentedControl.css"
+      },
+      "Select": {
+        "component": "Select",
+        "path": "cjs/components/Select"
+      },
+      "Separator": {
+        "component": "Divider",
+        "path": "styles/Divider.css"
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "path": "styles/Skeleton.css"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "Slider",
+        "path": "styles/Slider.css"
+      },
+      "Spinner": {
+        "component": "Loader",
+        "path": "styles/Loader.css"
+      },
+      "Stack": {
+        "component": "Stack",
+        "path": "styles/Stack.css"
+      },
+      "Stepper": {
+        "component": "Stepper",
+        "path": "styles/Stepper.css"
+      },
+      "Table": {
+        "component": "Table",
+        "path": "styles/Table.css"
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "path": "styles/Tabs.css"
+      },
+      "Text input": {
+        "component": "TextInput",
+        "path": "cjs/components/TextInput"
+      },
+      "Textarea": {
+        "component": "Textarea",
+        "path": "cjs/components/Textarea"
+      },
+      "Toast": null,
+      "Toggle": {
+        "component": "Toggle",
+        "path": "styles/Toggle.css"
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "path": "styles/Tooltip.css"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "path": "styles/VisuallyHidden.css"
+      }
+    },
+    "names_seen": 719,
+    "source": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://mantine.dev/about/",
+        "note": "About page: all @mantine/* packages follow semver, with the cadence of minor and major versions."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "documentation site"
   }
 }

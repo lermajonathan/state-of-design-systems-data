@@ -38,7 +38,8 @@
   "review": [
     "A2: inferred ci (axe-core imported in src/__a11y__/a11y-page-object.ts, tests run by .github/workflows/visual-regression.yml); confirm that file runs in that workflow",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 3.0.1413",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "none",
@@ -76,5 +77,283 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 1202,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--awsui-internal-style-focus-ring-color",
+          "--awsui-style-border-color"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--awsui-internal-style-placeholder-font-size",
+          "--awsui-internal-style-placeholder-font-style"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--awsui-content-layout-main-gap-8i8exb",
+          "--awsui-breadcrumbs-gap-8i8exb"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--awsui-internal-style-focus-ring-width",
+          "--awsui-internal-style-line-width"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--awsui-internal-style-border-radius",
+          "--awsui-internal-style-focus-ring-radius"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--awsui-style-border-width",
+          "--awsui-internal-style-outline-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--awsui-style-focus-ring-box-shadow-8i8exb",
+          "--awsui-style-box-shadow-active-8i8exb"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--motion-duration-extra-slow-c5gw5h",
+          "--motion-duration-fast-0xpm7h"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": true,
+      "density": true
+    },
+    "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "action-card/styles.scoped.css",
+      "alert/styles.scoped.css",
+      "anchor-navigation/styles.scoped.css"
+    ],
+    "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz"
+  },
+  "C_names": {
+    "covered": 39,
+    "points": 65,
+    "mapping": {
+      "Accordion": null,
+      "Alert": {
+        "component": "alert",
+        "path": "alert"
+      },
+      "Avatar": null,
+      "Badge": {
+        "component": "badge",
+        "path": "badge"
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "path": "app-layout/visual-refresh/breadcrumbs.d.ts"
+      },
+      "Button": {
+        "component": "button",
+        "path": "button"
+      },
+      "Button group": {
+        "component": "button-group",
+        "path": "button-group"
+      },
+      "Card": {
+        "component": "tile",
+        "path": "tiles/tile.d.ts"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "checkbox"
+      },
+      "Color picker": null,
+      "Combobox": {
+        "component": "autosuggest",
+        "path": "autosuggest"
+      },
+      "Date input": {
+        "component": "date-input",
+        "path": "date-input"
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "path": "date-picker"
+      },
+      "Drawer": {
+        "component": "drawer",
+        "path": "drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": {
+        "component": "empty-state",
+        "path": "s3-resource-selector/s3-modal/empty-state.d.ts"
+      },
+      "Fieldset": null,
+      "File": null,
+      "File upload": {
+        "component": "file-upload",
+        "path": "file-upload"
+      },
+      "Footer": null,
+      "Form": {
+        "component": "form",
+        "path": "form"
+      },
+      "Header": {
+        "component": "header",
+        "path": "header"
+      },
+      "Heading": null,
+      "Hero": null,
+      "Icon": {
+        "component": "icon",
+        "path": "icon"
+      },
+      "Image": null,
+      "Label": null,
+      "Link": {
+        "component": "link",
+        "path": "link"
+      },
+      "List": {
+        "component": "list",
+        "path": "list"
+      },
+      "Modal": {
+        "component": "modal",
+        "path": "modal"
+      },
+      "Navigation": {
+        "component": "navigation",
+        "path": "app-layout/visual-refresh/navigation.d.ts"
+      },
+      "Pagination": {
+        "component": "pagination",
+        "path": "pagination"
+      },
+      "Popover": {
+        "component": "popover",
+        "path": "popover"
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "path": "progress-bar"
+      },
+      "Progress indicator": {
+        "component": "steps",
+        "path": "steps"
+      },
+      "Quote": null,
+      "Radio button": {
+        "component": "radio-button",
+        "path": "radio-button"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": {
+        "component": "search-input",
+        "path": "s3-resource-selector/s3-in-context/search-input.d.ts"
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "path": "segmented-control"
+      },
+      "Select": {
+        "component": "select",
+        "path": "select"
+      },
+      "Separator": {
+        "component": "divider",
+        "path": "divider"
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "path": "breadcrumb-group/skeleton.d.ts"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "slider",
+        "path": "slider"
+      },
+      "Spinner": {
+        "component": "spinner",
+        "path": "spinner"
+      },
+      "Stack": null,
+      "Stepper": null,
+      "Table": {
+        "component": "table",
+        "path": "table"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "tabs"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "textarea",
+        "path": "styling/textarea.scss"
+      },
+      "Toast": null,
+      "Toggle": {
+        "component": "toggle",
+        "path": "styling/toggle.scss"
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "path": "button-dropdown/tooltip.d.ts"
+      },
+      "Tree view": {
+        "component": "tree-view",
+        "path": "tree-view"
+      },
+      "Video": null,
+      "Visually hidden": {
+        "component": "screenreader-only",
+        "path": "internal/components/screenreader-only"
+      }
+    },
+    "names_seen": 646,
+    "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz"
   }
 }

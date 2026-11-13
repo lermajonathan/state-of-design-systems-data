@@ -41,3 +41,23 @@ export function unclaimedMatches(mapping, components, patterns) {
   }
   return out;
 }
+
+/**
+ * Draft mapping from names found in a package. `found` is a list of
+ * { name, path }. A name equal to the pattern name wins over an alias, and a
+ * component is used for one pattern only. Nothing here checks that the
+ * component is stable or documented; a reviewer does.
+ */
+export function candidateMapping(found, patterns) {
+  const mapping = Object.fromEntries(patterns.map((p) => [p.name, null]));
+  const used = new Set();
+  const take = (pattern, test) => {
+    const hit = found.find((f) => !used.has(normalise(f.name)) && test(f.name));
+    if (!hit) return;
+    used.add(normalise(hit.name));
+    mapping[pattern.name] = { component: hit.name, path: hit.path };
+  };
+  for (const p of patterns) take(p, (n) => normalise(n) === normalise(p.name));
+  for (const p of patterns) if (!mapping[p.name]) take(p, (n) => matchesPattern(n, p));
+  return mapping;
+}

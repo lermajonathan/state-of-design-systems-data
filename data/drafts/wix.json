@@ -20,6 +20,300 @@
     "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
   },
   "review": [
+    "C: matched by name only; check that each component is stable and documented before scoring",
     "repo checks missing: no public repository at the capture date"
-  ]
+  ],
+  "tokens": {
+    "custom_properties": 3298,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--wsr-color-D10",
+          "--wsr-color-D20"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--wix-font-stack",
+          "--wix-font-weight-regular"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--spacing-small",
+          "--spacing-medium"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--wds_1_350_0-variable-input-min-height",
+          "--wds_1_350_0-variable-input-row-height"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--wds-border-radius-400",
+          "--wds-border-radius-full"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--wds-thumbnail-border-width-default",
+          "--wds_1_350_0-border-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--left-shadow-visible",
+          "--right-shadow-visible"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--wds-motion-easing-1000",
+          "--wds-motion-easing-900"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--wds-breakpoint-x-large",
+          "--wds-breakpoint-small"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": true,
+      "density": true
+    },
+    "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "styles-bm-dark.global.css",
+      "styles-bm-light.global.css",
+      "styles-default.global.css"
+    ],
+    "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
+  },
+  "C_names": {
+    "covered": 43,
+    "points": 72,
+    "mapping": {
+      "Accordion": {
+        "component": "Accordion",
+        "path": "dist/cjs/Accordion"
+      },
+      "Alert": {
+        "component": "Notification",
+        "path": "dist/cjs/Notification"
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "path": "dist/cjs/Avatar"
+      },
+      "Badge": {
+        "component": "Badge",
+        "path": "dist/cjs/Badge"
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "path": "dist/cjs/Breadcrumbs"
+      },
+      "Button": {
+        "component": "Button",
+        "path": "dist/cjs/Button"
+      },
+      "Button group": {
+        "component": "Toolbar",
+        "path": "dist/cjs/RichTextInputArea/Toolbar"
+      },
+      "Card": {
+        "component": "Card",
+        "path": "dist/cjs/Card"
+      },
+      "Carousel": {
+        "component": "Carousel",
+        "path": "dist/cjs/Carousel"
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "path": "dist/cjs/Checkbox"
+      },
+      "Color picker": {
+        "component": "ColorPicker",
+        "path": "dist/cjs/ColorPicker"
+      },
+      "Combobox": {
+        "component": "AutoComplete",
+        "path": "dist/cjs/AutoComplete"
+      },
+      "Date input": {
+        "component": "DateInput",
+        "path": "dist/cjs/DatePicker/DateInput"
+      },
+      "Datepicker": {
+        "component": "DatePicker",
+        "path": "dist/cjs/DatePicker"
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "path": "dist/cjs/Drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": {
+        "component": "EmptyState",
+        "path": "dist/cjs/EmptyState"
+      },
+      "Fieldset": {
+        "component": "FieldSet",
+        "path": "dist/cjs/FieldSet"
+      },
+      "File": null,
+      "File upload": {
+        "component": "FileUpload",
+        "path": "dist/cjs/FileUpload"
+      },
+      "Footer": {
+        "component": "Footer",
+        "path": "dist/cjs/BaseModalLayout/LayoutBlocks/Footer"
+      },
+      "Form": {
+        "component": "Form",
+        "path": "dist/cjs/RichTextInputArea/Form"
+      },
+      "Header": {
+        "component": "Header",
+        "path": "dist/cjs/BaseModalLayout/LayoutBlocks/Header"
+      },
+      "Heading": {
+        "component": "Heading",
+        "path": "dist/cjs/Heading"
+      },
+      "Hero": null,
+      "Icon": null,
+      "Image": {
+        "component": "Image",
+        "path": "dist/cjs/Image"
+      },
+      "Label": {
+        "component": "Label",
+        "path": "dist/cjs/FieldSet/components/Label"
+      },
+      "Link": null,
+      "List": null,
+      "Modal": {
+        "component": "Modal",
+        "path": "dist/cjs/Modal"
+      },
+      "Navigation": null,
+      "Pagination": {
+        "component": "Pagination",
+        "path": "dist/cjs/Pagination"
+      },
+      "Popover": {
+        "component": "Popover",
+        "path": "dist/cjs/Popover"
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "path": "dist/cjs/Selector/ProgressBar"
+      },
+      "Progress indicator": {
+        "component": "Timeline",
+        "path": "dist/cjs/Timeline"
+      },
+      "Quote": null,
+      "Radio button": {
+        "component": "Radio",
+        "path": "dist/cjs/Radio"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": {
+        "component": "Search",
+        "path": "dist/cjs/Search"
+      },
+      "Segmented control": null,
+      "Select": {
+        "component": "Dropdown",
+        "path": "dist/cjs/Dropdown"
+      },
+      "Separator": {
+        "component": "Divider",
+        "path": "dist/cjs/Divider"
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "path": "dist/cjs/Skeleton"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "Slider",
+        "path": "dist/cjs/Slider"
+      },
+      "Spinner": {
+        "component": "Loader",
+        "path": "dist/cjs/Loader"
+      },
+      "Stack": null,
+      "Stepper": {
+        "component": "Stepper",
+        "path": "dist/cjs/Stepper"
+      },
+      "Table": {
+        "component": "Table",
+        "path": "dist/cjs/Table"
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "path": "dist/cjs/Tabs"
+      },
+      "Text input": null,
+      "Textarea": null,
+      "Toast": {
+        "component": "Toast",
+        "path": "dist/cjs/Toast"
+      },
+      "Toggle": {
+        "component": "Toggle",
+        "path": "dist/cjs/Transition/Toggle"
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "path": "dist/cjs/Tooltip"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "path": "dist/cjs/common/VisuallyHidden"
+      }
+    },
+    "names_seen": 2480,
+    "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
+  }
 }

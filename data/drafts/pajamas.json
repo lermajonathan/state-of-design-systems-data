@@ -20,6 +20,257 @@
     "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
   },
   "review": [
+    "C: matched by name only; check that each component is stable and documented before scoring",
     "repo checks missing: no public repository at the capture date"
-  ]
+  ],
+  "tokens": {
+    "custom_properties": 1360,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--gl-color-alpha-0",
+          "--gl-color-alpha-dark-2"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--font-family-sans-serif",
+          "--font-family-monospace"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--gl-spacing-scale-0",
+          "--gl-spacing-scale-1"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--avatar-size",
+          "--tw-contain-size"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--gl-border-radius-full",
+          "--gl-border-radius-none"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--gl-illustration-stroke-width-default",
+          "--gl-illustration-isometric-stroke-width-default"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--gl-illustration-isometric-glyph-shadow-fill-color",
+          "--gl-illustration-isometric-object-shadow-fill-color"
+        ]
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--gl-zindex-0",
+          "--gl-zindex-1"
+        ]
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--breakpoint-xs",
+          "--breakpoint-sm"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": true,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "logical_property"
+    ],
+    "files": [
+      "dist/index.css",
+      "src/components/base/alert/alert.scss",
+      "src/components/base/button/button.scss"
+    ],
+    "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
+  },
+  "C_names": {
+    "covered": 29,
+    "points": 48,
+    "mapping": {
+      "Accordion": {
+        "component": "accordion",
+        "path": "dist/components/base/accordion"
+      },
+      "Alert": {
+        "component": "alert",
+        "path": "dist/components/base/alert"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "dist/components/base/avatar"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "dist/components/base/badge"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "button",
+        "path": "dist/components/base/button"
+      },
+      "Button group": {
+        "component": "button_group",
+        "path": "dist/components/base/button_group"
+      },
+      "Card": {
+        "component": "card",
+        "path": "dist/components/base/card"
+      },
+      "Carousel": {
+        "component": "carousel",
+        "path": "src/vendor/bootstrap/scss/_carousel.scss"
+      },
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": {
+        "component": "datepicker",
+        "path": "dist/components/base/datepicker"
+      },
+      "Drawer": {
+        "component": "drawer",
+        "path": "dist/components/base/drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": {
+        "component": "empty_state",
+        "path": "dist/components/regions/empty_state"
+      },
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": {
+        "component": "form",
+        "path": "dist/components/base/form"
+      },
+      "Header": null,
+      "Heading": null,
+      "Hero": {
+        "component": "banner",
+        "path": "dist/components/base/banner"
+      },
+      "Icon": {
+        "component": "icon",
+        "path": "dist/components/base/icon"
+      },
+      "Image": null,
+      "Label": {
+        "component": "label",
+        "path": "dist/components/base/label"
+      },
+      "Link": {
+        "component": "link",
+        "path": "dist/components/base/link"
+      },
+      "List": null,
+      "Modal": {
+        "component": "modal",
+        "path": "dist/directives/modal.js"
+      },
+      "Navigation": {
+        "component": "nav",
+        "path": "src/vendor/bootstrap/scss/_nav.scss"
+      },
+      "Pagination": {
+        "component": "pagination",
+        "path": "dist/components/base/pagination"
+      },
+      "Popover": {
+        "component": "popover",
+        "path": "dist/components/base/popover"
+      },
+      "Progress bar": {
+        "component": "progress_bar",
+        "path": "dist/components/base/progress_bar"
+      },
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": null,
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": {
+        "component": "segmented_control",
+        "path": "dist/components/base/segmented_control"
+      },
+      "Select": {
+        "component": "dropdown",
+        "path": "dist/components/base/dropdown"
+      },
+      "Separator": null,
+      "Skeleton": {
+        "component": "skeleton_loader",
+        "path": "dist/components/base/skeleton_loader"
+      },
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": {
+        "component": "table",
+        "path": "dist/components/base/table"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "dist/components/base/tabs"
+      },
+      "Text input": null,
+      "Textarea": null,
+      "Toast": {
+        "component": "toast",
+        "path": "dist/components/base/toast"
+      },
+      "Toggle": {
+        "component": "toggle",
+        "path": "dist/components/base/toggle"
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "path": "dist/directives/tooltip"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 273,
+    "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
+  }
 }

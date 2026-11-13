@@ -23,6 +23,249 @@
     "source": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz"
   },
   "review": [
+    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "C: matched by name only; check that each component is stable and documented before scoring",
     "repo checks missing: no public repository at the capture date"
-  ]
+  ],
+  "tokens": {
+    "custom_properties": 0,
+    "categories": {
+      "colour": {
+        "found": false,
+        "examples": []
+      },
+      "typography": {
+        "found": false,
+        "examples": []
+      },
+      "spacing": {
+        "found": false,
+        "examples": []
+      },
+      "sizing": {
+        "found": false,
+        "examples": []
+      },
+      "radius": {
+        "found": false,
+        "examples": []
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": false,
+        "examples": []
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": false
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "logical_property"
+    ],
+    "files": [
+      "custom-elements.json",
+      "lib/AccordionItem.js",
+      "lib/AccordionTrigger.js"
+    ],
+    "source": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz"
+  },
+  "C_names": {
+    "covered": 35,
+    "points": 58,
+    "mapping": {
+      "Accordion": {
+        "component": "Accordion",
+        "path": "lib/Accordion.d.ts"
+      },
+      "Alert": {
+        "component": "Banner",
+        "path": "lib/Banner.d.ts"
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "path": "lib/Avatar.d.ts"
+      },
+      "Badge": {
+        "component": "Badge",
+        "path": "lib/Badge.d.ts"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "Button",
+        "path": "lib/Button.d.ts"
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "path": "lib/ButtonGroup.d.ts"
+      },
+      "Card": {
+        "component": "Card",
+        "path": "lib/Card.d.ts"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "Checkbox",
+        "path": "lib/Checkbox.d.ts"
+      },
+      "Color picker": null,
+      "Combobox": {
+        "component": "Combobox",
+        "path": "lib/Combobox.d.ts"
+      },
+      "Date input": null,
+      "Datepicker": {
+        "component": "DatePicker",
+        "path": "lib/DatePicker.d.ts"
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "path": "lib/Drawer.d.ts"
+      },
+      "Dropdown menu": null,
+      "Empty state": {
+        "component": "EmptyState",
+        "path": "lib/EmptyState.d.ts"
+      },
+      "Fieldset": {
+        "component": "FieldSet",
+        "path": "lib/FieldSet.d.ts"
+      },
+      "File": null,
+      "File upload": null,
+      "Footer": {
+        "component": "Footer",
+        "path": "lib/Footer.d.ts"
+      },
+      "Form": {
+        "component": "form",
+        "path": "lib/src/common/form.d.ts"
+      },
+      "Header": {
+        "component": "Header",
+        "path": "lib/Header.d.ts"
+      },
+      "Heading": null,
+      "Hero": null,
+      "Icon": {
+        "component": "Icon",
+        "path": "lib/Icon.d.ts"
+      },
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": {
+        "component": "Modal",
+        "path": "lib/Modal.d.ts"
+      },
+      "Navigation": {
+        "component": "Navigation",
+        "path": "lib/Navigation.d.ts"
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "path": "lib/Pagination.d.ts"
+      },
+      "Popover": null,
+      "Progress bar": {
+        "component": "ProgressBar",
+        "path": "lib/ProgressBar.d.ts"
+      },
+      "Progress indicator": {
+        "component": "Meter",
+        "path": "lib/Meter.d.ts"
+      },
+      "Quote": null,
+      "Radio button": {
+        "component": "Radio",
+        "path": "lib/Radio.d.ts"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "path": "lib/SegmentedControl.d.ts"
+      },
+      "Select": {
+        "component": "Select",
+        "path": "lib/Select.d.ts"
+      },
+      "Separator": {
+        "component": "Divider",
+        "path": "lib/Divider.d.ts"
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "path": "lib/Skeleton.d.ts"
+      },
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": {
+        "component": "Spinner",
+        "path": "lib/Spinner.d.ts"
+      },
+      "Stack": {
+        "component": "Stack",
+        "path": "lib/Stack.d.ts"
+      },
+      "Stepper": null,
+      "Table": {
+        "component": "Table",
+        "path": "lib/Table.d.ts"
+      },
+      "Tabs": null,
+      "Text input": null,
+      "Textarea": {
+        "component": "Textarea",
+        "path": "lib/Textarea.d.ts"
+      },
+      "Toast": {
+        "component": "Toast",
+        "path": "lib/Toast.d.ts"
+      },
+      "Toggle": {
+        "component": "Toggle",
+        "path": "lib/Toggle.d.ts"
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "path": "lib/Tooltip.d.ts"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "path": "lib/VisuallyHidden.d.ts"
+      }
+    },
+    "names_seen": 314,
+    "source": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz"
+  }
 }

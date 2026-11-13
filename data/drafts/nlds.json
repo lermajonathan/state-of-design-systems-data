@@ -50,7 +50,11 @@
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.0.16",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
+    "C: only 3 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
+    "C: only 0 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "exists",
@@ -78,5 +82,177 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "B5": {
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/proprietary/design-tokens/style-dictionary-build.mjs",
+        "note": "Style Dictionary build file in the repository."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 452,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--utrecht-document-color",
+          "--_utrecht-button-background-color"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--utrecht-paragraph-font-size",
+          "--_utrecht-button-font-size"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--utrecht-space-around",
+          "--utrecht-button-column-gap"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--_utrecht-button-border-block-end-width",
+          "--utrecht-icon-size"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--utrecht-button-border-radius",
+          "--utrecht-badge-border-radius"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--_utrecht-button-border-width",
+          "--_utrecht-radio-button-border-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--_utrecht-focus-ring-box-shadow"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--_utrecht-backdrop-fade-in-animation-duration"
+        ]
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--_utrecht-table-header-cell-z-index"
+        ]
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": true,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "dist/html.css",
+      "dist/index.css",
+      "dist/prince-xml.css"
+    ],
+    "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz"
+  },
+  "C_names": {
+    "covered": 0,
+    "points": 0,
+    "mapping": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": null,
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": null,
+      "Text input": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 3,
+    "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz"
   }
 }

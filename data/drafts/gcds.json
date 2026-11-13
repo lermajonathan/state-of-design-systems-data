@@ -41,12 +41,181 @@
   },
   "review": [
     "A2: inferred ci (@axe-core/playwright imported in packages/web/src/components/gcds-alert/test/gcds-alert.e2e.ts, tests run by .github/workflows/run-tests.yml); confirm that file runs in that workflow",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "C: only 112 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
+    "C: only 3 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
     "file": "CHANGELOG.md",
     "version": "1.7.0",
     "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
+  },
+  "tokens": {
+    "custom_properties": 1139,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--gcds-color-black",
+          "--gcds-color-blue-50"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--gcds-link-font-small-desktop",
+          "--gcds-link-font-small-mobile"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--gcds-text-spacing-0",
+          "--gcds-text-spacing-25"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--gcds-text-size-body-desktop",
+          "--gcds-text-size-body-mobile"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--gcds-border-radius-sm",
+          "--gcds-border-radius-md"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--gcds-border-width-sm",
+          "--gcds-border-width-md"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--gcds-link-focus-box-shadow",
+          "--gcds-button-shared-focus-box-shadow"
+        ]
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": true,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "logical_property"
+    ],
+    "files": [
+      "hydrate/index.js",
+      "hydrate/index.mjs",
+      "dist/cjs/gcds-alert_40.cjs.entry.js"
+    ],
+    "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz"
+  },
+  "C_names": {
+    "covered": 3,
+    "points": 5,
+    "mapping": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "dist/collection/components/gcds-checkboxes/checkbox.js"
+      },
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": {
+        "component": "radio",
+        "path": "dist/collection/components/gcds-radios/radio.js"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": {
+        "component": "loader",
+        "path": "loader"
+      },
+      "Stack": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": null,
+      "Text input": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 112,
+    "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz"
   }
 }

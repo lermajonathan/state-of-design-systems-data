@@ -37,12 +37,301 @@
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
     "file": "packages/react-code-editor/CHANGELOG.md",
     "version": "6.7.0",
     "source": "https://github.com/patternfly/patternfly-react/tree/75b6b802bd91ee4bd622bfb0d7986747a2c36110"
+  },
+  "tokens": {
+    "custom_properties": 5717,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--pf-v6-global--thinking--BoxShadow--Color--Start-Start",
+          "--pf-v6-global--thinking--BoxShadow--Color--Start-End"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--pf-t--global--font--family--body",
+          "--pf-t--global--font--family--heading"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--pf-t--global--spacer--gap--action-to-action--default",
+          "--pf-t--global--spacer--gap--action-to-action--plain"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--pf-t--global--border--width--100",
+          "--pf-t--global--border--width--200"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--pf-t--global--border--radius--0",
+          "--pf-t--global--border--radius--100"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--pf-v6-c-drawer__splitter--after--border-width--base",
+          "--pf-v6-c-form__field-group--border-width-base"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--pf-v6-global--thinking--BoxShadow--Spread",
+          "--pf-v6-global--thinking--BoxShadow--Color--Start-Start"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--pf-t--global--duration--600",
+          "--pf-t--global--duration--500"
+        ]
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--pf-t--global--z-index--100",
+          "--pf-t--global--z-index--200"
+        ]
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--pf-t--global--breakpoint--100",
+          "--pf-t--global--breakpoint--200"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": false
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": true,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "dist/styles/base-no-reset.css",
+      "dist/styles/base.css",
+      "dist/umd/assets/output-CQpLe81r.css"
+    ],
+    "source": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz"
+  },
+  "C_names": {
+    "covered": 36,
+    "points": 60,
+    "mapping": {
+      "Accordion": {
+        "component": "Accordion",
+        "path": "src/components/Accordion"
+      },
+      "Alert": {
+        "component": "Alert",
+        "path": "src/components/Alert"
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "path": "src/components/Avatar"
+      },
+      "Badge": {
+        "component": "Badge",
+        "path": "src/components/Badge"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "Button",
+        "path": "src/components/Button"
+      },
+      "Button group": {
+        "component": "Toolbar",
+        "path": "src/components/Toolbar"
+      },
+      "Card": {
+        "component": "Card",
+        "path": "src/components/Card"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "Checkbox",
+        "path": "src/components/Checkbox"
+      },
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": {
+        "component": "DatePicker",
+        "path": "src/components/DatePicker"
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "path": "src/components/Drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": {
+        "component": "EmptyState",
+        "path": "src/components/EmptyState"
+      },
+      "Fieldset": null,
+      "File": null,
+      "File upload": {
+        "component": "FileUpload",
+        "path": "src/components/FileUpload"
+      },
+      "Footer": null,
+      "Form": {
+        "component": "Form",
+        "path": "src/components/Form"
+      },
+      "Header": null,
+      "Heading": null,
+      "Hero": {
+        "component": "Hero",
+        "path": "src/components/Hero"
+      },
+      "Icon": {
+        "component": "Icon",
+        "path": "src/components/Icon"
+      },
+      "Image": null,
+      "Label": {
+        "component": "Label",
+        "path": "src/components/Label"
+      },
+      "Link": null,
+      "List": {
+        "component": "List",
+        "path": "src/components/List"
+      },
+      "Modal": {
+        "component": "Modal",
+        "path": "src/components/Modal"
+      },
+      "Navigation": {
+        "component": "Menu",
+        "path": "src/components/Menu"
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "path": "src/components/Pagination"
+      },
+      "Popover": {
+        "component": "Popover",
+        "path": "src/components/Popover"
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "path": "src/components/Progress/ProgressBar.tsx"
+      },
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": {
+        "component": "Radio",
+        "path": "src/components/Radio"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": {
+        "component": "SearchInput",
+        "path": "src/components/SearchInput"
+      },
+      "Segmented control": null,
+      "Select": {
+        "component": "Select",
+        "path": "src/components/Select"
+      },
+      "Separator": {
+        "component": "Divider",
+        "path": "src/components/Divider"
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "path": "src/components/Skeleton"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "Slider",
+        "path": "src/components/Slider"
+      },
+      "Spinner": {
+        "component": "Spinner",
+        "path": "src/components/Spinner"
+      },
+      "Stack": {
+        "component": "Stack",
+        "path": "src/layouts/Stack"
+      },
+      "Stepper": null,
+      "Table": null,
+      "Tabs": {
+        "component": "Tabs",
+        "path": "src/components/Tabs"
+      },
+      "Text input": {
+        "component": "TextInput",
+        "path": "src/components/TextInput"
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "path": "src/components/TextArea"
+      },
+      "Toast": null,
+      "Toggle": {
+        "component": "Switch",
+        "path": "src/components/Switch"
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "path": "src/components/Tooltip"
+      },
+      "Tree view": {
+        "component": "TreeView",
+        "path": "src/components/TreeView"
+      },
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 411,
+    "source": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://www.patternfly.org/releases/overview/",
+        "note": "Releases overview: major, minor and patch release types with their version format, quarterly cadence and how long a major version is supported."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "documentation site"
   }
 }

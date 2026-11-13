@@ -33,12 +33,257 @@
     "source": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85"
   },
   "review": [
-    "A4: nothing found in the main package; it may re-export other packages that carry the styles"
+    "A4: nothing found in the main package; it may re-export other packages that carry the styles",
+    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "E3: no logical property or direction selector found in the main package; the styles may come from another package",
+    "C: only 121 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
     "file": "packages/paste-core/core-bundle/CHANGELOG.md",
     "version": "21.5.0",
     "source": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85"
+  },
+  "tokens": {
+    "custom_properties": 0,
+    "categories": {
+      "colour": {
+        "found": false,
+        "examples": []
+      },
+      "typography": {
+        "found": false,
+        "examples": []
+      },
+      "spacing": {
+        "found": false,
+        "examples": []
+      },
+      "sizing": {
+        "found": false,
+        "examples": []
+      },
+      "radius": {
+        "found": false,
+        "examples": []
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": false,
+        "examples": []
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": false
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz"
+  },
+  "E3_styles": {
+    "present": false,
+    "kinds": [],
+    "files": [],
+    "source": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz"
+  },
+  "C_names": {
+    "covered": 37,
+    "points": 62,
+    "mapping": {
+      "Accordion": {
+        "component": "disclosure",
+        "path": "disclosure"
+      },
+      "Alert": {
+        "component": "alert",
+        "path": "alert"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "avatar"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "badge"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "button",
+        "path": "button"
+      },
+      "Button group": {
+        "component": "button-group",
+        "path": "button-group"
+      },
+      "Card": {
+        "component": "card",
+        "path": "card"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "checkbox"
+      },
+      "Color picker": null,
+      "Combobox": {
+        "component": "combobox",
+        "path": "combobox"
+      },
+      "Date input": null,
+      "Datepicker": {
+        "component": "date-picker",
+        "path": "date-picker"
+      },
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": {
+        "component": "file-uploader",
+        "path": "dist/file-uploader.d.ts"
+      },
+      "Footer": null,
+      "Form": {
+        "component": "form",
+        "path": "dist/form.d.ts"
+      },
+      "Header": null,
+      "Heading": {
+        "component": "heading",
+        "path": "dist/heading.d.ts"
+      },
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": {
+        "component": "label",
+        "path": "dist/label.d.ts"
+      },
+      "Link": {
+        "component": "anchor",
+        "path": "anchor"
+      },
+      "List": {
+        "component": "list",
+        "path": "dist/list.d.ts"
+      },
+      "Modal": {
+        "component": "modal",
+        "path": "dist/modal.d.ts"
+      },
+      "Navigation": {
+        "component": "menu",
+        "path": "dist/menu.d.ts"
+      },
+      "Pagination": {
+        "component": "pagination",
+        "path": "dist/pagination.d.ts"
+      },
+      "Popover": {
+        "component": "popover",
+        "path": "dist/popover.d.ts"
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "path": "dist/progress-bar.d.ts"
+      },
+      "Progress indicator": {
+        "component": "meter",
+        "path": "dist/meter.d.ts"
+      },
+      "Quote": {
+        "component": "blockquote",
+        "path": "blockquote"
+      },
+      "Radio button": {
+        "component": "radio-group",
+        "path": "dist/radio-group.d.ts"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": {
+        "component": "select",
+        "path": "dist/select.d.ts"
+      },
+      "Separator": {
+        "component": "separator",
+        "path": "dist/separator.d.ts"
+      },
+      "Skeleton": {
+        "component": "skeleton-loader",
+        "path": "dist/skeleton-loader.d.ts"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "slider",
+        "path": "dist/slider.d.ts"
+      },
+      "Spinner": {
+        "component": "spinner",
+        "path": "dist/spinner.d.ts"
+      },
+      "Stack": {
+        "component": "stack",
+        "path": "dist/stack.d.ts"
+      },
+      "Stepper": null,
+      "Table": {
+        "component": "table",
+        "path": "dist/table.d.ts"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "dist/tabs.d.ts"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "textarea",
+        "path": "dist/textarea.d.ts"
+      },
+      "Toast": {
+        "component": "toast",
+        "path": "dist/toast.d.ts"
+      },
+      "Toggle": {
+        "component": "switch",
+        "path": "dist/switch.d.ts"
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "path": "dist/tooltip.d.ts"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": {
+        "component": "screen-reader-only",
+        "path": "dist/screen-reader-only.d.ts"
+      }
+    },
+    "names_seen": 121,
+    "source": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz"
   }
 }

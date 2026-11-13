@@ -61,11 +61,199 @@
     ],
     "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
   },
-  "review": [],
+  "review": [
+    "C: only 24 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
+    "C: only 6 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
+    "C: matched by name only; check that each component is stable and documented before scoring"
+  ],
   "D4": {
     "level": "covers_latest",
     "file": "CHANGELOG.md",
     "version": "1.6.0",
     "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
+  },
+  "tokens": {
+    "custom_properties": 1342,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--tw-shadow-color",
+          "--tw-inset-shadow-color"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--tw-font-weight",
+          "--font-sans"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--tw-border-spacing-x",
+          "--tw-border-spacing-y"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--tw-ring-offset-width",
+          "--pance-size-2"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--radius-sm",
+          "--radius-md"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--pance-file-dropzone-border-width",
+          "--pance-sparkline-stroke-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--tw-shadow",
+          "--tw-shadow-color"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--tw-duration",
+          "--default-transition-duration"
+        ]
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--tw-translate-z",
+          "--tw-scale-z"
+        ]
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--pance-breakpoint-xs",
+          "--pance-breakpoint-sm"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": false,
+      "density": true
+    },
+    "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "dist/styles.css",
+      "dist/tailwind.css"
+    ],
+    "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
+  },
+  "C_names": {
+    "covered": 6,
+    "points": 10,
+    "mapping": {
+      "Accordion": null,
+      "Alert": {
+        "component": "feedback",
+        "path": "dist/types/components/feedback.d.ts"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "dist/types/components/avatar.d.ts"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "dist/types/components/badge.d.ts"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "button",
+        "path": "dist/types/components/button.d.ts"
+      },
+      "Button group": null,
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": {
+        "component": "navigation",
+        "path": "dist/types/components/navigation.d.ts"
+      },
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": null,
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": {
+        "component": "table",
+        "path": "dist/types/components/table.d.ts"
+      },
+      "Tabs": null,
+      "Text input": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 24,
+    "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
   }
 }

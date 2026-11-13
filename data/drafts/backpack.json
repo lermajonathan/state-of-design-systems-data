@@ -62,7 +62,8 @@
   },
   "review": [
     "A2: inferred ci (jest-axe imported in scripts/jest/setup.js, tests run by .github/workflows/_build.yml); confirm that file runs in that workflow",
-    "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 43.19.0"
+    "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 43.19.0",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "none",
@@ -99,5 +100,220 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "B1": {
+    "level": "dtcg",
+    "evidence": [
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/token-sync/tokens/backpack.light.json",
+        "note": "Token file with `$value` and `$type`."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "B5": {
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/token-sync/src/style-dictionary-config.ts",
+        "note": "Style Dictionary build file in the repository."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 311,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--bpk-private-autosuggest-colour-bg-default",
+          "--bpk-private-autosuggest-colour-bg-hover"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--bpk-base-font-stack",
+          "--bpk-larken-font-stack"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--bpk-spacing-base",
+          "--bpk-spacing-lg"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--bpk-private-button-dimension-min-height-default",
+          "--bpk-private-card-button-max-height"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--bpk-radius-none",
+          "--bpk-radius-full"
+        ]
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--bpk-private-shadow-large-blur",
+          "--bpk-private-shadow-large-color"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--transition-duration"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "bpk-mixins/_badges.scss",
+      "bpk-mixins/_chips.scss",
+      "bpk-mixins/_segmented-control.scss"
+    ],
+    "source": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz"
+  },
+  "C_names": {
+    "covered": 12,
+    "points": 20,
+    "mapping": {
+      "Accordion": {
+        "component": "collapse",
+        "path": "bpk-component-icon/lg/collapse.js"
+      },
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": {
+        "component": "calendar",
+        "path": "bpk-component-icon/lg/calendar.js"
+      },
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": {
+        "component": "download",
+        "path": "bpk-component-icon/lg/download.js"
+      },
+      "File upload": null,
+      "Footer": {
+        "component": "Footer",
+        "path": "bpk-component-card/src/BpkCardV2/subcomponents/Footer.d.ts"
+      },
+      "Form": null,
+      "Header": {
+        "component": "Header",
+        "path": "bpk-component-card/src/BpkCardV2/subcomponents/Header.d.ts"
+      },
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": {
+        "component": "picture",
+        "path": "bpk-component-icon/lg/picture.js"
+      },
+      "Label": null,
+      "Link": null,
+      "List": {
+        "component": "list",
+        "path": "bpk-component-icon/lg/list.js"
+      },
+      "Modal": null,
+      "Navigation": {
+        "component": "navigation",
+        "path": "bpk-component-icon/lg/navigation.js"
+      },
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": null,
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": {
+        "component": "search",
+        "path": "bpk-component-icon/lg/search.js"
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "path": "bpk-mixins/_segmented-control.scss"
+      },
+      "Select": null,
+      "Separator": {
+        "component": "Divider",
+        "path": "bpk-component-card/src/BpkCardV2/subcomponents/Divider.d.ts"
+      },
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": {
+        "component": "Nudger",
+        "path": "bpk-component-chip-group/src/Nudger.d.ts"
+      },
+      "Table": null,
+      "Tabs": null,
+      "Text input": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 778,
+    "source": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz"
   }
 }

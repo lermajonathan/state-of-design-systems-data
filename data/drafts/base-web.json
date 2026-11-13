@@ -36,7 +36,9 @@
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "A4: nothing found in the main package; it may re-export other packages that carry the styles",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 18.2.0",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "none",
@@ -60,5 +62,283 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "E3": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/uber/baseweb/blob/ed21081e33f7db2770922b4e04d16dcf5bbdfa85/documentation-site/pages/guides/bidirectionality.mdx",
+        "note": "Guide on bidirectionality."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "E4": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/uber/baseweb/blob/ed21081e33f7db2770922b4e04d16dcf5bbdfa85/documentation-site/pages/guides/internationalization.mdx",
+        "note": "Guide on internationalization."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 0,
+    "categories": {
+      "colour": {
+        "found": false,
+        "examples": []
+      },
+      "typography": {
+        "found": false,
+        "examples": []
+      },
+      "spacing": {
+        "found": false,
+        "examples": []
+      },
+      "sizing": {
+        "found": false,
+        "examples": []
+      },
+      "radius": {
+        "found": false,
+        "examples": []
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": false,
+        "examples": []
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": false
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/baseui/-/baseui-18.2.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "logical_property"
+    ],
+    "files": [
+      "app-nav-bar/styled-components.js",
+      "banner/styled-components.js",
+      "combobox/styled-components.js"
+    ],
+    "source": "https://registry.npmjs.org/baseui/-/baseui-18.2.0.tgz"
+  },
+  "C_names": {
+    "covered": 40,
+    "points": 67,
+    "mapping": {
+      "Accordion": {
+        "component": "accordion",
+        "path": "accordion"
+      },
+      "Alert": {
+        "component": "alert",
+        "path": "icon/alert.d.ts"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "avatar"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "badge"
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "path": "breadcrumbs"
+      },
+      "Button": {
+        "component": "button",
+        "path": "button"
+      },
+      "Button group": {
+        "component": "button-group",
+        "path": "button-group"
+      },
+      "Card": {
+        "component": "card",
+        "path": "card"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "checkbox"
+      },
+      "Color picker": null,
+      "Combobox": {
+        "component": "combobox",
+        "path": "combobox"
+      },
+      "Date input": null,
+      "Datepicker": {
+        "component": "datepicker",
+        "path": "datepicker"
+      },
+      "Drawer": {
+        "component": "drawer",
+        "path": "drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": {
+        "component": "file-uploader",
+        "path": "file-uploader"
+      },
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": {
+        "component": "heading",
+        "path": "heading"
+      },
+      "Hero": {
+        "component": "banner",
+        "path": "banner"
+      },
+      "Icon": {
+        "component": "icon",
+        "path": "icon"
+      },
+      "Image": null,
+      "Label": null,
+      "Link": {
+        "component": "link",
+        "path": "link"
+      },
+      "List": {
+        "component": "list",
+        "path": "dnd-list/list.d.ts"
+      },
+      "Modal": {
+        "component": "modal",
+        "path": "modal"
+      },
+      "Navigation": {
+        "component": "menu",
+        "path": "icon/menu.d.ts"
+      },
+      "Pagination": {
+        "component": "pagination",
+        "path": "pagination"
+      },
+      "Popover": {
+        "component": "popover",
+        "path": "popover"
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "path": "progress-bar"
+      },
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": {
+        "component": "radio",
+        "path": "radio"
+      },
+      "Rating": {
+        "component": "rating",
+        "path": "rating"
+      },
+      "Rich text editor": null,
+      "Search input": {
+        "component": "search",
+        "path": "icon/search.d.ts"
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "path": "segmented-control"
+      },
+      "Select": {
+        "component": "select",
+        "path": "select"
+      },
+      "Separator": {
+        "component": "divider",
+        "path": "divider"
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "path": "skeleton"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "slider",
+        "path": "slider"
+      },
+      "Spinner": {
+        "component": "spinner",
+        "path": "icon/spinner.d.ts"
+      },
+      "Stack": null,
+      "Stepper": {
+        "component": "stepper",
+        "path": "stepper"
+      },
+      "Table": {
+        "component": "table",
+        "path": "table"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "tabs"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "textarea",
+        "path": "textarea"
+      },
+      "Toast": {
+        "component": "toast",
+        "path": "toast"
+      },
+      "Toggle": {
+        "component": "switch",
+        "path": "switch"
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "path": "tooltip"
+      },
+      "Tree view": {
+        "component": "tree-view",
+        "path": "tree-view"
+      },
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 544,
+    "source": "https://registry.npmjs.org/baseui/-/baseui-18.2.0.tgz"
   }
 }

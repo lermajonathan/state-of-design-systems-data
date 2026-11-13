@@ -38,7 +38,8 @@
   "review": [
     "A2: inferred ci (@axe-core/playwright imported in __tests__/a11y/ava.test-template.js, tests run by .github/workflows/a11y.yml); confirm that file runs in that workflow",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 2.264.3",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "none",
@@ -51,5 +52,247 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/salesforce-ux/design-system/releases"
     }
+  },
+  "tokens": {
+    "custom_properties": 837,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--slds-g-color-neutral-base-100",
+          "--slds-g-color-neutral-base-95"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--slds-c-button-line-height",
+          "--slds-g-font-weight-1"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--slds-c-button-spacing-inline-start",
+          "--slds-c-button-spacing-inline-end"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--_slds-c-icon-sizing",
+          "--slds-g-sizing-1"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--slds-g-radius-border-1",
+          "--slds-g-radius-border-2"
+        ]
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--slds-g-shadow-outset-focus-1",
+          "--slds-g-shadow-inset-focus-1"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--slds-g-duration-immediately",
+          "--slds-g-duration-instantly"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": false
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "ui.component-tokens.json",
+      "assets/styles/salesforce-lightning-design-system-legacy.css",
+      "assets/styles/salesforce-lightning-design-system-legacy.min.css"
+    ],
+    "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
+  },
+  "C_names": {
+    "covered": 28,
+    "points": 47,
+    "mapping": {
+      "Accordion": {
+        "component": "accordion",
+        "path": "css/accordion"
+      },
+      "Alert": {
+        "component": "alert",
+        "path": "css/alert"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "css/avatar"
+      },
+      "Badge": null,
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "path": "css/breadcrumbs"
+      },
+      "Button": {
+        "component": "button",
+        "path": "css/combobox/button"
+      },
+      "Button group": {
+        "component": "toolbar",
+        "path": "__internal/chunked/showcase/ui/components/builder-header/toolbar"
+      },
+      "Card": null,
+      "Carousel": {
+        "component": "carousel",
+        "path": "css/carousel"
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "css/checkbox"
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "path": "css/color-picker"
+      },
+      "Combobox": {
+        "component": "combobox",
+        "path": "css/combobox"
+      },
+      "Date input": null,
+      "Datepicker": {
+        "component": "datetime-picker",
+        "path": "css/datetime-picker"
+      },
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": {
+        "component": "drop-zone",
+        "path": "css/drop-zone"
+      },
+      "Footer": null,
+      "Form": null,
+      "Header": {
+        "component": "header",
+        "path": "css/trial-bar/header"
+      },
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": {
+        "component": "image",
+        "path": "__internal/chunked/showcase/ui/components/file-selector/image"
+      },
+      "Label": null,
+      "Link": {
+        "component": "link",
+        "path": "css/visual-picker/link"
+      },
+      "List": {
+        "component": "list",
+        "path": "css/button-groups/list"
+      },
+      "Modal": {
+        "component": "dialog",
+        "path": "css/combobox/dialog"
+      },
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": {
+        "component": "popover",
+        "path": "scss/dependencies/_popover.scss"
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "path": "css/progress-bar"
+      },
+      "Progress indicator": {
+        "component": "progress-indicator",
+        "path": "css/progress-indicator"
+      },
+      "Quote": null,
+      "Radio button": {
+        "component": "radio-group",
+        "path": "css/radio-group"
+      },
+      "Rating": null,
+      "Rich text editor": {
+        "component": "rich-text-editor",
+        "path": "css/rich-text-editor"
+      },
+      "Search input": null,
+      "Segmented control": null,
+      "Select": {
+        "component": "select",
+        "path": "css/select"
+      },
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": {
+        "component": "slider",
+        "path": "css/slider"
+      },
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": {
+        "component": "counter",
+        "path": "css/counter"
+      },
+      "Table": null,
+      "Tabs": {
+        "component": "tabs",
+        "path": "css/tabs"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "textarea",
+        "path": "css/textarea"
+      },
+      "Toast": {
+        "component": "toast",
+        "path": "css/toast"
+      },
+      "Toggle": null,
+      "Tooltip": null,
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 367,
+    "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
   }
 }

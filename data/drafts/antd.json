@@ -37,7 +37,8 @@
   },
   "review": [
     "A2: inferred ci (jest-axe imported in vitest.setup.ts, tests run by .github/workflows/preview-build.yml); confirm that file runs in that workflow",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
@@ -61,5 +62,321 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "E3": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/config-provider/demo/direction.md",
+        "note": "Demo of the `direction` setting on ConfigProvider."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "E4": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/config-provider/demo/locale.md",
+        "note": "Demo of the ConfigProvider `locale` setting."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 1266,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--ant-avatar-group-border-color",
+          "--ant-breadcrumb-item-color"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--ant-avatar-text-font-size",
+          "--ant-avatar-text-font-size-lg"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--ant-avatar-group-space",
+          "--ant-carousel-dot-gap"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--ant-alert-with-description-icon-size",
+          "--ant-avatar-container-size"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--ant-alert-container-border-radius",
+          "--ant-menu-radius-item"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--ant-menu-color-active-bar-border-size",
+          "--ant-menu-active-bar-border-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--ant-input-active-shadow",
+          "--ant-input-error-active-shadow"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--ant-image-progress-animation-duration",
+          "--ant-motion-ease-out-circ"
+        ]
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--ant-affix-z-index-popup",
+          "--ant-badge-indicator-z-index"
+        ]
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "dist/antd-with-locales.min.js",
+      "dist/antd.css",
+      "dist/antd.min.js"
+    ],
+    "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz"
+  },
+  "C_names": {
+    "covered": 36,
+    "points": 60,
+    "mapping": {
+      "Accordion": {
+        "component": "collapse",
+        "path": "es/collapse"
+      },
+      "Alert": {
+        "component": "alert",
+        "path": "es/alert"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "es/avatar"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "es/badge"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "button",
+        "path": "es/button"
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "path": "es/button/ButtonGroup.d.ts"
+      },
+      "Card": {
+        "component": "card",
+        "path": "es/card"
+      },
+      "Carousel": {
+        "component": "carousel",
+        "path": "es/carousel"
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "es/checkbox"
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "path": "es/color-picker"
+      },
+      "Combobox": {
+        "component": "auto-complete",
+        "path": "es/auto-complete"
+      },
+      "Date input": null,
+      "Datepicker": {
+        "component": "date-picker",
+        "path": "es/date-picker"
+      },
+      "Drawer": {
+        "component": "drawer",
+        "path": "es/drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": {
+        "component": "form",
+        "path": "es/form"
+      },
+      "Header": {
+        "component": "Header",
+        "path": "es/calendar/Header.d.ts"
+      },
+      "Heading": null,
+      "Hero": null,
+      "Icon": {
+        "component": "icon",
+        "path": "es/steps/style/icon.d.ts"
+      },
+      "Image": {
+        "component": "image",
+        "path": "es/image"
+      },
+      "Label": null,
+      "Link": {
+        "component": "Link",
+        "path": "es/typography/Link.d.ts"
+      },
+      "List": {
+        "component": "list",
+        "path": "es/list"
+      },
+      "Modal": {
+        "component": "modal",
+        "path": "es/modal"
+      },
+      "Navigation": {
+        "component": "menu",
+        "path": "es/menu"
+      },
+      "Pagination": {
+        "component": "pagination",
+        "path": "es/pagination"
+      },
+      "Popover": {
+        "component": "popover",
+        "path": "es/popover"
+      },
+      "Progress bar": {
+        "component": "Progress",
+        "path": "es/image/Progress.d.ts"
+      },
+      "Progress indicator": {
+        "component": "Steps",
+        "path": "es/progress/Steps.d.ts"
+      },
+      "Quote": null,
+      "Radio button": {
+        "component": "radioButton",
+        "path": "es/radio/radioButton.d.ts"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": {
+        "component": "Search",
+        "path": "es/input/Search.d.ts"
+      },
+      "Segmented control": null,
+      "Select": {
+        "component": "select",
+        "path": "es/select"
+      },
+      "Separator": {
+        "component": "divider",
+        "path": "es/divider"
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "path": "es/skeleton"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "slider",
+        "path": "es/slider"
+      },
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": {
+        "component": "table",
+        "path": "es/table"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "es/tabs"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "TextArea",
+        "path": "es/input/TextArea.d.ts"
+      },
+      "Toast": null,
+      "Toggle": {
+        "component": "switch",
+        "path": "es/switch"
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "path": "es/tooltip"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 497,
+    "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://ant.design/changelog",
+        "note": "Changelog page: «antd follows Semantic Versioning 2.0.0», with a release schedule (weekly patch, monthly minor, major outside the schedule)."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "documentation site"
+  },
+  "E5_site": {
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "evidence": [
+      {
+        "url": "https://ant.design/changelog",
+        "note": "Documentation navigation has an «AI» section listing For Agents, design.md, LLMs.txt, MCP Server and CLI."
+      }
+    ]
   }
 }

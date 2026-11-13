@@ -153,3 +153,77 @@ test('changelog file names: documents only, not source files that share the name
     assert.equal(CHANGELOG_FILE.test(no), false, no);
   }
 });
+
+import { detectTokenFacts, detectLogicalProperties } from '../scripts/lib/detect.mjs';
+
+test('B4 names the token categories found in custom property names, never their values', () => {
+  const css = file('dist/tokens.css', `:root {
+    --ds-color-text: #111; --ds-font-size-1: 14px; --ds-space-4: 16px; --ds-size-10: 40px;
+    --ds-radius-md: 4px; --ds-border-width-1: 1px; --ds-shadow-1: 0 1px 2px #000;
+    --ds-duration-fast: 100ms; --ds-z-modal: 100; --ds-breakpoint-md: 768px; }`);
+  const facts = detectTokenFacts([css]);
+  assert.equal(facts.custom_properties, 10);
+  for (const category of ['colour', 'typography', 'spacing', 'sizing', 'radius', 'border_width', 'shadow', 'motion', 'z_index', 'breakpoints']) {
+    assert.equal(facts.categories[category].found, true, category);
+  }
+  assert.deepEqual(facts.categories.colour.examples, ['--ds-color-text']);
+  assert.ok(!JSON.stringify(facts).includes('#111'));
+});
+
+test('B4 reports a category as missing when no custom property names it', () => {
+  const facts = detectTokenFacts([file('a.css', ':root { --a-color-bg: red; }')]);
+  assert.equal(facts.categories.colour.found, true);
+  assert.equal(facts.categories.shadow.found, false);
+  assert.deepEqual(facts.categories.shadow.examples, []);
+});
+
+test('B2 separates primitive, semantic and component layers by how the names are built', () => {
+  const css = file('t.css', `:root { --blue-500: #00f; --gray-100: #eee;
+    --color-text-primary: var(--gray-100); --color-surface-default: var(--blue-500);
+    --button-bg: red; --button-radius: 2px; --input-border: 1px; }`);
+  const facts = detectTokenFacts([css]);
+  assert.equal(facts.layers.primitive, true);
+  assert.equal(facts.layers.semantic, true);
+  assert.equal(facts.layers.component, true);
+});
+
+test('B2 needs three component-prefixed properties before it reports a component layer', () => {
+  const facts = detectTokenFacts([file('t.css', ':root { --button-bg: red; --color-text: blue; }')]);
+  assert.equal(facts.layers.component, false);
+});
+
+test('B3 finds dark, high contrast and density modes in the selectors and media queries', () => {
+  const css = file('m.css', `@media (prefers-color-scheme: dark) { :root { --a-x: 1 } }
+    @media (forced-colors: active) { :root { --a-y: 1 } }
+    [data-density="compact"] { --a-z: 1 }`);
+  const facts = detectTokenFacts([css]);
+  assert.deepEqual(facts.modes, { dark: true, high_contrast: true, density: true });
+});
+
+test('B3 recognises a .dark class and a data-theme attribute as dark mode', () => {
+  assert.equal(detectTokenFacts([file('a.css', '.dark { --a: 1 }')]).modes.dark, true);
+  assert.equal(detectTokenFacts([file('a.css', '[data-theme="dark"] { --a: 1 }')]).modes.dark, true);
+  assert.equal(detectTokenFacts([file('a.css', ':root { --a: 1 }')]).modes.dark, false);
+});
+
+test('B2 to B4 read only style files, so a script that mentions a property does not count', () => {
+  const facts = detectTokenFacts([file('a.js', 'const x = "--ds-color-text: red"')]);
+  assert.equal(facts.custom_properties, 0);
+});
+
+test('E3 finds logical properties and direction selectors in shipped styles and names the files', () => {
+  const found = detectLogicalProperties([
+    file('a.css', '.x { margin-inline-start: 4px; padding-inline: 2px }'),
+    file('b.css', '[dir="rtl"] .y { left: 0 }'),
+    file('c.css', '.z { margin-left: 4px }'),
+  ]);
+  assert.equal(found.present, true);
+  assert.deepEqual(found.files, ['a.css', 'b.css']);
+  assert.deepEqual(found.kinds, ['direction_selector', 'logical_property']);
+});
+
+test('E3 reports nothing for physical properties only', () => {
+  const found = detectLogicalProperties([file('c.css', '.z { margin-left: 4px; text-align: left }')]);
+  assert.equal(found.present, false);
+  assert.deepEqual(found.files, []);
+});

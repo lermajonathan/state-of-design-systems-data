@@ -43,12 +43,225 @@
     "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
   },
   "review": [
-    "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services"
+    "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
     "file": "CHANGELOG.md",
     "version": "2.5.0",
     "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
+  },
+  "tokens": {
+    "custom_properties": 1341,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--md-sys-color-primary",
+          "--md-sys-color-primary-container"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--md-ref-typeface-brand",
+          "--md-ref-typeface-plain"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--_leading-space",
+          "--_trailing-space"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--md-sys-typescale-body-medium-size",
+          "--_container-height"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--md-sys-shape-corner-none",
+          "--md-sys-shape-corner-xs"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--_outline-width",
+          "--_selected-outline-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--_container-elevation",
+          "--_container-shadow-color"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--md-sys-motion-easing-standard",
+          "--md-sys-motion-easing-standard-accelerate"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--breakpoint-sm",
+          "--breakpoint-md"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": true,
+      "density": true
+    },
+    "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "button/internal/_outlined-button.scss",
+      "button/internal/_shared.scss",
+      "button/internal/outlined-styles.css"
+    ],
+    "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz"
+  },
+  "C_names": {
+    "covered": 16,
+    "points": 27,
+    "mapping": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": {
+        "component": "badge",
+        "path": "labs/badge"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "button",
+        "path": "button"
+      },
+      "Button group": null,
+      "Card": {
+        "component": "card",
+        "path": "labs/card"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "checkbox"
+      },
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": {
+        "component": "icon",
+        "path": "icon"
+      },
+      "Image": null,
+      "Label": {
+        "component": "label",
+        "path": "field/internal/_label.scss"
+      },
+      "Link": null,
+      "List": {
+        "component": "list",
+        "path": "list"
+      },
+      "Modal": {
+        "component": "dialog",
+        "path": "dialog"
+      },
+      "Navigation": {
+        "component": "menu",
+        "path": "menu"
+      },
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": {
+        "component": "progress",
+        "path": "progress"
+      },
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": {
+        "component": "radio",
+        "path": "radio"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": {
+        "component": "select",
+        "path": "select"
+      },
+      "Separator": {
+        "component": "divider",
+        "path": "divider"
+      },
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": {
+        "component": "slider",
+        "path": "slider"
+      },
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": {
+        "component": "tabs",
+        "path": "tabs"
+      },
+      "Text input": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": {
+        "component": "switch",
+        "path": "switch"
+      },
+      "Tooltip": null,
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 741,
+    "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz"
   }
 }

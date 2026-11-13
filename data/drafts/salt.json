@@ -38,12 +38,257 @@
     "source": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888"
   },
   "review": [
-    "A2: inferred ci (axe-core imported in test/browser/accessibility.tsx, tests run by .github/workflows/browsers-cron.yml); confirm that file runs in that workflow"
+    "A2: inferred ci (axe-core imported in test/browser/accessibility.tsx, tests run by .github/workflows/browsers-cron.yml); confirm that file runs in that workflow",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
     "file": "packages/core/CHANGELOG.md",
     "version": "1.75.0",
     "source": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888"
+  },
+  "tokens": {
+    "custom_properties": 246,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--banner-borderColor",
+          "--saltIcon-color"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--avatar-fontSize-ratio",
+          "--avatar-direct-fontSize"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--saltToolbar-band-gap"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--avatar-size-multiplier",
+          "--avatar-base-size"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--saltButton-borderRadius"
+        ]
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": false,
+        "examples": []
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--tooltip-zIndex"
+        ]
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": true
+    },
+    "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "logical_property"
+    ],
+    "files": [
+      "css/salt-core.css",
+      "dist-cjs/breadcrumbs/Breadcrumbs.css.js",
+      "dist-cjs/interactable-card/InteractableCard.css.js"
+    ],
+    "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz"
+  },
+  "C_names": {
+    "covered": 31,
+    "points": 52,
+    "mapping": {
+      "Accordion": {
+        "component": "accordion",
+        "path": "dist-cjs/accordion"
+      },
+      "Alert": {
+        "component": "banner",
+        "path": "dist-cjs/banner"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "dist-cjs/avatar"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "dist-cjs/badge"
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "path": "dist-cjs/breadcrumbs"
+      },
+      "Button": {
+        "component": "button",
+        "path": "dist-cjs/button"
+      },
+      "Button group": {
+        "component": "toolbar",
+        "path": "dist-cjs/toolbar"
+      },
+      "Card": {
+        "component": "card",
+        "path": "dist-cjs/card"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "dist-cjs/checkbox"
+      },
+      "Color picker": null,
+      "Combobox": {
+        "component": "combo-box",
+        "path": "dist-cjs/combo-box"
+      },
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": {
+        "component": "drawer",
+        "path": "dist-cjs/drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": {
+        "component": "Label",
+        "path": "dist-cjs/text/Label.js"
+      },
+      "Link": {
+        "component": "link",
+        "path": "dist-cjs/link"
+      },
+      "List": null,
+      "Modal": {
+        "component": "dialog",
+        "path": "dist-cjs/dialog"
+      },
+      "Navigation": {
+        "component": "menu",
+        "path": "dist-cjs/menu"
+      },
+      "Pagination": {
+        "component": "pagination",
+        "path": "dist-cjs/pagination"
+      },
+      "Popover": null,
+      "Progress bar": {
+        "component": "progress",
+        "path": "dist-cjs/progress"
+      },
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": {
+        "component": "radio-button",
+        "path": "dist-cjs/radio-button"
+      },
+      "Rating": {
+        "component": "rating",
+        "path": "dist-cjs/rating"
+      },
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": {
+        "component": "toggle-button-group",
+        "path": "dist-cjs/toggle-button-group"
+      },
+      "Select": {
+        "component": "dropdown",
+        "path": "dist-cjs/dropdown"
+      },
+      "Separator": {
+        "component": "divider",
+        "path": "dist-cjs/divider"
+      },
+      "Skeleton": null,
+      "Skip link": {
+        "component": "skip-link",
+        "path": "dist-cjs/skip-link"
+      },
+      "Slider": {
+        "component": "slider",
+        "path": "dist-cjs/slider"
+      },
+      "Spinner": {
+        "component": "spinner",
+        "path": "dist-cjs/spinner"
+      },
+      "Stack": null,
+      "Stepper": {
+        "component": "stepper",
+        "path": "dist-cjs/stepper"
+      },
+      "Table": {
+        "component": "table",
+        "path": "dist-cjs/table"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "dist-cjs/tabs"
+      },
+      "Text input": null,
+      "Textarea": null,
+      "Toast": {
+        "component": "toast",
+        "path": "dist-cjs/toast"
+      },
+      "Toggle": {
+        "component": "switch",
+        "path": "dist-cjs/switch"
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "path": "dist-cjs/tooltip"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 468,
+    "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz"
   }
 }

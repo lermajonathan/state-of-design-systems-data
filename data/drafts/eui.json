@@ -45,7 +45,9 @@
   "review": [
     "A2: inferred ci (cypress-axe imported in packages/eui/cypress/support/component.tsx, tests run by .buildkite/pipelines/pipeline_pull_request_test.yml); confirm that file runs in that workflow",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 123.4.0",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "tokens: only 4 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "exists",
@@ -83,5 +85,285 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "E4": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/website/docs/utilities/i18n.mdx",
+        "note": "Documentation page on i18n."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 4,
+    "categories": {
+      "colour": {
+        "found": false,
+        "examples": []
+      },
+      "typography": {
+        "found": false,
+        "examples": []
+      },
+      "spacing": {
+        "found": false,
+        "examples": []
+      },
+      "sizing": {
+        "found": false,
+        "examples": []
+      },
+      "radius": {
+        "found": false,
+        "examples": []
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": false,
+        "examples": []
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": false
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "es/components/accordion/accordion.styles.js",
+      "es/components/badge/badge.styles.js",
+      "es/components/banner/banner.styles.js"
+    ],
+    "source": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz"
+  },
+  "C_names": {
+    "covered": 44,
+    "points": 73,
+    "mapping": {
+      "Accordion": {
+        "component": "accordion",
+        "path": "es/components/accordion"
+      },
+      "Alert": {
+        "component": "banner",
+        "path": "es/components/banner"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "es/components/avatar"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "es/components/badge"
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "path": "es/components/breadcrumbs"
+      },
+      "Button": {
+        "component": "button",
+        "path": "es/components/button"
+      },
+      "Button group": {
+        "component": "button_group",
+        "path": "es/components/button/button_group"
+      },
+      "Card": {
+        "component": "card",
+        "path": "es/components/card"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "es/components/form/checkbox"
+      },
+      "Color picker": {
+        "component": "color_picker",
+        "path": "es/components/color_picker"
+      },
+      "Combobox": {
+        "component": "combo_box",
+        "path": "es/components/combo_box"
+      },
+      "Date input": null,
+      "Datepicker": {
+        "component": "date_picker",
+        "path": "es/components/date_picker"
+      },
+      "Drawer": {
+        "component": "flyout",
+        "path": "es/components/flyout"
+      },
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": {
+        "component": "download",
+        "path": "es/components/icon/assets/download.js"
+      },
+      "File upload": null,
+      "Footer": {
+        "component": "footer",
+        "path": "es/components/datagrid/body/footer"
+      },
+      "Form": {
+        "component": "form",
+        "path": "es/components/form"
+      },
+      "Header": {
+        "component": "header",
+        "path": "es/components/header"
+      },
+      "Heading": null,
+      "Hero": null,
+      "Icon": {
+        "component": "icon",
+        "path": "es/components/icon"
+      },
+      "Image": {
+        "component": "image",
+        "path": "es/components/image"
+      },
+      "Label": {
+        "component": "form_label",
+        "path": "es/components/form/form_label"
+      },
+      "Link": {
+        "component": "link",
+        "path": "es/components/link"
+      },
+      "List": null,
+      "Modal": {
+        "component": "modal",
+        "path": "es/components/modal"
+      },
+      "Navigation": {
+        "component": "menu",
+        "path": "es/components/icon/assets/menu.js"
+      },
+      "Pagination": {
+        "component": "pagination",
+        "path": "es/components/pagination"
+      },
+      "Popover": {
+        "component": "popover",
+        "path": "es/components/popover"
+      },
+      "Progress bar": {
+        "component": "progress",
+        "path": "es/components/progress"
+      },
+      "Progress indicator": {
+        "component": "steps",
+        "path": "es/components/steps"
+      },
+      "Quote": {
+        "component": "quote",
+        "path": "es/components/icon/assets/quote.js"
+      },
+      "Radio button": {
+        "component": "radio",
+        "path": "es/components/form/radio"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": {
+        "component": "select",
+        "path": "es/components/form/select"
+      },
+      "Separator": {
+        "component": "horizontal_rule",
+        "path": "es/components/horizontal_rule"
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "path": "es/components/skeleton"
+      },
+      "Skip link": {
+        "component": "skip_link",
+        "path": "es/components/accessibility/skip_link"
+      },
+      "Slider": {
+        "component": "range_input",
+        "path": "es/components/form/range/range_input.js"
+      },
+      "Spinner": {
+        "component": "loading",
+        "path": "es/components/loading"
+      },
+      "Stack": null,
+      "Stepper": null,
+      "Table": {
+        "component": "table",
+        "path": "es/components/table"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "es/components/tabs"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "text_area",
+        "path": "es/components/form/text_area"
+      },
+      "Toast": {
+        "component": "toast",
+        "path": "es/components/toast"
+      },
+      "Toggle": {
+        "component": "switch",
+        "path": "es/components/form/switch"
+      },
+      "Tooltip": {
+        "component": "tool_tip",
+        "path": "es/components/tool_tip"
+      },
+      "Tree view": {
+        "component": "tree_view",
+        "path": "es/components/tree_view"
+      },
+      "Video": {
+        "component": "video_player",
+        "path": "es/components/icon/assets/video_player.js"
+      },
+      "Visually hidden": {
+        "component": "screen_reader_only",
+        "path": "es/components/accessibility/screen_reader_only"
+      }
+    },
+    "names_seen": 1459,
+    "source": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz"
   }
 }
