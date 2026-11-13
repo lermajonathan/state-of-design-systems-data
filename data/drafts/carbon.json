@@ -19,8 +19,11 @@
     "source": "https://registry.npmjs.org/@carbon/react/-/react-1.120.0.tgz"
   },
   "A2": {
-    "level": "present",
-    "tool": "accessibility-checker",
+    "level": "ci",
+    "tool": "jest-axe",
+    "via": "test-files",
+    "example": "config/jest-config-carbon/setup/setup.js",
+    "workflow": ".github/workflows/automerge.yml",
     "source": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba"
   },
   "D5": {
@@ -53,6 +56,6 @@
     "source": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba"
   },
   "review": [
-    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+    "A2: inferred ci (jest-axe imported in config/jest-config-carbon/setup/setup.js, tests run by .github/workflows/automerge.yml); confirm that file runs in that workflow"
   ]
 }

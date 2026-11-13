@@ -16,8 +16,11 @@
     "source": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz"
   },
   "A2": {
-    "level": "present",
+    "level": "ci",
     "tool": "jest-axe",
+    "via": "test-files",
+    "example": "scripts/jest/setup.js",
+    "workflow": ".github/workflows/_build.yml",
     "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
   },
   "D5": {
@@ -58,6 +61,6 @@
     "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
   },
   "review": [
-    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+    "A2: inferred ci (jest-axe imported in scripts/jest/setup.js, tests run by .github/workflows/_build.yml); confirm that file runs in that workflow"
   ]
 }

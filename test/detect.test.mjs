@@ -71,3 +71,39 @@ test('D6 separates decision records from a roadmap', () => {
   assert.equal(detectDecisionRecords(['ROADMAP.md']).level, 'roadmap');
   assert.equal(detectDecisionRecords(['README.md']).level, 'none');
 });
+
+test('A2 is ci when a workflow runs the test command and test files import the tool', () => {
+  const found = detectA11yCi({
+    workflows: [file('.github/workflows/ci.yml', 'run: yarn test --coverage')],
+    manifests: [file('package.json', '{"devDependencies":{"jest-axe":"^8"}}')],
+    testFiles: [file('src/Button/Button.test.tsx', "import { axe } from 'jest-axe'")],
+  });
+  assert.deepEqual([found.level, found.tool, found.via], ['ci', 'jest-axe', 'test-files']);
+});
+
+test('A2 stays present when test files import the tool but no workflow runs tests', () => {
+  const found = detectA11yCi({
+    workflows: [file('.github/workflows/release.yml', 'run: npm publish')],
+    manifests: [file('package.json', '{"devDependencies":{"jest-axe":"^8"}}')],
+    testFiles: [file('src/a.test.tsx', "import { axe } from 'jest-axe'")],
+  });
+  assert.equal(found.level, 'present');
+});
+
+test('A2 stays present when the tool is declared but no test file imports it', () => {
+  const found = detectA11yCi({
+    workflows: [file('.github/workflows/ci.yml', 'run: npm test')],
+    manifests: [file('package.json', '{"devDependencies":{"jest-axe":"^8"}}')],
+    testFiles: [file('src/a.test.tsx', "import { render } from '@testing-library/react'")],
+  });
+  assert.equal(found.level, 'present');
+});
+
+test('A2 counts a helper file that imports the tool, and a custom test runner, as inferred ci', () => {
+  const found = detectA11yCi({
+    workflows: [file('.github/workflows/test.yml', 'run: ut test -- --shard=1')],
+    manifests: [file('package.json', '{"devDependencies":{"jest-axe":"^8"}}')],
+    testFiles: [file('tests/shared/accessibilityTest.tsx', "import { axe } from 'jest-axe'")],
+  });
+  assert.deepEqual([found.level, found.via], ['ci', 'test-files']);
+});

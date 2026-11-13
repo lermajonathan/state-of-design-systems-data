@@ -20,8 +20,11 @@
     "source": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz"
   },
   "A2": {
-    "level": "present",
+    "level": "ci",
     "tool": "jest-axe",
+    "via": "test-files",
+    "example": "packages/@mantine-tests/core/src/axe.tsx",
+    "workflow": ".github/workflows/npm_test.yml",
     "source": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9"
   },
   "D5": {
@@ -40,6 +43,6 @@
     "source": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9"
   },
   "review": [
-    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+    "A2: inferred ci (jest-axe imported in packages/@mantine-tests/core/src/axe.tsx, tests run by .github/workflows/npm_test.yml); confirm that file runs in that workflow"
   ]
 }

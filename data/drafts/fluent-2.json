@@ -12,8 +12,11 @@
     "source": "https://registry.npmjs.org/@fluentui/react-components/-/react-components-9.75.2.tgz"
   },
   "A2": {
-    "level": "present",
+    "level": "ci",
     "tool": "jest-axe",
+    "via": "test-files",
+    "example": "packages/charts/react-charting/UnitTests/HeatMapChartUT.test.tsx",
+    "workflow": ".github/workflows/check-tooling.yml",
     "source": "https://github.com/microsoft/fluentui/tree/f9720c35ba893c9630f4c0389d07dc6d6fd6068d"
   },
   "D5": {
@@ -145,7 +148,7 @@
     "source": "https://github.com/microsoft/fluentui/tree/f9720c35ba893c9630f4c0389d07dc6d6fd6068d"
   },
   "review": [
-    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "A2: inferred ci (jest-axe imported in packages/charts/react-charting/UnitTests/HeatMapChartUT.test.tsx, tests run by .github/workflows/check-tooling.yml); confirm that file runs in that workflow",
     "A4: nothing found in the main package; it may re-export other packages that carry the styles"
   ]
 }

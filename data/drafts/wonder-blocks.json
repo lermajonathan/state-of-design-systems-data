@@ -12,8 +12,11 @@
     "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz"
   },
   "A2": {
-    "level": "present",
-    "tool": "jest-axe",
+    "level": "ci",
+    "tool": "@storybook/addon-a11y",
+    "via": "test-files",
+    "example": ".storybook/vitest.setup.ts",
+    "workflow": ".github/workflows/chromatic-pr.yml",
     "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
   },
   "D5": {
@@ -29,7 +32,7 @@
     "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
   },
   "review": [
-    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "A2: inferred ci (@storybook/addon-a11y imported in .storybook/vitest.setup.ts, tests run by .github/workflows/chromatic-pr.yml); confirm that file runs in that workflow",
     "A4: nothing found in the main package; it may re-export other packages that carry the styles",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
   ]
