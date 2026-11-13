@@ -8,12 +8,13 @@
 //   node scripts/observe.mjs --part repo    [--only id]   A2, D5, D6, from the pinned commit
 //   node scripts/observe.mjs --part docs   [--only id]   A3, documentation pages of ten components in the pinned commit
 //   node scripts/observe.mjs --part strings [--only id]  E4, localisation pages in the pinned commit and locale bundles in the package
+//   node scripts/observe.mjs --part tokensrc [--only id]  B1 and B5, token files and token build tools in the pinned commit (only evidence is stored)
 //   node scripts/observe.mjs --part flags                 marks drafts a reviewer must not take at face value
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { measureContrastFiles } from './lib/tokens.mjs';
-import { A3_COMPONENTS, CHANGELOG_FILE, detectA11yCi, detectA11yDocs, detectLocalisation, detectChangelog, detectContributing, detectDecisionRecords, detectLogicalProperties, detectMediaFeatures, detectTokenFacts } from './lib/detect.mjs';
+import { A3_COMPONENTS, CHANGELOG_FILE, detectA11yCi, detectA11yDocs, detectLocalisation, detectChangelog, detectContributing, detectDecisionRecords, detectLogicalProperties, detectMediaFeatures, detectTokenFacts, detectTokenSource, TOKEN_FILE, TOKEN_BUILD_FILE } from './lib/detect.mjs';
 import { candidateMapping, coverage, normalise } from './lib/coverage.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -21,7 +22,7 @@ const args = process.argv.slice(2);
 const arg = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
 const part = arg('--part');
 const only = arg('--only');
-if (!['tarball', 'styles', 'components', 'repo', 'docs', 'strings', 'contrast', 'flags'].includes(part)) throw new Error('Use --part tarball, styles, components, repo, docs, strings, contrast or flags');
+if (!['tarball', 'styles', 'components', 'repo', 'docs', 'strings', 'contrast', 'tokensrc', 'flags'].includes(part)) throw new Error('Use --part tarball, styles, components, repo, docs, strings, contrast, tokensrc or flags');
 
 const run = (cmd, argv, cwd) =>
   execFileSync(cmd, argv, { cwd, encoding: 'utf8', maxBuffer: 512 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe'] });
@@ -156,6 +157,33 @@ function draftStrings(capture) {
   return { E4_read: { ...found, source: capture.repository ? `${capture.repository}/tree/${capture.commit}` : capture.sources.tarball } };
 }
 
+// B1 and B5: a blobless fetch lists the tree, then only token-looking files and package manifests are checked out.
+// Evidence only: a repository with none stays unread. Entries a reviewer already wrote by hand are kept.
+function draftTokenSource(capture, draft) {
+  if (!capture.repository) return {};
+  const dir = `${root}.cache/${capture.id}-tokensrc`;
+  rmSync(dir, { recursive: true, force: true });
+  mkdirSync(dir, { recursive: true });
+  run('git', ['init', '-q'], dir);
+  run('git', ['config', 'gc.auto', '0'], dir);
+  run('git', ['config', 'maintenance.auto', 'false'], dir);
+  run('git', ['remote', 'add', 'origin', capture.repository], dir);
+  run('git', ['fetch', '-q', '--depth=1', '--filter=blob:none', 'origin', capture.commit], dir);
+  const tree = run('git', ['ls-tree', '-r', '--name-only', 'FETCH_HEAD'], dir).split('\n').filter(Boolean);
+  const tokenFiles = tree.filter((p) => TOKEN_FILE.test(p)).slice(0, 80);
+  const manifestPaths = tree.filter((p) => /(^|\/)package\.json$/.test(p) && !p.split('/').includes('node_modules')).slice(0, 150);
+  const wanted = [...tokenFiles, ...manifestPaths];
+  for (let i = 0; i < wanted.length; i += 200) run('git', ['checkout', '-q', 'FETCH_HEAD', '--', ...wanted.slice(i, i + 200)], dir);
+  const read = (p) => ({ path: p, text: readFileSync(`${dir}/${p}`, 'utf8').slice(0, 400_000) });
+  const found = detectTokenSource({ paths: tree, samples: tokenFiles.filter((p) => existsSync(`${dir}/${p}`)).map(read), manifests: manifestPaths.filter((p) => existsSync(`${dir}/${p}`)).map(read) });
+  rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 });
+  const url = (p) => `${capture.repository}/blob/${capture.commit}/${p}`;
+  const out = {};
+  if (found.B1 && !draft.B1) out.B1 = { level: found.B1.level, evidence: found.B1.files.slice(0, 3).map((p) => ({ url: url(p), note: found.B1.level === 'dtcg' ? 'Token file with `$value`.' : 'Token file with `value` (structured source).' })), files_found: found.B1.files.length, checked: '2026-11-13', confirmed: false };
+  if (found.B5 && !draft.B5) out.B5 = { level: found.B5.level, tool: found.B5.tool, evidence: found.B5.files.slice(0, 3).map((p) => ({ url: url(p), note: `Declares or configures ${found.B5.tool}.` })), checked: '2026-11-13', confirmed: false };
+  return out;
+}
+
 // A1: pairs derived from token names in the shipped CSS (.css only: preprocessor sources are not resolved).
 function draftContrast(capture) {
   const dir = unpackTarball(capture);
@@ -197,7 +225,7 @@ for (const system of [...list.systems, list.reference]) {
   const draft = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { id: system.id };
   try {
     if (part === 'flags') draft.review = reviewFlags(draft);
-    else Object.assign(draft, { tarball: draftTarball, styles: draftStyles, components: draftComponents, repo: draftRepo, docs: draftDocs, strings: draftStrings, contrast: draftContrast }[part](capture));
+    else Object.assign(draft, { tarball: draftTarball, styles: draftStyles, components: draftComponents, repo: draftRepo, docs: draftDocs, strings: draftStrings, contrast: draftContrast, tokensrc: draftTokenSource }[part](capture, draft));
     writeFileSync(file, `${JSON.stringify(draft, null, 2)}\n`);
     console.log(`drafted ${part} ${system.id}`);
   } catch (error) {

@@ -769,5 +769,25 @@
       ]
     },
     "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
+  },
+  "B1": {
+    "level": "dtcg",
+    "evidence": [
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/components.json",
+        "note": "Token file with `$value`."
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/primitives.json",
+        "note": "Token file with `$value`."
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/semantic.json",
+        "note": "Token file with `$value`."
+      }
+    ],
+    "files_found": 3,
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

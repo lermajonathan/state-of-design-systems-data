@@ -219,3 +219,31 @@ export function detectLocalisation({ pages, packagePaths }) {
   const bundles = packagePaths.filter((p) => LOCALE_BUNDLE.test(p)).length;
   return { level: hits.length > 0 ? 'documented' : null, pages: hits.map((p) => p.path).slice(0, 6), bundles };
 }
+
+// B1 and B5: token source files and the build that turns them into platform outputs.
+export const TOKEN_FILE = /^(?!(?:.*\/)?node_modules\/)(?:(?:.*\/)?(?:design-)?tokens?\/.+\.(?:json5?|ya?ml)|.+\.tokens\.json)$/;
+export const TOKEN_BUILD_FILE = /(^|\/)(sd|style-dictionary|terrazzo|tokens-studio)\.config\.(?:[cm]?[jt]s|json)$/;
+const TOKEN_TOOL = /^(style-dictionary|@tokens-studio\/[\w-]+|@terrazzo\/[\w-]+|@cobalt-ui\/[\w-]+|theo|token-transformer|@amzn\/style-dictionary)$/;
+
+function toolInManifest(text) {
+  let json;
+  try { json = JSON.parse(text); } catch { return null; }
+  const names = [...Object.keys(json.dependencies ?? {}), ...Object.keys(json.devDependencies ?? {})];
+  return names.find((n) => TOKEN_TOOL.test(n)) ?? null;
+}
+
+/** B1 and B5 for one repository. Only evidence is returned; a repository without any is unread (null), never "none".
+ *  `samples` are token-looking files read from the commit; B1 needs one of them to carry `$value` (dtcg) or `value` (structured). */
+export function detectTokenSource({ paths, samples, manifests }) {
+  const dtcg = samples.filter((f) => /"\$value"\s*:|^\s*\$value\s*:/m.test(f.text)).map((f) => f.path);
+  const structured = samples.filter((f) => !dtcg.includes(f.path) && /"value"\s*:|^\s*value\s*:/m.test(f.text)).map((f) => f.path);
+  const B1 = dtcg.length > 0 ? { level: 'dtcg', files: dtcg } : structured.length > 0 ? { level: 'structured', files: structured } : null;
+  const cfg = paths.filter((p) => TOKEN_BUILD_FILE.test(p));
+  const inManifest = manifests.map((m) => ({ path: m.path, tool: toolInManifest(m.text) })).filter((m) => m.tool);
+  let B5 = null;
+  if (cfg.length > 0 || inManifest.length > 0) {
+    const tool = inManifest[0]?.tool ?? cfg[0].match(/(sd|style-dictionary|terrazzo|tokens-studio)\.config/)[1].replace(/^sd$/, 'style-dictionary');
+    B5 = { level: 'generated', tool, files: [...inManifest.map((m) => m.path), ...cfg] };
+  }
+  return { B1, B5 };
+}

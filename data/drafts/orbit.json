@@ -451,5 +451,17 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@kiwicom/orbit-components/-/orbit-components-27.7.0.tgz"
+  },
+  "B5": {
+    "level": "generated",
+    "tool": "style-dictionary",
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-design-tokens/package.json",
+        "note": "Declares or configures style-dictionary."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

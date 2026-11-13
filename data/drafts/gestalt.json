@@ -510,5 +510,37 @@
     },
     "dark": null,
     "source": "https://registry.npmjs.org/gestalt/-/gestalt-177.0.12.tgz"
+  },
+  "B1": {
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens/classic/base-color-dataviz-dark.json",
+        "note": "Token file with `value` (structured source)."
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens/classic/base-color-dataviz-light.json",
+        "note": "Token file with `value` (structured source)."
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens/classic/base-color.json",
+        "note": "Token file with `value` (structured source)."
+      }
+    ],
+    "files_found": 65,
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "B5": {
+    "level": "generated",
+    "tool": "style-dictionary",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/package.json",
+        "note": "Declares or configures style-dictionary."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

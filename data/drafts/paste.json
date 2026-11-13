@@ -397,5 +397,37 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz"
+  },
+  "B1": {
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/tokens/global/background-color.yml",
+        "note": "Token file with `value` (structured source)."
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/tokens/global/border-color.yml",
+        "note": "Token file with `value` (structured source)."
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/tokens/global/border-radius.yml",
+        "note": "Token file with `value` (structured source)."
+      }
+    ],
+    "files_found": 30,
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "B5": {
+    "level": "generated",
+    "tool": "theo",
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/package.json",
+        "note": "Declares or configures theo."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

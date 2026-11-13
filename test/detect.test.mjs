@@ -321,3 +321,38 @@ test('E4 notes shipped locale bundles even when no page was found', () => {
   assert.equal(out.level, null);
   assert.equal(out.bundles, 2);
 });
+
+// B1 and B5 from the repository: only evidence is recorded, absence stays unread (DECISIONES n.º 32).
+import { TOKEN_FILE, TOKEN_BUILD_FILE, detectTokenSource } from '../scripts/lib/detect.mjs';
+
+test('token file and build-config paths are recognised, ordinary JSON is not', () => {
+  for (const p of ['tokens/color.json', 'packages/tokens/src/spacing.tokens.json', 'design-tokens/base.json5', 'src/tokens/theme.yaml']) assert.ok(TOKEN_FILE.test(p), p);
+  for (const p of ['package.json', 'src/data/users.json', 'tsconfig.json', 'node_modules/x/tokens/a.json']) assert.ok(!TOKEN_FILE.test(p), p);
+  for (const p of ['sd.config.js', 'packages/colors/style-dictionary/sd.config.mjs', 'style-dictionary.config.json', 'terrazzo.config.ts', 'tokens-studio.config.json']) assert.ok(TOKEN_BUILD_FILE.test(p), p);
+  assert.ok(!TOKEN_BUILD_FILE.test('src/config.js'));
+});
+
+test('B1 is dtcg when a token file uses $value and structured when it uses value', () => {
+  const dtcg = detectTokenSource({ paths: ['tokens/c.json'], samples: [file('tokens/c.json', '{"color":{"red":{"$value":"#f00","$type":"color"}}}')], manifests: [] });
+  assert.equal(dtcg.B1.level, 'dtcg');
+  assert.deepEqual(dtcg.B1.files, ['tokens/c.json']);
+  const sd = detectTokenSource({ paths: ['tokens/c.json'], samples: [file('tokens/c.json', '{"color":{"red":{"value":"#f00","type":"color"}}}')], manifests: [] });
+  assert.equal(sd.B1.level, 'structured');
+});
+
+test('B1 is not recorded when token-looking files could not be classified', () => {
+  const r = detectTokenSource({ paths: ['tokens/readme.json'], samples: [file('tokens/readme.json', '{"name":"x"}')], manifests: [] });
+  assert.equal(r.B1, null);
+  assert.equal(detectTokenSource({ paths: ['src/a.ts'], samples: [], manifests: [] }).B1, null);
+});
+
+test('B5 is generated when a build tool is declared in a manifest or a config file exists, with the evidence', () => {
+  const manifest = file('packages/tokens/package.json', '{"devDependencies":{"style-dictionary":"^4.0.0"},"scripts":{"build":"style-dictionary build"}}');
+  const r = detectTokenSource({ paths: [], samples: [], manifests: [manifest] });
+  assert.equal(r.B5.level, 'generated');
+  assert.equal(r.B5.tool, 'style-dictionary');
+  assert.deepEqual(r.B5.files, ['packages/tokens/package.json']);
+  const cfg = detectTokenSource({ paths: ['sd.config.mjs'], samples: [], manifests: [] });
+  assert.equal(cfg.B5.level, 'generated');
+  assert.equal(detectTokenSource({ paths: [], samples: [], manifests: [file('package.json', '{"dependencies":{"react":"19"}}')] }).B5, null);
+});

@@ -410,5 +410,25 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
+  },
+  "B1": {
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/salesforce-ux/design-system/blob/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/design-tokens/bg-actions.yml",
+        "note": "Token file with `value` (structured source)."
+      },
+      {
+        "url": "https://github.com/salesforce-ux/design-system/blob/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/design-tokens/bg-custom.yml",
+        "note": "Token file with `value` (structured source)."
+      },
+      {
+        "url": "https://github.com/salesforce-ux/design-system/blob/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/design-tokens/bg-icons.yml",
+        "note": "Token file with `value` (structured source)."
+      }
+    ],
+    "files_found": 54,
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }
