@@ -24,8 +24,11 @@
     "source": "https://registry.npmjs.org/@mui/material/-/material-9.5.0.tgz"
   },
   "A2": {
-    "level": "present",
+    "level": "ci",
     "tool": "axe-core",
+    "via": "test-files",
+    "example": "scripts/a11yScorecard/axe.mjs",
+    "workflow": ".circleci/config.yml",
     "source": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce"
   },
   "D5": {
@@ -48,6 +51,6 @@
     "source": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce"
   },
   "review": [
-    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+    "A2: inferred ci (axe-core imported in scripts/a11yScorecard/axe.mjs, tests run by .circleci/config.yml); confirm that file runs in that workflow"
   ]
 }
