@@ -379,8 +379,13 @@
       {
         "url": "https://ant.design/changelog",
         "note": "Documentation navigation has an «AI» section listing For Agents, design.md, LLMs.txt, MCP Server and CLI."
+      },
+      {
+        "url": "https://ant.design/docs/react/llms/",
+        "note": "Documentation page lists llms.txt (navigation file) and llms-full.txt as served files; the file itself was not opened."
       }
-    ]
+    ],
+    "llms_served": "documented"
   },
   "A3": {
     "components": {

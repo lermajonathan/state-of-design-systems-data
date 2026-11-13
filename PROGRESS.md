@@ -20,6 +20,7 @@
 | 2b-ix. A3 desde los repos | `node scripts/observe.mjs --part docs` (36 pruebas en total): por sistema, cuántos de los 10 componentes tienen página de documentación en el repo y cuántos traen guía de accesibilidad. Mínimo: el resto está sin leer (docs en el sitio o en otro repo). Borrador sin confirmar |
 | 2b-x. E4 desde los repos | `node scripts/observe.mjs --part strings`: páginas de localización y paquetes de idioma; 12 borradores con página, el resto sin leer. | hecho (borrador) |
 | 2b-xi. A1 desde el CSS publicado | `node scripts/observe.mjs --part contrast` (89 pruebas): 14 sistemas con pares derivados; los demás sin leer por este método. Pares declarados y paquetes de tokens aparte, pendientes. | hecho (borrador, cota) |
+| 2b-xii. E5, `llms.txt` servido por el sitio | `E5_site` en 7 borradores (shadcn y Chakra `seen`; Ant Design, HeroUI y Bootstrap `documented`; Web Awesome `package_only`; Blueprint `not_found`). Los otros 15 repos con archivos de agente no traen `llms.txt` en el repo y no se buscaron en sus sitios. | hecho (borrador) |
 | 2b. Observaciones que exigen leer webs y repos (A1, A3, B1 a B5, C, D3, D4, E3 a E5) y revisión de los borradores | Pendiente |
 | 3. Mediciones renderizadas (muestra de 9) | Pendiente |
 | 4. Verificación cruzada (10 sistemas) | Pendiente |

@@ -533,5 +533,16 @@
       ]
     },
     "source": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz"
+  },
+  "E5_site": {
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "evidence": [
+      {
+        "url": "https://getbootstrap.com/docs/6.0/getting-started/ai/",
+        "note": "v6.0 documentation lists /llms.txt and /llms-full.txt; the file itself was not opened. Version-specific: the page is under the v6.0 docs."
+      }
+    ],
+    "llms_served": "documented"
   }
 }

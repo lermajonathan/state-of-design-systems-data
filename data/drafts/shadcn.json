@@ -338,5 +338,16 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz"
+  },
+  "E5_site": {
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "evidence": [
+      {
+        "url": "https://ui.shadcn.com/llms.txt",
+        "note": "The documentation site returns an llms.txt index (components, theming, CLI, skills)."
+      }
+    ],
+    "llms_served": "seen"
   }
 }

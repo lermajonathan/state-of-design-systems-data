@@ -438,5 +438,16 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz"
+  },
+  "E5_site": {
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "evidence": [
+      {
+        "url": "https://webawesome.com/docs/ai/llms/",
+        "note": "Page says llms.txt is emitted in every build (dist/llms.txt) and found in node_modules; no site-root file is described."
+      }
+    ],
+    "llms_served": "package_only"
   }
 }

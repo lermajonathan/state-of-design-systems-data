@@ -466,5 +466,20 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz"
+  },
+  "E5_site": {
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "evidence": [
+      {
+        "url": "https://www.chakra-ui.com/llms.txt",
+        "note": "The documentation site returns an llms.txt index of documentation sets."
+      },
+      {
+        "url": "https://chakra-ui.com/docs/get-started/ai/llms",
+        "note": "Documentation page describing /llms.txt and /llms-full.txt."
+      }
+    ],
+    "llms_served": "seen"
   }
 }

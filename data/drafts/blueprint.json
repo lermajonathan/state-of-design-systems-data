@@ -443,5 +443,16 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz"
+  },
+  "E5_site": {
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "evidence": [
+      {
+        "url": "https://blueprintjs.com/",
+        "note": "Search restricted to blueprintjs.com returned no page mentioning llms.txt; llms.txt exists only as a file in the repository root. Not opened on the site."
+      }
+    ],
+    "llms_served": "not_found"
   }
 }
