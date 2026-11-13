@@ -95,5 +95,100 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 206,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--bp-palette-black",
+          "--bp-palette-white"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--bp-typography-family-default",
+          "--bp-typography-family-mono"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--bp-surface-spacing"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--bp-typography-size-body-x-small",
+          "--bp-typography-size-body-small"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--bp-surface-border-radius"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--bp-surface-border-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--bp-surface-shadow-0",
+          "--bp-surface-shadow-1"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--bp-emphasis-transition-duration",
+          "--bp-emphasis-motion-reduced"
+        ]
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--bp-surface-z-index-0",
+          "--bp-surface-z-index-1"
+        ]
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--bp-palette-black",
+          "--bp-palette-white"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": false
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": true,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "lib/css/blueprint.css",
+      "src/components/forms/_controls.scss"
+    ],
+    "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz"
   }
 }

@@ -48,5 +48,94 @@
     "file": "CHANGELOG.md",
     "version": "1.7.0",
     "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
+  },
+  "tokens": {
+    "custom_properties": 1139,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--gcds-color-black",
+          "--gcds-color-blue-50"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--gcds-link-font-small-desktop",
+          "--gcds-link-font-small-mobile"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--gcds-text-spacing-0",
+          "--gcds-text-spacing-25"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--gcds-text-size-body-desktop",
+          "--gcds-text-size-body-mobile"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--gcds-border-radius-sm",
+          "--gcds-border-radius-md"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--gcds-border-width-sm",
+          "--gcds-border-width-md"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--gcds-link-focus-box-shadow",
+          "--gcds-button-shared-focus-box-shadow"
+        ]
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": true,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "logical_property"
+    ],
+    "files": [
+      "hydrate/index.js",
+      "hydrate/index.mjs",
+      "dist/cjs/gcds-alert_40.cjs.entry.js"
+    ],
+    "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz"
   }
 }

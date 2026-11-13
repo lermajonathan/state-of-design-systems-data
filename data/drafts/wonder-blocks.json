@@ -34,7 +34,8 @@
   "review": [
     "A2: inferred ci (@storybook/addon-a11y imported in .storybook/vitest.setup.ts, tests run by .github/workflows/chromatic-pr.yml); confirm that file runs in that workflow",
     "A4: nothing found in the main package; it may re-export other packages that carry the styles",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "tokens: only 43 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound"
   ],
   "D4": {
     "level": "covers_latest",
@@ -58,5 +59,84 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 43,
+    "categories": {
+      "colour": {
+        "found": false,
+        "examples": []
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--wb-c-button-root-font-size-large",
+          "--wb-c-button-root-font-lineHeight-small"
+        ]
+      },
+      "spacing": {
+        "found": false,
+        "examples": []
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--wb-c-button-root-sizing-height-small",
+          "--wb-c-button-root-sizing-height-medium"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--wb-c-button-root-border-radius-default",
+          "--wb-c-button-root-border-radius-hover"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--wb-c-button-root-border-width-primary-default",
+          "--wb-c-button-root-border-width-primary-hover"
+        ]
+      },
+      "shadow": {
+        "found": false,
+        "examples": []
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": false
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "logical_property"
+    ],
+    "files": [
+      "dist/index.js",
+      "dist/es/index.js"
+    ],
+    "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz"
   }
 }

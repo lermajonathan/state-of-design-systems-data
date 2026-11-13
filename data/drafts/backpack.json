@@ -121,5 +121,94 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 311,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--bpk-private-autosuggest-colour-bg-default",
+          "--bpk-private-autosuggest-colour-bg-hover"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--bpk-base-font-stack",
+          "--bpk-larken-font-stack"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--bpk-spacing-base",
+          "--bpk-spacing-lg"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--bpk-private-button-dimension-min-height-default",
+          "--bpk-private-card-button-max-height"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--bpk-radius-none",
+          "--bpk-radius-full"
+        ]
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--bpk-private-shadow-large-blur",
+          "--bpk-private-shadow-large-color"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--transition-duration"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "bpk-mixins/_badges.scss",
+      "bpk-mixins/_chips.scss",
+      "bpk-mixins/_segmented-control.scss"
+    ],
+    "source": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz"
   }
 }

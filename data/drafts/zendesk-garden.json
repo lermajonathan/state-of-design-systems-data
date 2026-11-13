@@ -41,7 +41,8 @@
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
-    "A4: nothing found in the main package; it may re-export other packages that carry the styles"
+    "A4: nothing found in the main package; it may re-export other packages that carry the styles",
+    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound"
   ],
   "D4": {
     "level": "covers_latest",
@@ -59,5 +60,73 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 0,
+    "categories": {
+      "colour": {
+        "found": false,
+        "examples": []
+      },
+      "typography": {
+        "found": false,
+        "examples": []
+      },
+      "spacing": {
+        "found": false,
+        "examples": []
+      },
+      "sizing": {
+        "found": false,
+        "examples": []
+      },
+      "radius": {
+        "found": false,
+        "examples": []
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": false,
+        "examples": []
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": false
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@zendeskgarden/react-buttons/-/react-buttons-9.16.1.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector"
+    ],
+    "files": [
+      "dist/index.cjs.js",
+      "dist/esm/styled/StyledAnchor.js",
+      "dist/esm/styled/StyledExternalIcon.js"
+    ],
+    "source": "https://registry.npmjs.org/@zendeskgarden/react-buttons/-/react-buttons-9.16.1.tgz"
   }
 }

@@ -93,5 +93,104 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 449,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--bs-body-color",
+          "--bs-body-color-rgb"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--bs-font-sans-serif",
+          "--bs-font-monospace"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--bs-nav-underline-gap",
+          "--bs-toast-spacing"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--bs-focus-ring-width",
+          "--bs-dropdown-min-width"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--bs-border-radius",
+          "--bs-border-radius-sm"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--bs-border-width",
+          "--bs-btn-border-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--bs-box-shadow",
+          "--bs-box-shadow-sm"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--bs-navbar-toggler-transition",
+          "--bs-accordion-transition"
+        ]
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--bs-dropdown-zindex",
+          "--bs-toast-zindex"
+        ]
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--bs-breakpoint-xs",
+          "--bs-breakpoint-sm"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": false,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "package.json",
+      "dist/css/bootstrap-grid.rtl.css",
+      "dist/css/bootstrap-grid.rtl.min.css"
+    ],
+    "source": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz"
   }
 }

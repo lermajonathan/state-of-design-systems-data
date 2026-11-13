@@ -3,19 +3,20 @@
 // data/drafts/<id>.json for a reviewer to confirm; nothing here is scored.
 //
 //   node scripts/observe.mjs --part tarball [--only id]   A4, from the pinned npm tarball
+//   node scripts/observe.mjs --part styles [--only id]   B2 to B4 and E3, from the pinned npm tarball
 //   node scripts/observe.mjs --part repo    [--only id]   A2, D5, D6, from the pinned commit
 //   node scripts/observe.mjs --part flags                 marks drafts a reviewer must not take at face value
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { CHANGELOG_FILE, detectA11yCi, detectChangelog, detectContributing, detectDecisionRecords, detectMediaFeatures } from './lib/detect.mjs';
+import { CHANGELOG_FILE, detectA11yCi, detectChangelog, detectContributing, detectDecisionRecords, detectLogicalProperties, detectMediaFeatures, detectTokenFacts } from './lib/detect.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const args = process.argv.slice(2);
 const arg = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
 const part = arg('--part');
 const only = arg('--only');
-if (!['tarball', 'repo', 'flags'].includes(part)) throw new Error('Use --part tarball, repo or flags');
+if (!['tarball', 'styles', 'repo', 'flags'].includes(part)) throw new Error('Use --part tarball, styles, repo or flags');
 
 const run = (cmd, argv, cwd) =>
   execFileSync(cmd, argv, { cwd, encoding: 'utf8', maxBuffer: 512 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe'] });
@@ -28,16 +29,32 @@ const readText = (dir, paths) => paths
   .filter((p) => TEXT.test(p) && statSync(`${dir}/${p}`).isFile() && statSync(`${dir}/${p}`).size < MAX_FILE)
   .map((p) => ({ path: p, text: readFileSync(`${dir}/${p}`, 'utf8') }));
 
-function draftTarball(capture) {
+function unpackTarball(capture) {
   const dir = `${root}.cache/${capture.id}`;
   mkdirSync(`${dir}/package`, { recursive: true });
   run('curl', ['-sS', '--fail', '-o', `${dir}/package.tgz`, capture.sources.tarball]);
   run('tar', ['-xzf', `${dir}/package.tgz`, '-C', `${dir}/package`, '--strip-components=1']);
-  const found = detectMediaFeatures(readText(`${dir}/package`, walk(`${dir}/package`)));
+  return `${dir}/package`;
+}
+
+function draftTarball(capture) {
+  const dir = unpackTarball(capture);
+  const found = detectMediaFeatures(readText(dir, walk(dir)));
   const first = (key) => found.files[key].slice(0, 3);
   return { A4: { reduced_motion: found.reduced_motion, color_scheme: found.color_scheme, forced_colors: found.forced_colors,
     files: { reduced_motion: first('reduced_motion'), color_scheme: first('color_scheme'), forced_colors: first('forced_colors') },
     source: capture.sources.tarball } };
+}
+
+// Names and counts only: token values are never stored (DECISIONES.md n.º 21).
+function draftStyles(capture) {
+  const dir = unpackTarball(capture);
+  const files = readText(dir, walk(dir));
+  const logical = detectLogicalProperties(files);
+  return {
+    tokens: { ...detectTokenFacts(files), source: capture.sources.tarball },
+    E3_styles: { present: logical.present, kinds: logical.kinds, files: logical.files.slice(0, 3), source: capture.sources.tarball },
+  };
 }
 
 function draftRepo(capture) {
@@ -77,6 +94,9 @@ function reviewFlags(draft) {
   }
   if (draft.D4 && draft.D4.level !== 'covers_latest') flags.push(`D4: ${draft.D4.level} in the repository files; release notes may live in GitHub releases or the documentation site, check there for ${draft.D4.version}`);
   if (draft.D6?.level === 'none') flags.push('D6: only directory and file names were checked; look for a decision log in the documentation site');
+  if (draft.tokens && draft.tokens.custom_properties < 50) flags.push(`tokens: only ${draft.tokens.custom_properties} CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound`);
+  if (draft.tokens && draft.tokens.custom_properties >= 50 && !draft.tokens.layers.primitive && !draft.tokens.layers.semantic) flags.push('tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2');
+  if (draft.E3_styles && !draft.E3_styles.present) flags.push('E3: no logical property or direction selector found in the main package; the styles may come from another package');
   if (draft.A2 === undefined) flags.push('repo checks missing: no public repository at the capture date');
   return flags;
 }
@@ -89,7 +109,7 @@ for (const system of [...list.systems, list.reference]) {
   const draft = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { id: system.id };
   try {
     if (part === 'flags') draft.review = reviewFlags(draft);
-    else Object.assign(draft, part === 'tarball' ? draftTarball(capture) : draftRepo(capture));
+    else Object.assign(draft, { tarball: draftTarball, styles: draftStyles, repo: draftRepo }[part](capture));
     writeFileSync(file, `${JSON.stringify(draft, null, 2)}\n`);
     console.log(`drafted ${part} ${system.id}`);
   } catch (error) {

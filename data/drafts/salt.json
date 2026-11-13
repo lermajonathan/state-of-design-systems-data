@@ -45,5 +45,88 @@
     "file": "packages/core/CHANGELOG.md",
     "version": "1.75.0",
     "source": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888"
+  },
+  "tokens": {
+    "custom_properties": 246,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--banner-borderColor",
+          "--saltIcon-color"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--avatar-fontSize-ratio",
+          "--avatar-direct-fontSize"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--saltToolbar-band-gap"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--avatar-size-multiplier",
+          "--avatar-base-size"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--saltButton-borderRadius"
+        ]
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": false,
+        "examples": []
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--tooltip-zIndex"
+        ]
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": true
+    },
+    "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "logical_property"
+    ],
+    "files": [
+      "css/salt-core.css",
+      "dist-cjs/breadcrumbs/Breadcrumbs.css.js",
+      "dist-cjs/interactable-card/InteractableCard.css.js"
+    ],
+    "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz"
   }
 }

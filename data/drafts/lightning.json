@@ -51,5 +51,95 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/salesforce-ux/design-system/releases"
     }
+  },
+  "tokens": {
+    "custom_properties": 837,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--slds-g-color-neutral-base-100",
+          "--slds-g-color-neutral-base-95"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--slds-c-button-line-height",
+          "--slds-g-font-weight-1"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--slds-c-button-spacing-inline-start",
+          "--slds-c-button-spacing-inline-end"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--_slds-c-icon-sizing",
+          "--slds-g-sizing-1"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--slds-g-radius-border-1",
+          "--slds-g-radius-border-2"
+        ]
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--slds-g-shadow-outset-focus-1",
+          "--slds-g-shadow-inset-focus-1"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--slds-g-duration-immediately",
+          "--slds-g-duration-instantly"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": false
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "ui.component-tokens.json",
+      "assets/styles/salesforce-lightning-design-system-legacy.css",
+      "assets/styles/salesforce-lightning-design-system-legacy.min.css"
+    ],
+    "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
   }
 }

@@ -32,7 +32,8 @@
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "tokens: only 25 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound"
   ],
   "D4": {
     "level": "covers_latest",
@@ -69,5 +70,79 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 25,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--shimmer-color"
+        ]
+      },
+      "typography": {
+        "found": false,
+        "examples": []
+      },
+      "spacing": {
+        "found": false,
+        "examples": []
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--_scroll-fade-size-t",
+          "--_scroll-fade-size-b"
+        ]
+      },
+      "radius": {
+        "found": false,
+        "examples": []
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": false,
+        "examples": []
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--shimmer-duration"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": false
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector"
+    ],
+    "files": [
+      "dist/index.js",
+      "dist/tailwind.css"
+    ],
+    "source": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz"
   }
 }

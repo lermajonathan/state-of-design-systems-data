@@ -21,5 +21,101 @@
   },
   "review": [
     "repo checks missing: no public repository at the capture date"
-  ]
+  ],
+  "tokens": {
+    "custom_properties": 3298,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--wsr-color-D10",
+          "--wsr-color-D20"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--wix-font-stack",
+          "--wix-font-weight-regular"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--spacing-small",
+          "--spacing-medium"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--wds_1_350_0-variable-input-min-height",
+          "--wds_1_350_0-variable-input-row-height"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--wds-border-radius-400",
+          "--wds-border-radius-full"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--wds-thumbnail-border-width-default",
+          "--wds_1_350_0-border-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--left-shadow-visible",
+          "--right-shadow-visible"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--wds-motion-easing-1000",
+          "--wds-motion-easing-900"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--wds-breakpoint-x-large",
+          "--wds-breakpoint-small"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": true,
+      "density": true
+    },
+    "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "styles-bm-dark.global.css",
+      "styles-bm-light.global.css",
+      "styles-default.global.css"
+    ],
+    "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
+  }
 }

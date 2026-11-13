@@ -41,12 +41,76 @@
   },
   "review": [
     "A2: inferred ci (jest-axe imported in jest.config.js, tests run by .github/workflows/test.yml); confirm that file runs in that workflow",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "E3: no logical property or direction selector found in the main package; the styles may come from another package"
   ],
   "D4": {
     "level": "covers_latest",
     "file": "docs/CHANGELOG.md",
     "version": "1.36.0",
     "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
+  },
+  "tokens": {
+    "custom_properties": 0,
+    "categories": {
+      "colour": {
+        "found": false,
+        "examples": []
+      },
+      "typography": {
+        "found": false,
+        "examples": []
+      },
+      "spacing": {
+        "found": false,
+        "examples": []
+      },
+      "sizing": {
+        "found": false,
+        "examples": []
+      },
+      "radius": {
+        "found": false,
+        "examples": []
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": false,
+        "examples": []
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": false
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz"
+  },
+  "E3_styles": {
+    "present": false,
+    "kinds": [],
+    "files": [],
+    "source": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz"
   }
 }

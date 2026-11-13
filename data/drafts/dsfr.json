@@ -55,5 +55,86 @@
     "file": "CHANGELOG.md",
     "version": "1.15.4",
     "source": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022"
+  },
+  "tokens": {
+    "custom_properties": 1095,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--shadow-color"
+        ]
+      },
+      "typography": {
+        "found": false,
+        "examples": []
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--text-spacing",
+          "--title-spacing"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--underline-max-width",
+          "--underline-hover-width"
+        ]
+      },
+      "radius": {
+        "found": false,
+        "examples": []
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--shadow-color",
+          "--raised-shadow"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--dailymotion"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": true,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "logical_property"
+    ],
+    "files": [
+      "dist/dsfr.css",
+      "dist/dsfr.main.css",
+      "dist/dsfr.main.min.css"
+    ],
+    "source": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz"
   }
 }

@@ -67,5 +67,103 @@
     "file": "CHANGELOG.md",
     "version": "1.6.0",
     "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
+  },
+  "tokens": {
+    "custom_properties": 1342,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--tw-shadow-color",
+          "--tw-inset-shadow-color"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--tw-font-weight",
+          "--font-sans"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--tw-border-spacing-x",
+          "--tw-border-spacing-y"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--tw-ring-offset-width",
+          "--pance-size-2"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--radius-sm",
+          "--radius-md"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--pance-file-dropzone-border-width",
+          "--pance-sparkline-stroke-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--tw-shadow",
+          "--tw-shadow-color"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--tw-duration",
+          "--default-transition-duration"
+        ]
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--tw-translate-z",
+          "--tw-scale-z"
+        ]
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--pance-breakpoint-xs",
+          "--pance-breakpoint-sm"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": false,
+      "density": true
+    },
+    "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "dist/styles.css",
+      "dist/tailwind.css"
+    ],
+    "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
   }
 }

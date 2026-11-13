@@ -46,7 +46,8 @@
   },
   "review": [
     "A2: inferred ci (vitest-axe imported in vitest.setup.ts, tests run by .github/workflows/quality.yml); confirm that file runs in that workflow",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound"
   ],
   "D4": {
     "level": "covers_latest",
@@ -94,5 +95,74 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 0,
+    "categories": {
+      "colour": {
+        "found": false,
+        "examples": []
+      },
+      "typography": {
+        "found": false,
+        "examples": []
+      },
+      "spacing": {
+        "found": false,
+        "examples": []
+      },
+      "sizing": {
+        "found": false,
+        "examples": []
+      },
+      "radius": {
+        "found": false,
+        "examples": []
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": false,
+        "examples": []
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": false
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "dist/cjs/preset-base.cjs",
+      "dist/esm/preset-base.js",
+      "dist/cjs/theme/layer-styles.cjs"
+    ],
+    "source": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz"
   }
 }

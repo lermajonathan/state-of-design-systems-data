@@ -50,5 +50,101 @@
     "file": "CHANGELOG.md",
     "version": "2.5.0",
     "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
+  },
+  "tokens": {
+    "custom_properties": 1341,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--md-sys-color-primary",
+          "--md-sys-color-primary-container"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--md-ref-typeface-brand",
+          "--md-ref-typeface-plain"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--_leading-space",
+          "--_trailing-space"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--md-sys-typescale-body-medium-size",
+          "--_container-height"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--md-sys-shape-corner-none",
+          "--md-sys-shape-corner-xs"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--_outline-width",
+          "--_selected-outline-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--_container-elevation",
+          "--_container-shadow-color"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--md-sys-motion-easing-standard",
+          "--md-sys-motion-easing-standard-accelerate"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--breakpoint-sm",
+          "--breakpoint-md"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": true,
+      "density": true
+    },
+    "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "button/internal/_outlined-button.scss",
+      "button/internal/_shared.scss",
+      "button/internal/outlined-styles.css"
+    ],
+    "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz"
   }
 }

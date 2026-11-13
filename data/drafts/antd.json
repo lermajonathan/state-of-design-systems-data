@@ -83,5 +83,101 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 1266,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--ant-avatar-group-border-color",
+          "--ant-breadcrumb-item-color"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--ant-avatar-text-font-size",
+          "--ant-avatar-text-font-size-lg"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--ant-avatar-group-space",
+          "--ant-carousel-dot-gap"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--ant-alert-with-description-icon-size",
+          "--ant-avatar-container-size"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--ant-alert-container-border-radius",
+          "--ant-menu-radius-item"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--ant-menu-color-active-bar-border-size",
+          "--ant-menu-active-bar-border-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--ant-input-active-shadow",
+          "--ant-input-error-active-shadow"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--ant-image-progress-animation-duration",
+          "--ant-motion-ease-out-circ"
+        ]
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--ant-affix-z-index-popup",
+          "--ant-badge-indicator-z-index"
+        ]
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "dist/antd-with-locales.min.js",
+      "dist/antd.css",
+      "dist/antd.min.js"
+    ],
+    "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz"
   }
 }

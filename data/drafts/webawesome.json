@@ -73,5 +73,98 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 428,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--checked-icon-color",
+          "--indicator-color"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--wa-font-family-body",
+          "--wa-font-family-heading"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--wa-space-scale",
+          "--wa-space-3xs"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--thumb-width",
+          "--thumb-height"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--wa-border-radius-scale",
+          "--wa-border-radius-s"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--wa-border-width-scale",
+          "--wa-border-width-s"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--wa-color-shadow",
+          "--wa-shadow-offset-x-scale"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--wa-transition-easing",
+          "--wa-transition-slow"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "dist/chunks/chunk.2X5HS2WB.js",
+      "dist/chunks/chunk.3ZKPD2O5.js",
+      "dist/chunks/chunk.5H6Q5P2L.js"
+    ],
+    "source": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz"
   }
 }

@@ -41,7 +41,9 @@
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "tokens: only 41 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "E3: no logical property or direction selector found in the main package; the styles may come from another package"
   ],
   "D4": {
     "level": "covers_latest",
@@ -59,5 +61,75 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 41,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--govuk-brand-colour",
+          "--govuk-text-colour"
+        ]
+      },
+      "typography": {
+        "found": false,
+        "examples": []
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--auto-spacing"
+        ]
+      },
+      "sizing": {
+        "found": false,
+        "examples": []
+      },
+      "radius": {
+        "found": false,
+        "examples": []
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": false,
+        "examples": []
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--govuk-breakpoint-mobile",
+          "--govuk-breakpoint-tablet"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": true,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz"
+  },
+  "E3_styles": {
+    "present": false,
+    "kinds": [],
+    "files": [],
+    "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz"
   }
 }

@@ -59,5 +59,97 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 1243,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--segmented-control-indicator-background-color",
+          "--switch-high-contrast-checked-color-overlay"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--line-height",
+          "--letter-spacing"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--letter-spacing",
+          "--space-1"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--skeleton-height",
+          "--avatar-size"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--skeleton-radius",
+          "--inset-border-radius"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--inset-border-width",
+          "--base-card-border-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--base-button-classic-box-shadow-top",
+          "--base-button-classic-box-shadow-bottom"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--segmented-control-transition-duration",
+          "--spinner-animation-duration"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": true,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "logical_property"
+    ],
+    "files": [
+      "components.css",
+      "styles.css",
+      "src/components/data-list.css"
+    ],
+    "source": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz"
   }
 }

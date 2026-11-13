@@ -76,5 +76,98 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 1202,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--awsui-internal-style-focus-ring-color",
+          "--awsui-style-border-color"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--awsui-internal-style-placeholder-font-size",
+          "--awsui-internal-style-placeholder-font-style"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--awsui-content-layout-main-gap-8i8exb",
+          "--awsui-breadcrumbs-gap-8i8exb"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--awsui-internal-style-focus-ring-width",
+          "--awsui-internal-style-line-width"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--awsui-internal-style-border-radius",
+          "--awsui-internal-style-focus-ring-radius"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--awsui-style-border-width",
+          "--awsui-internal-style-outline-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--awsui-style-focus-ring-box-shadow-8i8exb",
+          "--awsui-style-box-shadow-active-8i8exb"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--motion-duration-extra-slow-c5gw5h",
+          "--motion-duration-fast-0xpm7h"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": true,
+      "density": true
+    },
+    "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "action-card/styles.scoped.css",
+      "alert/styles.scoped.css",
+      "anchor-navigation/styles.scoped.css"
+    ],
+    "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz"
   }
 }

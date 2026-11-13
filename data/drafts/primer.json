@@ -73,7 +73,8 @@
     "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
   },
   "review": [
-    "A2: inferred ci (axe-core imported in e2e/global.d.ts, tests run by .github/workflows/aat-reports.yml); confirm that file runs in that workflow"
+    "A2: inferred ci (axe-core imported in e2e/global.d.ts, tests run by .github/workflows/aat-reports.yml); confirm that file runs in that workflow",
+    "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2"
   ],
   "D4": {
     "level": "covers_latest",
@@ -107,5 +108,93 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 143,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--csstools-color-scheme--light",
+          "--banner-bgColor"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--table-font-size",
+          "--inline-message-fontSize"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--actionbar-gap",
+          "--spacing-none"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--actionbar-height",
+          "--mask-size"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--table-border-radius",
+          "--segmented-control-outer-radius"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--avatar-border-width"
+        ]
+      },
+      "shadow": {
+        "found": false,
+        "examples": []
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--toggleSwitch-transition-duration",
+          "--toggleSwitch-transition-easing"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": true,
+      "density": true
+    },
+    "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "logical_property"
+    ],
+    "files": [
+      "generated/components.json",
+      "dist/ActionBar/ActionBar-3767d551.css",
+      "dist/ActionList/ActionList-64885d7a.css"
+    ],
+    "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz"
   }
 }

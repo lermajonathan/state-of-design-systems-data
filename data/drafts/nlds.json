@@ -50,7 +50,8 @@
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.0.16",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2"
   ],
   "D4": {
     "level": "exists",
@@ -89,5 +90,98 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 452,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--utrecht-document-color",
+          "--_utrecht-button-background-color"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--utrecht-paragraph-font-size",
+          "--_utrecht-button-font-size"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--utrecht-space-around",
+          "--utrecht-button-column-gap"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--_utrecht-button-border-block-end-width",
+          "--utrecht-icon-size"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--utrecht-button-border-radius",
+          "--utrecht-badge-border-radius"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--_utrecht-button-border-width",
+          "--_utrecht-radio-button-border-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--_utrecht-focus-ring-box-shadow"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--_utrecht-backdrop-fade-in-animation-duration"
+        ]
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--_utrecht-table-header-cell-z-index"
+        ]
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": true,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "dist/html.css",
+      "dist/index.css",
+      "dist/prince-xml.css"
+    ],
+    "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz"
   }
 }

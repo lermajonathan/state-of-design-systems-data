@@ -80,5 +80,96 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 581,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--color-white",
+          "--color-black"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--font-size-base",
+          "--font-size-sm"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--label__letter-spacing",
+          "--space"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--site-max-width",
+          "--media-width-xs"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--radius-circle",
+          "--radius-default"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--accordion__border-width",
+          "--button__border-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--box-shadow",
+          "--card__box-shadow"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--animation-speed-1",
+          "--animation-speed-2"
+        ]
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": true,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "dist/css/index.css"
+    ],
+    "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz"
   }
 }

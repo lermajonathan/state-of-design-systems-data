@@ -84,5 +84,104 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 1023,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--mantine-color-white",
+          "--mantine-color-black"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--mantine-webkit-font-smoothing",
+          "--mantine-moz-font-smoothing"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--mantine-spacing-xs",
+          "--mantine-spacing-sm"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--scrollarea-scrollbar-size",
+          "--loader-size-xs"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--mantine-radius-default",
+          "--mantine-radius-xs"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--ai-border-width",
+          "--badge-border-width"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--mantine-shadow-xs",
+          "--mantine-shadow-sm"
+        ]
+      },
+      "motion": {
+        "found": true,
+        "examples": [
+          "--transition-duration",
+          "--app-shell-transition-duration"
+        ]
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--mantine-z-index-app",
+          "--mantine-z-index-modal"
+        ]
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--mantine-breakpoint-xs",
+          "--mantine-breakpoint-sm"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "styles.css",
+      "styles.layer.css",
+      "styles/Accordion.css"
+    ],
+    "source": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz"
   }
 }

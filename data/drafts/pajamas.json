@@ -21,5 +21,100 @@
   },
   "review": [
     "repo checks missing: no public repository at the capture date"
-  ]
+  ],
+  "tokens": {
+    "custom_properties": 1360,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--gl-color-alpha-0",
+          "--gl-color-alpha-dark-2"
+        ]
+      },
+      "typography": {
+        "found": true,
+        "examples": [
+          "--font-family-sans-serif",
+          "--font-family-monospace"
+        ]
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--gl-spacing-scale-0",
+          "--gl-spacing-scale-1"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--avatar-size",
+          "--tw-contain-size"
+        ]
+      },
+      "radius": {
+        "found": true,
+        "examples": [
+          "--gl-border-radius-full",
+          "--gl-border-radius-none"
+        ]
+      },
+      "border_width": {
+        "found": true,
+        "examples": [
+          "--gl-illustration-stroke-width-default",
+          "--gl-illustration-isometric-stroke-width-default"
+        ]
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--gl-illustration-isometric-glyph-shadow-fill-color",
+          "--gl-illustration-isometric-object-shadow-fill-color"
+        ]
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": true,
+        "examples": [
+          "--gl-zindex-0",
+          "--gl-zindex-1"
+        ]
+      },
+      "breakpoints": {
+        "found": true,
+        "examples": [
+          "--breakpoint-xs",
+          "--breakpoint-sm"
+        ]
+      }
+    },
+    "layers": {
+      "primitive": true,
+      "semantic": true,
+      "component": true
+    },
+    "modes": {
+      "dark": true,
+      "high_contrast": true,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "logical_property"
+    ],
+    "files": [
+      "dist/index.css",
+      "src/components/base/alert/alert.scss",
+      "src/components/base/button/button.scss"
+    ],
+    "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
+  }
 }

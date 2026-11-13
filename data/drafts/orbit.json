@@ -43,7 +43,8 @@
     "source": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d"
   },
   "review": [
-    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2"
   ],
   "D4": {
     "level": "covers_latest",
@@ -74,5 +75,86 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "tokens": {
+    "custom_properties": 60,
+    "categories": {
+      "colour": {
+        "found": true,
+        "examples": [
+          "--tw-ring-offset-color",
+          "--tw-ring-color"
+        ]
+      },
+      "typography": {
+        "found": false,
+        "examples": []
+      },
+      "spacing": {
+        "found": true,
+        "examples": [
+          "--tw-border-spacing-x",
+          "--tw-border-spacing-y"
+        ]
+      },
+      "sizing": {
+        "found": true,
+        "examples": [
+          "--tw-ring-offset-width",
+          "--tw-contain-size"
+        ]
+      },
+      "radius": {
+        "found": false,
+        "examples": []
+      },
+      "border_width": {
+        "found": false,
+        "examples": []
+      },
+      "shadow": {
+        "found": true,
+        "examples": [
+          "--tw-ring-offset-shadow",
+          "--tw-ring-shadow"
+        ]
+      },
+      "motion": {
+        "found": false,
+        "examples": []
+      },
+      "z_index": {
+        "found": false,
+        "examples": []
+      },
+      "breakpoints": {
+        "found": false,
+        "examples": []
+      }
+    },
+    "layers": {
+      "primitive": false,
+      "semantic": false,
+      "component": false
+    },
+    "modes": {
+      "dark": false,
+      "high_contrast": false,
+      "density": false
+    },
+    "source": "https://registry.npmjs.org/@kiwicom/orbit-components/-/orbit-components-27.7.0.tgz"
+  },
+  "E3_styles": {
+    "present": true,
+    "kinds": [
+      "direction_selector",
+      "logical_property"
+    ],
+    "files": [
+      "lib/tailwind.css",
+      "umd/orbit-components.min.js",
+      "es/Itinerary/ItineraryBadgeList/index.js"
+    ],
+    "source": "https://registry.npmjs.org/@kiwicom/orbit-components/-/orbit-components-27.7.0.tgz"
   }
 }
