@@ -22,7 +22,13 @@
   "A2": {
     "level": "present",
     "tool": "axe-playwright",
-    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5"
+    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5",
+    "hand_check": {
+      "proposed": "ci",
+      "evidence": "CircleCI config.yml runs `npm run test:ci`, which runs `test:a11y` (`test-storybook` against a built Storybook).",
+      "checked": "2026-11-13",
+      "confirmed": false
+    }
   },
   "D5": {
     "present": true,

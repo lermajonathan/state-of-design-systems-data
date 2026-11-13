@@ -17,7 +17,13 @@
   "A2": {
     "level": "present",
     "tool": "@storybook/addon-a11y",
-    "source": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f"
+    "source": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f",
+    "hand_check": {
+      "proposed": "present",
+      "evidence": "Workflows run Playwright (visual snapshots, sharded); nothing names an accessibility check.",
+      "checked": "2026-11-13",
+      "confirmed": false
+    }
   },
   "D5": {
     "present": true,

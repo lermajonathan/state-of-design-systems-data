@@ -26,7 +26,13 @@
   "A2": {
     "level": "present",
     "tool": "pa11y",
-    "source": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022"
+    "source": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022",
+    "hand_check": {
+      "proposed": "present",
+      "evidence": "One workflow (notify.yml) and `test: node tool/tool.js test`; no step names pa11y.",
+      "checked": "2026-11-13",
+      "confirmed": false
+    }
   },
   "D5": {
     "present": true,

@@ -20,7 +20,13 @@
   "A2": {
     "level": "present",
     "tool": "@storybook/addon-a11y",
-    "source": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2"
+    "source": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2",
+    "hand_check": {
+      "proposed": "present",
+      "evidence": "QA.yaml installs Playwright; no workflow step names an accessibility tool.",
+      "checked": "2026-11-13",
+      "confirmed": false
+    }
   },
   "D5": {
     "present": true,

@@ -26,7 +26,13 @@
   "A2": {
     "level": "present",
     "tool": "axe-core",
-    "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012"
+    "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012",
+    "hand_check": {
+      "proposed": "present",
+      "evidence": "Workflows run `npm run test` (client, SSR, hydration, parts, anatomy); the tests that import axe-core were not read.",
+      "checked": "2026-11-13",
+      "confirmed": false
+    }
   },
   "D5": {
     "present": true,

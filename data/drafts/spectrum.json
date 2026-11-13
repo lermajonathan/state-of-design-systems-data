@@ -26,7 +26,13 @@
   "A2": {
     "level": "present",
     "tool": "axe-playwright",
-    "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015"
+    "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015",
+    "hand_check": {
+      "proposed": "present",
+      "evidence": "CircleCI runs `yarn test` and SSR tests; Chromatic is weekly; no step names axe-playwright.",
+      "checked": "2026-11-13",
+      "confirmed": false
+    }
   },
   "D5": {
     "present": true,
