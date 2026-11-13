@@ -18,7 +18,13 @@
   "A2": {
     "level": "present",
     "tool": "jest-axe",
-    "source": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef"
+    "source": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef",
+    "hand_check": {
+      "proposed": "ci",
+      "evidence": "tests.yml has a job `test-accessibility` that runs the «Accessibility tests» Jest project (jest-axe, Puppeteer).",
+      "checked": "2026-11-13",
+      "confirmed": false
+    }
   },
   "D5": {
     "present": true,

@@ -18,7 +18,13 @@
   "A2": {
     "level": "present",
     "tool": "@storybook/addon-a11y",
-    "source": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d"
+    "source": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d",
+    "hand_check": {
+      "proposed": "present",
+      "evidence": "test.yml runs `yarn test-ci` (Jest) and Playwright component tests; no step names the a11y addon or axe.",
+      "checked": "2026-11-13",
+      "confirmed": false
+    }
   },
   "D5": {
     "present": true,

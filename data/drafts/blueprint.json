@@ -22,7 +22,13 @@
   "A2": {
     "level": "present",
     "tool": "@storybook/addon-a11y",
-    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88",
+    "hand_check": {
+      "proposed": "present",
+      "evidence": "CircleCI only runs Chromatic for Storybook; no step runs the a11y addon or an axe check on its own.",
+      "checked": "2026-11-13",
+      "confirmed": false
+    }
   },
   "D5": {
     "present": true,

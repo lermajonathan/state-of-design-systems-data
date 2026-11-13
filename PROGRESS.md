@@ -9,7 +9,7 @@
 | 0. Verificar candidatos y registrar la rúbrica | Hecho. Commit inicial en `main` (`02508d6`); lista confirmada y ajustes de la rúbrica en la rama `audit/measurement` |
 | 1. Scripts de captura y de puntaje, con pruebas (37) | Hecho. Commit y versión fijados para los 40 sistemas y Pance en `data/capture/` |
 | 2a. Detectores automáticos (A2, A4, D5, D6) y borradores en `data/drafts/` | Hecho el 13 nov (46 pruebas). Son borradores: no entran al puntaje hasta que un revisor los confirme en `data/observations/` |
-| 2b-i. A2 revisado con workflows y archivos de pruebas | Borradores: 18 «ci» (inferidos), 13 «present» (se leen a mano: Storybook addon sin runner, tareas por matriz, CI de otros servicios), 6 «none»; falta confirmar uno por uno |
+| 2b-i. A2 revisado con workflows y archivos de pruebas | Borradores: 18 «ci» (inferidos), 13 «present», 6 «none». Los 13 «present» se leyeron a mano el 13 nov: se propone «ci» para USWDS y GOV.UK y «present» para los otros 11 (`A2.hand_check`, sin confirmar). Falta confirmar uno por uno y revisar los 18 «ci» inferidos |
 | 2b-ii. D4 (changelog) desde los archivos del repo y GitHub Releases | Borradores: 19 «covers_latest» por archivo. De los 18 restantes, 13 tienen un release que nombra la versión fijada (`exact`), Fluent 2 y Spectrum solo un release cercano (`recent_not_exact`: 9.75.0 y s2 1.8.0) y PrimeReact, Lightning y Base Web dejaron de usar Releases (`stale`). Falta que un revisor confirme el nivel de cada uno |
 | 2b. Observaciones que exigen leer webs y repos (A1, A3, B1 a B5, C, D3, D4, E3 a E5) y revisión de los borradores | Pendiente |
 | 3. Mediciones renderizadas (muestra de 9) | Pendiente |

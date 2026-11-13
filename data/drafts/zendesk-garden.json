@@ -14,7 +14,13 @@
   "A2": {
     "level": "present",
     "tool": "@storybook/addon-a11y",
-    "source": "https://github.com/zendeskgarden/react-components/tree/2bdc8f86f0eb1db10f97c252f14dee353a0a842c"
+    "source": "https://github.com/zendeskgarden/react-components/tree/2bdc8f86f0eb1db10f97c252f14dee353a0a842c",
+    "hand_check": {
+      "proposed": "present",
+      "evidence": "ci.yaml installs, builds and packs; package `test` is Vitest; no accessibility step visible.",
+      "checked": "2026-11-13",
+      "confirmed": false
+    }
   },
   "D5": {
     "present": true,

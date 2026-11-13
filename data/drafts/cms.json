@@ -18,7 +18,13 @@
   "A2": {
     "level": "present",
     "tool": "@axe-core/playwright",
-    "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd"
+    "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd",
+    "hand_check": {
+      "proposed": "present",
+      "evidence": "No workflow files under .github or .circleci at the pinned commit; CI may live elsewhere.",
+      "checked": "2026-11-13",
+      "confirmed": false
+    }
   },
   "D5": {
     "present": true,
