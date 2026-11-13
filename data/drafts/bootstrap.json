@@ -53,5 +53,16 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/twbs/bootstrap/releases"
     }
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2/README.md#L156",
+        "note": "README «Versioning» section: maintained under Semantic Versioning."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

@@ -48,5 +48,16 @@
     "file": "CHANGELOG.md",
     "version": "6.6.0",
     "source": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/docs/contributing/versioning.md",
+        "note": "Versioning document: follows Semantic Versioning and describes the release process."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }
