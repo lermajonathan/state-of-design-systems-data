@@ -1,0 +1,25 @@
+{
+  "id": "patternfly",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/patternfly/patternfly-react",
+  "commit": "75b6b802bd91ee4bd622bfb0d7986747a2c36110",
+  "main_package": "@patternfly/react-core",
+  "version": "6.7.0",
+  "version_published": "2026-10-15T19:11:40.205Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 10,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 25686340,
+  "file_count": 7251,
+  "tarball_bytes": 12065340,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@patternfly%2freact-core",
+    "tarball": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz",
+    "repository": "https://github.com/patternfly/patternfly-react"
+  }
+}

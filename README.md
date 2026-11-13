@@ -8,4 +8,9 @@ any measurement was taken.
 - `data/reference/component-patterns.json` — the 60 reference patterns.
 - `DECISIONES.md` and `PROGRESS.md` — working logs (in Spanish).
 
-By Jonathan Lerma. Data: CC BY 4.0. Code: MIT.
+By Jonathan Lerma.
+
+## Licences
+
+- Data and documentation: CC BY 4.0 — see `LICENSE-DATA`.
+- Code (`scripts/`, `test/`, `.github/`): MIT — see `LICENSE`.

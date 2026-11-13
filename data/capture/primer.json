@@ -1,0 +1,25 @@
+{
+  "id": "primer",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/primer/react",
+  "commit": "29cb99fe85301967df277f33abc03d5e5cdb9b97",
+  "main_package": "@primer/react",
+  "version": "38.45.0",
+  "version_published": "2026-11-06T14:47:03.978Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 51,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 4077035,
+  "file_count": 888,
+  "tarball_bytes": 796736,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@primer%2freact",
+    "tarball": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz",
+    "repository": "https://github.com/primer/react"
+  }
+}

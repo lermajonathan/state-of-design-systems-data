@@ -1,0 +1,25 @@
+{
+  "id": "primereact",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/primefaces/primereact",
+  "commit": "5cd9b145ce7d8b498e745002624ba958f307897e",
+  "main_package": "primereact",
+  "version": "11.2.3",
+  "version_published": "2026-11-11T22:45:16.625Z",
+  "licence_field": "SEE LICENSE IN LICENSE.md",
+  "licence_class": "review",
+  "stable_releases_in_window": 8,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 1465447,
+  "file_count": 2442,
+  "tarball_bytes": 240292,
+  "sources": {
+    "registry": "https://registry.npmjs.org/primereact",
+    "tarball": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz",
+    "repository": "https://github.com/primefaces/primereact"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "webawesome",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/shoelace-style/webawesome",
+  "commit": "1828b3992c6fee46182150422fdf4945e6521012",
+  "main_package": "@awesome.me/webawesome",
+  "version": "3.14.0",
+  "version_published": "2026-09-24T15:15:58.538Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 15,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 17507552,
+  "file_count": 2366,
+  "tarball_bytes": 2669273,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@awesome.me%2fwebawesome",
+    "tarball": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+    "repository": "https://github.com/shoelace-style/webawesome"
+  }
+}

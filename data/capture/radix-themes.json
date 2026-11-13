@@ -1,0 +1,25 @@
+{
+  "id": "radix-themes",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/radix-ui/themes",
+  "commit": "1faff10ac26ae17f09944d418c6949b93fc6b566",
+  "main_package": "@radix-ui/themes",
+  "version": "3.3.0",
+  "version_published": "2026-01-31T01:08:09.331Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 1,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 4911921,
+  "file_count": 1537,
+  "tarball_bytes": 649321,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@radix-ui%2fthemes",
+    "tarball": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz",
+    "repository": "https://github.com/radix-ui/themes"
+  }
+}

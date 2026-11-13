@@ -1,0 +1,25 @@
+{
+  "id": "cloudscape",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/cloudscape-design/components",
+  "commit": "16955952ad5c86a8f90bfd94423744aadc77db3b",
+  "main_package": "@cloudscape-design/components",
+  "version": "3.0.1413",
+  "version_published": "2026-11-11T07:45:54.446Z",
+  "licence_field": "Apache-2.0",
+  "licence_class": "open",
+  "stable_releases_in_window": 285,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 22022484,
+  "file_count": 6106,
+  "tarball_bytes": 3958800,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@cloudscape-design%2fcomponents",
+    "tarball": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz",
+    "repository": "https://github.com/cloudscape-design/components"
+  }
+}

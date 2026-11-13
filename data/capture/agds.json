@@ -1,0 +1,25 @@
+{
+  "id": "agds",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/agriculturegovau/agds-next",
+  "commit": "07dd5a6087362d6cca2caf25d02d5ecb576e523d",
+  "main_package": "@ag.ds-next/react",
+  "version": "1.36.0",
+  "version_published": "2026-10-23T04:01:58.098Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 10,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 10689651,
+  "file_count": 2230,
+  "tarball_bytes": 1808653,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@ag.ds-next%2freact",
+    "tarball": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz",
+    "repository": "https://github.com/agriculturegovau/agds-next"
+  }
+}

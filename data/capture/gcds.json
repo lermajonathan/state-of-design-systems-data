@@ -1,0 +1,25 @@
+{
+  "id": "gcds",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/cds-snc/gcds-components",
+  "commit": "79a0d28d02cc90b16a3c000c7da442acdcc80cec",
+  "main_package": "@gcds-core/components",
+  "version": "1.7.0",
+  "version_published": "2026-10-21T19:08:25.004Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 9,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 8424688,
+  "file_count": 502,
+  "tarball_bytes": 1559703,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@gcds-core%2fcomponents",
+    "tarball": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz",
+    "repository": "https://github.com/cds-snc/gcds-components"
+  }
+}

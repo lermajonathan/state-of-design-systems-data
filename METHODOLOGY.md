@@ -81,7 +81,8 @@ Pair selection for A1, in order:
 
 Tokens for disabled states are excluded, as WCAG exempts inactive components.
 If a system has no semantic layer to pair, A1 is `not_measurable`. The pairs
-used for each system are stored with the result.
+used for each system, and which of the two rules produced them, are stored
+with the result.
 
 APCA lightness contrast (Lc) is computed for the same pairs and reported
 separately. It is not part of the score.
@@ -120,7 +121,7 @@ Points = 100 x patterns covered / 60.
 | ID | Sub-score | Points | How it is measured |
 |---|---|---|---|
 | D1 | Licence | 15 | 15: OSI-approved licence. 8: custom or source-available licence. 0: no licence found. |
-| D2 | Releases in the last 12 months | 20 | Stable releases of the main package from 2025-11-12 to the capture date. 12 or more: 20. 4 to 11: 15. 1 to 3: 10. Commits but no release: 5. |
+| D2 | Release cadence | 20 | How often the main package ships, not how healthy the project is: stable releases from 2025-11-12 to the capture date. 12 or more: 20. 4 to 11: 15. 1 to 3: 10. Commits but no release: 5. |
 | D3 | Versioning | 15 | 15: valid semantic versions and a stated versioning policy. 10: valid semantic versions, no stated policy. 0: neither. |
 | D4 | Changelog | 15 | 15: changelog or release notes cover the latest stable release. 8: a changelog exists but does not cover it. 0: none. |
 | D5 | Contribution guide | 15 | 15: a contribution guide in the repository or documentation. 0: none found. |
@@ -142,6 +143,33 @@ components a package contains.
 
 AI readiness is also reported as a plain count: how many of the 40 systems have
 an `llms.txt`, an MCP server, or an agent skill.
+
+### How the rules are applied
+
+These notes were added before measurement started. They narrow how the tables
+above are read; they do not change any point value.
+
+- **Main package.** D1, D2, D3, E1, E2 and package size are read from one
+  package per system, named in `data/systems.json` (`main_package`). Where a
+  system publishes one package per component, the button package stands for
+  the rest.
+- **A1, level of pairs.** Declared pairs are taken at the semantic level. Pairs
+  between component tokens are used only when a system declares none at the
+  semantic level.
+- **A1, what is stored.** For each pair: the two token names, whether it is
+  text or non-text, the WCAG ratio and the APCA Lc. Token values are not
+  stored. They can be read from the pinned package or commit.
+- **C, mapping.** Each pattern is mapped to at most one component, and each
+  component to at most one pattern. The mapped component must do the job the
+  pattern describes, and its name must be the pattern name or a registered
+  alias.
+- **D1.** A public-domain dedication (for example CC0) counts with the
+  OSI-approved licences. When the registry only points at a licence file, the
+  file is read and classified by hand.
+- **E1 and E2.** Read from the package manifest and from the files in the
+  published tarball (entry file syntax, declaration files).
+- **Evidence.** Every observation carries at least one source URL. The record
+  format is described in `data/observations/README.md`.
 
 ## 5. Rendered measurements
 
@@ -166,6 +194,10 @@ together, the whole group is re-measured.
   internal tooling, private repositories or how a system is used in products.
 - Token contrast is a property of token values, not of every way a team can
   combine them.
+- A1 pairs come from two different rules: pairs the system declares, or pairs
+  derived from its semantic text and background tokens. The two are not
+  strictly comparable. The rule used for each system is stored with its result
+  (`pair_rule`: `declared` or `derived`) and shown wherever A1 is reported.
 - Presence checks (A2, A4, D5, D6, E3 to E5) report what was found. "None
   found" is not proof of absence.
 - Coverage counts names. It does not measure the quality of a component.

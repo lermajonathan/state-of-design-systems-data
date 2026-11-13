@@ -1,0 +1,25 @@
+{
+  "id": "salt",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/jpmorganchase/salt-ds",
+  "commit": "c69bf4650e6193e5161d57fe3bf78dce6f2c7888",
+  "main_package": "@salt-ds/core",
+  "version": "1.75.0",
+  "version_published": "2026-11-11T16:44:47.662Z",
+  "licence_field": "Apache-2.0",
+  "licence_class": "open",
+  "stable_releases_in_window": 30,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 6792679,
+  "file_count": 2376,
+  "tarball_bytes": 1382529,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@salt-ds%2fcore",
+    "tarball": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz",
+    "repository": "https://github.com/jpmorganchase/salt-ds"
+  }
+}

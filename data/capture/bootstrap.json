@@ -1,0 +1,25 @@
+{
+  "id": "bootstrap",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/twbs/bootstrap",
+  "commit": "f9a7a8941e7c1c91b0cae8a0c906537c26086ae2",
+  "main_package": "bootstrap",
+  "version": "5.3.9",
+  "version_published": "2026-11-11T18:06:41.649Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 1,
+  "valid_semver": true,
+  "esm": true,
+  "types": "separate",
+  "has_javascript": true,
+  "unpacked_bytes": 9652174,
+  "file_count": 219,
+  "tarball_bytes": 1686773,
+  "sources": {
+    "registry": "https://registry.npmjs.org/bootstrap",
+    "tarball": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+    "repository": "https://github.com/twbs/bootstrap"
+  }
+}

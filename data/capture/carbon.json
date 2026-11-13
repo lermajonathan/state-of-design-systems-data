@@ -1,0 +1,25 @@
+{
+  "id": "carbon",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/carbon-design-system/carbon",
+  "commit": "1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba",
+  "main_package": "@carbon/react",
+  "version": "1.120.0",
+  "version_published": "2026-11-04T14:08:33.373Z",
+  "licence_field": "Apache-2.0",
+  "licence_class": "open",
+  "stable_releases_in_window": 28,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 5341564,
+  "file_count": 2008,
+  "tarball_bytes": 650745,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@carbon%2freact",
+    "tarball": "https://registry.npmjs.org/@carbon/react/-/react-1.120.0.tgz",
+    "repository": "https://github.com/carbon-design-system/carbon"
+  }
+}

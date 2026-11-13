@@ -1,0 +1,25 @@
+{
+  "id": "gestalt",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/pinterest/gestalt",
+  "commit": "7c1f32cb621ac75edfad1d549c0306348bcc64ec",
+  "main_package": "gestalt",
+  "version": "177.0.12",
+  "version_published": "2025-12-09T17:07:43.311Z",
+  "licence_field": "Apache-2.0",
+  "licence_class": "open",
+  "stable_releases_in_window": 4,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 11132382,
+  "file_count": 1368,
+  "tarball_bytes": 2270262,
+  "sources": {
+    "registry": "https://registry.npmjs.org/gestalt",
+    "tarball": "https://registry.npmjs.org/gestalt/-/gestalt-177.0.12.tgz",
+    "repository": "https://github.com/pinterest/gestalt"
+  }
+}

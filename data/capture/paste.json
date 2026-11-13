@@ -1,0 +1,25 @@
+{
+  "id": "paste",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/twilio-labs/paste",
+  "commit": "080ab853ecbe94008f8337c68d917d4e1f637d85",
+  "main_package": "@twilio-paste/core",
+  "version": "21.5.0",
+  "version_published": "2025-08-25T15:14:26.536Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 0,
+  "valid_semver": true,
+  "esm": false,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 683922,
+  "file_count": 482,
+  "tarball_bytes": 111041,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@twilio-paste%2fcore",
+    "tarball": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz",
+    "repository": "https://github.com/twilio-labs/paste"
+  }
+}

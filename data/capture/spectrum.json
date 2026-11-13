@@ -1,0 +1,25 @@
+{
+  "id": "spectrum",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/adobe/react-spectrum",
+  "commit": "23e1590c5d72c97de561a0f3afed394331c38015",
+  "main_package": "@react-spectrum/s2",
+  "version": "1.8.2",
+  "version_published": "2026-10-15T23:31:33.590Z",
+  "licence_field": "Apache-2.0",
+  "licence_class": "open",
+  "stable_releases_in_window": 14,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 54326228,
+  "file_count": 14178,
+  "tarball_bytes": 7224151,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@react-spectrum%2fs2",
+    "tarball": "https://registry.npmjs.org/@react-spectrum/s2/-/s2-1.8.2.tgz",
+    "repository": "https://github.com/adobe/react-spectrum"
+  }
+}

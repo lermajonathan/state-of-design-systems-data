@@ -1,0 +1,25 @@
+{
+  "id": "govuk",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/alphagov/govuk-frontend",
+  "commit": "a11bd3316363ab4702fcef81d6ce06a947c464ef",
+  "main_package": "govuk-frontend",
+  "version": "6.6.0",
+  "version_published": "2026-10-15T10:19:51.755Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 9,
+  "valid_semver": true,
+  "esm": true,
+  "types": "separate",
+  "has_javascript": true,
+  "unpacked_bytes": 6002841,
+  "file_count": 927,
+  "tarball_bytes": 1174895,
+  "sources": {
+    "registry": "https://registry.npmjs.org/govuk-frontend",
+    "tarball": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz",
+    "repository": "https://github.com/alphagov/govuk-frontend"
+  }
+}

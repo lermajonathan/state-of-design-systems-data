@@ -1,0 +1,25 @@
+{
+  "id": "dsfr",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/GouvernementFR/dsfr",
+  "commit": "f18688f7292dc3c45322a1e203923291b18b7022",
+  "main_package": "@gouvfr/dsfr",
+  "version": "1.15.4",
+  "version_published": "2026-10-12T18:20:55.970Z",
+  "licence_field": "etalab-2.0",
+  "licence_class": "custom",
+  "stable_releases_in_window": 7,
+  "valid_semver": true,
+  "esm": false,
+  "types": "none",
+  "has_javascript": true,
+  "unpacked_bytes": 111246426,
+  "file_count": 7419,
+  "tarball_bytes": 23241140,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@gouvfr%2fdsfr",
+    "tarball": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz",
+    "repository": "https://github.com/GouvernementFR/dsfr"
+  }
+}

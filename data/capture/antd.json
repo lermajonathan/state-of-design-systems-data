@@ -1,0 +1,25 @@
+{
+  "id": "antd",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/ant-design/ant-design",
+  "commit": "94ae623993a0c55570a683e7c78be5a094966dee",
+  "main_package": "antd",
+  "version": "6.7.0",
+  "version_published": "2026-11-04T03:59:45.205Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 44,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 49453858,
+  "file_count": 3990,
+  "tarball_bytes": 10677842,
+  "sources": {
+    "registry": "https://registry.npmjs.org/antd",
+    "tarball": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz",
+    "repository": "https://github.com/ant-design/ant-design"
+  }
+}

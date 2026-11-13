@@ -1,0 +1,25 @@
+{
+  "id": "wonder-blocks",
+  "captured": "2026-11-12",
+  "window_start": "2025-11-12",
+  "repository": "https://github.com/Khan/wonder-blocks",
+  "commit": "8a9b4c1a76d9c7e0da2ff612de95435656e761c9",
+  "main_package": "@khanacademy/wonder-blocks-button",
+  "version": "11.7.13",
+  "version_published": "2026-10-21T22:57:01.399Z",
+  "licence_field": "MIT",
+  "licence_class": "open",
+  "stable_releases_in_window": 35,
+  "valid_semver": true,
+  "esm": true,
+  "types": "bundled",
+  "has_javascript": true,
+  "unpacked_bytes": 133370,
+  "file_count": 18,
+  "tarball_bytes": 21269,
+  "sources": {
+    "registry": "https://registry.npmjs.org/@khanacademy%2fwonder-blocks-button",
+    "tarball": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz",
+    "repository": "https://github.com/Khan/wonder-blocks"
+  }
+}

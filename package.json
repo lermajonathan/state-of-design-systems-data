@@ -1,0 +1,17 @@
+{
+  "name": "state-of-design-systems-data",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Data and scripts behind State of Design Systems 2026",
+  "author": "Jonathan Lerma <design@jonathanlerma.com>",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "capture": "node scripts/capture.mjs",
+    "build": "node scripts/build.mjs",
+    "contrast": "node scripts/contrast.mjs",
+    "sample": "node scripts/sample.mjs"
+  }
+}
