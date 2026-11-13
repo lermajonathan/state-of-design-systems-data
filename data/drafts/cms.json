@@ -43,7 +43,8 @@
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 18.2.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 9 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 9 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files but 12 locale bundle file(s) in the package; the documentation site may have one, so this is unread, not zero"
   ],
   "D4": {
     "level": "none",
@@ -374,6 +375,12 @@
       "toast"
     ],
     "pages_in_repo": 15,
+    "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 12,
     "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd"
   }
 }

@@ -64,7 +64,8 @@
     "A2: inferred ci (jest-axe imported in scripts/jest/setup.js, tests run by .github/workflows/_build.yml); confirm that file runs in that workflow",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 43.19.0",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 9 of 10 sample components have a page in the repository files (3 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 9 of 10 sample components have a page in the repository files (3 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
   ],
   "D4": {
     "level": "none",
@@ -403,6 +404,12 @@
       "toast"
     ],
     "pages_in_repo": 29,
+    "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
     "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
   }
 }

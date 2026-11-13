@@ -291,3 +291,33 @@ test('A3 still counts an index page next to its demos', () => {
   assert.equal(out.components.button.guidance, true);
   assert.deepEqual(out.components.button.docs, ['components/button/index.en-US.md']);
 });
+
+import { detectLocalisation } from '../scripts/lib/detect.mjs';
+
+test('E4 reads a localisation page for a way to translate the strings components ship with', () => {
+  const out = detectLocalisation({
+    pages: [file('docs/guides/localization.md', '# Localization\nWrap your app in LocaleProvider and pass a locale or message bundle to translate the default text of every component.')],
+    packagePaths: ['dist/locale/es.js', 'dist/locale/fr.js'],
+  });
+  assert.equal(out.level, 'documented');
+  assert.deepEqual(out.pages, ['docs/guides/localization.md']);
+  assert.equal(out.bundles, 2);
+});
+
+test('E4 does not call a right-to-left or date-format page a translation mechanism', () => {
+  const out = detectLocalisation({ pages: [file('docs/rtl.md', '# Right to left\nSet dir="rtl" to mirror the layout.')], packagePaths: [] });
+  assert.equal(out.level, null);
+  assert.deepEqual(out.pages, []);
+});
+
+test('E4 stays unread when there is no page and no locale bundle', () => {
+  const out = detectLocalisation({ pages: [], packagePaths: ['dist/index.js'] });
+  assert.equal(out.level, null);
+  assert.equal(out.bundles, 0);
+});
+
+test('E4 notes shipped locale bundles even when no page was found', () => {
+  const out = detectLocalisation({ pages: [], packagePaths: ['lib/locales/de.json', 'lib/locales/en.json'] });
+  assert.equal(out.level, null);
+  assert.equal(out.bundles, 2);
+});

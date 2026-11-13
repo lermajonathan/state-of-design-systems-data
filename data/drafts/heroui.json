@@ -48,7 +48,8 @@
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
     "C: only 117 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 10 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 10 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
   ],
   "D4": {
     "level": "exists",
@@ -429,6 +430,12 @@
     "with_guidance": 6,
     "unread": [],
     "pages_in_repo": 100,
+    "source": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
     "source": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2"
   }
 }

@@ -80,7 +80,8 @@
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 1.8.2",
     "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: 6 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers"
   ],
   "D4": {
     "level": "none",
@@ -509,6 +510,19 @@
     "with_guidance": 10,
     "unread": [],
     "pages_in_repo": 118,
+    "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015"
+  },
+  "E4_read": {
+    "level": "documented",
+    "pages": [
+      "packages/@internationalized/date/README.md",
+      "packages/@internationalized/date/docs/Calendar.mdx",
+      "packages/@internationalized/date/docs/CalendarDate.mdx",
+      "packages/@internationalized/date/docs/CalendarDateTime.mdx",
+      "packages/@internationalized/date/docs/ZonedDateTime.mdx",
+      "packages/@internationalized/date/docs/index.mdx"
+    ],
+    "bundles": 68,
     "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015"
   }
 }

@@ -55,7 +55,8 @@
     "C: only 3 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 0 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 8 of 10 sample components have a page in the repository files (4 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 8 of 10 sample components have a page in the repository files (4 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
   ],
   "D4": {
     "level": "exists",
@@ -348,6 +349,12 @@
       "toast"
     ],
     "pages_in_repo": 97,
+    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
     "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
   }
 }

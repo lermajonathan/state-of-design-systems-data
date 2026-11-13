@@ -76,7 +76,8 @@
     "A2: inferred ci (axe-core imported in e2e/global.d.ts, tests run by .github/workflows/aat-reports.yml); confirm that file runs in that workflow",
     "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 2 of 10 sample components have a page in the repository files (2 with accessibility guidance); the other 8 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 2 of 10 sample components have a page in the repository files (2 with accessibility guidance); the other 8 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -426,6 +427,12 @@
       "toast"
     ],
     "pages_in_repo": 2,
+    "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
     "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
   }
 }

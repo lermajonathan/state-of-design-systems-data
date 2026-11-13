@@ -7,11 +7,12 @@
 //   node scripts/observe.mjs --part components [--only id]   C, names in the pinned npm tarball
 //   node scripts/observe.mjs --part repo    [--only id]   A2, D5, D6, from the pinned commit
 //   node scripts/observe.mjs --part docs   [--only id]   A3, documentation pages of ten components in the pinned commit
+//   node scripts/observe.mjs --part strings [--only id]  E4, localisation pages in the pinned commit and locale bundles in the package
 //   node scripts/observe.mjs --part flags                 marks drafts a reviewer must not take at face value
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { A3_COMPONENTS, CHANGELOG_FILE, detectA11yCi, detectA11yDocs, detectChangelog, detectContributing, detectDecisionRecords, detectLogicalProperties, detectMediaFeatures, detectTokenFacts } from './lib/detect.mjs';
+import { A3_COMPONENTS, CHANGELOG_FILE, detectA11yCi, detectA11yDocs, detectLocalisation, detectChangelog, detectContributing, detectDecisionRecords, detectLogicalProperties, detectMediaFeatures, detectTokenFacts } from './lib/detect.mjs';
 import { candidateMapping, coverage, normalise } from './lib/coverage.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -19,7 +20,7 @@ const args = process.argv.slice(2);
 const arg = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
 const part = arg('--part');
 const only = arg('--only');
-if (!['tarball', 'styles', 'components', 'repo', 'docs', 'flags'].includes(part)) throw new Error('Use --part tarball, styles, components, repo, docs or flags');
+if (!['tarball', 'styles', 'components', 'repo', 'docs', 'strings', 'flags'].includes(part)) throw new Error('Use --part tarball, styles, components, repo, docs, strings or flags');
 
 const run = (cmd, argv, cwd) =>
   execFileSync(cmd, argv, { cwd, encoding: 'utf8', maxBuffer: 512 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe'] });
@@ -116,6 +117,8 @@ function draftDocs(capture) {
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
   run('git', ['init', '-q'], dir);
+  run('git', ['config', 'gc.auto', '0'], dir);
+  run('git', ['config', 'maintenance.auto', 'false'], dir);
   run('git', ['remote', 'add', 'origin', capture.repository], dir);
   run('git', ['fetch', '-q', '--depth=1', '--filter=blob:none', 'origin', capture.commit], dir);
   const tree = run('git', ['ls-tree', '-r', '--name-only', 'FETCH_HEAD'], dir).split('\n').filter(Boolean);
@@ -124,8 +127,32 @@ function draftDocs(capture) {
   for (let i = 0; i < wanted.length; i += 200) run('git', ['checkout', '-q', 'FETCH_HEAD', '--', ...wanted.slice(i, i + 200)], dir);
   const files = wanted.filter((p) => existsSync(`${dir}/${p}`)).map((p) => ({ path: p, text: readFileSync(`${dir}/${p}`, 'utf8').slice(0, 400_000) }));
   const out = { A3: { ...detectA11yDocs(files), pages_in_repo: wanted.length, source: `${capture.repository}/tree/${capture.commit}` } };
-  rmSync(dir, { recursive: true, force: true });
+  rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 });
   return out;
+}
+
+// E4: reads only markdown pages whose path is about localisation, plus the file names in the package.
+function draftStrings(capture) {
+  const pkgPaths = walk(unpackTarball(capture));
+  let pages = [];
+  if (capture.repository) {
+    const dir = `${root}.cache/${capture.id}-strings`;
+    rmSync(dir, { recursive: true, force: true });
+    mkdirSync(dir, { recursive: true });
+    run('git', ['init', '-q'], dir);
+    run('git', ['config', 'gc.auto', '0'], dir);
+    run('git', ['config', 'maintenance.auto', 'false'], dir);
+    run('git', ['remote', 'add', 'origin', capture.repository], dir);
+    run('git', ['fetch', '-q', '--depth=1', '--filter=blob:none', 'origin', capture.commit], dir);
+    const tree = run('git', ['ls-tree', '-r', '--name-only', 'FETCH_HEAD'], dir).split('\n').filter(Boolean);
+    const wanted = tree.filter((p) => /\.(md|mdx|markdown)$/i.test(p) && !p.split('/').includes('node_modules')
+      && /(i18n|l10n|locali[sz]|internationali[sz]|translat|(^|[\/._-])locales?([\/._-]|$))/i.test(p)).slice(0, 400);
+    for (let i = 0; i < wanted.length; i += 200) run('git', ['checkout', '-q', 'FETCH_HEAD', '--', ...wanted.slice(i, i + 200)], dir);
+    pages = wanted.filter((p) => existsSync(`${dir}/${p}`)).map((p) => ({ path: p, text: readFileSync(`${dir}/${p}`, 'utf8').slice(0, 400_000) }));
+    rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 });
+  }
+  const found = detectLocalisation({ pages, packagePaths: pkgPaths });
+  return { E4_read: { ...found, source: capture.repository ? `${capture.repository}/tree/${capture.commit}` : capture.sources.tarball } };
 }
 
 // Reasons a draft is only a lower bound. Written into each draft as `review`.
@@ -146,6 +173,7 @@ function reviewFlags(draft) {
   if (draft.C_names && draft.C_names.covered < 10) flags.push(`C: only ${draft.C_names.covered} names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip`);
   if (draft.C_names) flags.push('C: matched by name only; check that each component is stable and documented before scoring');
   if (draft.A3) flags.push(`A3: ${draft.A3.read} of 10 sample components have a page in the repository files (${draft.A3.with_guidance} with accessibility guidance); the other ${10 - draft.A3.read} are unread, not zero, because their documentation may live in a separate repository or the documentation site`);
+  if (draft.E4_read) flags.push(draft.E4_read.level ? `E4: ${draft.E4_read.pages.length} localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers` : `E4: no localisation page in the repository files${draft.E4_read.bundles ? ` but ${draft.E4_read.bundles} locale bundle file(s) in the package` : ''}; the documentation site may have one, so this is unread, not zero`);
   if (draft.A2 === undefined) flags.push('repo checks missing: no public repository at the capture date');
   return flags;
 }
@@ -158,7 +186,7 @@ for (const system of [...list.systems, list.reference]) {
   const draft = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { id: system.id };
   try {
     if (part === 'flags') draft.review = reviewFlags(draft);
-    else Object.assign(draft, { tarball: draftTarball, styles: draftStyles, components: draftComponents, repo: draftRepo, docs: draftDocs }[part](capture));
+    else Object.assign(draft, { tarball: draftTarball, styles: draftStyles, components: draftComponents, repo: draftRepo, docs: draftDocs, strings: draftStrings }[part](capture));
     writeFileSync(file, `${JSON.stringify(draft, null, 2)}\n`);
     console.log(`drafted ${part} ${system.id}`);
   } catch (error) {

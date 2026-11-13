@@ -25,6 +25,7 @@
   "review": [
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "C: matched by name only; check that each component is stable and documented before scoring",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
     "repo checks missing: no public repository at the capture date"
   ],
   "tokens": {
@@ -279,5 +280,11 @@
     "checked": "2026-11-13",
     "confirmed": false,
     "source": "documentation site"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz"
   }
 }

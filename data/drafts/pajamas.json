@@ -21,6 +21,7 @@
   },
   "review": [
     "C: matched by name only; check that each component is stable and documented before scoring",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
     "repo checks missing: no public repository at the capture date"
   ],
   "tokens": {
@@ -271,6 +272,12 @@
       "Visually hidden": null
     },
     "names_seen": 273,
+    "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
     "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
   }
 }

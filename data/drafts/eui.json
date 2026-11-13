@@ -48,7 +48,8 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 4 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 9 of 10 sample components have a page in the repository files (5 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 9 of 10 sample components have a page in the repository files (5 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers"
   ],
   "D4": {
     "level": "exists",
@@ -460,6 +461,14 @@
       "text-input"
     ],
     "pages_in_repo": 44,
+    "source": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b"
+  },
+  "E4_read": {
+    "level": "documented",
+    "pages": [
+      "packages/website/docs/utilities/i18n.mdx"
+    ],
+    "bundles": 20,
     "source": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b"
   }
 }

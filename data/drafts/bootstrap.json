@@ -43,7 +43,8 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "C: only 86 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 10 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 10 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
   ],
   "D4": {
     "level": "none",
@@ -381,6 +382,12 @@
     "with_guidance": 9,
     "unread": [],
     "pages_in_repo": 15,
+    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
     "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2"
   }
 }

@@ -47,7 +47,8 @@
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 6.22.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 9 of 10 sample components have a page in the repository files (1 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 9 of 10 sample components have a page in the repository files (1 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
   ],
   "D4": {
     "level": "exists",
@@ -427,6 +428,12 @@
       "accordion"
     ],
     "pages_in_repo": 27,
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
     "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
   }
 }

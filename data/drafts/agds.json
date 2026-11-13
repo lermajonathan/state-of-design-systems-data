@@ -45,7 +45,8 @@
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 8 of 10 sample components have a page in the repository files (3 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 8 of 10 sample components have a page in the repository files (3 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -405,6 +406,12 @@
       "toast"
     ],
     "pages_in_repo": 52,
+    "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
     "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
   }
 }

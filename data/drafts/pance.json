@@ -65,7 +65,8 @@
     "C: only 24 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 6 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -337,6 +338,12 @@
     "with_guidance": 10,
     "unread": [],
     "pages_in_repo": 23,
+    "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
     "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
   }
 }

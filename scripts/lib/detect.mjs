@@ -203,3 +203,19 @@ export function detectA11yDocs(files) {
     unread: names.filter((n) => components[n].guidance === null),
   };
 }
+
+// E4: a documented way to translate the strings components ship with.
+// A page counts when it is about translation and names a mechanism (provider, bundle,
+// messages, locale setting) that applies to the components' own text. A level is only
+// suggested here; the reviewer reads the page before it scores.
+const L10N_PAGE = /(i18n|l10n|locali[sz]|internationali[sz]|translat|(^|[\/._-])locales?([\/._-]|$))/i;
+const NOT_L10N_PAGE = /(^|\/)(node_modules|test|tests|__tests__|demos?|examples?|rfcs?)\/|changelog|release-notes?|migration|\.api\.md$|rtl|right-to-left|direction/i;
+const L10N_MECHANISM = /(provider|bundle|messages?|locale\s*(prop|setting|object)?|translations?|dictionary|strings)/i;
+const BUILT_IN_TEXT = /(default (text|labels?|strings?)|built-?in|every component|all components|components?)/i;
+const LOCALE_BUNDLE = /(^|\/)(locales?|i18n|l10n|translations?|intl|lang)\/[^\/]+\.(js|mjs|cjs|json|ts)$/i;
+
+export function detectLocalisation({ pages, packagePaths }) {
+  const hits = pages.filter((p) => L10N_PAGE.test(p.path) && !NOT_L10N_PAGE.test(p.path) && L10N_MECHANISM.test(p.text) && BUILT_IN_TEXT.test(p.text));
+  const bundles = packagePaths.filter((p) => LOCALE_BUNDLE.test(p)).length;
+  return { level: hits.length > 0 ? 'documented' : null, pages: hits.map((p) => p.path).slice(0, 6), bundles };
+}

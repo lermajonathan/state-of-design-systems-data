@@ -46,7 +46,8 @@
     "A2: inferred ci (jest-axe imported in packages/@mantine-tests/core/src/axe.tsx, tests run by .github/workflows/npm_test.yml); confirm that file runs in that workflow",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.8.0",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 9 of 10 sample components have a page in the repository files (8 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 9 of 10 sample components have a page in the repository files (8 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
   ],
   "D4": {
     "level": "exists",
@@ -482,6 +483,12 @@
       "toast"
     ],
     "pages_in_repo": 60,
+    "source": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
     "source": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9"
   }
 }

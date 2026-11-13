@@ -40,7 +40,8 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 1 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 9 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 1 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 9 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -394,6 +395,12 @@
       "toast"
     ],
     "pages_in_repo": 22,
+    "source": "https://github.com/patternfly/patternfly-react/tree/75b6b802bd91ee4bd622bfb0d7986747a2c36110"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
     "source": "https://github.com/patternfly/patternfly-react/tree/75b6b802bd91ee4bd622bfb0d7986747a2c36110"
   }
 }

@@ -38,7 +38,8 @@
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
     "C: only 121 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: matched by name only; check that each component is stable and documented before scoring",
-    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
+    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers"
   ],
   "D4": {
     "level": "covers_latest",
@@ -379,6 +380,14 @@
     "with_guidance": 10,
     "unread": [],
     "pages_in_repo": 88,
+    "source": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85"
+  },
+  "E4_read": {
+    "level": "documented",
+    "pages": [
+      "packages/paste-website/src/pages/foundations/localization/index.mdx"
+    ],
+    "bundles": 0,
     "source": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85"
   }
 }

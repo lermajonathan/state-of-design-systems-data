@@ -17,6 +17,7 @@
     "C: only 53 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 5 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
     "C: matched by name only; check that each component is stable and documented before scoring",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
     "repo checks missing: no public repository at the capture date"
   ],
   "tokens": {
@@ -181,5 +182,11 @@
     "checked": "2026-11-13",
     "confirmed": false,
     "source": "documentation site"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://registry.npmjs.org/@atlaskit/button/-/button-25.8.1.tgz"
   }
 }
