@@ -29,6 +29,7 @@ Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las ob
 
 ## Cómo reproducir
 
+- D3 de 4 sistemas más desde su documentación (borrador sin confirmar); quedan por leer ~19 repos y los sistemas sin repo público.
 - `npm test` corre las pruebas.
 - `node scripts/observe.mjs --part tarball|repo|flags` regenera los borradores.
 - `npm run build` recalcula puntajes y tablas en `data/results/` a partir de `data/capture/` y `data/observations/`, sin red.
