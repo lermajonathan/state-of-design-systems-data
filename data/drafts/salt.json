@@ -39,7 +39,8 @@
   },
   "review": [
     "A2: inferred ci (axe-core imported in test/browser/accessibility.tsx, tests run by .github/workflows/browsers-cron.yml); confirm that file runs in that workflow",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "covers_latest",
@@ -290,5 +291,114 @@
     },
     "names_seen": 468,
     "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "site/docs/components/button/accessibility.mdx",
+          "site/docs/components/button/examples.mdx",
+          "site/docs/components/button/index.mdx",
+          "site/docs/components/button/usage.mdx",
+          "site/docs/components/link-button/accessibility.mdx",
+          "site/docs/components/link-button/examples.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "site/docs/components/checkbox/accessibility.mdx",
+          "site/docs/components/checkbox/examples.mdx",
+          "site/docs/components/checkbox/index.mdx",
+          "site/docs/components/checkbox/usage.mdx"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "site/docs/components/dialog/accessibility.mdx",
+          "site/docs/components/dialog/examples.mdx",
+          "site/docs/components/dialog/index.mdx",
+          "site/docs/components/dialog/usage.mdx",
+          "site/docs/patterns/announcement-dialog.mdx",
+          "site/docs/patterns/preferences-dialog.mdx"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "site/docs/components/tabs/accessibility.mdx",
+          "site/docs/components/tabs/examples.mdx",
+          "site/docs/components/tabs/index.mdx",
+          "site/docs/components/tabs/usage.mdx"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "site/docs/components/combo-box/accessibility.mdx",
+          "site/docs/components/combo-box/examples.mdx",
+          "site/docs/components/combo-box/index.mdx",
+          "site/docs/components/combo-box/usage.mdx",
+          "site/docs/components/dropdown/accessibility.mdx",
+          "site/docs/components/dropdown/examples.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "site/docs/components/tooltip/accessibility.mdx",
+          "site/docs/components/tooltip/examples.mdx",
+          "site/docs/components/tooltip/index.mdx",
+          "site/docs/components/tooltip/usage.mdx"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "site/docs/components/accordion/accessibility.mdx",
+          "site/docs/components/accordion/examples.mdx",
+          "site/docs/components/accordion/index.mdx",
+          "site/docs/components/accordion/usage.mdx",
+          "site/docs/components/collapsible/accessibility.mdx",
+          "site/docs/components/collapsible/examples.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "site/docs/components/date-input/accessibility.mdx",
+          "site/docs/components/date-input/examples.mdx",
+          "site/docs/components/date-input/index.mdx",
+          "site/docs/components/date-input/usage.mdx",
+          "site/docs/components/input/accessibility.mdx",
+          "site/docs/components/input/examples.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "site/docs/components/table/accessibility.mdx",
+          "site/docs/components/table/examples.mdx",
+          "site/docs/components/table/index.mdx",
+          "site/docs/components/table/usage.mdx"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "site/docs/components/toast/accessibility.mdx",
+          "site/docs/components/toast/examples.mdx",
+          "site/docs/components/toast/index.mdx",
+          "site/docs/components/toast/usage.mdx"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 10,
+    "with_guidance": 10,
+    "unread": [],
+    "pages_in_repo": 87,
+    "source": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888"
   }
 }

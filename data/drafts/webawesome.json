@@ -50,7 +50,8 @@
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 9 of 10 sample components have a page in the repository files (4 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "covers_latest",
@@ -337,5 +338,87 @@
     "checked": "2026-11-13",
     "confirmed": false,
     "source": "documentation site"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/button-group.md",
+          "packages/webawesome/docs/docs/components/button.md",
+          "packages/webawesome/docs/docs/components/copy-button.md"
+        ],
+        "guidance": false
+      },
+      "checkbox": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/checkbox-group.md",
+          "packages/webawesome/docs/docs/components/checkbox.md"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/dialog.md"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/tab-group.md",
+          "packages/webawesome/docs/docs/components/tab-panel.md",
+          "packages/webawesome/docs/docs/components/tab.md"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/dropdown-item.md",
+          "packages/webawesome/docs/docs/components/dropdown.md",
+          "packages/webawesome/docs/docs/components/select.md"
+        ],
+        "guidance": false
+      },
+      "tooltip": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/tooltip.md"
+        ],
+        "guidance": false
+      },
+      "accordion": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/accordion-item.md",
+          "packages/webawesome/docs/docs/components/accordion.md"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/input.md",
+          "packages/webawesome/docs/docs/components/number-input.md",
+          "packages/webawesome/docs/docs/components/otp-input.md",
+          "packages/webawesome/docs/docs/components/tag-input.md",
+          "packages/webawesome/docs/docs/components/time-input.md"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [],
+        "guidance": null
+      },
+      "toast": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/toast-item.md",
+          "packages/webawesome/docs/docs/components/toast.md"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 9,
+    "with_guidance": 4,
+    "unread": [
+      "table"
+    ],
+    "pages_in_repo": 22,
+    "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012"
   }
 }

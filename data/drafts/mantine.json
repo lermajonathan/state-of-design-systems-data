@@ -45,7 +45,8 @@
   "review": [
     "A2: inferred ci (jest-axe imported in packages/@mantine-tests/core/src/axe.tsx, tests run by .github/workflows/npm_test.yml); confirm that file runs in that workflow",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.8.0",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 9 of 10 sample components have a page in the repository files (8 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "exists",
@@ -390,5 +391,97 @@
     "checked": "2026-11-13",
     "confirmed": false,
     "source": "documentation site"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "apps/help.mantine.dev/src/pages/q/align-input-button.mdx",
+          "apps/help.mantine.dev/src/pages/q/file-button-in-menu.mdx",
+          "apps/help.mantine.dev/src/pages/q/floating-action-button.mdx",
+          "apps/help.mantine.dev/src/pages/q/transparent-buttons.mdx",
+          "apps/mantine.dev/src/pages/core/button.mdx",
+          "apps/mantine.dev/src/pages/core/close-button.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "apps/mantine.dev/src/pages/core/checkbox.mdx"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "apps/help.mantine.dev/src/pages/q/how-to-call-function-when-modal-closes.mdx",
+          "apps/help.mantine.dev/src/pages/q/how-to-prevent-modal-from-closing.mdx",
+          "apps/help.mantine.dev/src/pages/q/pinch-to-zoom-modal.mdx",
+          "apps/mantine.dev/src/pages/core/dialog.mdx",
+          "apps/mantine.dev/src/pages/core/modal.mdx",
+          "apps/mantine.dev/src/pages/hooks/use-file-dialog.mdx"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "apps/help.mantine.dev/src/pages/q/tabs-border-color.mdx",
+          "apps/mantine.dev/src/pages/core/tabs.mdx"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "apps/help.mantine.dev/src/pages/q/combobox-testing.mdx",
+          "apps/help.mantine.dev/src/pages/q/select-autocomplete-difference.mdx",
+          "apps/help.mantine.dev/src/pages/q/select-fuzzy.mdx",
+          "apps/mantine.dev/src/pages/core/combobox-popover.mdx",
+          "apps/mantine.dev/src/pages/core/combobox.mdx",
+          "apps/mantine.dev/src/pages/core/multi-select.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "apps/mantine.dev/src/pages/core/tooltip.mdx"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "apps/mantine.dev/src/pages/core/accordion.mdx",
+          "apps/mantine.dev/src/pages/hooks/use-disclosure.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "apps/help.mantine.dev/src/pages/q/align-input-button.mdx",
+          "apps/help.mantine.dev/src/pages/q/custom-input-use-form.mdx",
+          "apps/help.mantine.dev/src/pages/q/focus-first-input-with-error.mdx",
+          "apps/help.mantine.dev/src/pages/q/input-focus-styles.mdx",
+          "apps/mantine.dev/src/pages/core/color-input.mdx",
+          "apps/mantine.dev/src/pages/core/file-input.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "apps/mantine.dev/src/pages/core/table-of-contents.mdx",
+          "apps/mantine.dev/src/pages/core/table.mdx"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 9,
+    "with_guidance": 8,
+    "unread": [
+      "toast"
+    ],
+    "pages_in_repo": 60,
+    "source": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9"
   }
 }

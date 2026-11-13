@@ -157,3 +157,49 @@ export function detectLogicalProperties(files) {
   }
   return { present: hits.length > 0, files: hits, kinds: [...kinds].sort() };
 }
+
+// A3: accessibility guidance on the documentation page of ten fixed components.
+// Only documentation files that are in the files given are read; a component with
+// no page there is unread (null), never zero.
+export const A3_COMPONENTS = {
+  button: /(^|[\/._-])buttons?([\/._-]|$)/i,
+  checkbox: /check-?box/i,
+  modal: /(^|[\/._-])(modals?|dialogs?)([\/._-]|$)/i,
+  tabs: /(^|[\/._-])tabs?([\/._-]|$)/i,
+  select: /(^|[\/._-])(select|combo-?box|dropdown)([\/._-]|$)/i,
+  tooltip: /tooltip/i,
+  accordion: /accordion|disclosure|collapsible/i,
+  'text-input': /(text-?(input|field)|(^|[\/._-])input([\/._-]|$))/i,
+  table: /(^|[\/._-])(data-?)?tables?([\/._-]|$)/i,
+  toast: /toast|snackbar/i,
+};
+
+const DOC_FILE = /\.(md|mdx|markdown)$/i;
+const NOT_DOC = /(^|\/)(node_modules|test|tests|__tests__|__snapshots__|fixtures?|demos?|examples?|rfcs?|contributing|\.storybook)\/|changelog|release-notes?|migration|\.test\.|\.spec\.|\.api\.md$|(^|\/)spec\.md$/i;
+const A11Y_HEADING = /^#{1,6}\s.*(accessib|a11y|keyboard|aria\b|screen[ -]?reader)/im;
+
+function hasA11yGuidance(text) {
+  if (A11Y_HEADING.test(text)) return true;
+  const lower = text.toLowerCase();
+  const keyboard = /keyboard|\besc(ape)?\b|\barrow keys?\b|tab key/.test(lower);
+  const aria = /aria-|\baria\b|screen[ -]?reader|assistive/.test(lower);
+  return keyboard && aria;
+}
+
+export function detectA11yDocs(files) {
+  const docs = files.filter((f) => DOC_FILE.test(f.path) && !NOT_DOC.test(f.path));
+  const components = {};
+  for (const [name, pattern] of Object.entries(A3_COMPONENTS)) {
+    const pages = docs.filter((f) => pattern.test(f.path));
+    components[name] = pages.length === 0
+      ? { docs: [], guidance: null }
+      : { docs: pages.map((p) => p.path).slice(0, 6), guidance: pages.some((p) => hasA11yGuidance(p.text)) };
+  }
+  const names = Object.keys(components);
+  return {
+    components,
+    read: names.filter((n) => components[n].guidance !== null).length,
+    with_guidance: names.filter((n) => components[n].guidance === true).length,
+    unread: names.filter((n) => components[n].guidance === null),
+  };
+}

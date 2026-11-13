@@ -48,7 +48,8 @@
     "A2: inferred ci (vitest-axe imported in vitest.setup.ts, tests run by .github/workflows/quality.yml); confirm that file runs in that workflow",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (3 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "covers_latest",
@@ -365,5 +366,88 @@
     },
     "names_seen": 249,
     "source": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "apps/www/content/docs/components/button.mdx",
+          "apps/www/content/docs/components/close-button.mdx",
+          "apps/www/content/docs/components/icon-button.mdx"
+        ],
+        "guidance": false
+      },
+      "checkbox": {
+        "docs": [
+          "apps/www/content/docs/components/checkbox-card.mdx",
+          "apps/www/content/docs/components/checkbox.mdx"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "apps/www/content/docs/components/dialog.mdx"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [
+          "apps/www/content/docs/components/tabs.mdx"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "apps/www/content/blog/08-chakra-3.19-combobox-is-here.mdx",
+          "apps/www/content/docs/components/combobox.mdx",
+          "apps/www/content/docs/components/native-select.mdx",
+          "apps/www/content/docs/components/select.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "apps/www/content/docs/charts/tooltip.mdx",
+          "apps/www/content/docs/components/tooltip.mdx"
+        ],
+        "guidance": false
+      },
+      "accordion": {
+        "docs": [
+          "apps/www/content/docs/components/accordion.mdx",
+          "apps/www/content/docs/components/collapsible.mdx"
+        ],
+        "guidance": false
+      },
+      "text-input": {
+        "docs": [
+          "apps/www/content/blog/13-chakra-3.28-tags-input.mdx",
+          "apps/www/content/blog/21-chakra-3.37-date-input.mdx",
+          "apps/www/content/docs/components/date-input.mdx",
+          "apps/www/content/docs/components/input.mdx",
+          "apps/www/content/docs/components/number-input.mdx",
+          "apps/www/content/docs/components/password-input.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "apps/www/content/docs/components/table.mdx",
+          "apps/www/content/docs/styling/style-props/tables.mdx"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [
+          "apps/www/content/docs/components/toast.mdx"
+        ],
+        "guidance": false
+      }
+    },
+    "read": 10,
+    "with_guidance": 3,
+    "unread": [],
+    "pages_in_repo": 39,
+    "source": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93"
   }
 }

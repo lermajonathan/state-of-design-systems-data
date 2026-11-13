@@ -59,7 +59,8 @@
     "A2: inferred ci (jest-axe imported in config/jest-config-carbon/setup/setup.js, tests run by .github/workflows/automerge.yml); confirm that file runs in that workflow",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 1.120.0",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 9 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "exists",
@@ -367,5 +368,112 @@
     },
     "names_seen": 462,
     "source": "https://registry.npmjs.org/@carbon/react/-/react-1.120.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/react/src/components/Button/Button.mdx",
+          "packages/react/src/components/Button/docs/overview.mdx",
+          "packages/react/src/components/Button/migrate-to-7.x.md",
+          "packages/web-components/src/components/button/button.mdx",
+          "packages/web-components/src/components/chat-button/chat-button.mdx",
+          "packages/web-components/src/components/combo-button/combo-button.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "packages/react/src/components/Checkbox/Checkbox.mdx",
+          "packages/react/src/components/Checkbox/docs/overview.mdx",
+          "packages/react/src/components/InlineCheckbox/migrate-to-7.x.md",
+          "packages/web-components/src/components/checkbox/checkbox.mdx"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "packages/react/src/components/Dialog/Dialog.mdx",
+          "packages/react/src/components/Modal/Modal.featureflag.mdx",
+          "packages/react/src/components/Modal/Modal.mdx",
+          "packages/react/src/components/Modal/docs/overview.mdx",
+          "packages/web-components/src/components/dialog/dialog.mdx",
+          "packages/web-components/src/components/modal/modal.feature-flag.mdx"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [
+          "packages/react/src/components/Tabs/Tabs.mdx",
+          "packages/react/src/components/Tabs/docs/overview.mdx",
+          "packages/web-components/src/components/tabs/coding-conventions.md",
+          "packages/web-components/src/components/tabs/tabs.mdx"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "packages/react/src/components/ComboBox/ComboBox.mdx",
+          "packages/react/src/components/ComboBox/Combobox.DynamicStyles.featureflag.mdx",
+          "packages/react/src/components/ComboBox/docs/overview.mdx",
+          "packages/react/src/components/Dropdown/Dropdown.DynamicStyles.featureflag.mdx",
+          "packages/react/src/components/Dropdown/Dropdown.mdx",
+          "packages/react/src/components/Dropdown/docs/overview.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "packages/react/src/components/Tooltip/DefinitionTooltip.mdx",
+          "packages/react/src/components/Tooltip/Tooltip.DynamicStyles.featureflag.mdx",
+          "packages/react/src/components/Tooltip/Tooltip.mdx",
+          "packages/react/src/components/Tooltip/docs/definition-tooltip-overview.mdx",
+          "packages/react/src/components/Tooltip/docs/overview.mdx",
+          "packages/react/src/components/Tooltip/migrate-to-7.x.md"
+        ],
+        "guidance": false
+      },
+      "accordion": {
+        "docs": [
+          "packages/react/src/components/Accordion/Accordion.mdx",
+          "packages/react/src/components/Accordion/docs/overview.mdx",
+          "packages/web-components/src/components/accordion/accordion.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "packages/react/src/components/FluidTextInput/FluidPasswordInput.mdx",
+          "packages/react/src/components/FluidTextInput/FluidTextInput.mdx",
+          "packages/react/src/components/TextInput/TextInput.mdx",
+          "packages/react/src/components/TextInput/docs/overview.mdx",
+          "packages/web-components/src/components/fluid-password-input/fluid-password-input.mdx",
+          "packages/web-components/src/components/fluid-text-input/fluid-text-input.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "packages/react/src/components/DataTable/DataTable.mdx",
+          "packages/react/src/components/DataTable/docs/overview.mdx",
+          "packages/react/src/components/DataTable/migrate-to-7.x.md",
+          "packages/web-components/src/components/data-table/core-library-style-questions.md",
+          "packages/web-components/src/components/data-table/stories/data-table-ai-label.mdx",
+          "packages/web-components/src/components/data-table/stories/data-table.mdx"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 9,
+    "with_guidance": 6,
+    "unread": [
+      "toast"
+    ],
+    "pages_in_repo": 85,
+    "source": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba"
   }
 }

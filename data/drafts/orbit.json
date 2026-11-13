@@ -45,7 +45,8 @@
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "covers_latest",
@@ -327,5 +328,113 @@
     },
     "names_seen": 243,
     "source": "https://registry.npmjs.org/@kiwicom/orbit-components/-/orbit-components-27.7.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "docs/src/documentation/03-components/01-action/button/01-guidelines.mdx",
+          "docs/src/documentation/03-components/01-action/button/02-react.mdx",
+          "docs/src/documentation/03-components/01-action/button/03-accessibility.mdx",
+          "docs/src/snippets/button-size.mdx",
+          "packages/eslint-plugin-orbit-components/docs/rules/button-has-title.md",
+          "packages/orbit-components/src/Button/README.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "docs/src/documentation/03-components/05-input/checkbox/01-guidelines.mdx",
+          "docs/src/documentation/03-components/05-input/checkbox/02-react.mdx",
+          "docs/src/documentation/03-components/05-input/checkbox/03-accessibility.mdx",
+          "packages/orbit-components/src/Checkbox/README.md"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "docs/src/documentation/03-components/04-overlay/dialog/01-guidelines.mdx",
+          "docs/src/documentation/03-components/04-overlay/dialog/02-react.mdx",
+          "docs/src/documentation/03-components/04-overlay/dialog/03-accessibility.mdx",
+          "docs/src/documentation/03-components/04-overlay/modal/01-guidelines.mdx",
+          "docs/src/documentation/03-components/04-overlay/modal/02-react.mdx",
+          "docs/src/documentation/03-components/04-overlay/modal/03-accessibility.mdx"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "docs/src/documentation/03-components/02-structure/tabs/01-guidelines.mdx",
+          "docs/src/documentation/03-components/02-structure/tabs/02-react.mdx",
+          "docs/src/documentation/03-components/02-structure/tabs/03-accessibility.mdx",
+          "packages/orbit-components/src/Tabs/README.md"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "docs/src/documentation/03-components/05-input/select/01-guidelines.mdx",
+          "docs/src/documentation/03-components/05-input/select/02-react.mdx",
+          "docs/src/documentation/03-components/05-input/select/03-accessibility.mdx",
+          "packages/orbit-components/src/Select/README.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "docs/src/documentation/03-components/04-overlay/tooltip/01-guidelines.mdx",
+          "docs/src/documentation/03-components/04-overlay/tooltip/02-react.mdx",
+          "docs/src/documentation/03-components/04-overlay/tooltip/03-accessibility.mdx",
+          "packages/orbit-components/src/Tooltip/README.md",
+          "packages/orbit-components/src/primitives/TooltipPrimitive/README.md"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "docs/src/documentation/03-components/02-structure/accordion/01-guidelines.mdx",
+          "docs/src/documentation/03-components/02-structure/accordion/02-react.mdx",
+          "docs/src/documentation/03-components/02-structure/accordion/03-accessibility.mdx",
+          "docs/src/documentation/04-design-patterns/01-progressive-disclosure.mdx",
+          "docs/src/snippets/support-progressive-disclosure.mdx",
+          "packages/orbit-components/src/Accordion/README.md"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "docs/src/documentation/03-components/05-input/checkbox/01-guidelines.mdx",
+          "docs/src/documentation/03-components/05-input/checkbox/02-react.mdx",
+          "docs/src/documentation/03-components/05-input/checkbox/03-accessibility.mdx",
+          "docs/src/documentation/03-components/05-input/choicegroup/01-guidelines.mdx",
+          "docs/src/documentation/03-components/05-input/choicegroup/02-react.mdx",
+          "docs/src/documentation/03-components/05-input/inputfield/01-guidelines.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "docs/src/documentation/03-components/02-structure/table/01-guidelines.mdx",
+          "docs/src/documentation/03-components/02-structure/table/02-react.mdx",
+          "docs/src/documentation/03-components/02-structure/table/03-accessibility.mdx",
+          "packages/orbit-components/src/Table/README.md"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "docs/src/documentation/03-components/03-information/toast/01-guidelines.mdx",
+          "docs/src/documentation/03-components/03-information/toast/02-react.mdx",
+          "docs/src/documentation/03-components/03-information/toast/03-accessibility.mdx",
+          "packages/orbit-components/src/Toast/README.md"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 10,
+    "with_guidance": 10,
+    "unread": [],
+    "pages_in_repo": 69,
+    "source": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d"
   }
 }

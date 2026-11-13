@@ -44,7 +44,8 @@
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 6 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 4 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "covers_latest",
@@ -263,5 +264,73 @@
     },
     "names_seen": 741,
     "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "docs/components/button.md",
+          "docs/components/icon-button.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "docs/components/checkbox.md"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "docs/components/dialog.md"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "docs/components/tabs.md",
+          "labs/gb/components/tabs/README.md"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "docs/components/select.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [
+          "docs/components/text-field.md"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [],
+        "guidance": null
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 6,
+    "with_guidance": 6,
+    "unread": [
+      "tooltip",
+      "accordion",
+      "table",
+      "toast"
+    ],
+    "pages_in_repo": 8,
+    "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
   }
 }

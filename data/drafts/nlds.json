@@ -54,7 +54,8 @@
     "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
     "C: only 3 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 0 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 8 of 10 sample components have a page in the repository files (4 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "exists",
@@ -254,5 +255,99 @@
     },
     "names_seen": 3,
     "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "components/button-group/README.md",
+          "components/button-link/README.md",
+          "components/button/README.md",
+          "components/button/docs/accessibility.md",
+          "components/button/docs/anatomy.nl.md",
+          "components/button/docs/description.nl.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "components/checkbox/README.md",
+          "components/checkbox/docs/anatomy.en.md",
+          "components/checkbox/docs/best-practices.en.md",
+          "components/checkbox/docs/content.nl.md",
+          "components/checkbox/docs/keyboard.en.md",
+          "components/checkbox/docs/references.nl.md"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "components/alert-dialog/README.md",
+          "components/alert-dialog/docs/usage.nl.md"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [],
+        "guidance": null
+      },
+      "select": {
+        "docs": [
+          "components/combobox/README.md",
+          "components/combobox/_default.md",
+          "components/combobox/_expanded.md",
+          "components/combobox/_option-active.md",
+          "components/combobox/_option-selected.md",
+          "components/select/README.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "components/tooltip/README.md"
+        ],
+        "guidance": false
+      },
+      "accordion": {
+        "docs": [
+          "components/accordion/README.md",
+          "packages/astro/docs/components/accordion.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "components/customizable-text-input/README.md",
+          "components/customizable-text-input/_clickable.md",
+          "components/customizable-text-input/_described-by.md",
+          "components/customizable-text-input/_label.md",
+          "components/customizable-text-input/_sizing-classes.md",
+          "components/customizable-text-input/docs/anatomy.nl.md"
+        ],
+        "guidance": false
+      },
+      "table": {
+        "docs": [
+          "components/table-of-contents/README.md",
+          "components/table-of-contents/docs/technology-pdf.nl.md",
+          "components/table/README.md",
+          "components/table/_table-row-action.md",
+          "components/table/docs/technology-pdf.nl.md"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 8,
+    "with_guidance": 4,
+    "unread": [
+      "tabs",
+      "toast"
+    ],
+    "pages_in_repo": 97,
+    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
   }
 }

@@ -47,7 +47,8 @@
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 123.4.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 4 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 9 of 10 sample components have a page in the repository files (5 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "exists",
@@ -365,5 +366,100 @@
     },
     "names_seen": 1459,
     "source": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/test-helpers/src/components/button/button_group/README.md",
+          "packages/test-helpers/src/components/filter_button/README.md",
+          "packages/website/docs/components/forms/layouts/form_control_buttons.mdx",
+          "packages/website/docs/components/navigation/buttons/button.mdx",
+          "packages/website/docs/components/navigation/buttons/filter-group.mdx",
+          "packages/website/docs/components/navigation/buttons/group.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "packages/test-helpers/src/components/form/checkbox/README.md",
+          "packages/website/docs/components/forms/selection/checkbox-and-checkbox-group.mdx"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "packages/test-helpers/src/components/modal/README.md",
+          "packages/website/docs/components/containers/modal/_confirm_modal.mdx",
+          "packages/website/docs/components/containers/modal/_guidelines.mdx",
+          "packages/website/docs/components/containers/modal/_patterns.mdx",
+          "packages/website/docs/components/containers/modal/index.mdx"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "packages/test-helpers/src/components/tabs/README.md",
+          "packages/website/docs/components/containers/tabs/_guidelines.mdx",
+          "packages/website/docs/components/containers/tabs/index.mdx"
+        ],
+        "guidance": false
+      },
+      "select": {
+        "docs": [
+          "packages/eui/src/components/date_picker/react-datepicker/docs/month_dropdown.md",
+          "packages/eui/src/components/date_picker/react-datepicker/docs/month_dropdown_options.md",
+          "packages/eui/src/components/date_picker/react-datepicker/docs/month_year_dropdown.md",
+          "packages/eui/src/components/date_picker/react-datepicker/docs/month_year_dropdown_options.md",
+          "packages/test-helpers/src/components/form/select/README.md",
+          "packages/test-helpers/src/components/form/super_select/README.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "packages/website/docs/components/display/tooltip.mdx"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "packages/test-helpers/src/components/accordion/README.md",
+          "packages/website/docs/components/containers/accordion.mdx",
+          "packages/website/docs/components/navigation/collapsible-nav.mdx"
+        ],
+        "guidance": false
+      },
+      "text-input": {
+        "docs": [],
+        "guidance": null
+      },
+      "table": {
+        "docs": [
+          "packages/test-helpers/src/components/basic_table/README.md",
+          "packages/test-helpers/src/components/table/README.md",
+          "packages/website/docs/components/tables/basic.mdx",
+          "packages/website/docs/components/tables/custom.mdx",
+          "packages/website/docs/components/tables/in-memory.mdx",
+          "packages/website/docs/components/tables/index.mdx"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "packages/test-helpers/src/components/toast/README.md",
+          "packages/website/docs/components/display/toast/_guidelines.mdx",
+          "packages/website/docs/components/display/toast/index.mdx"
+        ],
+        "guidance": false
+      }
+    },
+    "read": 9,
+    "with_guidance": 5,
+    "unread": [
+      "text-input"
+    ],
+    "pages_in_repo": 44,
+    "source": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b"
   }
 }

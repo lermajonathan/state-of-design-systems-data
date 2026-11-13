@@ -45,7 +45,8 @@
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
     "C: only 96 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 1 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 8 of 10 sample components have a page in the repository files (2 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "exists",
@@ -216,5 +217,92 @@
     },
     "names_seen": 96,
     "source": "https://registry.npmjs.org/@clr/angular/-/angular-18.5.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "projects/angular/button/GUIDE.md",
+          "projects/angular/button/STYLES.md",
+          "projects/angular/button/button-group/GUIDE.md",
+          "projects/angular/button/button-group/STYLES.md"
+        ],
+        "guidance": false
+      },
+      "checkbox": {
+        "docs": [
+          "projects/angular/forms/checkbox/STYLES.md"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "projects/addons/dialog/GUIDE.md",
+          "projects/addons/dialog/README.md",
+          "projects/angular/modal/GUIDE.md",
+          "projects/angular/modal/STYLES.md",
+          "projects/angular/modal/side-panel/GUIDE.md"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [
+          "projects/addons/tabs/GUIDE.md",
+          "projects/addons/tabs/tabs.md",
+          "projects/angular/layout/tabs/GUIDE.md",
+          "projects/angular/layout/tabs/STYLES.md"
+        ],
+        "guidance": false
+      },
+      "select": {
+        "docs": [
+          "projects/angular/forms/combobox/GUIDE.md",
+          "projects/angular/forms/combobox/STYLES.md",
+          "projects/angular/forms/select/STYLES.md",
+          "projects/angular/popover/dropdown/GUIDE.md",
+          "projects/angular/popover/dropdown/STYLES.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "projects/angular/popover/tooltip/GUIDE.md",
+          "projects/angular/popover/tooltip/STYLES.md"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "projects/angular/accordion/GUIDE.md",
+          "projects/angular/accordion/STYLES.md",
+          "projects/angular/collapsible-panel/GUIDE.md",
+          "projects/angular/collapsible-panel/STYLES.md"
+        ],
+        "guidance": false
+      },
+      "text-input": {
+        "docs": [
+          "projects/angular/forms/file-input/STYLES.md",
+          "projects/angular/forms/input/STYLES.md"
+        ],
+        "guidance": false
+      },
+      "table": {
+        "docs": [],
+        "guidance": null
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 8,
+    "with_guidance": 2,
+    "unread": [
+      "table",
+      "toast"
+    ],
+    "pages_in_repo": 33,
+    "source": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f"
   }
 }

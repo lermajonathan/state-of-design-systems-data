@@ -39,7 +39,8 @@
     "A2: inferred ci (axe-core imported in src/__a11y__/a11y-page-object.ts, tests run by .github/workflows/visual-regression.yml); confirm that file runs in that workflow",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 3.0.1413",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 1 of 10 sample components have a page in the repository files (1 with accessibility guidance); the other 9 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "none",
@@ -355,5 +356,66 @@
     },
     "names_seen": 646,
     "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [],
+        "guidance": null
+      },
+      "checkbox": {
+        "docs": [],
+        "guidance": null
+      },
+      "modal": {
+        "docs": [],
+        "guidance": null
+      },
+      "tabs": {
+        "docs": [],
+        "guidance": null
+      },
+      "select": {
+        "docs": [],
+        "guidance": null
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [],
+        "guidance": null
+      },
+      "table": {
+        "docs": [
+          "src/table/table-role/grid-navigation.md"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 1,
+    "with_guidance": 1,
+    "unread": [
+      "button",
+      "checkbox",
+      "modal",
+      "tabs",
+      "select",
+      "tooltip",
+      "accordion",
+      "text-input",
+      "toast"
+    ],
+    "pages_in_repo": 1,
+    "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b"
   }
 }

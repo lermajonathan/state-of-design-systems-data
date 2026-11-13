@@ -54,7 +54,8 @@
     "A2: inferred ci (axe-core imported in scripts/a11yScorecard/axe.mjs, tests run by .circleci/config.yml); confirm that file runs in that workflow",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.5.0",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 9 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "exists",
@@ -350,5 +351,84 @@
     },
     "names_seen": 472,
     "source": "https://registry.npmjs.org/@mui/material/-/material-9.5.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "docs/data/material/components/button-group/button-group.md",
+          "docs/data/material/components/buttons/buttons.md",
+          "docs/data/material/components/floating-action-button/floating-action-button.md",
+          "docs/data/material/components/radio-buttons/radio-buttons.md",
+          "docs/data/material/components/toggle-button/toggle-button.md",
+          "packages/mui-material/src/Button/accessibility.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "docs/data/material/components/checkboxes/checkboxes.md",
+          "packages/mui-material/src/Checkbox/accessibility.md"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "docs/data/material/components/dialogs/dialogs.md",
+          "docs/data/material/components/modal/modal.md"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "docs/data/material/components/tabs/tabs.md"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [],
+        "guidance": null
+      },
+      "tooltip": {
+        "docs": [
+          "docs/data/material/components/tooltips/tooltips.md"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "docs/data/material/components/accordion/accordion.md",
+          "packages/mui-material/src/Accordion/accessibility.md",
+          "packages/mui-material/src/AccordionSummary/accessibility.md"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "docs/data/material/components/text-fields/text-fields.md",
+          "packages/mui-material/src/TextField/accessibility.md"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "docs/data/material/components/table/table.md"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "docs/data/material/components/snackbars/snackbars.md"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 9,
+    "with_guidance": 9,
+    "unread": [
+      "select"
+    ],
+    "pages_in_repo": 19,
+    "source": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce"
   }
 }

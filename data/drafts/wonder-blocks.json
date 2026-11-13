@@ -38,7 +38,8 @@
     "tokens: only 43 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "C: only 14 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 1 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 6 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 4 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "covers_latest",
@@ -212,5 +213,87 @@
     },
     "names_seen": 14,
     "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "__docs__/tools/eslint-plugin-wonder-blocks/no-raw-button.mdx",
+          "__docs__/wonder-blocks-button/_overview_.mdx",
+          "__docs__/wonder-blocks-button/accessibility.mdx",
+          "__docs__/wonder-blocks-button/best-practices.mdx",
+          "__docs__/wonder-blocks-button/navigation-callbacks.mdx",
+          "__docs__/wonder-blocks-icon-button/_overview_.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "__docs__/wonder-blocks-form/checkbox-accessibility.mdx"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "__docs__/wonder-blocks-modal/_overview_.mdx"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "__docs__/tools/eslint-plugin-wonder-blocks/no-custom-tab-role.mdx",
+          "__docs__/wonder-blocks-tabs/_overview_.mdx",
+          "__docs__/wonder-blocks-tabs/navigation-tabs.accessibility.mdx",
+          "__docs__/wonder-blocks-tabs/tabs-dropdown.accessibility.mdx",
+          "__docs__/wonder-blocks-tabs/tabs.accessibility.mdx",
+          "packages/eslint-plugin-wonder-blocks/docs/no-custom-tab-role.md"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "__docs__/wonder-blocks-dropdown/_overview_.mdx",
+          "__docs__/wonder-blocks-dropdown/action-menu.accessibility.mdx",
+          "__docs__/wonder-blocks-dropdown/combobox-accessibility.mdx",
+          "__docs__/wonder-blocks-dropdown/multi-select.accessibility.mdx",
+          "__docs__/wonder-blocks-dropdown/single-select.accessibility.mdx",
+          "__docs__/wonder-blocks-tabs/tabs-dropdown.accessibility.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [
+          "__docs__/wonder-blocks-accordion/accessibility.mdx",
+          "packages/eslint-plugin-wonder-blocks/docs/no-heading-in-accordion-header.md"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [],
+        "guidance": null
+      },
+      "table": {
+        "docs": [],
+        "guidance": null
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 6,
+    "with_guidance": 6,
+    "unread": [
+      "tooltip",
+      "text-input",
+      "table",
+      "toast"
+    ],
+    "pages_in_repo": 29,
+    "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
   }
 }

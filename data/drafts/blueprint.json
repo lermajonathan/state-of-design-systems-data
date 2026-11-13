@@ -46,7 +46,8 @@
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 6.22.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 9 of 10 sample components have a page in the repository files (1 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "exists",
@@ -343,5 +344,89 @@
     },
     "names_seen": 213,
     "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/core/src/components/button/button-group.mdx",
+          "packages/core/src/components/button/buttons.mdx"
+        ],
+        "guidance": false
+      },
+      "checkbox": {
+        "docs": [
+          "packages/core/src/components/forms/checkbox.mdx"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "packages/core/src/components/dialog/dialog.mdx"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [
+          "packages/core/src/components/tabs/tabs.mdx"
+        ],
+        "guidance": false
+      },
+      "select": {
+        "docs": [
+          "packages/core/src/components/html-select/html-select.mdx",
+          "packages/datetime/src/components/timezone-select/timezone-select.mdx",
+          "packages/select/README.md",
+          "packages/select/src/components/multi-select/multi-select.mdx",
+          "packages/select/src/components/omnibar/omnibar.mdx",
+          "packages/select/src/components/query-list/query-list.mdx"
+        ],
+        "guidance": false
+      },
+      "tooltip": {
+        "docs": [
+          "packages/core/src/components/tooltip/tooltip.mdx"
+        ],
+        "guidance": false
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [
+          "packages/core/src/components/forms/file-input.mdx",
+          "packages/core/src/components/forms/input-group.mdx",
+          "packages/core/src/components/forms/numeric-input.mdx",
+          "packages/core/src/components/tag-input/tag-input.mdx",
+          "packages/datetime/src/components/date-input/date-input.mdx",
+          "packages/datetime/src/components/date-range-input/date-range-input.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "packages/core/src/components/html-table/html-table.mdx",
+          "packages/table/README.md",
+          "packages/table/src/docs/table-api.mdx",
+          "packages/table/src/docs/table-features.mdx",
+          "packages/table/src/docs/table.mdx"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [
+          "packages/core/src/components/toast/toast.mdx"
+        ],
+        "guidance": false
+      }
+    },
+    "read": 9,
+    "with_guidance": 1,
+    "unread": [
+      "accordion"
+    ],
+    "pages_in_repo": 27,
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
   }
 }

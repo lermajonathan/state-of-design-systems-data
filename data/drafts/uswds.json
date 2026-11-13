@@ -48,7 +48,8 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 40 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "C: only 0 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 0 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 10 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "none",
@@ -232,5 +233,65 @@
     "checked": "2026-11-13",
     "confirmed": false,
     "source": "repository wiki"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [],
+        "guidance": null
+      },
+      "checkbox": {
+        "docs": [],
+        "guidance": null
+      },
+      "modal": {
+        "docs": [],
+        "guidance": null
+      },
+      "tabs": {
+        "docs": [],
+        "guidance": null
+      },
+      "select": {
+        "docs": [],
+        "guidance": null
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [],
+        "guidance": null
+      },
+      "table": {
+        "docs": [],
+        "guidance": null
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 0,
+    "with_guidance": 0,
+    "unread": [
+      "button",
+      "checkbox",
+      "modal",
+      "tabs",
+      "select",
+      "tooltip",
+      "accordion",
+      "text-input",
+      "table",
+      "toast"
+    ],
+    "pages_in_repo": 0,
+    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5"
   }
 }

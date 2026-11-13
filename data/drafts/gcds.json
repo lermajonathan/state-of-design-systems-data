@@ -44,7 +44,8 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "C: only 112 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 3 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 5 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 5 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "covers_latest",
@@ -229,5 +230,83 @@
     "checked": "2026-11-13",
     "confirmed": false,
     "source": "documentation site"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/web/src/components/gcds-button/readme.md",
+          "packages/web/src/components/gcds-button/stories/overview.mdx",
+          "packages/web/src/components/gcds-button/stories/properties.mdx"
+        ],
+        "guidance": false
+      },
+      "checkbox": {
+        "docs": [
+          "packages/web/src/components/gcds-checkboxes/readme.md",
+          "packages/web/src/components/gcds-checkboxes/stories/overview.mdx",
+          "packages/web/src/components/gcds-checkboxes/stories/properties.mdx"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [],
+        "guidance": null
+      },
+      "tabs": {
+        "docs": [],
+        "guidance": null
+      },
+      "select": {
+        "docs": [
+          "packages/web/src/components/gcds-select/readme.md",
+          "packages/web/src/components/gcds-select/stories/overview.mdx",
+          "packages/web/src/components/gcds-select/stories/properties.mdx"
+        ],
+        "guidance": false
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [
+          "packages/web/src/components/gcds-date-input/readme.md",
+          "packages/web/src/components/gcds-date-input/stories/overview.mdx",
+          "packages/web/src/components/gcds-date-input/stories/properties.mdx",
+          "packages/web/src/components/gcds-input/readme.md",
+          "packages/web/src/components/gcds-input/stories/overview.mdx",
+          "packages/web/src/components/gcds-input/stories/properties.mdx"
+        ],
+        "guidance": false
+      },
+      "table": {
+        "docs": [
+          "packages/web/src/components/gcds-table/readme.md",
+          "packages/web/src/components/gcds-table/stories/overview.mdx",
+          "packages/web/src/components/gcds-table/stories/properties.mdx"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 5,
+    "with_guidance": 0,
+    "unread": [
+      "modal",
+      "tabs",
+      "tooltip",
+      "accordion",
+      "toast"
+    ],
+    "pages_in_repo": 18,
+    "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
   }
 }

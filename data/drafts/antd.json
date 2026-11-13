@@ -38,7 +38,8 @@
   "review": [
     "A2: inferred ci (jest-axe imported in vitest.setup.ts, tests run by .github/workflows/preview-build.yml); confirm that file runs in that workflow",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 8 of 10 sample components have a page in the repository files (2 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "covers_latest",
@@ -378,5 +379,101 @@
         "note": "Documentation navigation has an «AI» section listing For Agents, design.md, LLMs.txt, MCP Server and CLI."
       }
     ]
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "components/button/index.en-US.md",
+          "components/button/index.zh-CN.md",
+          "components/float-button/index.en-US.md",
+          "components/float-button/index.zh-CN.md",
+          "docs/blog/button-loading-animation.en-US.md",
+          "docs/blog/button-loading-animation.zh-CN.md"
+        ],
+        "guidance": false
+      },
+      "checkbox": {
+        "docs": [
+          "components/checkbox/index.en-US.md",
+          "components/checkbox/index.zh-CN.md"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "components/modal/index.en-US.md",
+          "components/modal/index.zh-CN.md",
+          "docs/blog/modal-hook-order.en-US.md",
+          "docs/blog/modal-hook-order.zh-CN.md"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [
+          "components/tabs/index.en-US.md",
+          "components/tabs/index.zh-CN.md"
+        ],
+        "guidance": false
+      },
+      "select": {
+        "docs": [
+          "components/dropdown/index.en-US.md",
+          "components/dropdown/index.zh-CN.md",
+          "components/select/index.en-US.md",
+          "components/select/index.zh-CN.md",
+          "components/tree-select/index.en-US.md",
+          "components/tree-select/index.zh-CN.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "components/tooltip/index.en-US.md",
+          "components/tooltip/index.zh-CN.md",
+          "components/tooltip/shared/sharedFAQ.en-US.md",
+          "components/tooltip/shared/sharedFAQ.zh-CN.md",
+          "components/tooltip/shared/sharedProps.en-US.md",
+          "components/tooltip/shared/sharedProps.zh-CN.md"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [
+          "components/input-number/index.en-US.md",
+          "components/input-number/index.zh-CN.md",
+          "components/input/index.en-US.md",
+          "components/input/index.zh-CN.md"
+        ],
+        "guidance": false
+      },
+      "table": {
+        "docs": [
+          "components/table/index.en-US.md",
+          "components/table/index.zh-CN.md",
+          "docs/blog/table-scroll-ghost.en-US.md",
+          "docs/blog/table-scroll-ghost.zh-CN.md",
+          "docs/blog/virtual-table.en-US.md",
+          "docs/blog/virtual-table.zh-CN.md"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 8,
+    "with_guidance": 2,
+    "unread": [
+      "accordion",
+      "toast"
+    ],
+    "pages_in_repo": 341,
+    "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee"
   }
 }

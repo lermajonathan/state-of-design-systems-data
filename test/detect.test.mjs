@@ -227,3 +227,67 @@ test('E3 reports nothing for physical properties only', () => {
   assert.equal(found.present, false);
   assert.deepEqual(found.files, []);
 });
+
+import { detectA11yDocs, A3_COMPONENTS } from '../scripts/lib/detect.mjs';
+
+test('A3 sample is the ten fixed components', () => {
+  assert.deepEqual(Object.keys(A3_COMPONENTS), ['button', 'checkbox', 'modal', 'tabs', 'select', 'tooltip', 'accordion', 'text-input', 'table', 'toast']);
+});
+
+test('A3 finds a doc page per component and checks it for accessibility guidance', () => {
+  const docs = [
+    file('docs/components/button.md', '# Button\n## Accessibility\nUse a real button element.'),
+    file('docs/components/modal/index.mdx', '# Modal\nPress Esc to close. The keyboard focus is trapped and aria-modal is set.'),
+    file('docs/components/tabs.md', '# Tabs\nUse tabs for related content.'),
+  ];
+  const out = detectA11yDocs(docs);
+  assert.equal(out.components.button.guidance, true);
+  assert.equal(out.components.modal.guidance, true);
+  assert.equal(out.components.tabs.guidance, false);
+  assert.deepEqual(out.components.button.docs, ['docs/components/button.md']);
+});
+
+test('A3 leaves a component unread, not zero, when no doc page is in the files', () => {
+  const out = detectA11yDocs([file('docs/button.md', '# Button\n## Keyboard\nEnter activates it.')]);
+  assert.equal(out.components.checkbox.guidance, null);
+  assert.equal(out.read, 1);
+  assert.equal(out.with_guidance, 1);
+  assert.deepEqual(out.unread.includes('checkbox'), true);
+});
+
+test('A3 ignores changelogs, tests and files under node_modules', () => {
+  const out = detectA11yDocs([
+    file('CHANGELOG.md', '# Changelog\nButton: keyboard and aria fixes, screen reader'),
+    file('node_modules/x/button.md', '# Button\n## Accessibility'),
+    file('src/button/button.test.md', '# Accessibility'),
+  ]);
+  assert.equal(out.components.button.guidance, null);
+});
+
+test('A3 counts the best page when a component has several', () => {
+  const out = detectA11yDocs([
+    file('docs/button/overview.md', '# Button\nOverview only.'),
+    file('docs/button/accessibility.md', '# Button accessibility\n## Keyboard\nTab focuses it. Screen reader announces the label with aria-label.'),
+  ]);
+  assert.equal(out.components.button.guidance, true);
+  assert.equal(out.components.button.docs.length, 2);
+});
+
+test('A3 does not count demos, specs, RFCs, API reports or contributing notes as documentation pages', () => {
+  const out = detectA11yDocs([
+    file('components/button/demo/basic.md', '# Basic\nKeyboard users and aria-label screen reader.'),
+    file('docs/react-v9/contributing/rfcs/button/rfc.md', '# Accessibility\nkeyboard aria'),
+    file('packages/react-button/library/docs/Spec.md', '## Accessibility\nkeyboard aria'),
+    file('packages/react-button/library/etc/react-button.api.md', '## Keyboard aria screen reader'),
+  ]);
+  assert.equal(out.components.button.guidance, null);
+});
+
+test('A3 still counts an index page next to its demos', () => {
+  const out = detectA11yDocs([
+    file('components/button/demo/basic.md', '# Basic'),
+    file('components/button/index.en-US.md', '# Button\n## Accessibility\nKeyboard and ARIA notes.'),
+  ]);
+  assert.equal(out.components.button.guidance, true);
+  assert.deepEqual(out.components.button.docs, ['components/button/index.en-US.md']);
+});

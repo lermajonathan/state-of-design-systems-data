@@ -64,7 +64,8 @@
   "review": [
     "C: only 24 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 6 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "covers_latest",
@@ -255,5 +256,87 @@
     },
     "names_seen": 24,
     "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "docs/components/button-group.md",
+          "docs/components/button.md",
+          "docs/components/icon-button.md",
+          "docs/components/split-button.md",
+          "docs/components/toggle-button.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "docs/components/checkbox-group.md",
+          "docs/components/checkbox.md"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "docs/components/confirm-dialog.md",
+          "docs/components/modal.md"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "docs/components/tab-panel.md",
+          "docs/components/tabs.md"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "docs/components/combobox.md",
+          "docs/components/dropdown-menu.md",
+          "docs/components/select.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "docs/components/tooltip.md"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "docs/components/accordion.md"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "docs/components/input-group.md",
+          "docs/components/input.md",
+          "docs/components/pin-input.md",
+          "docs/components/tag-input.md"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "docs/components/data-table.md"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "docs/components/toast-stack.md",
+          "docs/components/toast.md"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 10,
+    "with_guidance": 10,
+    "unread": [],
+    "pages_in_repo": 23,
+    "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
   }
 }

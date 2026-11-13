@@ -44,7 +44,8 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 41 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 7 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 3 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "covers_latest",
@@ -257,5 +258,73 @@
     },
     "names_seen": 215,
     "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/button/README.md"
+        ],
+        "guidance": false
+      },
+      "checkbox": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/checkboxes/README.md"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [],
+        "guidance": null
+      },
+      "tabs": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/tabs/README.md"
+        ],
+        "guidance": false
+      },
+      "select": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/select/README.md"
+        ],
+        "guidance": false
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/accordion/README.md"
+        ],
+        "guidance": false
+      },
+      "text-input": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/date-input/README.md",
+          "packages/govuk-frontend/src/govuk/components/input/README.md"
+        ],
+        "guidance": false
+      },
+      "table": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/table/README.md"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 7,
+    "with_guidance": 0,
+    "unread": [
+      "modal",
+      "tooltip",
+      "toast"
+    ],
+    "pages_in_repo": 8,
+    "source": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef"
   }
 }

@@ -44,7 +44,8 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 8 of 10 sample components have a page in the repository files (3 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "covers_latest",
@@ -307,5 +308,103 @@
     "checked": "2026-11-13",
     "confirmed": false,
     "source": "documentation site"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/react/src/button/docs/accessibility.mdx",
+          "packages/react/src/button/docs/code.mdx",
+          "packages/react/src/button/docs/content.mdx",
+          "packages/react/src/button/docs/overview.mdx",
+          "packages/react/src/button/docs/rationale.mdx",
+          "packages/react/src/toggle-button/docs/accessibility.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "packages/react/src/checkbox/docs/accessibility.mdx",
+          "packages/react/src/checkbox/docs/code.mdx",
+          "packages/react/src/checkbox/docs/overview.mdx"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "packages/react/src/modal/docs/code.mdx",
+          "packages/react/src/modal/docs/overview.mdx",
+          "packages/react/src/modal/docs/rationale.mdx"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [
+          "packages/react/src/tabs/docs/accessibility.mdx",
+          "packages/react/src/tabs/docs/code.mdx",
+          "packages/react/src/tabs/docs/overview.mdx"
+        ],
+        "guidance": false
+      },
+      "select": {
+        "docs": [
+          "packages/react/src/combobox/docs/accessibility.mdx",
+          "packages/react/src/combobox/docs/code.mdx",
+          "packages/react/src/combobox/docs/overview.mdx",
+          "packages/react/src/dropdown-menu/docs/accessibility.mdx",
+          "packages/react/src/dropdown-menu/docs/code.mdx",
+          "packages/react/src/dropdown-menu/docs/overview.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [
+          "packages/react/src/accordion/docs/accessibility.mdx",
+          "packages/react/src/accordion/docs/code.mdx",
+          "packages/react/src/accordion/docs/content.mdx",
+          "packages/react/src/accordion/docs/overview.mdx",
+          "packages/react/src/accordion/docs/rationale.mdx"
+        ],
+        "guidance": false
+      },
+      "text-input": {
+        "docs": [
+          "packages/react/src/control-input/docs/overview.mdx",
+          "packages/react/src/file-input/docs/code.mdx",
+          "packages/react/src/file-input/docs/overview.mdx",
+          "packages/react/src/password-input/docs/accessibility.mdx",
+          "packages/react/src/password-input/docs/code.mdx",
+          "packages/react/src/password-input/docs/overview.mdx"
+        ],
+        "guidance": false
+      },
+      "table": {
+        "docs": [
+          "docs/content/patterns/crud-data-tables/index.mdx",
+          "docs/content/patterns/selectable-table-with-batch-actions/index.mdx",
+          "packages/react/src/table/docs/accessibility.mdx",
+          "packages/react/src/table/docs/code.mdx",
+          "packages/react/src/table/docs/content.mdx",
+          "packages/react/src/table/docs/overview.mdx"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 8,
+    "with_guidance": 3,
+    "unread": [
+      "tooltip",
+      "toast"
+    ],
+    "pages_in_repo": 52,
+    "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
   }
 }

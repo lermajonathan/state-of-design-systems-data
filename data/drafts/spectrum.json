@@ -79,7 +79,8 @@
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 1.8.2",
     "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "none",
@@ -390,5 +391,124 @@
     },
     "names_seen": 1977,
     "source": "https://registry.npmjs.org/@react-spectrum/s2/-/s2-1.8.2.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/button/ActionButton.mdx",
+          "packages/@adobe/react-spectrum/docs/button/Button.mdx",
+          "packages/@adobe/react-spectrum/docs/button/LogicButton.mdx",
+          "packages/@adobe/react-spectrum/docs/button/ToggleButton.mdx",
+          "packages/@react-aria/button/README.md",
+          "packages/@react-spectrum/button/README.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/checkbox/Checkbox.mdx",
+          "packages/@adobe/react-spectrum/docs/checkbox/CheckboxGroup.mdx",
+          "packages/@react-aria/checkbox/README.md",
+          "packages/@react-spectrum/checkbox/README.md",
+          "packages/@react-stately/checkbox/README.md",
+          "packages/@react-types/checkbox/README.md"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/dialog/AlertDialog.mdx",
+          "packages/@adobe/react-spectrum/docs/dialog/Dialog.mdx",
+          "packages/@adobe/react-spectrum/docs/dialog/DialogContainer.mdx",
+          "packages/@adobe/react-spectrum/docs/dialog/DialogTrigger.mdx",
+          "packages/@react-aria/aria-modal-polyfill/README.md",
+          "packages/@react-aria/dialog/README.md"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/tabs/Tabs.mdx",
+          "packages/@react-aria/tabs/README.md",
+          "packages/@react-spectrum/tabs/README.md",
+          "packages/@react-stately/tabs/README.md",
+          "packages/@react-types/tabs/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Tabs.mdx"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/combobox/ComboBox.mdx",
+          "packages/@react-aria/combobox/README.md",
+          "packages/@react-aria/select/README.md",
+          "packages/@react-spectrum/combobox/README.md",
+          "packages/@react-stately/combobox/README.md",
+          "packages/@react-stately/select/README.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/tooltip/Tooltip.mdx",
+          "packages/@react-aria/tooltip/README.md",
+          "packages/@react-spectrum/tooltip/README.md",
+          "packages/@react-stately/tooltip/README.md",
+          "packages/@react-types/tooltip/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Tooltip.mdx"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/accordion/Accordion.mdx",
+          "packages/@adobe/react-spectrum/docs/accordion/Disclosure.mdx",
+          "packages/@react-aria/disclosure/README.md",
+          "packages/@react-spectrum/accordion/README.md",
+          "packages/@react-stately/disclosure/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Disclosure.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/textfield/TextArea.mdx",
+          "packages/@adobe/react-spectrum/docs/textfield/TextField.mdx",
+          "packages/@react-aria/textfield/README.md",
+          "packages/@react-spectrum/textfield/README.md",
+          "packages/@react-types/textfield/README.md",
+          "packages/dev/s2-docs/pages/react-aria/TextField.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/table/TableView.mdx",
+          "packages/@react-aria/table/README.md",
+          "packages/@react-spectrum/table/README.md",
+          "packages/@react-stately/table/README.md",
+          "packages/@react-types/table/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Table.mdx"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/toast/Toast.mdx",
+          "packages/@react-aria/toast/README.md",
+          "packages/@react-spectrum/toast/README.md",
+          "packages/@react-stately/toast/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Toast.mdx",
+          "packages/dev/s2-docs/pages/react-aria/Toast/useToast.mdx"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 10,
+    "with_guidance": 10,
+    "unread": [],
+    "pages_in_repo": 118,
+    "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015"
   }
 }

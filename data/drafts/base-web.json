@@ -38,7 +38,8 @@
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 18.2.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (7 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "none",
@@ -340,5 +341,90 @@
     },
     "names_seen": 544,
     "source": "https://registry.npmjs.org/baseui/-/baseui-18.2.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "documentation-site/pages/components/button-dock.mdx",
+          "documentation-site/pages/components/button-group.mdx",
+          "documentation-site/pages/components/button-timed.mdx",
+          "documentation-site/pages/components/button.mdx",
+          "documentation-site/pages/components/sliding-button.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "documentation-site/pages/components/checkbox-v2.mdx",
+          "documentation-site/pages/components/checkbox.mdx"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "documentation-site/pages/components/dialog.mdx",
+          "documentation-site/pages/components/modal.mdx"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "documentation-site/pages/components/tabs-motion.mdx",
+          "documentation-site/pages/components/tabs.mdx"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "documentation-site/pages/components/combobox.mdx",
+          "documentation-site/pages/components/select.mdx"
+        ],
+        "guidance": false
+      },
+      "tooltip": {
+        "docs": [
+          "documentation-site/pages/components/tooltip.mdx"
+        ],
+        "guidance": false
+      },
+      "accordion": {
+        "docs": [
+          "documentation-site/pages/components/accordion.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "documentation-site/pages/blog/phone-input/index.mdx",
+          "documentation-site/pages/components/input.mdx",
+          "documentation-site/pages/components/phone-input.mdx",
+          "src/phone-input/README.md"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "documentation-site/pages/components/data-table.mdx",
+          "documentation-site/pages/components/table-grid.mdx",
+          "documentation-site/pages/components/table-semantic.mdx",
+          "documentation-site/pages/components/table.mdx",
+          "documentation-site/pages/guides/tables.mdx"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "documentation-site/pages/components/snackbar.mdx",
+          "documentation-site/pages/components/toast.mdx"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 10,
+    "with_guidance": 7,
+    "unread": [],
+    "pages_in_repo": 26,
+    "source": "https://github.com/uber/baseweb/tree/ed21081e33f7db2770922b4e04d16dcf5bbdfa85"
   }
 }

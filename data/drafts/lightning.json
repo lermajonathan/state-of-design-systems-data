@@ -39,7 +39,8 @@
     "A2: inferred ci (@axe-core/playwright imported in __tests__/a11y/ava.test-template.js, tests run by .github/workflows/a11y.yml); confirm that file runs in that workflow",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 2.264.3",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "none",
@@ -294,5 +295,105 @@
     },
     "names_seen": 367,
     "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "__fixtures__/ui/components/buttons/docs.mdx",
+          "ui/components/button-groups/RELEASENOTES.md",
+          "ui/components/button-groups/docs.mdx",
+          "ui/components/button-icons/RELEASENOTES.md",
+          "ui/components/button-icons/docs.mdx",
+          "ui/components/buttons/RELEASENOTES.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "ui/components/checkbox-button-group/RELEASENOTES.md",
+          "ui/components/checkbox-button-group/docs.mdx",
+          "ui/components/checkbox-button/RELEASENOTES.md",
+          "ui/components/checkbox-button/docs.mdx",
+          "ui/components/checkbox-toggle/RELEASENOTES.md",
+          "ui/components/checkbox-toggle/docs.mdx"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "ui/components/modals/RELEASENOTES.md",
+          "ui/components/modals/docs.mdx",
+          "ui/components/toast/modal-toast/index.markup.md",
+          "ui/touch/forms/edit-dialog/index.markup.md"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "ui/components/scoped-tabs/RELEASENOTES.md",
+          "ui/components/scoped-tabs/docs.mdx",
+          "ui/components/tabs/RELEASENOTES.md",
+          "ui/components/tabs/docs.mdx",
+          "ui/components/tabs/scrolling/index.markup.md",
+          "ui/components/vertical-tabs/RELEASENOTES.md"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "ui/components/combobox/RELEASENOTES.md",
+          "ui/components/combobox/docs.mdx",
+          "ui/components/menus/dropdown-height/index.markup.md",
+          "ui/components/menus/dropdown-positioning/index.markup.md",
+          "ui/components/select/RELEASENOTES.md",
+          "ui/components/select/docs.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "ui/components/tooltips/RELEASENOTES.md",
+          "ui/components/tooltips/docs.mdx"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "ui/components/accordion/RELEASENOTES.md",
+          "ui/components/accordion/docs.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "ui/components/input/RELEASENOTES.md",
+          "ui/components/input/docs.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "__fixtures__/ui/components/data-tables/fixed-header/index.markup.md",
+          "ui/components/data-tables/RELEASENOTES.md",
+          "ui/components/data-tables/docs.mdx",
+          "ui/components/data-tables/fixed-header/index.markup.md"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "ui/components/toast/RELEASENOTES.md",
+          "ui/components/toast/docs.mdx",
+          "ui/components/toast/modal-toast/index.markup.md"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 10,
+    "with_guidance": 10,
+    "unread": [],
+    "pages_in_repo": 46,
+    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
   }
 }

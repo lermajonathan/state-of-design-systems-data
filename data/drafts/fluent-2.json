@@ -155,7 +155,8 @@
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
     "C: only 4 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 0 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (7 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site"
   ],
   "D4": {
     "level": "exists",
@@ -323,5 +324,121 @@
     },
     "names_seen": 4,
     "source": "https://registry.npmjs.org/@fluentui/react-components/-/react-components-9.75.2.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/react-components/react-button/library/README.md",
+          "packages/react-components/react-button/stories/README.md",
+          "packages/react-components/react-button/stories/src/Button/ButtonAccessibilitySpec.mdx",
+          "packages/react-components/react-button/stories/src/Button/ButtonBestPractices.md",
+          "packages/react-components/react-button/stories/src/Button/ButtonDescription.md",
+          "packages/react-components/react-button/stories/src/CompoundButton/CompoundButtonDescription.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "packages/react-components/react-checkbox/library/README.md",
+          "packages/react-components/react-checkbox/stories/README.md",
+          "packages/react-components/react-checkbox/stories/src/Checkbox/CheckboxAccessibilitySpec.mdx",
+          "packages/react-components/react-headless-components-preview/stories/src/Checkbox/CheckboxDescription.md",
+          "packages/react-examples/src/react/Checkbox/docs/CheckboxBestPractices.md",
+          "packages/react-examples/src/react/Checkbox/docs/CheckboxOverview.md"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "packages/react-components/react-dialog/library/README.md",
+          "packages/react-components/react-dialog/stories/README.md",
+          "packages/react-components/react-dialog/stories/src/Dialog/DialogA11y.md",
+          "packages/react-components/react-dialog/stories/src/Dialog/DialogActions.md",
+          "packages/react-components/react-dialog/stories/src/Dialog/DialogAlert.md",
+          "packages/react-components/react-dialog/stories/src/Dialog/DialogBackdropAppearance.md"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "packages/react-components/react-tabs/library/README.md",
+          "packages/react-components/react-tabs/stories/README.md",
+          "packages/react-components/react-tabs/stories/src/Tabs/TabListBestPractices.md",
+          "packages/react-components/react-tabs/stories/src/Tabs/TabListDescription.md"
+        ],
+        "guidance": false
+      },
+      "select": {
+        "docs": [
+          "packages/react-components/react-combobox/library/README.md",
+          "packages/react-components/react-combobox/stories/README.md",
+          "packages/react-components/react-combobox/stories/src/Combobox/ComboboxBestPractices.md",
+          "packages/react-components/react-combobox/stories/src/Combobox/ComboboxDescription.md",
+          "packages/react-components/react-combobox/stories/src/Dropdown/DropdownAccessibility.md",
+          "packages/react-components/react-combobox/stories/src/Dropdown/DropdownAccessibilitySpec.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "apps/public-docsite/src/pages/Controls/TooltipPage/docs/android/TooltipImplementation.md",
+          "apps/public-docsite/src/pages/Controls/TooltipPage/docs/android/TooltipOverview.md",
+          "apps/public-docsite/src/pages/Controls/TooltipPage/docs/ios/TooltipImplementation.md",
+          "apps/public-docsite/src/pages/Controls/TooltipPage/docs/ios/TooltipOverview.md",
+          "packages/react-components/react-headless-components-preview/stories/src/Tooltip/TooltipBestPractices.md",
+          "packages/react-components/react-headless-components-preview/stories/src/Tooltip/TooltipDescription.md"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "packages/react-components/react-accordion/library/README.md",
+          "packages/react-components/react-accordion/stories/README.md",
+          "packages/react-components/react-accordion/stories/src/Accordion/AccordionDescription.md",
+          "packages/react-components/react-accordion/stories/src/Accordion/AccordionMotionCustom.stories.md",
+          "packages/react-components/react-headless-components-preview/stories/src/Accordion/AccordionDescription.md"
+        ],
+        "guidance": false
+      },
+      "text-input": {
+        "docs": [
+          "packages/react-components/react-headless-components-preview/stories/src/Input/InputDescription.md",
+          "packages/react-components/react-input/library/README.md",
+          "packages/react-components/react-input/library/docs/Spec-styling.md",
+          "packages/react-components/react-input/library/docs/Spec-variants.md",
+          "packages/react-components/react-input/stories/README.md",
+          "packages/react-components/react-input/stories/src/Input/InputAccessibilitySpec.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "packages/react-components/react-table/library/README.md",
+          "packages/react-components/react-table/stories/README.md",
+          "packages/react-components/react-table/stories/src/DataGrid/DataGridBestPractices.md",
+          "packages/react-components/react-table/stories/src/DataGrid/DataGridDescription.md",
+          "packages/react-components/react-table/stories/src/Table/TableBestPractices.md",
+          "packages/react-components/react-table/stories/src/Table/TableDescription.md"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "apps/public-docsite/src/pages/Controls/SnackbarPage/docs/android/SnackbarImplementation.md",
+          "apps/public-docsite/src/pages/Controls/SnackbarPage/docs/android/SnackbarOverview.md",
+          "packages/react-components/react-headless-components-preview/stories/src/Toast/ToastDescription.md",
+          "packages/react-components/react-toast/library/README.md",
+          "packages/react-components/react-toast/stories/README.md",
+          "packages/react-components/react-toast/stories/src/Toast/ToastDescription.md"
+        ],
+        "guidance": false
+      }
+    },
+    "read": 10,
+    "with_guidance": 7,
+    "unread": [],
+    "pages_in_repo": 182,
+    "source": "https://github.com/microsoft/fluentui/tree/f9720c35ba893c9630f4c0389d07dc6d6fd6068d"
   }
 }
