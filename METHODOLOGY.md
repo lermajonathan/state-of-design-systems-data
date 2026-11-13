@@ -198,6 +198,15 @@ together, the whole group is re-measured.
   derived from its semantic text and background tokens. The two are not
   strictly comparable. The rule used for each system is stored with its result
   (`pair_rule`: `declared` or `derived`) and shown wherever A1 is reported.
+- A1 derived pairs use system-level tokens only. A token counts when, after the
+  package's most common name prefix and an optional `color-`, it starts with a
+  role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
+  page background (`bg`, `background`, `canvas`, `body`, bare or with `default`,
+  `base`, `page`, `main`) and the default surface (`surface`, `container`,
+  `panel`). Component tokens (for example `--ant-calendar-full-bg`) and brand
+  fills called `primary` are left out. A system with no such pair is unread by
+  this method, not zero. For each measured pair the file and line of both tokens
+  are stored, never their values.
 - Presence checks (A2, A4, D5, D6, E3 to E5) report what was found. "None
   found" is not proof of absence.
 - Coverage counts names. It does not measure the quality of a component.

@@ -18,7 +18,7 @@
     "C: only 5 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: pair names found but their values did not resolve to plain colours: unread by this method, not zero",
+    "A1: no system-level text/page-background token pair in the 27 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero",
     "repo checks missing: no public repository at the capture date"
   ],
   "tokens": {
@@ -191,7 +191,7 @@
     "source": "https://registry.npmjs.org/@atlaskit/button/-/button-25.8.1.tgz"
   },
   "A1": {
-    "measurable": true,
+    "measurable": false,
     "css_files": 27,
     "light": null,
     "dark": null,

@@ -22,7 +22,7 @@
   "review": [
     "C: matched by name only; check that each component is stable and documented before scoring",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: pair names found but their values did not resolve to plain colours: unread by this method, not zero",
+    "A1: no system-level text/page-background token pair in the 5 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero",
     "repo checks missing: no public repository at the capture date"
   ],
   "tokens": {
@@ -282,7 +282,7 @@
     "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
   },
   "A1": {
-    "measurable": true,
+    "measurable": false,
     "css_files": 5,
     "light": null,
     "dark": null,

@@ -65,3 +65,71 @@ test('not measurable without a semantic layer', () => {
   const m = measureContrast(':root{--blue-500:#00f;--white:#fff}');
   assert.equal(m.measurable, false);
 });
+
+// A1 v2: system-level tokens only (METHODOLOGY: semantic level first; component tokens only when the system declares none).
+const names = (list) => list.split(/\s+/).filter(Boolean);
+
+test('ignores component-scoped tokens: only the package prefix followed by a role counts (Ant Design shape)', () => {
+  const pairs = derivePairs(names(`--ant-color-text --ant-color-text-secondary --ant-color-bg-base --ant-color-bg-container
+    --ant-calendar-full-bg --ant-descriptions-content-color --ant-menu-color-item-text --ant-layout-color-bg-body --ant-color-text-disabled
+    --ant-button-text --ant-card-header-bg --rc-virtual-list-scrollbar-bg`));
+  assert.deepEqual(pairs.filter((p) => p.background_role === 'page').map((p) => p.text).sort(), ['--ant-color-text', '--ant-color-text-secondary']);
+  assert.ok(pairs.every((p) => ['--ant-color-bg-base', '--ant-color-bg-container'].includes(p.background)));
+});
+
+test('uses the page background and the default surface as two separate backgrounds when both exist', () => {
+  const pairs = derivePairs(names('--bpk-text-primary --bpk-text-secondary --bpk-canvas-default --bpk-surface-default --bpk-surface-subtle --bpk-surface-danger-fill'));
+  const byRole = (r) => pairs.filter((p) => p.background_role === r);
+  assert.equal(byRole('page').length, 2);
+  assert.equal(byRole('surface').length, 2);
+  assert.ok(byRole('page').every((p) => p.background === '--bpk-canvas-default'));
+  assert.ok(byRole('surface').every((p) => p.background === '--bpk-surface-default'));
+});
+
+test('reads the Mantine and Bootstrap spellings of text and page background', () => {
+  const mantine = derivePairs(names('--mantine-color-text --mantine-color-body --mantine-color-gray-text --input-bg --input-disabled-bg --switch-text-color --alert-bg'));
+  assert.deepEqual(mantine.map((p) => [p.text, p.background]), [['--mantine-color-text', '--mantine-color-body']]);
+  const bootstrap = derivePairs(names('--bs-body-color --bs-body-bg --bs-body-font-size --bs-secondary-text-emphasis --bs-primary-bg-subtle --bs-link-color'));
+  assert.deepEqual(bootstrap.map((p) => [p.text, p.background]), [['--bs-body-color', '--bs-body-bg']]);
+});
+
+test('a brand fill called primary is not a page background, and no text role means no pairs', () => {
+  assert.deepEqual(derivePairs(names('--gcds-bg-primary --gcds-text-primary --gcds-bg-dark')), []);
+  assert.deepEqual(derivePairs(names('--color-background --color-base --color-gray --text-input__color')), []);
+});
+
+test('component tokens that merely contain a role word produce no pair (Wix shape: no system background)', () => {
+  assert.deepEqual(derivePairs(names('--wds-color-text-standard-primary --wds-color-text-success --wsr-section-header-color-bg --wds-background-blur-100')), []);
+});
+
+test('measureContrast keeps the background role on every measured row', () => {
+  const m = measureContrast(':root{--k-text:#111;--k-canvas-default:#fff;--k-surface-default:#f4f4f4}');
+  assert.deepEqual(m.light.pairs.map((p) => p.background_role).sort(), ['page', 'surface']);
+});
+
+// A1 provenance (METHODOLOGY: "what is stored"): where each pair's tokens were declared, never their values.
+import { measureContrastFiles } from '../scripts/lib/tokens.mjs';
+
+test('declarations carry the file and line they were read from, with comments not shifting lines', () => {
+  const d = parseDeclarations('/* a\nb */\n:root{\n--a:#111;\n--b:#fff}', 'dist/a.css');
+  assert.deepEqual(d.map((x) => [x.name, x.file, x.line]), [['--a', 'dist/a.css', 4], ['--b', 'dist/a.css', 5]]);
+});
+
+test('measured rows name the file and line of both tokens and never store a value', () => {
+  const m = measureContrastFiles([
+    { path: 'dist/tokens.css', text: ':root{\n--k-text:#111;\n--k-canvas-default:#fff}' },
+    { path: 'dist/dark.css', text: '[data-theme=dark]{\n\n--k-text:#eee;--k-canvas-default:#000}' },
+  ]);
+  const light = m.light.pairs[0];
+  assert.deepEqual(light.text_source, { file: 'dist/tokens.css', line: 2 });
+  assert.deepEqual(light.background_source, { file: 'dist/tokens.css', line: 3 });
+  const dark = m.dark.pairs[0];
+  assert.deepEqual(dark.text_source, { file: 'dist/dark.css', line: 3 });
+  for (const row of [light, dark]) assert.ok(!JSON.stringify(row).match(/#[0-9a-f]{3,6}/i));
+});
+
+test('a dark mode that overrides only one of the two tokens keeps the other one\'s light source', () => {
+  const m = measureContrastFiles([{ path: 'x.css', text: ':root{--k-text:#111;--k-canvas-default:#fff}\n[data-theme=dark]{--k-canvas-default:#000}' }]);
+  assert.equal(m.dark.pairs[0].text_source.line, 1);
+  assert.equal(m.dark.pairs[0].background_source.line, 2);
+});

@@ -66,7 +66,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (3 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: 16 derived pair(s) in light, 16 in dark; a reviewer must check the pairs are the ones the system intends (declared pairs first) and that light and dark are not the same rule read twice"
+    "A1: 8 derived pair(s) in light, 8 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "none",
@@ -417,268 +417,284 @@
     "measurable": true,
     "css_files": 170,
     "light": {
-      "mean_ratio": 6.78,
+      "mean_ratio": 8.18,
       "pairs": [
-        {
-          "text": "--bpk-private-autosuggest-colour-text-close",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 18.09,
-          "apca": 104.8
-        },
-        {
-          "text": "--bpk-private-button-colour-text-destructive",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 4.54,
-          "apca": 69
-        },
-        {
-          "text": "--bpk-private-button-colour-text-feature",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 1,
-          "apca": 0
-        },
-        {
-          "text": "--bpk-private-button-colour-text-footer",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 1,
-          "apca": 0
-        },
-        {
-          "text": "--bpk-private-button-colour-text-secondary",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 18.09,
-          "apca": 104.8
-        },
-        {
-          "text": "--bpk-private-chip-colour-text-default-dismissible-hover",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 1,
-          "apca": 0
-        },
-        {
-          "text": "--bpk-private-chip-colour-text-on",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 1,
-          "apca": 0
-        },
         {
           "text": "--bpk-text-error",
           "background": "--bpk-canvas-default",
+          "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
           "ratio": 4.54,
-          "apca": 69
+          "apca": 69,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 203
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-error",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.54,
+          "apca": 69,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 203
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 190
+          }
         },
         {
           "text": "--bpk-text-primary",
           "background": "--bpk-canvas-default",
+          "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
           "ratio": 18.09,
-          "apca": 104.8
+          "apca": 104.8,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 207
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-primary",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 18.09,
+          "apca": 104.8,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 207
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 190
+          }
         },
         {
           "text": "--bpk-text-secondary",
           "background": "--bpk-canvas-default",
+          "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
           "ratio": 5.55,
-          "apca": 77.8
+          "apca": 77.8,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 208
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-secondary",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 5.55,
+          "apca": 77.8,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 208
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 190
+          }
         },
         {
           "text": "--bpk-text-success",
           "background": "--bpk-canvas-default",
+          "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
           "ratio": 4.53,
-          "apca": 71
+          "apca": 71,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 210
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 23
+          }
         },
         {
-          "text": "--bpk-text-deprecated-link",
-          "background": "--bpk-canvas-default",
+          "text": "--bpk-text-success",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
           "kind": "text",
           "pair_rule": "derived",
-          "ratio": 5.44,
-          "apca": 76.2
-        },
-        {
-          "text": "--bpk-text-hero",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 5.44,
-          "apca": 76.2
-        },
-        {
-          "text": "--bpk-checkbox-card-checked-text-color",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 18.09,
-          "apca": 104.8
-        },
-        {
-          "text": "--bpk-checkbox-card-default-text-color",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 1,
-          "apca": 0
-        },
-        {
-          "text": "--bpk-checkbox-card-secondary-text-color",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 1,
-          "apca": 0
+          "ratio": 4.53,
+          "apca": 71,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 210
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 190
+          }
         }
       ]
     },
     "dark": {
-      "mean_ratio": 12.23,
+      "mean_ratio": 12.18,
       "pairs": [
-        {
-          "text": "--bpk-private-autosuggest-colour-text-close",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 20,
-          "apca": -107.8
-        },
-        {
-          "text": "--bpk-private-button-colour-text-destructive",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 4.4,
-          "apca": -32.6
-        },
-        {
-          "text": "--bpk-private-button-colour-text-feature",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 1,
-          "apca": 0
-        },
-        {
-          "text": "--bpk-private-button-colour-text-footer",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 1,
-          "apca": 0
-        },
-        {
-          "text": "--bpk-private-button-colour-text-secondary",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 20,
-          "apca": -107.8
-        },
-        {
-          "text": "--bpk-private-chip-colour-text-default-dismissible-hover",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 20,
-          "apca": -107.8
-        },
-        {
-          "text": "--bpk-private-chip-colour-text-on",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 20,
-          "apca": -107.8
-        },
         {
           "text": "--bpk-text-error",
           "background": "--bpk-canvas-default",
+          "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
           "ratio": 7.19,
-          "apca": -49
+          "apca": -49,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 203
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-error",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.1,
+          "apca": -47.4,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 203
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 190
+          }
         },
         {
           "text": "--bpk-text-primary",
           "background": "--bpk-canvas-default",
+          "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
           "ratio": 20,
-          "apca": -107.8
+          "apca": -107.8,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 207
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-primary",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.95,
+          "apca": -106.2,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 207
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 190
+          }
         },
         {
           "text": "--bpk-text-secondary",
           "background": "--bpk-canvas-default",
+          "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
           "ratio": 11.35,
-          "apca": -70.3
+          "apca": -70.3,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 208
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-secondary",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 9.62,
+          "apca": -68.7,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 208
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 190
+          }
         },
         {
           "text": "--bpk-text-success",
           "background": "--bpk-canvas-default",
+          "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
           "ratio": 14.2,
-          "apca": -83.9
+          "apca": -83.9,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 210
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 23
+          }
         },
         {
-          "text": "--bpk-text-deprecated-link",
-          "background": "--bpk-canvas-default",
+          "text": "--bpk-text-success",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
           "kind": "text",
           "pair_rule": "derived",
-          "ratio": 14.36,
-          "apca": -84.5
-        },
-        {
-          "text": "--bpk-text-hero",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 1,
-          "apca": 0
-        },
-        {
-          "text": "--bpk-checkbox-card-checked-text-color",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 1.1,
-          "apca": 0
-        },
-        {
-          "text": "--bpk-checkbox-card-default-text-color",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 20,
-          "apca": -107.8
-        },
-        {
-          "text": "--bpk-checkbox-card-secondary-text-color",
-          "background": "--bpk-canvas-default",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 20,
-          "apca": -107.8
+          "ratio": 12.04,
+          "apca": -82.4,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 210
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 190
+          }
         }
       ]
     },

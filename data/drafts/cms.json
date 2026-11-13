@@ -45,7 +45,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files but 12 locale bundle file(s) in the package; the documentation site may have one, so this is unread, not zero",
-    "A1: 4 derived pair(s) in light, 4 in dark; a reviewer must check the pairs are the ones the system intends (declared pairs first) and that light and dark are not the same rule read twice"
+    "A1: no system-level text/page-background token pair in the 2 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "none",
@@ -385,82 +385,10 @@
     "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd"
   },
   "A1": {
-    "measurable": true,
+    "measurable": false,
     "css_files": 2,
-    "light": {
-      "mean_ratio": 9.34,
-      "pairs": [
-        {
-          "text": "--text-input__border-color",
-          "background": "--color-background",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 15.13,
-          "apca": 102
-        },
-        {
-          "text": "--text-input__border-color--error",
-          "background": "--color-background",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 4.66,
-          "apca": 70.2
-        },
-        {
-          "text": "--text-input__color",
-          "background": "--color-background",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 15.13,
-          "apca": 102
-        },
-        {
-          "text": "--text-input__divider-color",
-          "background": "--color-background",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 2.43,
-          "apca": 47.9
-        }
-      ]
-    },
-    "dark": {
-      "mean_ratio": 9.34,
-      "pairs": [
-        {
-          "text": "--text-input__border-color",
-          "background": "--color-background",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 15.13,
-          "apca": 102
-        },
-        {
-          "text": "--text-input__border-color--error",
-          "background": "--color-background",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 4.66,
-          "apca": 70.2
-        },
-        {
-          "text": "--text-input__color",
-          "background": "--color-background",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 15.13,
-          "apca": 102
-        },
-        {
-          "text": "--text-input__divider-color",
-          "background": "--color-background",
-          "kind": "text",
-          "pair_rule": "derived",
-          "ratio": 2.43,
-          "apca": 47.9
-        }
-      ]
-    },
+    "light": null,
+    "dark": null,
     "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz"
   }
 }

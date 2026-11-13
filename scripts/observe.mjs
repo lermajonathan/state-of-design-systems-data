@@ -12,7 +12,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { measureContrast } from './lib/tokens.mjs';
+import { measureContrastFiles } from './lib/tokens.mjs';
 import { A3_COMPONENTS, CHANGELOG_FILE, detectA11yCi, detectA11yDocs, detectLocalisation, detectChangelog, detectContributing, detectDecisionRecords, detectLogicalProperties, detectMediaFeatures, detectTokenFacts } from './lib/detect.mjs';
 import { candidateMapping, coverage, normalise } from './lib/coverage.mjs';
 
@@ -160,7 +160,7 @@ function draftStrings(capture) {
 function draftContrast(capture) {
   const dir = unpackTarball(capture);
   const files = readText(dir, walk(dir)).filter((f) => /\.css$/.test(f.path) && !/\.min\./.test(f.path));
-  const result = measureContrast(files.map((f) => f.text).join('\n'));
+  const result = measureContrastFiles(files);
   const trim = (m) => (m ? { mean_ratio: m.mean_ratio, pairs: m.pairs } : null);
   return { A1: { measurable: result.measurable, css_files: files.length, light: trim(result.light), dark: trim(result.dark), source: capture.sources.tarball } };
 }
@@ -184,7 +184,7 @@ function reviewFlags(draft) {
   if (draft.C_names) flags.push('C: matched by name only; check that each component is stable and documented before scoring');
   if (draft.A3) flags.push(`A3: ${draft.A3.read} of 10 sample components have a page in the repository files (${draft.A3.with_guidance} with accessibility guidance); the other ${10 - draft.A3.read} are unread, not zero, because their documentation may live in a separate repository or the documentation site`);
   if (draft.E4_read) flags.push(draft.E4_read.level ? `E4: ${draft.E4_read.pages.length} localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers` : `E4: no localisation page in the repository files${draft.E4_read.bundles ? ` but ${draft.E4_read.bundles} locale bundle file(s) in the package` : ''}; the documentation site may have one, so this is unread, not zero`);
-  if (draft.A1) flags.push(!draft.A1.measurable ? `A1: no semantic text/background token pair in the ${draft.A1.css_files} .css file(s) of the package (tokens may live in another package or in preprocessor sources): unread by this method, not zero` : !draft.A1.light ? 'A1: pair names found but their values did not resolve to plain colours: unread by this method, not zero' : `A1: ${draft.A1.light.pairs.length} derived pair(s) in light${draft.A1.dark ? `, ${draft.A1.dark.pairs.length} in dark` : ', dark not detected'}; a reviewer must check the pairs are the ones the system intends (declared pairs first) and that light and dark are not the same rule read twice`);
+  if (draft.A1) flags.push(!draft.A1.measurable ? `A1: no system-level text/page-background token pair in the ${draft.A1.css_files} .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero` : !draft.A1.light ? 'A1: pair names found but their values did not resolve to plain colours: unread by this method, not zero' : `A1: ${draft.A1.light.pairs.length} derived pair(s) in light${draft.A1.dark ? `, ${draft.A1.dark.pairs.length} in dark` : ', dark not detected'}; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice`);
   if (draft.A2 === undefined) flags.push('repo checks missing: no public repository at the capture date');
   return flags;
 }

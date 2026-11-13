@@ -66,7 +66,8 @@
     "C: only 6 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: 12 derived pair(s) in light, 12 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -345,5 +346,428 @@
     "pages": [],
     "bundles": 0,
     "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 8.17,
+      "pairs": [
+        {
+          "text": "--pance-color-fg-default",
+          "background": "--pance-color-bg-page",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.29,
+          "apca": 98.3,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 253
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 246
+          }
+        },
+        {
+          "text": "--pance-color-fg-default",
+          "background": "--pance-color-bg-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 17.85,
+          "apca": 104.6,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 253
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 247
+          }
+        },
+        {
+          "text": "--pance-color-fg-soft",
+          "background": "--pance-color-bg-page",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 9.45,
+          "apca": 87.7,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 254
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 246
+          }
+        },
+        {
+          "text": "--pance-color-fg-soft",
+          "background": "--pance-color-bg-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 10.35,
+          "apca": 94,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 254
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 247
+          }
+        },
+        {
+          "text": "--pance-color-fg-muted",
+          "background": "--pance-color-bg-page",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.91,
+          "apca": 80,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 255
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 246
+          }
+        },
+        {
+          "text": "--pance-color-fg-muted",
+          "background": "--pance-color-bg-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 7.57,
+          "apca": 86.3,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 255
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 247
+          }
+        },
+        {
+          "text": "--pance-color-fg-subtle",
+          "background": "--pance-color-bg-page",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.34,
+          "apca": 66.7,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 256
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 246
+          }
+        },
+        {
+          "text": "--pance-color-fg-subtle",
+          "background": "--pance-color-bg-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.75,
+          "apca": 73,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 256
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 247
+          }
+        },
+        {
+          "text": "--pance-color-fg-link",
+          "background": "--pance-color-bg-page",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.89,
+          "apca": 69.9,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 259
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 246
+          }
+        },
+        {
+          "text": "--pance-color-fg-link",
+          "background": "--pance-color-bg-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 5.35,
+          "apca": 76.2,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 259
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 247
+          }
+        },
+        {
+          "text": "--pance-color-fg-brand",
+          "background": "--pance-color-bg-page",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.89,
+          "apca": 69.9,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 260
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 246
+          }
+        },
+        {
+          "text": "--pance-color-fg-brand",
+          "background": "--pance-color-bg-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 5.35,
+          "apca": 76.2,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 260
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 247
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 11.14,
+      "pairs": [
+        {
+          "text": "--pance-color-fg-default",
+          "background": "--pance-color-bg-page",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 19.28,
+          "apca": -104.3,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1047
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1040
+          }
+        },
+        {
+          "text": "--pance-color-fg-default",
+          "background": "--pance-color-bg-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 17.06,
+          "apca": -103.3,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1047
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1041
+          }
+        },
+        {
+          "text": "--pance-color-fg-soft",
+          "background": "--pance-color-bg-page",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 13.58,
+          "apca": -80.3,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1048
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1040
+          }
+        },
+        {
+          "text": "--pance-color-fg-soft",
+          "background": "--pance-color-bg-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 12.02,
+          "apca": -79.3,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1048
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1041
+          }
+        },
+        {
+          "text": "--pance-color-fg-muted",
+          "background": "--pance-color-bg-page",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 7.86,
+          "apca": -51.6,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1049
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1040
+          }
+        },
+        {
+          "text": "--pance-color-fg-muted",
+          "background": "--pance-color-bg-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.96,
+          "apca": -50.6,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1049
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1041
+          }
+        },
+        {
+          "text": "--pance-color-fg-subtle",
+          "background": "--pance-color-bg-page",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 7.86,
+          "apca": -51.6,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1050
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1040
+          }
+        },
+        {
+          "text": "--pance-color-fg-subtle",
+          "background": "--pance-color-bg-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.96,
+          "apca": -50.6,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1050
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1041
+          }
+        },
+        {
+          "text": "--pance-color-fg-link",
+          "background": "--pance-color-bg-page",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 11.16,
+          "apca": -69.5,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1053
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1040
+          }
+        },
+        {
+          "text": "--pance-color-fg-link",
+          "background": "--pance-color-bg-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 9.87,
+          "apca": -68.5,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1053
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1041
+          }
+        },
+        {
+          "text": "--pance-color-fg-brand",
+          "background": "--pance-color-bg-page",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 11.16,
+          "apca": -69.5,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1054
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1040
+          }
+        },
+        {
+          "text": "--pance-color-fg-brand",
+          "background": "--pance-color-bg-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 9.87,
+          "apca": -68.5,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1054
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1041
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
   }
 }
