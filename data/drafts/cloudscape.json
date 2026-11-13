@@ -51,5 +51,16 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/cloudscape-design/components/releases"
     }
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/cloudscape-design/components/blob/16955952ad5c86a8f90bfd94423744aadc77db3b/docs/GENERAL_GUIDE.md#L29",
+        "note": "General Guide «Versioning» section: daily patch releases, no breaking changes in patches."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

@@ -48,5 +48,16 @@
     "file": "CHANGELOG.md",
     "version": "9.16.1",
     "source": "https://github.com/zendeskgarden/react-components/tree/2bdc8f86f0eb1db10f97c252f14dee353a0a842c"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/zendeskgarden/react-components/blob/2bdc8f86f0eb1db10f97c252f14dee353a0a842c/docs/versioning.md",
+        "note": "Versioning policy page: semantic versioning; patch weekly/fixes, breaking changes once per quarter."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }
