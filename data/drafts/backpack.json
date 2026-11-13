@@ -1,0 +1,63 @@
+{
+  "id": "backpack",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "bpk-component-ai-blurb/src/BpkAiBlurb.module.css",
+        "bpk-component-chat-bubble/src/BpkChatBubble.module.css",
+        "bpk-component-chat-notification/src/BpkChatNotification.module.css"
+      ],
+      "color_scheme": [],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "jest-axe",
+    "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
+  },
+  "D6": {
+    "level": "records",
+    "files": [
+      "decisions",
+      "decisions/README.md",
+      "decisions/TEMPLATE.md",
+      "decisions/accessibility-tests.md",
+      "decisions/colocated-stories.md",
+      "decisions/component-scss-filenames.md",
+      "decisions/composable-component-conventions.md",
+      "decisions/deprecated-api.md",
+      "decisions/future-api.md",
+      "decisions/ignoring.md",
+      "decisions/imports-ts-suppressions.md",
+      "decisions/inexact-rest.md",
+      "decisions/js-filenames.md",
+      "decisions/logos.md",
+      "decisions/modern-sass-api.md",
+      "decisions/packages.md",
+      "decisions/release-schedule.md",
+      "decisions/rtl-ark-localeprovider.md",
+      "decisions/sizing-in-rem.md",
+      "decisions/structured-data.md",
+      "decisions/ts-deprecating-props.md",
+      "decisions/versioning-rules.md",
+      "decisions/visual-tests.md",
+      "decisions/writing-docs.md"
+    ],
+    "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+  ]
+}

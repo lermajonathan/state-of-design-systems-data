@@ -1,0 +1,48 @@
+{
+  "id": "webawesome",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "files": {
+      "reduced_motion": [
+        "dist/chunks/chunk.2H56ALYD.js",
+        "dist/chunks/chunk.2X5HS2WB.js",
+        "dist/chunks/chunk.6AMLOZPA.js"
+      ],
+      "color_scheme": [
+        "dist/styles/themes/awesome.css",
+        "dist/styles/themes/default.css",
+        "dist/styles/themes/shoelace.css"
+      ],
+      "forced_colors": [
+        "dist/chunks/chunk.2X5HS2WB.js",
+        "dist/chunks/chunk.C3KOHXUM.js",
+        "dist/chunks/chunk.DWWFIQKG.js"
+      ]
+    },
+    "source": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "axe-core",
+    "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md",
+      "packages/webawesome/docs/docs/resources/contributing.md"
+    ],
+    "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

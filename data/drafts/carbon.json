@@ -1,0 +1,58 @@
+{
+  "id": "carbon",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "es/internal/usePrefersReducedMotion.d.ts",
+        "lib/internal/usePrefersReducedMotion.d.ts",
+        "es/internal/motion/useMotionEnabled.d.ts"
+      ],
+      "color_scheme": [
+        "es/components/Theme/index.js",
+        "lib/components/Theme/index.js"
+      ],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/@carbon/react/-/react-1.120.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "accessibility-checker",
+    "source": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      ".github/CONTRIBUTING.md",
+      "packages/pictograms/docs/contributing.md",
+      "packages/cli/src/commands/contribute",
+      "packages/cli/src/commands/contribute.js"
+    ],
+    "source": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba"
+  },
+  "D6": {
+    "level": "records",
+    "files": [
+      "docs/decisions",
+      "docs/decisions/0000-template.md",
+      "docs/decisions/0001-record-project-decisions.md",
+      "docs/decisions/0002-replace-recursive-prop-passing-with-context.md",
+      "docs/decisions/0003-use-preview-moniker.md",
+      "docs/decisions/0004-adopt-explicit-package-entrypoints-for-utilities.md",
+      "docs/decisions/0005-use-realistic-example-content-in-stories.md",
+      "docs/decisions/0006-storybook-organization.md",
+      "docs/decisions/0007-provide-pure-class-exports-for-web-components.md",
+      "docs/decisions/0008-isolate-breaking-web-component-changes.md",
+      "docs/decisions/0009-ibm-products-to-core-migration.md",
+      "docs/decisions/0010-represent-viewport-relative-tokens-as-numbers.md",
+      "docs/decisions/README.md"
+    ],
+    "source": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+  ]
+}

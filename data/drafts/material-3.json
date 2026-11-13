@@ -1,0 +1,48 @@
+{
+  "id": "material-3",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "files": {
+      "reduced_motion": [
+        "focus/internal/_focus-ring.scss",
+        "focus/internal/focus-ring-styles.css",
+        "focus/internal/focus-ring-styles.cssresult.js"
+      ],
+      "color_scheme": [
+        "color/_color.scss",
+        "labs/gb/styles/m3.css",
+        "labs/gb/styles/m3.cssresult.js"
+      ],
+      "forced_colors": [
+        "custom-elements.json",
+        "fab/branded-fab.js",
+        "fab/fab.js"
+      ]
+    },
+    "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz"
+  },
+  "A2": {
+    "level": "none",
+    "tool": null,
+    "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
+  },
+  "D6": {
+    "level": "roadmap",
+    "files": [
+      "docs/roadmap.md"
+    ],
+    "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
+  },
+  "review": [
+    "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "patternfly",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "dist/styles/base-no-reset.css",
+        "dist/styles/base.css",
+        "dist/umd/react-core.min.js"
+      ],
+      "color_scheme": [
+        "dist/styles/base.css"
+      ],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz"
+  },
+  "A2": {
+    "level": "none",
+    "tool": null,
+    "source": "https://github.com/patternfly/patternfly-react/tree/75b6b802bd91ee4bd622bfb0d7986747a2c36110"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md",
+      "packages/react-core/CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/patternfly/patternfly-react/tree/75b6b802bd91ee4bd622bfb0d7986747a2c36110"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/patternfly/patternfly-react/tree/75b6b802bd91ee4bd622bfb0d7986747a2c36110"
+  },
+  "review": [
+    "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

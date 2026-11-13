@@ -1,0 +1,43 @@
+{
+  "id": "radix-themes",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "components.css",
+        "styles.css",
+        "src/components/animations.css"
+      ],
+      "color_scheme": [
+        "styles.css",
+        "tokens.css",
+        "tokens/base.css"
+      ],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz"
+  },
+  "A2": {
+    "level": "none",
+    "tool": null,
+    "source": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      ".github/CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566"
+  },
+  "review": [
+    "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

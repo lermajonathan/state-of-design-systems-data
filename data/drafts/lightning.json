@@ -1,0 +1,39 @@
+{
+  "id": "lightning",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "assets/styles/salesforce-lightning-design-system-offline.css",
+        "assets/styles/salesforce-lightning-design-system-offline.min.css",
+        "assets/styles/salesforce-lightning-design-system.css"
+      ],
+      "color_scheme": [],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "@axe-core/playwright",
+    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

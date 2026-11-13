@@ -1,0 +1,28 @@
+{
+  "id": "nord",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "files": {
+      "reduced_motion": [
+        "custom-elements.json",
+        "lib/AccordionPanel.js",
+        "lib/AccordionTrigger.js"
+      ],
+      "color_scheme": [
+        "lib/Select.js",
+        "lib/bundle.js"
+      ],
+      "forced_colors": [
+        "custom-elements.json",
+        "lib/InputGroup.light-dom-B4eS4Om2.js",
+        "lib/bundle.js"
+      ]
+    },
+    "source": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz"
+  },
+  "review": [
+    "repo checks missing: no public repository at the capture date"
+  ]
+}

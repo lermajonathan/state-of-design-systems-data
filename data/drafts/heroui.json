@@ -1,0 +1,41 @@
+{
+  "id": "heroui",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "dist/components/sheet/sheet-lifecycle.js",
+        "dist/components/sheet/use-sheet-handle-drag.js",
+        "dist/components/toast/toast-queue.js"
+      ],
+      "color_scheme": [
+        "dist/hooks/use-theme.js"
+      ],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/@heroui/react/-/react-3.2.7.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "@storybook/addon-a11y",
+    "source": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

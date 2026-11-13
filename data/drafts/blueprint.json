@@ -1,0 +1,43 @@
+{
+  "id": "blueprint",
+  "A4": {
+    "reduced_motion": false,
+    "color_scheme": true,
+    "forced_colors": true,
+    "files": {
+      "reduced_motion": [],
+      "color_scheme": [
+        "src/_dark-theme.scss",
+        "lib/css/blueprint.css",
+        "src/common/_typography-colors.scss"
+      ],
+      "forced_colors": [
+        "lib/css/blueprint.css",
+        "src/common/_typography-colors.scss",
+        "src/components/button/_button-group.scss"
+      ]
+    },
+    "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "@storybook/addon-a11y",
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

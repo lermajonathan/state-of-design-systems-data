@@ -1,0 +1,38 @@
+{
+  "id": "clarity",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "fesm2022/clr-angular-icon.mjs",
+        "fesm2022/clr-angular-utils.mjs"
+      ],
+      "color_scheme": [],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/@clr/angular/-/angular-18.5.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "@storybook/addon-a11y",
+    "source": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "docs/CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "spectrum",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "files": {
+      "reduced_motion": [
+        "icons/Skeleton.cjs",
+        "icons/Skeleton.mjs",
+        "src/Disclosure.tsx"
+      ],
+      "color_scheme": [
+        "page.css",
+        "src/Image.tsx",
+        "src/page.macro.ts"
+      ],
+      "forced_colors": [
+        "src/ListView.tsx",
+        "src/TableView.tsx",
+        "src/TreeView.tsx"
+      ]
+    },
+    "source": "https://registry.npmjs.org/@react-spectrum/s2/-/s2-1.8.2.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "axe-playwright",
+    "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md",
+      "docs/contributing",
+      "packages/dev/docs/pages/contribute.mdx"
+    ],
+    "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015"
+  },
+  "D6": {
+    "level": "records",
+    "files": [
+      "rfcs",
+      "rfcs/2019-v3-architecture.md",
+      "rfcs/2019-v3-dom-props.md",
+      "rfcs/2019-v3-semantic-elements.md",
+      "rfcs/2019-v3-slots.md",
+      "rfcs/2019-v3-testing.md",
+      "rfcs/2019-v3-theming.md",
+      "rfcs/2019-v3-versioning.md",
+      "rfcs/2020-v3-dnd.md",
+      "rfcs/2021-v3-uxp-integration.md",
+      "rfcs/2022-v3-resizable-columns.md",
+      "rfcs/2023-correct-window-and-document.md",
+      "rfcs/2023-react-aria-components.md",
+      "rfcs/2023-rsp-testing-utils.md",
+      "rfcs/2025-dependencies.md",
+      "rfcs/2025-shadow-dom-support.md",
+      "rfcs/README.md",
+      "rfcs/images",
+      "rfcs/template.md",
+      "rfcs/images/semantic-elements",
+      "rfcs/images/slots",
+      "rfcs/images/semantic-elements/Card.png",
+      "rfcs/images/semantic-elements/Dialog.png",
+      "rfcs/images/slots/card-regions.png",
+      "rfcs/images/slots/custom-card-layout.png",
+      "rfcs/images/slots/horizontal-card-layout.png"
+    ],
+    "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+  ]
+}

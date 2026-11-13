@@ -1,0 +1,39 @@
+{
+  "id": "antd",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "dist/antd-with-locales.min.js",
+        "dist/antd.css",
+        "dist/antd.min.js"
+      ],
+      "color_scheme": [],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "jest-axe",
+    "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      ".github/CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

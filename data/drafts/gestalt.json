@@ -1,0 +1,54 @@
+{
+  "id": "gestalt",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "dist/gestalt.css",
+        "dist/gestalt.es.js",
+        "dist/gestalt.js"
+      ],
+      "color_scheme": [
+        "dist/gestalt.es.js",
+        "dist/gestalt.js",
+        "dist/contexts/ColorSchemeProvider.d.ts"
+      ],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/gestalt/-/gestalt-177.0.12.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "@axe-core/playwright",
+    "source": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "docs/markdown/get_started/developers/contributing"
+    ],
+    "source": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec"
+  },
+  "D6": {
+    "level": "records",
+    "files": [
+      "rfcs",
+      "rfcs/README.md",
+      "rfcs/rfcs",
+      "rfcs/template.md",
+      "rfcs/rfcs/2023-05-effectsProvider-new-component",
+      "rfcs/rfcs/2023-05-globalEventsHandlersProvider-new-component",
+      "rfcs/rfcs/2023-07-globalEventsHandlersProvider-providerAuxData",
+      "rfcs/rfcs/2023-05-effectsProvider-new-component/README.md",
+      "rfcs/rfcs/2023-05-effectsProvider-new-component/onLinkNavigation.png",
+      "rfcs/rfcs/2023-05-globalEventsHandlersProvider-new-component/README.md",
+      "rfcs/rfcs/2023-07-globalEventsHandlersProvider-providerAuxData/README.md"
+    ],
+    "source": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+  ]
+}

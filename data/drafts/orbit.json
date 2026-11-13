@@ -1,0 +1,42 @@
+{
+  "id": "orbit",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "lib/tailwind.css",
+        "umd/orbit-components.min.js",
+        "es/hooks/useMediaQuery/index.js"
+      ],
+      "color_scheme": [],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/@kiwicom/orbit-components/-/orbit-components-27.7.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "@storybook/addon-a11y",
+    "source": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      ".github/CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d"
+  },
+  "D6": {
+    "level": "roadmap",
+    "files": [
+      "docs/src/components/Roadmap.tsx",
+      "docs/src/data/roadmap.yaml",
+      "docs/src/pages/roadmap.tsx"
+    ],
+    "source": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "shadcn",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "dist/tailwind.css"
+      ],
+      "color_scheme": [],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz"
+  },
+  "A2": {
+    "level": "none",
+    "tool": null,
+    "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
+  },
+  "review": [
+    "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

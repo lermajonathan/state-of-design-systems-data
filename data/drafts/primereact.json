@@ -1,0 +1,37 @@
+{
+  "id": "primereact",
+  "A4": {
+    "reduced_motion": false,
+    "color_scheme": false,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [],
+      "color_scheme": [],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz"
+  },
+  "A2": {
+    "level": "none",
+    "tool": null,
+    "source": "https://github.com/primefaces/primereact/tree/5cd9b145ce7d8b498e745002624ba958f307897e"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/primefaces/primereact/tree/5cd9b145ce7d8b498e745002624ba958f307897e"
+  },
+  "D6": {
+    "level": "roadmap",
+    "files": [
+      "pages/roadmap"
+    ],
+    "source": "https://github.com/primefaces/primereact/tree/5cd9b145ce7d8b498e745002624ba958f307897e"
+  },
+  "review": [
+    "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
+    "A4: nothing found in the main package; it may re-export other packages that carry the styles"
+  ]
+}

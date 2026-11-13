@@ -1,0 +1,36 @@
+{
+  "id": "wonder-blocks",
+  "A4": {
+    "reduced_motion": false,
+    "color_scheme": false,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [],
+      "color_scheme": [],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "jest-axe",
+    "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "packages/eslint-plugin-wonder-blocks/CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "A4: nothing found in the main package; it may re-export other packages that carry the styles",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

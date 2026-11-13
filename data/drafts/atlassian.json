@@ -1,0 +1,18 @@
+{
+  "id": "atlassian",
+  "A4": {
+    "reduced_motion": false,
+    "color_scheme": false,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [],
+      "color_scheme": [],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/@atlaskit/button/-/button-25.8.1.tgz"
+  },
+  "review": [
+    "A4: nothing found in the main package; it may re-export other packages that carry the styles",
+    "repo checks missing: no public repository at the capture date"
+  ]
+}

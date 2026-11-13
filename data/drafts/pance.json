@@ -1,0 +1,67 @@
+{
+  "id": "pance",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "dist/index.js",
+        "dist/styles.css",
+        "dist/types/components/feedback.d.ts"
+      ],
+      "color_scheme": [
+        "dist/index.js"
+      ],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "axe-core",
+    "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
+  },
+  "D6": {
+    "level": "records",
+    "files": [
+      "docs/decisions",
+      "docs/decisions/DDR-DS-001.md",
+      "docs/decisions/DDR-DS-002.md",
+      "docs/decisions/DDR-DS-003.md",
+      "docs/decisions/DDR-DS-004.md",
+      "docs/decisions/DDR-DS-005.md",
+      "docs/decisions/DDR-DS-006.md",
+      "docs/decisions/DDR-DS-007.md",
+      "docs/decisions/DDR-DS-008.md",
+      "docs/decisions/DDR-DS-009.md",
+      "docs/decisions/DDR-DS-010.md",
+      "docs/decisions/DDR-DS-011.md",
+      "docs/decisions/DDR-DS-012.md",
+      "docs/decisions/DDR-DS-013.md",
+      "docs/decisions/DDR-DS-014.md",
+      "docs/decisions/DDR-DS-015.md",
+      "docs/decisions/DDR-DS-016.md",
+      "docs/decisions/DDR-DS-017.md",
+      "docs/decisions/DDR-DS-018.md",
+      "docs/decisions/DDR-DS-019.md",
+      "docs/decisions/DDR-DS-027.md",
+      "docs/decisions/DDR-DS-028.md",
+      "docs/decisions/DDR-DS-029.md",
+      "docs/decisions/DDR-DS-030.md",
+      "docs/decisions/DDR-DS-031.md",
+      "docs/decisions/README.md"
+    ],
+    "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+  ]
+}

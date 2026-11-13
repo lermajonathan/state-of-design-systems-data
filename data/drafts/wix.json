@@ -1,0 +1,25 @@
+{
+  "id": "wix",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": true,
+    "files": {
+      "reduced_motion": [
+        "styles-bm-dark.global.css",
+        "styles-bm-light.global.css",
+        "styles-default.global.css"
+      ],
+      "color_scheme": [],
+      "forced_colors": [
+        "styles-bm-dark.global.css",
+        "styles-bm-light.global.css",
+        "styles-default.global.css"
+      ]
+    },
+    "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
+  },
+  "review": [
+    "repo checks missing: no public repository at the capture date"
+  ]
+}

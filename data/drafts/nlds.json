@@ -1,0 +1,48 @@
+{
+  "id": "nlds",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "files": {
+      "reduced_motion": [
+        "dist/index.css"
+      ],
+      "color_scheme": [
+        "dist/index.css"
+      ],
+      "forced_colors": [
+        "dist/html.css",
+        "dist/index.css",
+        "dist/prince-xml.css"
+      ]
+    },
+    "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "@storybook/addon-a11y",
+    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "packages/component-library-angular/CONTRIBUTING.md",
+      "packages/component-library-react/CONTRIBUTING.md",
+      "packages/component-library-vue/CONTRIBUTING.md",
+      "packages/icon/CONTRIBUTING.md",
+      "packages/storybook-react/src/stories/contributing.mdx",
+      "packages/storybook-vue/src/stories/contributing.mdx"
+    ],
+    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

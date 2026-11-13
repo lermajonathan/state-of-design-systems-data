@@ -1,0 +1,25 @@
+{
+  "id": "pajamas",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": true,
+    "files": {
+      "reduced_motion": [
+        "tailwind.defaults.js",
+        "dist/index.css",
+        "dist/tailwind.css"
+      ],
+      "color_scheme": [],
+      "forced_colors": [
+        "dist/index.css",
+        "src/scss/mixins.scss",
+        "src/components/base/alert/alert.scss"
+      ]
+    },
+    "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
+  },
+  "review": [
+    "repo checks missing: no public repository at the capture date"
+  ]
+}

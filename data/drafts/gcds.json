@@ -1,0 +1,43 @@
+{
+  "id": "gcds",
+  "A4": {
+    "reduced_motion": false,
+    "color_scheme": true,
+    "forced_colors": true,
+    "files": {
+      "reduced_motion": [],
+      "color_scheme": [
+        "hydrate/index.js",
+        "hydrate/index.mjs",
+        "dist/cjs/gcds-alert_40.cjs.entry.js"
+      ],
+      "forced_colors": [
+        "hydrate/index.js",
+        "hydrate/index.mjs",
+        "dist/cjs/gcds-alert_40.cjs.entry.js"
+      ]
+    },
+    "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "@axe-core/playwright",
+    "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}
