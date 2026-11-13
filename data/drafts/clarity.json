@@ -40,6 +40,12 @@
     "level": "exists",
     "file": "CHANGELOG.md",
     "version": "18.5.0",
-    "source": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f"
+    "source": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f",
+    "releases": {
+      "match": "exact",
+      "tag": "v18.5.0",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/vmware-clarity/ng-clarity/releases"
+    }
   }
 }

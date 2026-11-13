@@ -156,6 +156,12 @@
     "level": "exists",
     "file": "apps/perf-test/CHANGELOG.md",
     "version": "9.75.2",
-    "source": "https://github.com/microsoft/fluentui/tree/f9720c35ba893c9630f4c0389d07dc6d6fd6068d"
+    "source": "https://github.com/microsoft/fluentui/tree/f9720c35ba893c9630f4c0389d07dc6d6fd6068d",
+    "releases": {
+      "match": "recent_not_exact",
+      "tag": "@fluentui/react-components_v9.75.0",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/microsoft/fluentui/releases"
+    }
   }
 }

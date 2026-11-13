@@ -68,6 +68,12 @@
     "level": "none",
     "file": null,
     "version": "43.19.0",
-    "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
+    "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a",
+    "releases": {
+      "match": "exact",
+      "tag": "43.19.0",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/Skyscanner/backpack/releases"
+    }
   }
 }

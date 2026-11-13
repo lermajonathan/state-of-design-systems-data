@@ -43,6 +43,12 @@
     "level": "exists",
     "file": "packages/react/CHANGELOG.md",
     "version": "3.2.7",
-    "source": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2"
+    "source": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2",
+    "releases": {
+      "match": "exact",
+      "tag": "v3.2.7",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/heroui-inc/heroui/releases"
+    }
   }
 }

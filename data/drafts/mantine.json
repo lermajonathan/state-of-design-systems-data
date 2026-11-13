@@ -50,6 +50,12 @@
     "level": "exists",
     "file": "CHANGELOG.md",
     "version": "9.8.0",
-    "source": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9"
+    "source": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9",
+    "releases": {
+      "match": "exact",
+      "tag": "9.8.0",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/mantinedev/mantine/releases"
+    }
   }
 }

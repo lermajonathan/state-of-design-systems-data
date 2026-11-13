@@ -58,6 +58,12 @@
     "level": "exists",
     "file": "CHANGELOG.md",
     "version": "9.5.0",
-    "source": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce"
+    "source": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce",
+    "releases": {
+      "match": "exact",
+      "tag": "v9.5.0",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/mui/material-ui/releases"
+    }
   }
 }
