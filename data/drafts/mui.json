@@ -103,5 +103,16 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "E4": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/guides/localization/localization.md",
+        "note": "Guide on localization."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

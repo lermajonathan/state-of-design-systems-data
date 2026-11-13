@@ -67,5 +67,16 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "E4": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/addons/translate/translate.api.md",
+        "note": "API page of the translate add-on."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

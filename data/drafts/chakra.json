@@ -83,5 +83,16 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "E4": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/apps/www/content/docs/components/locale-provider.mdx",
+        "note": "Documentation page for the locale provider."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

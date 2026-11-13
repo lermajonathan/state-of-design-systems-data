@@ -72,5 +72,16 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "E4": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/config-provider/demo/locale.md",
+        "note": "Demo of the ConfigProvider `locale` setting."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

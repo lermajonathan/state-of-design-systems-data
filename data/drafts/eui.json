@@ -83,5 +83,16 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "E4": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/website/docs/utilities/i18n.mdx",
+        "note": "Documentation page on i18n."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

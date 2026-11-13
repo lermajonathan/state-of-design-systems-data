@@ -115,5 +115,16 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "E4": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/packages/dev/s2-docs/pages/react-aria/I18nProvider.mdx",
+        "note": "Documentation page for I18nProvider."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }
