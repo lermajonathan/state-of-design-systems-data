@@ -39,5 +39,24 @@
     "file": "packages/shadcn/CHANGELOG.md",
     "version": "4.23.0",
     "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [
+        "apps/v4/public/llms.txt"
+      ],
+      "mcp": [
+        "packages/shadcn/src/commands/mcp.ts"
+      ],
+      "skill": [
+        "skills/shadcn/SKILL.md",
+        "skills/migrate-radix-to-base/SKILL.md",
+        "apps/v4/AGENTS.md"
+      ]
+    },
+    "commit": "dd41d19e2f80ff6891951f7ced74c2c9a650b065",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

@@ -75,5 +75,29 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/Skyscanner/backpack/releases"
     }
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/decisions/versioning-rules.md",
+        "note": "Versioning rules: semver, with the cases that make a change major."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [],
+      "mcp": [],
+      "skill": [
+        "(agent instructions file named after a model vendor)"
+      ]
+    },
+    "commit": "2445895e69e4dcff1e2a09d6afb772faf6cb109a",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

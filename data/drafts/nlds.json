@@ -63,5 +63,20 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/nl-design-system/utrecht/releases"
     }
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/packages/component-library-react/SEMVER.md",
+        "note": "SEMVER.md: which changes are major or minor (in Dutch)."
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/documentation/website/ontwikkelaars/release-strategy.md",
+        "note": "Release strategy: major, minor and patch with the ranges to depend on (in Dutch)."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

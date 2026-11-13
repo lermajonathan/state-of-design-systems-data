@@ -58,5 +58,20 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/palantir/blueprint/releases"
     }
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [
+        "llms.txt"
+      ],
+      "mcp": [],
+      "skill": [
+        "AGENTS.md"
+      ]
+    },
+    "commit": "348b743ebd53005fff7cc7cbe07ba54fa2b3cf88",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

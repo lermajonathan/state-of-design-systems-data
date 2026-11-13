@@ -65,5 +65,32 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/mui/material-ui/releases"
     }
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/getting-started/versions/versions.md",
+        "note": "Versions page: Semantic Versioning 2.0.0, with what major, minor and patch contain."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [],
+      "mcp": [
+        "docs/pages/material-ui/getting-started/mcp.js"
+      ],
+      "skill": [
+        "AGENTS.md",
+        ".agents/skills/material-ui-review/SKILL.md"
+      ]
+    },
+    "commit": "eae02e6d007340a01bb7edf6b225d278c08421ce",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

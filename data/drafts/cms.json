@@ -54,5 +54,20 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/CMSgov/design-system/releases"
     }
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [],
+      "mcp": [],
+      "skill": [
+        ".github/copilot-instructions.md",
+        "packages/docs/skills/implement-cmsds-react-components/SKILL.md",
+        "packages/docs/skills/review-cmsds-accessibility/SKILL.md"
+      ]
+    },
+    "commit": "269a1abeb3159824800e134064db8a7b35821ccd",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

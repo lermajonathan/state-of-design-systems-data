@@ -53,5 +53,24 @@
     "file": "packages/charts/CHANGELOG.md",
     "version": "3.38.0",
     "source": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93"
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [
+        "apps/www/app/(llms)/llms.txt/route.ts"
+      ],
+      "mcp": [
+        "apps/mcp/package.json"
+      ],
+      "skill": [
+        "(agent instructions file named after a model vendor)",
+        "skills/chakra-ui-builder/SKILL.md",
+        "skills/chakra-ui-migrate/SKILL.md"
+      ]
+    },
+    "commit": "4d3fda5dfd956188786a641ba47ec49dbe7dce93",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

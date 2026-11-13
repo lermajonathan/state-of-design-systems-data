@@ -57,5 +57,21 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/mantinedev/mantine/releases"
     }
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [],
+      "mcp": [
+        "packages/@mantine/mcp-server/package.json"
+      ],
+      "skill": [
+        "AGENTS.md",
+        "(agent instructions file named after a model vendor)"
+      ]
+    },
+    "commit": "17172b23e8f1b7d201e4e77a3e1e58ba361858f9",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

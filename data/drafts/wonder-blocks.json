@@ -41,5 +41,22 @@
     "file": "packages/wonder-blocks-banner/CHANGELOG.md",
     "version": "11.7.13",
     "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [],
+      "mcp": [
+        ".cursor/mcp.json",
+        ".vscode/mcp.json"
+      ],
+      "skill": [
+        ".agents/skills/wonder-blocks/SKILL.md",
+        ".cursor/rules/general.mdc"
+      ]
+    },
+    "commit": "8a9b4c1a76d9c7e0da2ff612de95435656e761c9",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

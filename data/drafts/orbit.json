@@ -50,5 +50,18 @@
     "file": "packages/orbit-components/CHANGELOG.md",
     "version": "27.7.0",
     "source": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d"
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [],
+      "mcp": [],
+      "skill": [
+        ".cursor/rules/accessibility-docs.mdc"
+      ]
+    },
+    "commit": "126c4060f5897f88dec3c7c96f54675f6bf1af4d",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }
