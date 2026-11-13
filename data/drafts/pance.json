@@ -18,7 +18,7 @@
     "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
   },
   "A2": {
-    "level": "present",
+    "level": "ci",
     "tool": "axe-core",
     "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
   },
@@ -61,7 +61,5 @@
     ],
     "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
   },
-  "review": [
-    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
-  ]
+  "review": []
 }

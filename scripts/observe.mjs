@@ -20,7 +20,7 @@ if (!['tarball', 'repo', 'flags'].includes(part)) throw new Error('Use --part ta
 const run = (cmd, argv, cwd) =>
   execFileSync(cmd, argv, { cwd, encoding: 'utf8', maxBuffer: 512 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe'] });
 const list = JSON.parse(readFileSync(`${root}data/systems.json`, 'utf8'));
-const TEXT = /\.(css|scss|sass|less|js|mjs|cjs|ts|tsx|jsx|json)$/;
+const TEXT = /\.(css|scss|sass|less|js|mjs|cjs|ts|tsx|jsx|json|ya?ml)$/;
 const MAX_FILE = 2_000_000;
 
 const walk = (dir) => readdirSync(dir, { recursive: true }).map(String).filter((p) => !p.split('/').includes('node_modules') && !p.startsWith('.git/'));
@@ -51,8 +51,10 @@ function draftRepo(capture) {
   const paths = walk(dir);
   const workflows = readText(dir, paths.filter((p) => /^\.github\/workflows\/.+\.ya?ml$/.test(p)));
   const manifests = readText(dir, paths.filter((p) => /(^|\/)package\.json$/.test(p)));
+  const TEST_FILE = /(\.(test|spec)\.[cm]?[jt]sx?$|__tests__\/|(^|\/)(e2e|playwright|cypress|tests?|testing|test-utils|a11y)\/.+\.[cm]?[jt]sx?$|(setup|vitest|jest)[^\/]*\.[cm]?[jt]s$|(accessib|a11y|axe)[^\/]*\.[cm]?[jt]sx?$)/;
+  const testFiles = readText(dir, paths.filter((p) => TEST_FILE.test(p)).slice(0, 4000));
   const out = {
-    A2: { ...detectA11yCi({ workflows, manifests }), source: `${capture.repository}/tree/${capture.commit}` },
+    A2: { ...detectA11yCi({ workflows, manifests, testFiles }), source: `${capture.repository}/tree/${capture.commit}` },
     D5: { ...detectContributing(paths), source: `${capture.repository}/tree/${capture.commit}` },
     D6: { ...detectDecisionRecords(paths), source: `${capture.repository}/tree/${capture.commit}` },
   };
@@ -63,6 +65,7 @@ function draftRepo(capture) {
 // Reasons a draft is only a lower bound. Written into each draft as `review`.
 function reviewFlags(draft) {
   const flags = [];
+  if (draft.A2?.via === 'test-files') flags.push(`A2: inferred ci (${draft.A2.tool} imported in ${draft.A2.example}, tests run by ${draft.A2.workflow}); confirm that file runs in that workflow`);
   if (draft.A2?.level === 'present') flags.push('A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring');
   if (draft.A2 && draft.A2.level === 'none') flags.push('A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services');
   if (draft.A4 && !draft.A4.reduced_motion && !draft.A4.color_scheme && !draft.A4.forced_colors) {

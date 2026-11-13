@@ -16,8 +16,11 @@
     "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
   },
   "A2": {
-    "level": "present",
+    "level": "ci",
     "tool": "@axe-core/playwright",
+    "via": "test-files",
+    "example": "__tests__/a11y/ava.test-template.js",
+    "workflow": ".github/workflows/a11y.yml",
     "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
   },
   "D5": {
@@ -33,7 +36,7 @@
     "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
   },
   "review": [
-    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "A2: inferred ci (@axe-core/playwright imported in __tests__/a11y/ava.test-template.js, tests run by .github/workflows/a11y.yml); confirm that file runs in that workflow",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
   ]
 }

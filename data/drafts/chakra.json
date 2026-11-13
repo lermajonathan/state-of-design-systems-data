@@ -24,8 +24,11 @@
     "source": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz"
   },
   "A2": {
-    "level": "present",
+    "level": "ci",
     "tool": "vitest-axe",
+    "via": "test-files",
+    "example": "vitest.setup.ts",
+    "workflow": ".github/workflows/quality.yml",
     "source": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93"
   },
   "D5": {
@@ -42,7 +45,7 @@
     "source": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93"
   },
   "review": [
-    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "A2: inferred ci (vitest-axe imported in vitest.setup.ts, tests run by .github/workflows/quality.yml); confirm that file runs in that workflow",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
   ]
 }

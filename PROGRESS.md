@@ -9,6 +9,7 @@
 | 0. Verificar candidatos y registrar la rúbrica | Hecho. Commit inicial en `main` (`02508d6`); lista confirmada y ajustes de la rúbrica en la rama `audit/measurement` |
 | 1. Scripts de captura y de puntaje, con pruebas (37) | Hecho. Commit y versión fijados para los 40 sistemas y Pance en `data/capture/` |
 | 2a. Detectores automáticos (A2, A4, D5, D6) y borradores en `data/drafts/` | Hecho el 13 nov (46 pruebas). Son borradores: no entran al puntaje hasta que un revisor los confirme en `data/observations/` |
+| 2b-i. A2 revisado con workflows y archivos de pruebas | Borradores: 17 «ci» (inferidos), 14 «present», 6 «none»; falta confirmar uno por uno |
 | 2b. Observaciones que exigen leer webs y repos (A1, A3, B1 a B5, C, D3, D4, E3 a E5) y revisión de los borradores | Pendiente |
 | 3. Mediciones renderizadas (muestra de 9) | Pendiente |
 | 4. Verificación cruzada (10 sistemas) | Pendiente |

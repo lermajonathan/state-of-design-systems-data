@@ -20,8 +20,11 @@
     "source": "https://registry.npmjs.org/gestalt/-/gestalt-177.0.12.tgz"
   },
   "A2": {
-    "level": "present",
+    "level": "ci",
     "tool": "@axe-core/playwright",
+    "via": "test-files",
+    "example": "playwright/accessibility/expectAccessiblePage.ts",
+    "workflow": ".github/workflows/ci.yml",
     "source": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec"
   },
   "D5": {
@@ -49,6 +52,6 @@
     "source": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec"
   },
   "review": [
-    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+    "A2: inferred ci (@axe-core/playwright imported in playwright/accessibility/expectAccessiblePage.ts, tests run by .github/workflows/ci.yml); confirm that file runs in that workflow"
   ]
 }

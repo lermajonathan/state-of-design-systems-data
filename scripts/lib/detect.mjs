@@ -38,14 +38,21 @@ function scriptsRunningTools(manifests) {
   return out;
 }
 
+// A workflow step that runs a test suite, directly or through a task runner.
+const RUNS_TESTS = /\brun:[^\n]*\b(?:test|tests|jest|vitest|playwright|cypress|karma)\b/;
+
 /** A2: 'ci' when a workflow runs a tool, 'present' when only declared, else 'none'. */
-export function detectA11yCi({ workflows, manifests }) {
+export function detectA11yCi({ workflows, manifests, testFiles = [] }) {
   const declared = manifests.flatMap((m) => toolsIn(m.text));
   const workflowText = workflows.map((w) => w.text).join('\n');
   const direct = toolsIn(workflowText)[0];
   if (direct) return { level: 'ci', tool: direct };
   const viaScript = scriptsRunningTools(manifests).find((s) => new RegExp(`\\b${s.name}\\b`).test(workflowText));
   if (viaScript) return { level: 'ci', tool: viaScript.tool };
+  const imported = testFiles.flatMap((f) => toolsIn(f.text).map((tool) => ({ tool, path: f.path })));
+  if (imported.length > 0 && RUNS_TESTS.test(workflowText)) {
+    return { level: 'ci', tool: imported[0].tool, via: 'test-files', example: imported[0].path, workflow: workflows.find((w) => RUNS_TESTS.test(w.text)).path };
+  }
   if (declared.length > 0) return { level: 'present', tool: declared[0] };
   return { level: 'none', tool: null };
 }

@@ -24,8 +24,11 @@
     "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz"
   },
   "A2": {
-    "level": "present",
+    "level": "ci",
     "tool": "axe-core",
+    "via": "test-files",
+    "example": "e2e/global.d.ts",
+    "workflow": ".github/workflows/aat-reports.yml",
     "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
   },
   "D5": {
@@ -70,6 +73,6 @@
     "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
   },
   "review": [
-    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+    "A2: inferred ci (axe-core imported in e2e/global.d.ts, tests run by .github/workflows/aat-reports.yml); confirm that file runs in that workflow"
   ]
 }

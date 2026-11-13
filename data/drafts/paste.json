@@ -12,8 +12,8 @@
     "source": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz"
   },
   "A2": {
-    "level": "present",
-    "tool": "axe-playwright",
+    "level": "ci",
+    "tool": "test-storybook",
     "source": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85"
   },
   "D5": {
@@ -33,7 +33,6 @@
     "source": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85"
   },
   "review": [
-    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "A4: nothing found in the main package; it may re-export other packages that carry the styles"
   ]
 }
