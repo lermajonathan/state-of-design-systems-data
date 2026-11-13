@@ -76,5 +76,21 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [],
+      "mcp": [
+        "docs/pages/material-ui/getting-started/mcp.js"
+      ],
+      "skill": [
+        "AGENTS.md",
+        ".agents/skills/material-ui-review/SKILL.md"
+      ]
+    },
+    "commit": "eae02e6d007340a01bb7edf6b225d278c08421ce",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

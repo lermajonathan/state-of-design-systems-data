@@ -44,5 +44,22 @@
     "file": "CHANGELOG.en-US.md",
     "version": "6.7.0",
     "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee"
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [
+        ".dumi/theme/plugins/llms.ts",
+        "docs/react/llms.en-US.md"
+      ],
+      "mcp": [],
+      "skill": [
+        ".agents/skills/commit-msg/SKILL.md",
+        ".agents/skills/create-pr/SKILL.md"
+      ]
+    },
+    "commit": "94ae623993a0c55570a683e7c78be5a094966dee",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

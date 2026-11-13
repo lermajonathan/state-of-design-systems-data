@@ -69,5 +69,19 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [],
+      "mcp": [],
+      "skill": [
+        "AGENTS.md",
+        "(agent instructions file named after a model vendor)"
+      ]
+    },
+    "commit": "08ad0130bd9be0545bc2c6495c9008ba33e03e8b",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

@@ -56,5 +56,23 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/heroui-inc/heroui/releases"
     }
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [
+        "apps/docs/src/app/llms.txt/route.ts",
+        "apps/docs/src/app/react/llms.txt/route.ts"
+      ],
+      "mcp": [],
+      "skill": [
+        "AGENTS.md",
+        "(agent instructions file named after a model vendor)",
+        "apps/docs/AGENTS.md"
+      ]
+    },
+    "commit": "8037a0198427faf1c1d09c6eb9e7bd09290ea3e2",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

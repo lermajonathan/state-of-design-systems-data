@@ -163,5 +163,19 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/microsoft/fluentui/releases"
     }
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [],
+      "mcp": [],
+      "skill": [
+        ".agents/skills/headless-component/SKILL.md",
+        ".agents/skills/change/SKILL.md"
+      ]
+    },
+    "commit": "f9720c35ba893c9630f4c0389d07dc6d6fd6068d",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

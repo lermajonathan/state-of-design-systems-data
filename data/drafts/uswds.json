@@ -58,5 +58,20 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/uswds/uswds/releases"
     }
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [],
+      "mcp": [],
+      "skill": [
+        "AGENTS.md",
+        ".agents/skills/uswds-accessibility/SKILL.md",
+        ".agents/skills/uswds-code-review/SKILL.md"
+      ]
+    },
+    "commit": "029d6d792241b3b4107a630590a27ee951a152b5",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

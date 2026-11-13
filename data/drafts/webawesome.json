@@ -56,5 +56,22 @@
     "file": "packages/webawesome/docs/docs/resources/changelog.md",
     "version": "3.14.0",
     "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012"
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [
+        "packages/webawesome/scripts/llms.js",
+        "packages/webawesome/docs/docs/ai/llms.md"
+      ],
+      "mcp": [],
+      "skill": [
+        "packages/webawesome/scripts/design-skill/SKILL.md",
+        "(agent instructions file named after a model vendor)"
+      ]
+    },
+    "commit": "1828b3992c6fee46182150422fdf4945e6521012",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

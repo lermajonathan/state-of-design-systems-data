@@ -91,5 +91,21 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [],
+      "mcp": [
+        "packages/mcp/package.json"
+      ],
+      "skill": [
+        ".agents/skills/component-testing/SKILL.md",
+        ".agents/skills/changesets/SKILL.md"
+      ]
+    },
+    "commit": "29cb99fe85301967df277f33abc03d5e5cdb9b97",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }

@@ -53,5 +53,19 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/vmware-clarity/ng-clarity/releases"
     }
+  },
+  "E5": {
+    "found_in_repository": {
+      "llms": [],
+      "mcp": [],
+      "skill": [
+        "projects/addons/ai/AGENTS.md",
+        "projects/addons/ai/SKILL.md"
+      ]
+    },
+    "commit": "9d223a9a1eed96dc997d9637fff81f5892b5b15f",
+    "checked": "2026-11-13",
+    "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
+    "confirmed": false
   }
 }
