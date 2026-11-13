@@ -80,5 +80,16 @@
     "file": "CHANGELOG.md",
     "version": "38.45.0",
     "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/primer/react/blob/29cb99fe85301967df277f33abc03d5e5cdb9b97/contributor-docs/versioning.md",
+        "note": "Versioning guide: semver for each shipped package. Lives in the contributor docs."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

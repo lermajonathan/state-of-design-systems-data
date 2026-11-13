@@ -70,5 +70,16 @@
       "checked": "2026-11-13",
       "source": "https://api.github.com/repos/carbon-design-system/carbon/releases"
     }
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/docs/guides/versioning.md",
+        "note": "Versioning guide: semver for each shipped package. Lives in the contributor guides."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }
