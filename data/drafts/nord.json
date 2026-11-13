@@ -267,5 +267,17 @@
     },
     "names_seen": 314,
     "source": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/faq/",
+        "note": "FAQ «How do you version the system's parts?»: states that Nord follows Semantic Versioning. Does not say what counts as a breaking change; its own changelog marks a breaking change in a minor release (4.26.0)."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "documentation site"
   }
 }

@@ -217,5 +217,17 @@
     },
     "names_seen": 112,
     "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://design-system.canada.ca/en/service-level-agreement/",
+        "note": "Service level agreement (also in Terms of use): the 1.x line of @gcds-core/components is designed for API stability, and breaking changes should only occur in major releases. The roadmap also says version 1.0 went live with semantic versioning."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "documentation site"
   }
 }

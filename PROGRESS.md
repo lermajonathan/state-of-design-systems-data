@@ -29,7 +29,7 @@ Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las ob
 
 ## Cómo reproducir
 
-- D3 de 5 sistemas más desde su documentación (Ant Design, PatternFly, Gestalt, Mantine, USWDS, Web Awesome; borrador sin confirmar); Blueprint, Paste, Chakra, Radix Themes, Clarity, HeroUI y Salt se miraron sin política enunciada; quedan por leer ~12 sitios y los sistemas sin repo público.
+- D3 de 5 sistemas más desde su documentación (Ant Design, PatternFly, Gestalt, Mantine, USWDS, Web Awesome, Atlassian, GC Design System, AgDS, Nord; borrador sin confirmar); el resto se miró sin política enunciada o sin página hallada (decisiones 36 a 38). D3 queda cerrado: lo no registrado se declara «sin leer» en la metodología y los sistemas sin repo público.
 - `npm test` corre las pruebas.
 - `node scripts/observe.mjs --part tarball|repo|flags` regenera los borradores.
 - `npm run build` recalcula puntajes y tablas en `data/results/` a partir de `data/capture/` y `data/observations/`, sin red.

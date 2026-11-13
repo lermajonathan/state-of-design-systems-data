@@ -295,5 +295,17 @@
     },
     "names_seen": 791,
     "source": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://design-system.agriculture.gov.au/guides/change-management",
+        "note": "Change management guide: changes are classified with Semantic Versioning as patch, minor or major, with a Changesets file required in every pull request that changes a component."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "documentation site"
   }
 }

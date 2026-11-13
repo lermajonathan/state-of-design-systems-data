@@ -169,5 +169,17 @@
     },
     "names_seen": 53,
     "source": "https://registry.npmjs.org/@atlaskit/button/-/button-25.8.1.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://atlassian.design/release-phases",
+        "note": "Release phases page: for Beta and General Availability features, breaking changes are made only in major releases; Early Access (0.x) features may break in minor releases. Does not name semver explicitly."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "documentation site"
   }
 }
