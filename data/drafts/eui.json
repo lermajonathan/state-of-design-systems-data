@@ -49,7 +49,8 @@
     "tokens: only 4 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (5 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers"
+    "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
+    "A1: no semantic text/background token pair in the 0 .css file(s) of the package (tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "exists",
@@ -470,5 +471,12 @@
     ],
     "bundles": 20,
     "source": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 0,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz"
   }
 }

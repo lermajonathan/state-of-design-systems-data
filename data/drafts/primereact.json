@@ -37,7 +37,8 @@
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 0 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 10 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no semantic text/background token pair in the 0 .css file(s) of the package (tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "exists",
@@ -384,5 +385,12 @@
     "pages": [],
     "bundles": 0,
     "source": "https://github.com/primefaces/primereact/tree/5cd9b145ce7d8b498e745002624ba958f307897e"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 0,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz"
   }
 }

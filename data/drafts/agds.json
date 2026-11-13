@@ -46,7 +46,8 @@
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 8 of 10 sample components have a page in the repository files (3 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no semantic text/background token pair in the 0 .css file(s) of the package (tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -413,5 +414,12 @@
     "pages": [],
     "bundles": 0,
     "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 0,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz"
   }
 }

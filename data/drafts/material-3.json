@@ -46,7 +46,8 @@
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 6 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 4 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no semantic text/background token pair in the 101 .css file(s) of the package (tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -339,5 +340,12 @@
     "pages": [],
     "bundles": 0,
     "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 101,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz"
   }
 }

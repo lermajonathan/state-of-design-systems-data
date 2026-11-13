@@ -51,7 +51,8 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no semantic text/background token pair in the 258 .css file(s) of the package (tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -407,5 +408,12 @@
     "pages": [],
     "bundles": 0,
     "source": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 258,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz"
   }
 }

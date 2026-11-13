@@ -39,7 +39,8 @@
     "C: only 121 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers"
+    "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
+    "A1: no semantic text/background token pair in the 0 .css file(s) of the package (tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -389,5 +390,12 @@
     ],
     "bundles": 0,
     "source": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 0,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz"
   }
 }

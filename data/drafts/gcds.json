@@ -46,7 +46,8 @@
     "C: only 3 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 5 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 5 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: no localisation page in the repository files but 30 locale bundle file(s) in the package; the documentation site may have one, so this is unread, not zero"
+    "E4: no localisation page in the repository files but 30 locale bundle file(s) in the package; the documentation site may have one, so this is unread, not zero",
+    "A1: 94 derived pair(s) in light, dark not detected; a reviewer must check the pairs are the ones the system intends (declared pairs first) and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -315,5 +316,768 @@
     "pages": [],
     "bundles": 30,
     "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 42,
+    "light": {
+      "mean_ratio": 7.59,
+      "pairs": [
+        {
+          "text": "--gcds-active-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-danger-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.09,
+          "apca": -20.4
+        },
+        {
+          "text": "--gcds-focus-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-link-focus-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-text-light",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-text-primary",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-text-secondary",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.99,
+          "apca": -17.7
+        },
+        {
+          "text": "--gcds-text-role-light",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-text-role-primary",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-text-role-secondary",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.99,
+          "apca": -17.7
+        },
+        {
+          "text": "--gcds-alert-button-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-alert-button-focus-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-alert-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-alert-danger-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-alert-info-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-alert-success-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-alert-warning-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-button-danger-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-button-primary-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-button-secondary-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.72,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-button-shared-active-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-button-shared-focus-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-button-start-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-checkbox-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-date-input-fieldset-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-details-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.29,
+          "apca": -11.5
+        },
+        {
+          "text": "--gcds-details-focus-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-details-hover-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.5,
+          "apca": -22.9
+        },
+        {
+          "text": "--gcds-details-print-summary-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-error-message-text-color",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.09,
+          "apca": -20.4
+        },
+        {
+          "text": "--gcds-error-summary-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-fieldset-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-file-uploader-button-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.72,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-file-uploader-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-file-uploader-file-button-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.09,
+          "apca": -20.4
+        },
+        {
+          "text": "--gcds-file-uploader-file-button-hover-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.12,
+          "apca": -11.1
+        },
+        {
+          "text": "--gcds-file-uploader-focus-button-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-file-uploader-active-button-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-footer-contextual-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-footer-main-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-heading-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-hint-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.99,
+          "apca": -17.7
+        },
+        {
+          "text": "--gcds-input-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-label-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-nav-group-mobile-trigger-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.72,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-nav-group-top-nav-trigger-hover-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.5,
+          "apca": -22.9
+        },
+        {
+          "text": "--gcds-nav-group-top-nav-trigger-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.99,
+          "apca": -17.7
+        },
+        {
+          "text": "--gcds-nav-group-trigger-focus-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-nav-group-trigger-hover-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.5,
+          "apca": -22.9
+        },
+        {
+          "text": "--gcds-nav-group-trigger-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.99,
+          "apca": -17.7
+        },
+        {
+          "text": "--gcds-nav-link-active-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.72,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-nav-link-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.29,
+          "apca": -11.5
+        },
+        {
+          "text": "--gcds-nav-link-focus-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-nav-link-home-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-nav-link-hover-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.5,
+          "apca": -22.9
+        },
+        {
+          "text": "--gcds-nav-link-top-nav-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.99,
+          "apca": -17.7
+        },
+        {
+          "text": "--gcds-nav-link-top-nav-text-primary",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-notice-danger-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.09,
+          "apca": -20.4
+        },
+        {
+          "text": "--gcds-notice-info-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.37,
+          "apca": -21.1
+        },
+        {
+          "text": "--gcds-notice-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-notice-success-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.99,
+          "apca": -18
+        },
+        {
+          "text": "--gcds-notice-warning-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.99,
+          "apca": -45.3
+        },
+        {
+          "text": "--gcds-pagination-active-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-pagination-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.29,
+          "apca": -11.5
+        },
+        {
+          "text": "--gcds-pagination-hover-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.5,
+          "apca": -22.9
+        },
+        {
+          "text": "--gcds-pagination-focus-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-radio-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-search-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-select-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-signature-color-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-table-filters-count-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.72,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-table-header-cell-focus-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-table-header-cell-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.2,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-table-pill-focus-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-table-pill-hover-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.72,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-table-pill-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.99,
+          "apca": -17.7
+        },
+        {
+          "text": "--gcds-table-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-textarea-default-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-topic-menu-button-expanded-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-topic-menu-button-home-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.02,
+          "apca": -8.6
+        },
+        {
+          "text": "--gcds-topic-menu-button-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-topic-menu-focus-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-topic-menu-menuitem-expanded-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.66,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-topic-menu-menuitem-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-topic-menu-mobile-mostrequested-hover-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-topic-menu-mobile-topiclist-item-first-menuitem-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-topic-menu-mobile-topiclist-item-last-menuitem-hover-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-topic-menu-mobile-topiclist-item-last-menuitem-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.02,
+          "apca": -8.6
+        },
+        {
+          "text": "--gcds-topic-menu-mobile-topiclist-menuitem-hover-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.5,
+          "apca": -22.9
+        },
+        {
+          "text": "--gcds-topic-menu-themelist-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": -107.9
+        },
+        {
+          "text": "--gcds-topic-menu-topiclist-menuitem-hover-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.5,
+          "apca": -22.9
+        },
+        {
+          "text": "--gcds-topic-menu-topiclist-menuitem-popup-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1,
+          "apca": 0
+        },
+        {
+          "text": "--gcds-topic-menu-topiclist-menuitem-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.02,
+          "apca": -8.6
+        },
+        {
+          "text": "--gcds-topic-menu-topiclist-text",
+          "background": "--gcds-active-background",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1,
+          "apca": 0
+        }
+      ]
+    },
+    "dark": null,
+    "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz"
   }
 }

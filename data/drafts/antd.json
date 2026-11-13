@@ -40,7 +40,8 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 8 of 10 sample components have a page in the repository files (2 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: 2 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers"
+    "E4: 2 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
+    "A1: 47 derived pair(s) in light, dark not detected; a reviewer must check the pairs are the ones the system intends (declared pairs first) and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -485,5 +486,392 @@
     ],
     "bundles": 1282,
     "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 6.63,
+      "pairs": [
+        {
+          "text": "--ant-descriptions-content-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5
+        },
+        {
+          "text": "--ant-menu-color-item-text",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5
+        },
+        {
+          "text": "--ant-menu-color-item-text-hover",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5
+        },
+        {
+          "text": "--ant-menu-color-item-text-hover-horizontal",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.1,
+          "apca": 67.4
+        },
+        {
+          "text": "--ant-menu-color-danger-item-text",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.26,
+          "apca": 58.7
+        },
+        {
+          "text": "--ant-menu-color-danger-item-text-hover",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.26,
+          "apca": 58.7
+        },
+        {
+          "text": "--ant-button-text-text-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5
+        },
+        {
+          "text": "--ant-button-text-text-hover-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5
+        },
+        {
+          "text": "--ant-button-text-text-active-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5
+        },
+        {
+          "text": "--ant-button-solid-text-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1,
+          "apca": 0
+        },
+        {
+          "text": "--ant-color-text-base",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": 106
+        },
+        {
+          "text": "--ant-color-text",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5
+        },
+        {
+          "text": "--ant-color-text-secondary",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.97,
+          "apca": 84.2
+        },
+        {
+          "text": "--ant-color-text-tertiary",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.35,
+          "apca": 61
+        },
+        {
+          "text": "--ant-color-text-quaternary",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.83,
+          "apca": 34.4
+        },
+        {
+          "text": "--ant-color-primary-text-hover",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.98,
+          "apca": 56.1
+        },
+        {
+          "text": "--ant-color-primary-text",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.1,
+          "apca": 67.4
+        },
+        {
+          "text": "--ant-color-primary-text-active",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.15,
+          "apca": 79.8
+        },
+        {
+          "text": "--ant-color-success-text-hover",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.92,
+          "apca": 36.5
+        },
+        {
+          "text": "--ant-color-success-text",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.26,
+          "apca": 44.2
+        },
+        {
+          "text": "--ant-color-success-text-active",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.46,
+          "apca": 61.7
+        },
+        {
+          "text": "--ant-color-error-text-hover",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.56,
+          "apca": 49.6
+        },
+        {
+          "text": "--ant-color-error-text",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.26,
+          "apca": 58.7
+        },
+        {
+          "text": "--ant-color-error-text-active",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.61,
+          "apca": 70.6
+        },
+        {
+          "text": "--ant-color-warning-text-hover",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.57,
+          "apca": 26.1
+        },
+        {
+          "text": "--ant-color-warning-text",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.9,
+          "apca": 35.8
+        },
+        {
+          "text": "--ant-color-warning-text-active",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.86,
+          "apca": 54.5
+        },
+        {
+          "text": "--ant-color-info-text-hover",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.98,
+          "apca": 56.1
+        },
+        {
+          "text": "--ant-color-info-text",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.1,
+          "apca": 67.4
+        },
+        {
+          "text": "--ant-color-info-text-active",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.15,
+          "apca": 79.8
+        },
+        {
+          "text": "--ant-color-fill-content",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.14,
+          "apca": 0
+        },
+        {
+          "text": "--ant-color-fill-content-hover",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.41,
+          "apca": 20
+        },
+        {
+          "text": "--ant-color-text-heading",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5
+        },
+        {
+          "text": "--ant-color-text-label",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.97,
+          "apca": 84.2
+        },
+        {
+          "text": "--ant-color-text-description",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.35,
+          "apca": 61
+        },
+        {
+          "text": "--ant-color-text-light-solid",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1,
+          "apca": 0
+        },
+        {
+          "text": "--ant-progress-circle-text-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5
+        },
+        {
+          "text": "--ant-tag-solid-text-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1,
+          "apca": 0
+        },
+        {
+          "text": "--ant-cmp-steps-item-content-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.26,
+          "apca": 58.7
+        },
+        {
+          "text": "--ant-cmp-steps-item-icon-text-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.26,
+          "apca": 58.7
+        },
+        {
+          "text": "--ant-cmp-steps-item-text-hover-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.56,
+          "apca": 49.6
+        },
+        {
+          "text": "--ant-cmp-steps-item-icon-text-hover-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.56,
+          "apca": 49.6
+        },
+        {
+          "text": "--ant-cmp-steps-item-content-active-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.26,
+          "apca": 58.7
+        },
+        {
+          "text": "--ant-cmp-steps-item-icon-active-text-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.26,
+          "apca": 58.7
+        },
+        {
+          "text": "--ant-btn-text-color",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1,
+          "apca": 0
+        },
+        {
+          "text": "--ant-btn-text-color-hover",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5
+        },
+        {
+          "text": "--ant-btn-text-color-active",
+          "background": "--ant-calendar-full-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5
+        }
+      ]
+    },
+    "dark": null,
+    "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz"
   }
 }

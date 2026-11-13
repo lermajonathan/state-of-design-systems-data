@@ -38,7 +38,8 @@
     "C: only 0 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (4 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no semantic text/background token pair in the 1 .css file(s) of the package (tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -330,5 +331,12 @@
     "pages": [],
     "bundles": 0,
     "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 1,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz"
   }
 }

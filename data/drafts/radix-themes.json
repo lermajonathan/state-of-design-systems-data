@@ -41,7 +41,8 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 0 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 10 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: pair names found but their values did not resolve to plain colours: unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -366,5 +367,32 @@
     "pages": [],
     "bundles": 0,
     "source": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 190,
+    "light": null,
+    "dark": {
+      "mean_ratio": 2.14,
+      "pairs": [
+        {
+          "text": "--text-field-selection-color",
+          "background": "--base-menu-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.49,
+          "apca": 0
+        },
+        {
+          "text": "--text-field-focus-color",
+          "background": "--base-menu-bg",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 2.79,
+          "apca": -19.3
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz"
   }
 }

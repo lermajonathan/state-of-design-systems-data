@@ -22,6 +22,7 @@
   "review": [
     "C: matched by name only; check that each component is stable and documented before scoring",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: pair names found but their values did not resolve to plain colours: unread by this method, not zero",
     "repo checks missing: no public repository at the capture date"
   ],
   "tokens": {
@@ -278,6 +279,13 @@
     "level": null,
     "pages": [],
     "bundles": 0,
+    "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 5,
+    "light": null,
+    "dark": null,
     "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
   }
 }

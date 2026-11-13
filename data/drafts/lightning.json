@@ -41,7 +41,8 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero"
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: pair names found but their values did not resolve to plain colours: unread by this method, not zero"
   ],
   "D4": {
     "level": "none",
@@ -402,5 +403,12 @@
     "pages": [],
     "bundles": 0,
     "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 218,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
   }
 }

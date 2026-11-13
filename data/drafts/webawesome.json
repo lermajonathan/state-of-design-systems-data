@@ -52,7 +52,8 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (4 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: 2 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers"
+    "E4: 2 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
+    "A1: no semantic text/background token pair in the 62 .css file(s) of the package (tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -430,5 +431,12 @@
     ],
     "bundles": 124,
     "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 62,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz"
   }
 }

@@ -41,7 +41,8 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 1 of 10 sample components have a page in the repository files (1 with accessibility guidance); the other 9 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
-    "E4: no localisation page in the repository files but 20 locale bundle file(s) in the package; the documentation site may have one, so this is unread, not zero"
+    "E4: no localisation page in the repository files but 20 locale bundle file(s) in the package; the documentation site may have one, so this is unread, not zero",
+    "A1: no semantic text/background token pair in the 243 .css file(s) of the package (tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "none",
@@ -424,5 +425,12 @@
     "pages": [],
     "bundles": 20,
     "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 243,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz"
   }
 }
