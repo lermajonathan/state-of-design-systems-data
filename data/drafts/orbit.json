@@ -63,5 +63,16 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "E3": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/05-development/02-utilities/02-rtl-languages.mdx",
+        "note": "Documentation page on RTL languages."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

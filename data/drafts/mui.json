@@ -92,5 +92,16 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "E3": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/customization/right-to-left/right-to-left.md",
+        "note": "Documentation page on right-to-left."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

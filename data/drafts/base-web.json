@@ -60,5 +60,16 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "E3": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/uber/baseweb/blob/ed21081e33f7db2770922b4e04d16dcf5bbdfa85/documentation-site/pages/guides/bidirectionality.mdx",
+        "note": "Guide on bidirectionality."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

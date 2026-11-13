@@ -58,5 +58,16 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "E3": {
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/content/docs/components/base/direction.mdx",
+        "note": "Documentation page on direction."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }

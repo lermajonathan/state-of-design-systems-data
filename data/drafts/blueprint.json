@@ -73,5 +73,27 @@
     "checked": "2026-11-13",
     "note": "File names only. Not read: who the files are for (maintainers or users of the system), whether the llms.txt is served by the documentation site, and whether the MCP server is official and published.",
     "confirmed": false
+  },
+  "B1": {
+    "level": "dtcg",
+    "evidence": [
+      {
+        "url": "https://github.com/palantir/blueprint/blob/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/packages/core/src/design-tokens/tokens/base/intent.tokens.json",
+        "note": "Token file with `$value` and `$type`."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "B5": {
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/palantir/blueprint/blob/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/packages/core/src/design-tokens/sd.config.ts",
+        "note": "Style Dictionary build file in the repository."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
   }
 }
