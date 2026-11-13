@@ -61,6 +61,13 @@
     "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
   },
   "review": [
-    "A2: inferred ci (jest-axe imported in scripts/jest/setup.js, tests run by .github/workflows/_build.yml); confirm that file runs in that workflow"
-  ]
+    "A2: inferred ci (jest-axe imported in scripts/jest/setup.js, tests run by .github/workflows/_build.yml); confirm that file runs in that workflow",
+    "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 43.19.0"
+  ],
+  "D4": {
+    "level": "none",
+    "file": null,
+    "version": "43.19.0",
+    "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
+  }
 }

@@ -44,5 +44,11 @@
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services"
-  ]
+  ],
+  "D4": {
+    "level": "covers_latest",
+    "file": "CHANGELOG.md",
+    "version": "2.5.0",
+    "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
+  }
 }

@@ -35,5 +35,11 @@
     "A2: inferred ci (@storybook/addon-a11y imported in .storybook/vitest.setup.ts, tests run by .github/workflows/chromatic-pr.yml); confirm that file runs in that workflow",
     "A4: nothing found in the main package; it may re-export other packages that carry the styles",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
-  ]
+  ],
+  "D4": {
+    "level": "covers_latest",
+    "file": "packages/wonder-blocks-banner/CHANGELOG.md",
+    "version": "11.7.13",
+    "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
+  }
 }

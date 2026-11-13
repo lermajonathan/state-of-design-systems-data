@@ -38,5 +38,11 @@
   "review": [
     "A2: inferred ci (jest-axe imported in vitest.setup.ts, tests run by .github/workflows/preview-build.yml); confirm that file runs in that workflow",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
-  ]
+  ],
+  "D4": {
+    "level": "covers_latest",
+    "file": "CHANGELOG.en-US.md",
+    "version": "6.7.0",
+    "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee"
+  }
 }

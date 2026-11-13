@@ -38,5 +38,11 @@
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
-  ]
+  ],
+  "D4": {
+    "level": "covers_latest",
+    "file": "packages/orbit-components/CHANGELOG.md",
+    "version": "27.7.0",
+    "source": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d"
+  }
 }

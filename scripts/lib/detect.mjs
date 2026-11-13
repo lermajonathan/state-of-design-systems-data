@@ -75,3 +75,17 @@ export function detectDecisionRecords(paths) {
   const roadmap = paths.filter((p) => ROADMAP.test(p));
   return { level: roadmap.length > 0 ? 'roadmap' : 'none', files: roadmap };
 }
+
+export const CHANGELOG_FILE = /(^|\/)(changelog|changes|history|release-notes)((\.[A-Za-z-]+)*\.(md|mdx|txt|rst))?$/i;
+
+const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/** D4: 'covers_latest' when a changelog file names the latest stable version, 'exists' when one is
+ *  present without it, else 'none'. Only changelog files in the repository are read here. */
+export function detectChangelog(files, version) {
+  const exact = new RegExp(`(?<![\\d.])v?${escape(version)}(?![\\d]|\\.\\d)`);
+  const hit = files.find((f) => exact.test(f.text));
+  if (hit) return { level: 'covers_latest', file: hit.path };
+  if (files.length > 0) return { level: 'exists', file: files[0].path };
+  return { level: 'none', file: null };
+}

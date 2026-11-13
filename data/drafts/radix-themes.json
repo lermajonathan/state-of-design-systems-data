@@ -39,5 +39,11 @@
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
-  ]
+  ],
+  "D4": {
+    "level": "covers_latest",
+    "file": "packages/radix-ui-themes/CHANGELOG.md",
+    "version": "3.3.0",
+    "source": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566"
+  }
 }

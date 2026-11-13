@@ -39,6 +39,13 @@
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
+    "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 5.3.9",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
-  ]
+  ],
+  "D4": {
+    "level": "none",
+    "file": null,
+    "version": "5.3.9",
+    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2"
+  }
 }

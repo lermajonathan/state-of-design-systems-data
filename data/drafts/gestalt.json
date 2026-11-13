@@ -53,5 +53,11 @@
   },
   "review": [
     "A2: inferred ci (@axe-core/playwright imported in playwright/accessibility/expectAccessiblePage.ts, tests run by .github/workflows/ci.yml); confirm that file runs in that workflow"
-  ]
+  ],
+  "D4": {
+    "level": "covers_latest",
+    "file": "CHANGELOG.md",
+    "version": "177.0.12",
+    "source": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec"
+  }
 }

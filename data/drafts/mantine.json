@@ -43,6 +43,13 @@
     "source": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9"
   },
   "review": [
-    "A2: inferred ci (jest-axe imported in packages/@mantine-tests/core/src/axe.tsx, tests run by .github/workflows/npm_test.yml); confirm that file runs in that workflow"
-  ]
+    "A2: inferred ci (jest-axe imported in packages/@mantine-tests/core/src/axe.tsx, tests run by .github/workflows/npm_test.yml); confirm that file runs in that workflow",
+    "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.8.0"
+  ],
+  "D4": {
+    "level": "exists",
+    "file": "CHANGELOG.md",
+    "version": "9.8.0",
+    "source": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9"
+  }
 }

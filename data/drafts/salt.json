@@ -39,5 +39,11 @@
   },
   "review": [
     "A2: inferred ci (axe-core imported in test/browser/accessibility.tsx, tests run by .github/workflows/browsers-cron.yml); confirm that file runs in that workflow"
-  ]
+  ],
+  "D4": {
+    "level": "covers_latest",
+    "file": "packages/core/CHANGELOG.md",
+    "version": "1.75.0",
+    "source": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888"
+  }
 }

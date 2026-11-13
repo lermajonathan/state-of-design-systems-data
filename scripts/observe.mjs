@@ -8,7 +8,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { detectA11yCi, detectContributing, detectDecisionRecords, detectMediaFeatures } from './lib/detect.mjs';
+import { CHANGELOG_FILE, detectA11yCi, detectChangelog, detectContributing, detectDecisionRecords, detectMediaFeatures } from './lib/detect.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const args = process.argv.slice(2);
@@ -53,8 +53,12 @@ function draftRepo(capture) {
   const manifests = readText(dir, paths.filter((p) => /(^|\/)package\.json$/.test(p)));
   const TEST_FILE = /(\.(test|spec)\.[cm]?[jt]sx?$|__tests__\/|(^|\/)(e2e|playwright|cypress|tests?|testing|test-utils|a11y)\/.+\.[cm]?[jt]sx?$|(setup|vitest|jest)[^\/]*\.[cm]?[jt]s$|(accessib|a11y|axe)[^\/]*\.[cm]?[jt]sx?$)/;
   const testFiles = readText(dir, paths.filter((p) => TEST_FILE.test(p)).slice(0, 4000));
+  // Newest entries come first in a changelog, so the top of each file is enough.
+  const changelogs = paths.filter((p) => CHANGELOG_FILE.test(p) && statSync(`${dir}/${p}`).isFile())
+    .slice(0, 40).map((p) => ({ path: p, text: readFileSync(`${dir}/${p}`, 'utf8').slice(0, 400_000) }));
   const out = {
     A2: { ...detectA11yCi({ workflows, manifests, testFiles }), source: `${capture.repository}/tree/${capture.commit}` },
+    D4: { ...detectChangelog(changelogs, capture.version), version: capture.version, source: `${capture.repository}/tree/${capture.commit}` },
     D5: { ...detectContributing(paths), source: `${capture.repository}/tree/${capture.commit}` },
     D6: { ...detectDecisionRecords(paths), source: `${capture.repository}/tree/${capture.commit}` },
   };
@@ -71,6 +75,7 @@ function reviewFlags(draft) {
   if (draft.A4 && !draft.A4.reduced_motion && !draft.A4.color_scheme && !draft.A4.forced_colors) {
     flags.push('A4: nothing found in the main package; it may re-export other packages that carry the styles');
   }
+  if (draft.D4 && draft.D4.level !== 'covers_latest') flags.push(`D4: ${draft.D4.level} in the repository files; release notes may live in GitHub releases or the documentation site, check there for ${draft.D4.version}`);
   if (draft.D6?.level === 'none') flags.push('D6: only directory and file names were checked; look for a decision log in the documentation site');
   if (draft.A2 === undefined) flags.push('repo checks missing: no public repository at the capture date');
   return flags;

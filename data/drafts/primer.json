@@ -74,5 +74,11 @@
   },
   "review": [
     "A2: inferred ci (axe-core imported in e2e/global.d.ts, tests run by .github/workflows/aat-reports.yml); confirm that file runs in that workflow"
-  ]
+  ],
+  "D4": {
+    "level": "covers_latest",
+    "file": "CHANGELOG.md",
+    "version": "38.45.0",
+    "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
+  }
 }

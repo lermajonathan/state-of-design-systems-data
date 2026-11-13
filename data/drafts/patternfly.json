@@ -38,5 +38,11 @@
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
-  ]
+  ],
+  "D4": {
+    "level": "covers_latest",
+    "file": "packages/react-code-editor/CHANGELOG.md",
+    "version": "6.7.0",
+    "source": "https://github.com/patternfly/patternfly-react/tree/75b6b802bd91ee4bd622bfb0d7986747a2c36110"
+  }
 }

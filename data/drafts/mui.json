@@ -51,6 +51,13 @@
     "source": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce"
   },
   "review": [
-    "A2: inferred ci (axe-core imported in scripts/a11yScorecard/axe.mjs, tests run by .circleci/config.yml); confirm that file runs in that workflow"
-  ]
+    "A2: inferred ci (axe-core imported in scripts/a11yScorecard/axe.mjs, tests run by .circleci/config.yml); confirm that file runs in that workflow",
+    "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.5.0"
+  ],
+  "D4": {
+    "level": "exists",
+    "file": "CHANGELOG.md",
+    "version": "9.5.0",
+    "source": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce"
+  }
 }
