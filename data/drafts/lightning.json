@@ -37,6 +37,13 @@
   },
   "review": [
     "A2: inferred ci (@axe-core/playwright imported in __tests__/a11y/ava.test-template.js, tests run by .github/workflows/a11y.yml); confirm that file runs in that workflow",
+    "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 2.264.3",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
-  ]
+  ],
+  "D4": {
+    "level": "none",
+    "file": null,
+    "version": "2.264.3",
+    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
+  }
 }

@@ -33,5 +33,11 @@
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
-  ]
+  ],
+  "D4": {
+    "level": "covers_latest",
+    "file": "packages/shadcn/CHANGELOG.md",
+    "version": "4.23.0",
+    "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
+  }
 }

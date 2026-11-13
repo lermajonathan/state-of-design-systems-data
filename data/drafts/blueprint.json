@@ -38,6 +38,13 @@
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 6.22.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
-  ]
+  ],
+  "D4": {
+    "level": "exists",
+    "file": "CHANGELOG.md",
+    "version": "6.22.0",
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
+  }
 }

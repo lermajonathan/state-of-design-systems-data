@@ -56,6 +56,13 @@
     "source": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba"
   },
   "review": [
-    "A2: inferred ci (jest-axe imported in config/jest-config-carbon/setup/setup.js, tests run by .github/workflows/automerge.yml); confirm that file runs in that workflow"
-  ]
+    "A2: inferred ci (jest-axe imported in config/jest-config-carbon/setup/setup.js, tests run by .github/workflows/automerge.yml); confirm that file runs in that workflow",
+    "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 1.120.0"
+  ],
+  "D4": {
+    "level": "exists",
+    "file": "packages/web-components/CHANGELOG.md",
+    "version": "1.120.0",
+    "source": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba"
+  }
 }

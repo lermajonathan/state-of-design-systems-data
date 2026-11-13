@@ -42,5 +42,11 @@
   "review": [
     "A2: inferred ci (@axe-core/playwright imported in packages/web/src/components/gcds-alert/test/gcds-alert.e2e.ts, tests run by .github/workflows/run-tests.yml); confirm that file runs in that workflow",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
-  ]
+  ],
+  "D4": {
+    "level": "covers_latest",
+    "file": "CHANGELOG.md",
+    "version": "1.7.0",
+    "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
+  }
 }

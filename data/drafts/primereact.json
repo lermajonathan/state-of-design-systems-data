@@ -32,6 +32,13 @@
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
-    "A4: nothing found in the main package; it may re-export other packages that carry the styles"
-  ]
+    "A4: nothing found in the main package; it may re-export other packages that carry the styles",
+    "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 11.2.3"
+  ],
+  "D4": {
+    "level": "exists",
+    "file": "CHANGELOG.md",
+    "version": "11.2.3",
+    "source": "https://github.com/primefaces/primereact/tree/5cd9b145ce7d8b498e745002624ba958f307897e"
+  }
 }

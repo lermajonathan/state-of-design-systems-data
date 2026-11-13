@@ -61,5 +61,11 @@
     ],
     "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
   },
-  "review": []
+  "review": [],
+  "D4": {
+    "level": "covers_latest",
+    "file": "CHANGELOG.md",
+    "version": "1.6.0",
+    "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
+  }
 }

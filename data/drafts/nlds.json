@@ -43,6 +43,13 @@
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.0.16",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
-  ]
+  ],
+  "D4": {
+    "level": "exists",
+    "file": "documentation/CHANGELOG.md",
+    "version": "9.0.16",
+    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
+  }
 }

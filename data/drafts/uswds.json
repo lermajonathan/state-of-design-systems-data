@@ -38,6 +38,13 @@
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 3.14.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
-  ]
+  ],
+  "D4": {
+    "level": "none",
+    "file": null,
+    "version": "3.14.0",
+    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5"
+  }
 }

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { detectMediaFeatures, detectA11yCi, detectContributing, detectDecisionRecords } from '../scripts/lib/detect.mjs';
+import { detectMediaFeatures, detectA11yCi, detectContributing, detectDecisionRecords, detectChangelog, CHANGELOG_FILE } from '../scripts/lib/detect.mjs';
 
 const file = (path, text) => ({ path, text });
 
@@ -124,4 +124,32 @@ test('A2 does not treat a build or lint command as a test run', () => {
     testFiles: [file('src/a.test.tsx', "import { axe } from 'jest-axe'")],
   });
   assert.equal(found.level, 'present');
+});
+
+test('D4 covers_latest when a changelog names the latest stable version', () => {
+  const found = detectChangelog([file('packages/react/CHANGELOG.md', '## 38.45.0\n- fix\n## 38.44.0')], '38.45.0');
+  assert.deepEqual([found.level, found.file], ['covers_latest', 'packages/react/CHANGELOG.md']);
+});
+
+test('D4 matches a version with a v prefix and does not match a longer version', () => {
+  assert.equal(detectChangelog([file('CHANGELOG.md', '## v2.5.0')], '2.5.0').level, 'covers_latest');
+  assert.equal(detectChangelog([file('CHANGELOG.md', '## 12.5.0')], '2.5.0').level, 'exists');
+  assert.equal(detectChangelog([file('CHANGELOG.md', '## 2.5.01')], '2.5.0').level, 'exists');
+});
+
+test('D4 is exists when a changelog is present but does not name the latest version', () => {
+  assert.equal(detectChangelog([file('CHANGELOG.md', '## 1.0.0')], '1.1.0').level, 'exists');
+});
+
+test('D4 is none when there is no changelog file', () => {
+  assert.deepEqual(detectChangelog([], '1.0.0'), { level: 'none', file: null });
+});
+
+test('changelog file names: documents only, not source files that share the name', () => {
+  for (const ok of ['CHANGELOG.md', 'packages/react/CHANGELOG.md', 'CHANGELOG.en-US.md', 'HISTORY.md', 'release-notes.md', 'CHANGELOG']) {
+    assert.equal(CHANGELOG_FILE.test(ok), true, ok);
+  }
+  for (const no of ['.dumi/theme/ChangeLog.tsx', 'docs/release.md', 'scripts/releases.js', 'src/changes.ts']) {
+    assert.equal(CHANGELOG_FILE.test(no), false, no);
+  }
 });

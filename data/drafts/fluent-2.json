@@ -149,6 +149,13 @@
   },
   "review": [
     "A2: inferred ci (jest-axe imported in packages/charts/react-charting/UnitTests/HeatMapChartUT.test.tsx, tests run by .github/workflows/pr-vrt.yml); confirm that file runs in that workflow",
-    "A4: nothing found in the main package; it may re-export other packages that carry the styles"
-  ]
+    "A4: nothing found in the main package; it may re-export other packages that carry the styles",
+    "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.75.2"
+  ],
+  "D4": {
+    "level": "exists",
+    "file": "apps/perf-test/CHANGELOG.md",
+    "version": "9.75.2",
+    "source": "https://github.com/microsoft/fluentui/tree/f9720c35ba893c9630f4c0389d07dc6d6fd6068d"
+  }
 }

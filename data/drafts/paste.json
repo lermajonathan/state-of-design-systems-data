@@ -34,5 +34,11 @@
   },
   "review": [
     "A4: nothing found in the main package; it may re-export other packages that carry the styles"
-  ]
+  ],
+  "D4": {
+    "level": "covers_latest",
+    "file": "packages/paste-core/core-bundle/CHANGELOG.md",
+    "version": "21.5.0",
+    "source": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85"
+  }
 }

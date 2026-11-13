@@ -33,6 +33,13 @@
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 18.5.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
-  ]
+  ],
+  "D4": {
+    "level": "exists",
+    "file": "CHANGELOG.md",
+    "version": "18.5.0",
+    "source": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f"
+  }
 }

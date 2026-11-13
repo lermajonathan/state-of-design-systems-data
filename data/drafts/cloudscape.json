@@ -37,6 +37,13 @@
   },
   "review": [
     "A2: inferred ci (axe-core imported in src/__a11y__/a11y-page-object.ts, tests run by .github/workflows/visual-regression.yml); confirm that file runs in that workflow",
+    "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 3.0.1413",
     "D6: only directory and file names were checked; look for a decision log in the documentation site"
-  ]
+  ],
+  "D4": {
+    "level": "none",
+    "file": null,
+    "version": "3.0.1413",
+    "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b"
+  }
 }
