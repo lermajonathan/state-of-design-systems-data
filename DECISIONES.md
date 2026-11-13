@@ -28,3 +28,4 @@ Decisiones tomadas durante el trabajo, con una línea de motivo.
 | 22 | 2026-11-12 | Una dedicación al dominio público (CC0) puntúa en D1 igual que una licencia aprobada por OSI. | Es más permisiva que una licencia abierta; tratarla como «propia» penalizaría a USWDS y CMS sin razón. |
 | 23 | 2026-11-12 | En Wonder Blocks y Zendesk Garden el paquete principal es el del botón. | Publican un paquete por componente y hace falta uno para medir cadencia, ESM y tipos. |
 | 24 | 2026-11-12 | Orbit se fija en la 27.7.0 y no en la `27.7.1-alpha.0` que npm marca como `latest`. | La rúbrica mide la última versión estable. |
+| 25 | 2026-11-13 | Los resultados de los detectores automáticos se guardan como borradores en `data/drafts/` y no puntúan hasta que un revisor los confirma en `data/observations/`. | A2 solo ve la CI que menciona la herramienta directamente y A4 mira solo el paquete principal; ambos pueden subestimar. Cada borrador lleva un campo `review` con el motivo. |

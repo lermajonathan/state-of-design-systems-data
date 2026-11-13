@@ -1,6 +1,6 @@
 # Progreso
 
-Última actualización: 12 nov 2026.
+Última actualización: 13 nov 2026.
 
 ## Pieza 1: auditoría
 
@@ -8,7 +8,8 @@
 |---|---|
 | 0. Verificar candidatos y registrar la rúbrica | Hecho. Commit inicial en `main` (`02508d6`); lista confirmada y ajustes de la rúbrica en la rama `audit/measurement` |
 | 1. Scripts de captura y de puntaje, con pruebas (37) | Hecho. Commit y versión fijados para los 40 sistemas y Pance en `data/capture/` |
-| 2. Observaciones por grupos (5 grupos de 8 sistemas, más Pance) | En curso |
+| 2a. Detectores automáticos (A2, A4, D5, D6) y borradores en `data/drafts/` | Hecho el 13 nov (46 pruebas). Son borradores: no entran al puntaje hasta que un revisor los confirme en `data/observations/` |
+| 2b. Observaciones que exigen leer webs y repos (A1, A3, B1 a B5, C, D3, D4, E3 a E5) y revisión de los borradores | Pendiente |
 | 3. Mediciones renderizadas (muestra de 9) | Pendiente |
 | 4. Verificación cruzada (10 sistemas) | Pendiente |
 | 5. Consolidar datos, `SOURCES.md` y comando único | Pendiente |
@@ -16,10 +17,11 @@
 
 ## Qué sigue
 
-Cerrar el bloque 2 y revisar los avisos de `npm run build`. Después, mediciones renderizadas y verificación cruzada.
+Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las observaciones. Atlassian, Pajamas, Wix y Nord no tienen repo público: se miden solo con npm y documentación. Después, mediciones renderizadas y verificación cruzada.
 
 ## Cómo reproducir
 
 - `npm test` corre las pruebas.
+- `node scripts/observe.mjs --part tarball|repo|flags` regenera los borradores.
 - `npm run build` recalcula puntajes y tablas en `data/results/` a partir de `data/capture/` y `data/observations/`, sin red.
 - `npm run capture -- --refresh` vuelve a leer el registro de npm (cambia las versiones fijadas).

@@ -1,0 +1,44 @@
+{
+  "id": "bootstrap",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "scss/_placeholders.scss",
+        "scss/_progress.scss",
+        "scss/_reboot.scss"
+      ],
+      "color_scheme": [
+        "scss/_root.scss",
+        "dist/css/bootstrap-reboot.css",
+        "dist/css/bootstrap-reboot.min.css"
+      ],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz"
+  },
+  "A2": {
+    "level": "none",
+    "tool": null,
+    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      ".github/CONTRIBUTING.md",
+      "site/src/content/docs/guides/contribute.mdx"
+    ],
+    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2"
+  },
+  "review": [
+    "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "uswds",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": true,
+    "files": {
+      "reduced_motion": [
+        "dist/css/uswds.css",
+        "dist/css/uswds.min.css",
+        "packages/usa-nav/src/styles/_usa-nav.scss"
+      ],
+      "color_scheme": [],
+      "forced_colors": [
+        "dist/components/usa-banner.js.mjs",
+        "dist/components/usa-banner.js.umd.js",
+        "dist/css/uswds.css"
+      ]
+    },
+    "source": "https://registry.npmjs.org/@uswds/uswds/-/uswds-3.14.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "axe-playwright",
+    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

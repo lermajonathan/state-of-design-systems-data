@@ -1,0 +1,43 @@
+{
+  "id": "agds",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": true,
+    "files": {
+      "reduced_motion": [
+        "dist/usePrefersReducedMotion-1421e107.cjs.prod.js",
+        "dist/usePrefersReducedMotion-6415f5ed.cjs.dev.js",
+        "dist/usePrefersReducedMotion-acf22ca8.esm.js"
+      ],
+      "color_scheme": [],
+      "forced_colors": [
+        "button/dist/ag.ds-next-react-button.cjs.dev.js",
+        "button/dist/ag.ds-next-react-button.cjs.prod.js",
+        "button/dist/ag.ds-next-react-button.esm.js"
+      ]
+    },
+    "source": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "jest-axe",
+    "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
+  },
+  "D6": {
+    "level": "none",
+    "files": [],
+    "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
+    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+  ]
+}

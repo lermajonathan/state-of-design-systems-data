@@ -1,0 +1,40 @@
+{
+  "id": "salt",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "css/salt-core.css",
+        "dist-cjs/accordion/AccordionPanel.css.js",
+        "dist-cjs/collapsible/CollapsiblePanel.css.js"
+      ],
+      "color_scheme": [],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "axe-core",
+    "source": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888"
+  },
+  "D6": {
+    "level": "roadmap",
+    "files": [
+      "site/docs/about/roadmap.mdx"
+    ],
+    "source": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+  ]
+}

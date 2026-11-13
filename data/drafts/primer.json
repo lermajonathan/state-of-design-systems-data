@@ -1,0 +1,75 @@
+{
+  "id": "primer",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "files": {
+      "reduced_motion": [
+        "dist/Breadcrumbs/Breadcrumbs-16d81430.css",
+        "dist/Dialog/Dialog-b7da369a.css",
+        "dist/Overlay/Overlay-214d10dd.css"
+      ],
+      "color_scheme": [
+        "dist/BaseStyles-fda34843.css",
+        "dist/Token/IssueLabelToken-10cfada5.css",
+        "dist/experimental/IssueLabel/IssueLabel-2007d7e7.css"
+      ],
+      "forced_colors": [
+        "dist/ActionList/ActionList-64885d7a.css",
+        "dist/Button/ButtonBase-c8dab214.css",
+        "dist/Checkbox/Checkbox-7476a7ba.css"
+      ]
+    },
+    "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "axe-core",
+    "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "contributor-docs/CONTRIBUTING.md"
+    ],
+    "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
+  },
+  "D6": {
+    "level": "records",
+    "files": [
+      "contributor-docs/adrs",
+      "contributor-docs/adrs/adr-000-template.md",
+      "contributor-docs/adrs/adr-001-typescript.md",
+      "contributor-docs/adrs/adr-002-behavior-isolation.md",
+      "contributor-docs/adrs/adr-003-prop-norms.md",
+      "contributor-docs/adrs/adr-004-children-as-api.md",
+      "contributor-docs/adrs/adr-005-box-sx.md",
+      "contributor-docs/adrs/adr-006-drafts.md",
+      "contributor-docs/adrs/adr-007-experimental-components.md",
+      "contributor-docs/adrs/adr-008-interaction-tests.md",
+      "contributor-docs/adrs/adr-009-behavior-isolation.md",
+      "contributor-docs/adrs/adr-010-drafts-are-experimental.md",
+      "contributor-docs/adrs/adr-011-snapshot-tests.md",
+      "contributor-docs/adrs/adr-012-development-warnings.md",
+      "contributor-docs/adrs/adr-013-file-structure.md",
+      "contributor-docs/adrs/adr-014-npm-workspaces.md",
+      "contributor-docs/adrs/adr-015-internal-modules.md",
+      "contributor-docs/adrs/adr-016-css.md",
+      "contributor-docs/adrs/adr-017-interaction-tests-revisited.md",
+      "contributor-docs/adrs/adr-018-responsive-values.md",
+      "contributor-docs/adrs/adr-019-deprecating-props.md",
+      "contributor-docs/adrs/adr-020-live-regions.md",
+      "contributor-docs/adrs/adr-021-css-layers.md",
+      "contributor-docs/adrs/adr-022-css-layer-names.md",
+      "contributor-docs/adrs/adr-022-styled-react.md",
+      "contributor-docs/adrs/adr-023-stable-selectors-api.md",
+      "contributor-docs/adrs/adr-024-modular-ds.md",
+      "contributor-docs/adrs/adr-025-prop-merging.md"
+    ],
+    "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+  ]
+}

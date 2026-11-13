@@ -1,0 +1,45 @@
+{
+  "id": "mantine",
+  "A4": {
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "files": {
+      "reduced_motion": [
+        "styles.css",
+        "styles.layer.css",
+        "styles/Indicator.css"
+      ],
+      "color_scheme": [
+        "styles.css",
+        "styles.layer.css",
+        "styles/baseline.css"
+      ],
+      "forced_colors": []
+    },
+    "source": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz"
+  },
+  "A2": {
+    "level": "present",
+    "tool": "jest-axe",
+    "source": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9"
+  },
+  "D5": {
+    "present": true,
+    "files": [
+      "CONTRIBUTING.md",
+      "apps/mantine.dev/src/pages/contribute.mdx"
+    ],
+    "source": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9"
+  },
+  "D6": {
+    "level": "roadmap",
+    "files": [
+      "apps/help.mantine.dev/src/pages/q/roadmap.mdx"
+    ],
+    "source": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9"
+  },
+  "review": [
+    "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring"
+  ]
+}
