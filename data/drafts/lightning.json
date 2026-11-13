@@ -44,6 +44,12 @@
     "level": "none",
     "file": null,
     "version": "2.264.3",
-    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
+    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2",
+    "releases": {
+      "match": "stale",
+      "tag": "v2.27.2 (2025-07-10)",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/salesforce-ux/design-system/releases"
+    }
   }
 }

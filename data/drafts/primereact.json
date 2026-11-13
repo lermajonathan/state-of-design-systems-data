@@ -39,6 +39,12 @@
     "level": "exists",
     "file": "CHANGELOG.md",
     "version": "11.2.3",
-    "source": "https://github.com/primefaces/primereact/tree/5cd9b145ce7d8b498e745002624ba958f307897e"
+    "source": "https://github.com/primefaces/primereact/tree/5cd9b145ce7d8b498e745002624ba958f307897e",
+    "releases": {
+      "match": "stale",
+      "tag": "10.9.9 (2026-08-27); 11.x has no release",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/primefaces/primereact/releases"
+    }
   }
 }

@@ -63,6 +63,12 @@
     "level": "exists",
     "file": "packages/web-components/CHANGELOG.md",
     "version": "1.120.0",
-    "source": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba"
+    "source": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba",
+    "releases": {
+      "match": "exact",
+      "tag": "v11.120.0",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/carbon-design-system/carbon/releases"
+    }
   }
 }

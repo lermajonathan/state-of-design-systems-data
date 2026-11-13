@@ -45,6 +45,12 @@
     "level": "exists",
     "file": "CHANGELOG.md",
     "version": "6.22.0",
-    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88",
+    "releases": {
+      "match": "exact",
+      "tag": "@blueprintjs/core@6.22.0",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/palantir/blueprint/releases"
+    }
   }
 }

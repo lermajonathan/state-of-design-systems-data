@@ -41,6 +41,12 @@
     "level": "none",
     "file": null,
     "version": "18.2.0",
-    "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd"
+    "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd",
+    "releases": {
+      "match": "exact",
+      "tag": "@cmsgov/design-system@18.2.0",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/CMSgov/design-system/releases"
+    }
   }
 }

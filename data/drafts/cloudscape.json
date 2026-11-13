@@ -44,6 +44,12 @@
     "level": "none",
     "file": null,
     "version": "3.0.1413",
-    "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b"
+    "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b",
+    "releases": {
+      "match": "exact",
+      "tag": "3.0.1413",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/cloudscape-design/components/releases"
+    }
   }
 }

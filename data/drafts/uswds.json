@@ -45,6 +45,12 @@
     "level": "none",
     "file": null,
     "version": "3.14.0",
-    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5"
+    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5",
+    "releases": {
+      "match": "exact",
+      "tag": "v3.14.0",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/uswds/uswds/releases"
+    }
   }
 }

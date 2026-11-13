@@ -77,6 +77,12 @@
     "level": "none",
     "file": null,
     "version": "1.8.2",
-    "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015"
+    "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015",
+    "releases": {
+      "match": "recent_not_exact",
+      "tag": "@react-spectrum/s2@1.8.0",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/adobe/react-spectrum/releases"
+    }
   }
 }

@@ -46,6 +46,12 @@
     "level": "none",
     "file": null,
     "version": "5.3.9",
-    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2"
+    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2",
+    "releases": {
+      "match": "exact",
+      "tag": "v5.3.9",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/twbs/bootstrap/releases"
+    }
   }
 }

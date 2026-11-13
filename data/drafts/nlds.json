@@ -50,6 +50,12 @@
     "level": "exists",
     "file": "documentation/CHANGELOG.md",
     "version": "9.0.16",
-    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
+    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f",
+    "releases": {
+      "match": "exact",
+      "tag": "@utrecht/component-library-css@9.0.16",
+      "checked": "2026-11-13",
+      "source": "https://api.github.com/repos/nl-design-system/utrecht/releases"
+    }
   }
 }
