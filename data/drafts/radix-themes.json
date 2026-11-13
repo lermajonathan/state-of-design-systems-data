@@ -38,7 +38,8 @@
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
@@ -150,6 +151,152 @@
       "styles.css",
       "src/components/data-list.css"
     ],
+    "source": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz"
+  },
+  "C_names": {
+    "covered": 26,
+    "points": 43,
+    "mapping": {
+      "Accordion": null,
+      "Alert": {
+        "component": "callout",
+        "path": "src/components/callout.css"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "src/components/avatar.css"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "src/components/badge.css"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "button",
+        "path": "src/components/button.css"
+      },
+      "Button group": null,
+      "Card": {
+        "component": "card",
+        "path": "src/components/card.css"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "src/components/checkbox.css"
+      },
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": {
+        "component": "dropdown-menu",
+        "path": "src/components/dropdown-menu.css"
+      },
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": {
+        "component": "heading",
+        "path": "src/components/heading.css"
+      },
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": {
+        "component": "link",
+        "path": "src/components/link.css"
+      },
+      "List": null,
+      "Modal": {
+        "component": "dialog",
+        "path": "src/components/dialog.css"
+      },
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": {
+        "component": "popover",
+        "path": "src/components/popover.css"
+      },
+      "Progress bar": {
+        "component": "progress",
+        "path": "src/components/progress.css"
+      },
+      "Progress indicator": null,
+      "Quote": {
+        "component": "quote",
+        "path": "src/components/quote.css"
+      },
+      "Radio button": {
+        "component": "radio-group",
+        "path": "src/components/radio-group.css"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": {
+        "component": "segmented-control",
+        "path": "src/components/segmented-control.css"
+      },
+      "Select": {
+        "component": "select",
+        "path": "src/components/select.css"
+      },
+      "Separator": {
+        "component": "separator",
+        "path": "src/components/separator.css"
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "path": "src/components/skeleton.css"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "slider",
+        "path": "src/components/slider.css"
+      },
+      "Spinner": {
+        "component": "spinner",
+        "path": "src/components/spinner.css"
+      },
+      "Stack": null,
+      "Stepper": null,
+      "Table": {
+        "component": "table",
+        "path": "src/components/table.css"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "src/components/tabs.css"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "text-area",
+        "path": "src/components/text-area.css"
+      },
+      "Toast": null,
+      "Toggle": {
+        "component": "switch",
+        "path": "src/components/switch.css"
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "path": "src/components/tooltip.css"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "path": "src/components/visually-hidden.tsx"
+      }
+    },
+    "names_seen": 231,
     "source": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz"
   }
 }

@@ -49,7 +49,8 @@
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
@@ -165,6 +166,164 @@
       "dist/chunks/chunk.3ZKPD2O5.js",
       "dist/chunks/chunk.5H6Q5P2L.js"
     ],
+    "source": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz"
+  },
+  "C_names": {
+    "covered": 30,
+    "points": 50,
+    "mapping": {
+      "Accordion": {
+        "component": "accordion",
+        "path": "dist/components/accordion"
+      },
+      "Alert": {
+        "component": "callout",
+        "path": "dist/components/callout"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "dist/components/avatar"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "dist/components/badge"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "button",
+        "path": "dist/components/button"
+      },
+      "Button group": {
+        "component": "button-group",
+        "path": "dist/components/button-group"
+      },
+      "Card": {
+        "component": "card",
+        "path": "dist/components/card"
+      },
+      "Carousel": {
+        "component": "carousel",
+        "path": "dist/components/carousel"
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "dist/components/checkbox"
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "path": "dist/components/color-picker"
+      },
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": {
+        "component": "drawer",
+        "path": "dist/components/drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": {
+        "component": "form",
+        "path": "dist/utilities/form.d.ts"
+      },
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": {
+        "component": "icon",
+        "path": "dist/components/icon"
+      },
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": {
+        "component": "dialog",
+        "path": "dist/components/dialog"
+      },
+      "Navigation": null,
+      "Pagination": {
+        "component": "pagination",
+        "path": "dist/components/pagination"
+      },
+      "Popover": {
+        "component": "popover",
+        "path": "dist/components/popover"
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "path": "dist/components/progress-bar"
+      },
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": {
+        "component": "radio",
+        "path": "dist/components/radio"
+      },
+      "Rating": {
+        "component": "rating",
+        "path": "dist/components/rating"
+      },
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": {
+        "component": "select",
+        "path": "dist/events/select.d.ts"
+      },
+      "Separator": {
+        "component": "divider",
+        "path": "dist/components/divider"
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "path": "dist/components/skeleton"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "slider",
+        "path": "dist/components/slider"
+      },
+      "Spinner": {
+        "component": "spinner",
+        "path": "dist/components/spinner"
+      },
+      "Stack": null,
+      "Stepper": {
+        "component": "stepper",
+        "path": "dist/components/stepper"
+      },
+      "Table": null,
+      "Tabs": null,
+      "Text input": null,
+      "Textarea": {
+        "component": "textarea",
+        "path": "dist/components/textarea"
+      },
+      "Toast": {
+        "component": "toast",
+        "path": "dist/components/toast"
+      },
+      "Toggle": {
+        "component": "switch",
+        "path": "dist/components/switch"
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "path": "dist/components/tooltip"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "path": "dist/styles/utilities/visually-hidden.css"
+      }
+    },
+    "names_seen": 864,
     "source": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz"
   }
 }

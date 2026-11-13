@@ -43,7 +43,8 @@
     "A2: inferred ci (jest-axe imported in jest.config.js, tests run by .github/workflows/test.yml); confirm that file runs in that workflow",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
-    "E3: no logical property or direction selector found in the main package; the styles may come from another package"
+    "E3: no logical property or direction selector found in the main package; the styles may come from another package",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
@@ -111,6 +112,188 @@
     "present": false,
     "kinds": [],
     "files": [],
+    "source": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz"
+  },
+  "C_names": {
+    "covered": 38,
+    "points": 63,
+    "mapping": {
+      "Accordion": {
+        "component": "accordion",
+        "path": "accordion"
+      },
+      "Alert": {
+        "component": "callout",
+        "path": "callout"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "avatar"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "badge"
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "path": "breadcrumbs"
+      },
+      "Button": {
+        "component": "button",
+        "path": "button"
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "path": "src/button/ButtonGroup.stories.tsx"
+      },
+      "Card": {
+        "component": "card",
+        "path": "card"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "checkbox"
+      },
+      "Color picker": null,
+      "Combobox": {
+        "component": "combobox",
+        "path": "combobox"
+      },
+      "Date input": null,
+      "Datepicker": {
+        "component": "date-picker",
+        "path": "date-picker"
+      },
+      "Drawer": {
+        "component": "drawer",
+        "path": "drawer"
+      },
+      "Dropdown menu": {
+        "component": "dropdown-menu",
+        "path": "dropdown-menu"
+      },
+      "Empty state": null,
+      "Fieldset": {
+        "component": "fieldset",
+        "path": "fieldset"
+      },
+      "File": null,
+      "File upload": {
+        "component": "file-upload",
+        "path": "file-upload"
+      },
+      "Footer": {
+        "component": "footer",
+        "path": "footer"
+      },
+      "Form": null,
+      "Header": {
+        "component": "header",
+        "path": "header"
+      },
+      "Heading": {
+        "component": "heading",
+        "path": "heading"
+      },
+      "Hero": null,
+      "Icon": {
+        "component": "icon",
+        "path": "icon"
+      },
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": {
+        "component": "list",
+        "path": "list"
+      },
+      "Modal": {
+        "component": "modal",
+        "path": "modal"
+      },
+      "Navigation": null,
+      "Pagination": {
+        "component": "pagination",
+        "path": "pagination"
+      },
+      "Popover": {
+        "component": "popover",
+        "path": "src/_popover"
+      },
+      "Progress bar": null,
+      "Progress indicator": {
+        "component": "progress-indicator",
+        "path": "progress-indicator"
+      },
+      "Quote": null,
+      "Radio button": {
+        "component": "radio",
+        "path": "radio"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": {
+        "component": "search-input",
+        "path": "search-input"
+      },
+      "Segmented control": null,
+      "Select": {
+        "component": "select",
+        "path": "select"
+      },
+      "Separator": {
+        "component": "divider",
+        "path": "divider"
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "path": "skeleton"
+      },
+      "Skip link": {
+        "component": "skip-link",
+        "path": "skip-link"
+      },
+      "Slider": null,
+      "Spinner": {
+        "component": "loading",
+        "path": "loading"
+      },
+      "Stack": {
+        "component": "stack",
+        "path": "stack"
+      },
+      "Stepper": null,
+      "Table": {
+        "component": "table",
+        "path": "table"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "tabs"
+      },
+      "Text input": {
+        "component": "text-input",
+        "path": "text-input"
+      },
+      "Textarea": {
+        "component": "textarea",
+        "path": "textarea"
+      },
+      "Toast": null,
+      "Toggle": {
+        "component": "switch",
+        "path": "switch"
+      },
+      "Tooltip": null,
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "path": "src/a11y/VisuallyHidden.stories.tsx"
+      }
+    },
+    "names_seen": 791,
     "source": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz"
   }
 }

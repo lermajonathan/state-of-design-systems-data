@@ -74,7 +74,8 @@
   },
   "review": [
     "A2: inferred ci (axe-core imported in e2e/global.d.ts, tests run by .github/workflows/aat-reports.yml); confirm that file runs in that workflow",
-    "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2"
+    "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
@@ -195,6 +196,173 @@
       "dist/ActionBar/ActionBar-3767d551.css",
       "dist/ActionList/ActionList-64885d7a.css"
     ],
+    "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz"
+  },
+  "C_names": {
+    "covered": 33,
+    "points": 55,
+    "mapping": {
+      "Accordion": {
+        "component": "Details",
+        "path": "dist/Details"
+      },
+      "Alert": {
+        "component": "Banner",
+        "path": "dist/Banner"
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "path": "dist/Avatar"
+      },
+      "Badge": null,
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "path": "dist/Breadcrumbs"
+      },
+      "Button": {
+        "component": "Button",
+        "path": "dist/Button"
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "path": "dist/ButtonGroup"
+      },
+      "Card": {
+        "component": "Card",
+        "path": "dist/Card"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "Checkbox",
+        "path": "dist/Checkbox"
+      },
+      "Color picker": null,
+      "Combobox": {
+        "component": "Autocomplete",
+        "path": "dist/Autocomplete"
+      },
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": {
+        "component": "Header",
+        "path": "dist/Header"
+      },
+      "Heading": {
+        "component": "Heading",
+        "path": "dist/ActionList/Heading.d.ts"
+      },
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": {
+        "component": "Label",
+        "path": "dist/Label"
+      },
+      "Link": {
+        "component": "Link",
+        "path": "dist/Link"
+      },
+      "List": {
+        "component": "List",
+        "path": "dist/ActionList/List.js"
+      },
+      "Modal": {
+        "component": "Dialog",
+        "path": "dist/Dialog"
+      },
+      "Navigation": null,
+      "Pagination": {
+        "component": "Pagination",
+        "path": "dist/DataTable/Pagination.d.ts"
+      },
+      "Popover": {
+        "component": "Popover",
+        "path": "dist/Popover"
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "path": "dist/ProgressBar"
+      },
+      "Progress indicator": {
+        "component": "Timeline",
+        "path": "dist/Timeline"
+      },
+      "Quote": null,
+      "Radio button": {
+        "component": "Radio",
+        "path": "dist/Radio"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "path": "dist/SegmentedControl"
+      },
+      "Select": {
+        "component": "Select",
+        "path": "dist/Select"
+      },
+      "Separator": {
+        "component": "Divider",
+        "path": "dist/ActionList/Divider.d.ts"
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "path": "dist/Skeleton"
+      },
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": {
+        "component": "Spinner",
+        "path": "dist/Spinner"
+      },
+      "Stack": {
+        "component": "Stack",
+        "path": "dist/Stack"
+      },
+      "Stepper": null,
+      "Table": {
+        "component": "Table",
+        "path": "dist/DataTable/Table.d.ts"
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "path": "dist/experimental/Tabs"
+      },
+      "Text input": {
+        "component": "TextInput",
+        "path": "dist/TextInput"
+      },
+      "Textarea": {
+        "component": "Textarea",
+        "path": "dist/Textarea"
+      },
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": {
+        "component": "Tooltip",
+        "path": "dist/Tooltip"
+      },
+      "Tree view": {
+        "component": "TreeView",
+        "path": "dist/TreeView"
+      },
+      "Video": null,
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "path": "dist/_VisuallyHidden.js"
+      }
+    },
+    "names_seen": 437,
     "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz"
   }
 }

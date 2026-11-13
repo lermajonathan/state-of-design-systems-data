@@ -44,7 +44,8 @@
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
-    "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2"
+    "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
@@ -155,6 +156,176 @@
       "umd/orbit-components.min.js",
       "es/Itinerary/ItineraryBadgeList/index.js"
     ],
+    "source": "https://registry.npmjs.org/@kiwicom/orbit-components/-/orbit-components-27.7.0.tgz"
+  },
+  "C_names": {
+    "covered": 34,
+    "points": 57,
+    "mapping": {
+      "Accordion": {
+        "component": "Accordion",
+        "path": "es/Accordion"
+      },
+      "Alert": {
+        "component": "Alert",
+        "path": "es/Alert"
+      },
+      "Avatar": null,
+      "Badge": {
+        "component": "Badge",
+        "path": "es/Badge"
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "path": "es/Breadcrumbs"
+      },
+      "Button": {
+        "component": "Button",
+        "path": "es/Button"
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "path": "es/ButtonGroup"
+      },
+      "Card": {
+        "component": "Card",
+        "path": "es/Card"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "Checkbox",
+        "path": "es/Checkbox"
+      },
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": {
+        "component": "Drawer",
+        "path": "es/Drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": {
+        "component": "Header",
+        "path": "es/Card/components/Header.d.ts"
+      },
+      "Heading": {
+        "component": "Heading",
+        "path": "es/Heading"
+      },
+      "Hero": null,
+      "Icon": {
+        "component": "Icon",
+        "path": "es/Icon"
+      },
+      "Image": {
+        "component": "Image",
+        "path": "es/Skeleton/presets/Image.d.ts"
+      },
+      "Label": {
+        "component": "FormLabel",
+        "path": "es/FormLabel"
+      },
+      "Link": null,
+      "List": {
+        "component": "List",
+        "path": "es/List"
+      },
+      "Modal": {
+        "component": "Modal",
+        "path": "es/Modal"
+      },
+      "Navigation": null,
+      "Pagination": {
+        "component": "Pagination",
+        "path": "es/Pagination"
+      },
+      "Popover": {
+        "component": "Popover",
+        "path": "es/Popover"
+      },
+      "Progress bar": null,
+      "Progress indicator": {
+        "component": "Timeline",
+        "path": "es/Timeline"
+      },
+      "Quote": null,
+      "Radio button": {
+        "component": "Radio",
+        "path": "es/Radio"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": {
+        "component": "Select",
+        "path": "es/Select"
+      },
+      "Separator": {
+        "component": "Separator",
+        "path": "es/Separator"
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "path": "es/Skeleton"
+      },
+      "Skip link": {
+        "component": "SkipLink",
+        "path": "es/SkipLink"
+      },
+      "Slider": {
+        "component": "Slider",
+        "path": "es/Slider"
+      },
+      "Spinner": {
+        "component": "Loading",
+        "path": "es/Loading"
+      },
+      "Stack": {
+        "component": "Stack",
+        "path": "es/Stack"
+      },
+      "Stepper": {
+        "component": "Stepper",
+        "path": "es/Stepper"
+      },
+      "Table": {
+        "component": "Table",
+        "path": "es/Table"
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "path": "es/Tabs"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "Textarea",
+        "path": "es/Textarea"
+      },
+      "Toast": {
+        "component": "Toast",
+        "path": "es/Toast"
+      },
+      "Toggle": {
+        "component": "Switch",
+        "path": "es/Switch"
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "path": "es/Tooltip"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 243,
     "source": "https://registry.npmjs.org/@kiwicom/orbit-components/-/orbit-components-27.7.0.tgz"
   }
 }

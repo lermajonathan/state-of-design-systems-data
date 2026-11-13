@@ -43,7 +43,8 @@
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 41 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
-    "E3: no logical property or direction selector found in the main package; the styles may come from another package"
+    "E3: no logical property or direction selector found in the main package; the styles may come from another package",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
@@ -130,6 +131,131 @@
     "present": false,
     "kinds": [],
     "files": [],
+    "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz"
+  },
+  "C_names": {
+    "covered": 19,
+    "points": 32,
+    "mapping": {
+      "Accordion": {
+        "component": "accordion",
+        "path": "dist/govuk/components/accordion"
+      },
+      "Alert": {
+        "component": "feedback",
+        "path": "dist/govuk/components/feedback"
+      },
+      "Avatar": null,
+      "Badge": {
+        "component": "tag",
+        "path": "dist/govuk/components/tag"
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "path": "dist/govuk/components/breadcrumbs"
+      },
+      "Button": {
+        "component": "button",
+        "path": "dist/govuk/components/button"
+      },
+      "Button group": {
+        "component": "button-group",
+        "path": "dist/govuk/objects/_button-group.scss"
+      },
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": {
+        "component": "date-input",
+        "path": "dist/govuk/components/date-input"
+      },
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": {
+        "component": "fieldset",
+        "path": "dist/govuk/components/fieldset"
+      },
+      "File": null,
+      "File upload": {
+        "component": "file-upload",
+        "path": "dist/govuk/components/file-upload"
+      },
+      "Footer": {
+        "component": "footer",
+        "path": "dist/govuk/components/footer"
+      },
+      "Form": null,
+      "Header": {
+        "component": "header",
+        "path": "dist/govuk/components/header"
+      },
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": {
+        "component": "label",
+        "path": "dist/govuk/components/label"
+      },
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": {
+        "component": "pagination",
+        "path": "dist/govuk/components/pagination"
+      },
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": null,
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": {
+        "component": "select",
+        "path": "dist/govuk/components/select"
+      },
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": {
+        "component": "skip-link",
+        "path": "dist/govuk/components/skip-link"
+      },
+      "Slider": null,
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": {
+        "component": "table",
+        "path": "dist/govuk/components/table"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "dist/govuk/components/tabs"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "textarea",
+        "path": "dist/govuk/components/textarea"
+      },
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "path": "dist/govuk/utilities/_visually-hidden.scss"
+      }
+    },
+    "names_seen": 215,
     "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz"
   }
 }

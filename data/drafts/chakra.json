@@ -47,7 +47,8 @@
   "review": [
     "A2: inferred ci (vitest-axe imported in vitest.setup.ts, tests run by .github/workflows/quality.yml); confirm that file runs in that workflow",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
-    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound"
+    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
@@ -163,6 +164,206 @@
       "dist/esm/preset-base.js",
       "dist/cjs/theme/layer-styles.cjs"
     ],
+    "source": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz"
+  },
+  "C_names": {
+    "covered": 44,
+    "points": 73,
+    "mapping": {
+      "Accordion": {
+        "component": "accordion",
+        "path": "dist/cjs/components/accordion"
+      },
+      "Alert": {
+        "component": "alert",
+        "path": "dist/cjs/components/alert"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "dist/cjs/components/avatar"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "dist/cjs/components/badge"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "button",
+        "path": "dist/cjs/components/button"
+      },
+      "Button group": {
+        "component": "button-group",
+        "path": "dist/cjs/components/button/button-group.cjs"
+      },
+      "Card": {
+        "component": "card",
+        "path": "dist/cjs/components/card"
+      },
+      "Carousel": {
+        "component": "carousel",
+        "path": "dist/cjs/components/carousel"
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "dist/cjs/components/checkbox"
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "path": "dist/cjs/components/color-picker"
+      },
+      "Combobox": {
+        "component": "combobox",
+        "path": "dist/cjs/components/combobox"
+      },
+      "Date input": {
+        "component": "date-input",
+        "path": "dist/cjs/components/date-input"
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "path": "dist/cjs/components/date-picker"
+      },
+      "Drawer": {
+        "component": "drawer",
+        "path": "dist/cjs/components/drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": {
+        "component": "empty-state",
+        "path": "dist/cjs/components/empty-state"
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "path": "dist/cjs/components/fieldset"
+      },
+      "File": null,
+      "File upload": {
+        "component": "file-upload",
+        "path": "dist/cjs/components/file-upload"
+      },
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": {
+        "component": "heading",
+        "path": "dist/cjs/components/heading"
+      },
+      "Hero": null,
+      "Icon": {
+        "component": "icon",
+        "path": "dist/cjs/components/icon"
+      },
+      "Image": {
+        "component": "image",
+        "path": "dist/cjs/components/image"
+      },
+      "Label": null,
+      "Link": {
+        "component": "link",
+        "path": "dist/cjs/components/link"
+      },
+      "List": {
+        "component": "list",
+        "path": "dist/cjs/components/list"
+      },
+      "Modal": {
+        "component": "dialog",
+        "path": "dist/cjs/components/dialog"
+      },
+      "Navigation": {
+        "component": "menu",
+        "path": "dist/cjs/components/menu"
+      },
+      "Pagination": {
+        "component": "pagination",
+        "path": "dist/cjs/components/pagination"
+      },
+      "Popover": {
+        "component": "popover",
+        "path": "dist/cjs/components/popover"
+      },
+      "Progress bar": {
+        "component": "progress",
+        "path": "dist/cjs/components/progress"
+      },
+      "Progress indicator": {
+        "component": "steps",
+        "path": "dist/cjs/components/steps"
+      },
+      "Quote": {
+        "component": "quote",
+        "path": "dist/cjs/components/quote"
+      },
+      "Radio button": {
+        "component": "radio-group",
+        "path": "dist/cjs/components/radio-group"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": {
+        "component": "select",
+        "path": "dist/cjs/components/select"
+      },
+      "Separator": {
+        "component": "separator",
+        "path": "dist/cjs/components/separator"
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "path": "dist/cjs/components/skeleton"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "slider",
+        "path": "dist/cjs/components/slider"
+      },
+      "Spinner": {
+        "component": "spinner",
+        "path": "dist/cjs/components/spinner"
+      },
+      "Stack": {
+        "component": "stack",
+        "path": "dist/cjs/components/stack"
+      },
+      "Stepper": null,
+      "Table": {
+        "component": "table",
+        "path": "dist/cjs/components/table"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "dist/cjs/components/tabs"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "textarea",
+        "path": "dist/cjs/components/textarea"
+      },
+      "Toast": {
+        "component": "toast",
+        "path": "dist/cjs/components/toast"
+      },
+      "Toggle": {
+        "component": "toggle",
+        "path": "dist/cjs/components/toggle"
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "path": "dist/cjs/components/tooltip"
+      },
+      "Tree view": {
+        "component": "tree-view",
+        "path": "dist/cjs/components/tree-view"
+      },
+      "Video": null,
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "path": "dist/cjs/components/visually-hidden"
+      }
+    },
+    "names_seen": 249,
     "source": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz"
   }
 }

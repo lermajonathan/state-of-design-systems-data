@@ -58,7 +58,8 @@
   "review": [
     "A2: inferred ci (jest-axe imported in config/jest-config-carbon/setup/setup.js, tests run by .github/workflows/automerge.yml); confirm that file runs in that workflow",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 1.120.0",
-    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound"
+    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "exists",
@@ -186,6 +187,185 @@
       "es/components/Slider/Slider.js",
       "es/components/TreeView/TreeNode.js"
     ],
+    "source": "https://registry.npmjs.org/@carbon/react/-/react-1.120.0.tgz"
+  },
+  "C_names": {
+    "covered": 37,
+    "points": 62,
+    "mapping": {
+      "Accordion": {
+        "component": "Accordion",
+        "path": "es/components/Accordion"
+      },
+      "Alert": {
+        "component": "Notification",
+        "path": "es/components/Notification"
+      },
+      "Avatar": null,
+      "Badge": {
+        "component": "Tag",
+        "path": "es/components/Tag"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "Button",
+        "path": "es/components/Button"
+      },
+      "Button group": null,
+      "Card": {
+        "component": "Card",
+        "path": "es/components/Card"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "Checkbox",
+        "path": "es/components/Checkbox"
+      },
+      "Color picker": null,
+      "Combobox": {
+        "component": "ComboBox",
+        "path": "es/components/ComboBox"
+      },
+      "Date input": null,
+      "Datepicker": {
+        "component": "DatePicker",
+        "path": "es/components/DatePicker"
+      },
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": {
+        "component": "FileUploader",
+        "path": "es/components/FileUploader"
+      },
+      "Footer": null,
+      "Form": {
+        "component": "Form",
+        "path": "es/components/Form"
+      },
+      "Header": {
+        "component": "Header",
+        "path": "es/components/UIShell/Header.d.ts"
+      },
+      "Heading": {
+        "component": "Heading",
+        "path": "es/components/Heading"
+      },
+      "Hero": null,
+      "Icon": {
+        "component": "Icon",
+        "path": "es/components/Icon"
+      },
+      "Image": null,
+      "Label": {
+        "component": "FormLabel",
+        "path": "es/components/FormLabel"
+      },
+      "Link": {
+        "component": "Link",
+        "path": "es/components/Link"
+      },
+      "List": {
+        "component": "list",
+        "path": "scss/components/list"
+      },
+      "Modal": {
+        "component": "Modal",
+        "path": "es/components/Modal"
+      },
+      "Navigation": {
+        "component": "navigation",
+        "path": "es/internal/keyboard/navigation.d.ts"
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "path": "es/components/Pagination"
+      },
+      "Popover": {
+        "component": "Popover",
+        "path": "es/components/Popover"
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "path": "es/components/ProgressBar"
+      },
+      "Progress indicator": {
+        "component": "ProgressIndicator",
+        "path": "es/components/ProgressIndicator"
+      },
+      "Quote": null,
+      "Radio button": {
+        "component": "RadioButton",
+        "path": "es/components/RadioButton"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": {
+        "component": "Search",
+        "path": "es/components/Search"
+      },
+      "Segmented control": null,
+      "Select": {
+        "component": "Select",
+        "path": "es/components/Select"
+      },
+      "Separator": null,
+      "Skeleton": {
+        "component": "skeleton",
+        "path": "scss/utilities/_skeleton.scss"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "Slider",
+        "path": "es/components/Slider"
+      },
+      "Spinner": {
+        "component": "Loading",
+        "path": "es/components/Loading"
+      },
+      "Stack": {
+        "component": "Stack",
+        "path": "es/components/Stack"
+      },
+      "Stepper": null,
+      "Table": {
+        "component": "Table",
+        "path": "es/components/DataTable/Table.d.ts"
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "path": "es/components/Tabs"
+      },
+      "Text input": {
+        "component": "TextInput",
+        "path": "es/components/TextInput"
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "path": "es/components/TextArea"
+      },
+      "Toast": null,
+      "Toggle": {
+        "component": "Toggle",
+        "path": "es/components/Toggle"
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "path": "es/components/Tooltip"
+      },
+      "Tree view": {
+        "component": "TreeView",
+        "path": "es/components/TreeView"
+      },
+      "Video": null,
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "path": "scss/utilities/_visually-hidden.scss"
+      }
+    },
+    "names_seen": 462,
     "source": "https://registry.npmjs.org/@carbon/react/-/react-1.120.0.tgz"
   }
 }

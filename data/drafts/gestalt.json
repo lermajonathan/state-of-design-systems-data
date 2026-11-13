@@ -52,7 +52,8 @@
     "source": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec"
   },
   "review": [
-    "A2: inferred ci (@axe-core/playwright imported in playwright/accessibility/expectAccessiblePage.ts, tests run by .github/workflows/ci.yml); confirm that file runs in that workflow"
+    "A2: inferred ci (@axe-core/playwright imported in playwright/accessibility/expectAccessiblePage.ts, tests run by .github/workflows/ci.yml); confirm that file runs in that workflow",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
@@ -147,6 +148,173 @@
       "dist/gestalt.es.js",
       "dist/gestalt.js"
     ],
+    "source": "https://registry.npmjs.org/gestalt/-/gestalt-177.0.12.tgz"
+  },
+  "C_names": {
+    "covered": 33,
+    "points": 55,
+    "mapping": {
+      "Accordion": {
+        "component": "Accordion",
+        "path": "dist/Accordion.d.ts"
+      },
+      "Alert": {
+        "component": "Message",
+        "path": "dist/List/Message.d.ts"
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "path": "dist/Avatar.d.ts"
+      },
+      "Badge": {
+        "component": "Badge",
+        "path": "dist/Badge.d.ts"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "Button",
+        "path": "dist/Button.d.ts"
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "path": "dist/ButtonGroup.d.ts"
+      },
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": {
+        "component": "Checkbox",
+        "path": "dist/Checkbox.d.ts"
+      },
+      "Color picker": {
+        "component": "ColorPicker",
+        "path": "dist/ButtonToggle/ColorPicker.d.ts"
+      },
+      "Combobox": {
+        "component": "ComboBox",
+        "path": "dist/ComboBox.d.ts"
+      },
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": {
+        "component": "Fieldset",
+        "path": "dist/Fieldset.d.ts"
+      },
+      "File": null,
+      "File upload": null,
+      "Footer": {
+        "component": "Footer",
+        "path": "dist/BannerCallout/Footer.d.ts"
+      },
+      "Form": null,
+      "Header": {
+        "component": "Header",
+        "path": "dist/ModalAlert/Header.d.ts"
+      },
+      "Heading": {
+        "component": "Heading",
+        "path": "dist/Heading.d.ts"
+      },
+      "Hero": null,
+      "Icon": {
+        "component": "Icon",
+        "path": "dist/Icon.d.ts"
+      },
+      "Image": {
+        "component": "Image",
+        "path": "dist/Image.d.ts"
+      },
+      "Label": {
+        "component": "Label",
+        "path": "dist/Label.d.ts"
+      },
+      "Link": {
+        "component": "Link",
+        "path": "dist/Link.d.ts"
+      },
+      "List": {
+        "component": "List",
+        "path": "dist/List.d.ts"
+      },
+      "Modal": {
+        "component": "Modal",
+        "path": "dist/Modal.d.ts"
+      },
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": {
+        "component": "Popover",
+        "path": "dist/Popover.d.ts"
+      },
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": {
+        "component": "RadioButton",
+        "path": "dist/RadioGroup/RadioButton.d.ts"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "path": "dist/SegmentedControl.d.ts"
+      },
+      "Select": {
+        "component": "Dropdown",
+        "path": "dist/Dropdown.d.ts"
+      },
+      "Separator": {
+        "component": "Divider",
+        "path": "dist/Divider.d.ts"
+      },
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": {
+        "component": "Spinner",
+        "path": "dist/Spinner.d.ts"
+      },
+      "Stack": null,
+      "Stepper": null,
+      "Table": {
+        "component": "Table",
+        "path": "dist/Table.d.ts"
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "path": "dist/Tabs.d.ts"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "TextArea",
+        "path": "dist/TextArea.d.ts"
+      },
+      "Toast": {
+        "component": "Toast",
+        "path": "dist/Toast.d.ts"
+      },
+      "Toggle": {
+        "component": "Switch",
+        "path": "dist/Switch.d.ts"
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "path": "dist/Tooltip.d.ts"
+      },
+      "Tree view": null,
+      "Video": {
+        "component": "Video",
+        "path": "dist/Video.d.ts"
+      },
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "path": "dist/accessibility/VisuallyHidden.d.ts"
+      }
+    },
+    "names_seen": 348,
     "source": "https://registry.npmjs.org/gestalt/-/gestalt-177.0.12.tgz"
   }
 }

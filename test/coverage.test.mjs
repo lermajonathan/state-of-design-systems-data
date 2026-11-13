@@ -40,3 +40,32 @@ test('lists shipped components that match a pattern left uncovered', () => {
   const r = unclaimedMatches({ Modal: null, Toggle: 'Switch' }, ['Dialog', 'Switch', 'Button'], patterns);
   assert.deepEqual(r, [{ pattern: 'Modal', component: 'Dialog' }]);
 });
+
+import { candidateMapping } from '../scripts/lib/coverage.mjs';
+
+test('candidate mapping prefers the pattern name over an alias and uses each component once', () => {
+  const found = [{ name: 'Dialog', path: 'a/Dialog' }, { name: 'Modal', path: 'a/Modal' }, { name: 'Switch', path: 'a/Switch' }];
+  const mapping = candidateMapping(found, patterns);
+  assert.equal(mapping.Modal.component, 'Modal');
+  assert.equal(mapping.Toggle.component, 'Switch');
+  assert.equal(mapping['Text input'], null);
+});
+
+test('candidate mapping keeps the path where each component was found', () => {
+  const mapping = candidateMapping([{ name: 'TextField', path: 'src/TextField/index.js' }], patterns);
+  assert.deepEqual(mapping['Text input'], { component: 'TextField', path: 'src/TextField/index.js' });
+});
+
+test('candidate mapping never maps one component to two patterns', () => {
+  const twice = [{ name: 'Popup', path: 'p' }];
+  const both = [{ name: 'Modal', aliases: ['Popup'], added: [] }, { name: 'Overlay', aliases: ['Popup'], added: [] }];
+  const mapping = candidateMapping(twice, both);
+  assert.equal(mapping.Modal.component, 'Popup');
+  assert.equal(mapping.Overlay, null);
+});
+
+test('candidate mapping works from the output of coverage', () => {
+  const mapping = candidateMapping([{ name: 'Dialog', path: 'd' }], patterns);
+  const asComponents = Object.fromEntries(Object.entries(mapping).map(([k, v]) => [k, v ? v.component : null]));
+  assert.deepEqual(coverage(asComponents, patterns).covered, ['Modal']);
+});

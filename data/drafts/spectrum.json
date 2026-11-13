@@ -78,7 +78,8 @@
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 1.8.2",
-    "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2"
+    "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "none",
@@ -209,6 +210,185 @@
       "src/ActionBar.tsx",
       "src/Breadcrumbs.tsx"
     ],
+    "source": "https://registry.npmjs.org/@react-spectrum/s2/-/s2-1.8.2.tgz"
+  },
+  "C_names": {
+    "covered": 37,
+    "points": 62,
+    "mapping": {
+      "Accordion": {
+        "component": "Accordion",
+        "path": "exports/Accordion.ts"
+      },
+      "Alert": null,
+      "Avatar": {
+        "component": "Avatar",
+        "path": "exports/Avatar.ts"
+      },
+      "Badge": {
+        "component": "Badge",
+        "path": "exports/Badge.ts"
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "path": "exports/Breadcrumbs.ts"
+      },
+      "Button": {
+        "component": "Button",
+        "path": "exports/Button.ts"
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "path": "exports/ButtonGroup.ts"
+      },
+      "Card": {
+        "component": "Card",
+        "path": "exports/Card.ts"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "Checkbox",
+        "path": "exports/Checkbox.ts"
+      },
+      "Color picker": null,
+      "Combobox": {
+        "component": "ComboBox",
+        "path": "exports/ComboBox.ts"
+      },
+      "Date input": null,
+      "Datepicker": {
+        "component": "DatePicker",
+        "path": "exports/DatePicker.ts"
+      },
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": {
+        "component": "Download",
+        "path": "illustrations/linear/Download.cjs"
+      },
+      "File upload": {
+        "component": "DropZone",
+        "path": "exports/DropZone.ts"
+      },
+      "Footer": {
+        "component": "Footer",
+        "path": "exports/Footer.ts"
+      },
+      "Form": {
+        "component": "Form",
+        "path": "exports/Form.ts"
+      },
+      "Header": {
+        "component": "Header",
+        "path": "exports/Header.ts"
+      },
+      "Heading": {
+        "component": "Heading",
+        "path": "exports/Heading.ts"
+      },
+      "Hero": null,
+      "Icon": {
+        "component": "Icon",
+        "path": "exports/Icon.ts"
+      },
+      "Image": {
+        "component": "Image",
+        "path": "exports/Image.ts"
+      },
+      "Label": null,
+      "Link": {
+        "component": "Link",
+        "path": "exports/Link.ts"
+      },
+      "List": null,
+      "Modal": {
+        "component": "Modal",
+        "path": "src/Modal.tsx"
+      },
+      "Navigation": {
+        "component": "Menu",
+        "path": "exports/Menu.ts"
+      },
+      "Pagination": null,
+      "Popover": {
+        "component": "Popover",
+        "path": "exports/Popover.ts"
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "path": "exports/ProgressBar.ts"
+      },
+      "Progress indicator": {
+        "component": "Meter",
+        "path": "exports/Meter.ts"
+      },
+      "Quote": null,
+      "Radio button": {
+        "component": "RadioGroup",
+        "path": "exports/RadioGroup.ts"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": {
+        "component": "Search",
+        "path": "illustrations/linear/Search.cjs"
+      },
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "path": "exports/SegmentedControl.ts"
+      },
+      "Select": null,
+      "Separator": {
+        "component": "Divider",
+        "path": "exports/Divider.ts"
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "path": "exports/Skeleton.ts"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "Slider",
+        "path": "exports/Slider.ts"
+      },
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": {
+        "component": "Tabs",
+        "path": "exports/Tabs.ts"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "TextArea",
+        "path": "exports/TextArea.ts"
+      },
+      "Toast": {
+        "component": "Toast",
+        "path": "exports/Toast.ts"
+      },
+      "Toggle": {
+        "component": "Switch",
+        "path": "exports/Switch.ts"
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "path": "exports/Tooltip.ts"
+      },
+      "Tree view": {
+        "component": "TreeView",
+        "path": "exports/TreeView.ts"
+      },
+      "Video": {
+        "component": "Video",
+        "path": "illustrations/linear/Video.cjs"
+      },
+      "Visually hidden": null
+    },
+    "names_seen": 1977,
     "source": "https://registry.npmjs.org/@react-spectrum/s2/-/s2-1.8.2.tgz"
   }
 }

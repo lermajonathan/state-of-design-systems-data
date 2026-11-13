@@ -41,7 +41,8 @@
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 18.2.0",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "none",
@@ -170,6 +171,134 @@
     "files": [
       "dist/css/index.css"
     ],
+    "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz"
+  },
+  "C_names": {
+    "covered": 20,
+    "points": 33,
+    "mapping": {
+      "Accordion": {
+        "component": "Accordion",
+        "path": "src/components/Accordion"
+      },
+      "Alert": {
+        "component": "Alert",
+        "path": "src/components/Alert"
+      },
+      "Avatar": null,
+      "Badge": {
+        "component": "Badge",
+        "path": "src/components/Badge"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "Button",
+        "path": "src/components/Button"
+      },
+      "Button group": null,
+      "Card": {
+        "component": "Card",
+        "path": "src/components/Card"
+      },
+      "Carousel": null,
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": {
+        "component": "Autocomplete",
+        "path": "src/components/Autocomplete"
+      },
+      "Date input": {
+        "component": "DateInput",
+        "path": "src/components/DateField/DateInput.tsx"
+      },
+      "Datepicker": null,
+      "Drawer": {
+        "component": "Drawer",
+        "path": "src/components/Drawer"
+      },
+      "Dropdown menu": {
+        "component": "DropdownMenu",
+        "path": "src/components/Dropdown/DropdownMenu.tsx"
+      },
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": {
+        "component": "form",
+        "path": "dist/preact-components/cjs/web-components/shared-attributes/form.js"
+      },
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": {
+        "component": "Label",
+        "path": "src/components/Label"
+      },
+      "Link": null,
+      "List": {
+        "component": "List",
+        "path": "src/components/List"
+      },
+      "Modal": {
+        "component": "Dialog",
+        "path": "src/components/Dialog"
+      },
+      "Navigation": null,
+      "Pagination": {
+        "component": "Pagination",
+        "path": "src/components/Pagination"
+      },
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": null,
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": {
+        "component": "Dropdown",
+        "path": "src/components/Dropdown"
+      },
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": {
+        "component": "Spinner",
+        "path": "src/components/Spinner"
+      },
+      "Stack": null,
+      "Stepper": null,
+      "Table": {
+        "component": "Table",
+        "path": "src/components/Table"
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "path": "src/components/Tabs"
+      },
+      "Text input": {
+        "component": "TextInput",
+        "path": "src/components/TextField/TextInput.tsx"
+      },
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": {
+        "component": "Tooltip",
+        "path": "src/components/Tooltip"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 251,
     "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz"
   }
 }

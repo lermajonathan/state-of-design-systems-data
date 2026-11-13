@@ -34,7 +34,8 @@
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
     "A4: nothing found in the main package; it may re-export other packages that carry the styles",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 11.2.3",
-    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound"
+    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "exists",
@@ -114,6 +115,206 @@
       "datatable/cell/index.mjs",
       "datatable/theadcell/index.mjs"
     ],
+    "source": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz"
+  },
+  "C_names": {
+    "covered": 44,
+    "points": 73,
+    "mapping": {
+      "Accordion": {
+        "component": "accordion",
+        "path": "accordion"
+      },
+      "Alert": {
+        "component": "message",
+        "path": "message"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "avatar"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "badge"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "button",
+        "path": "button"
+      },
+      "Button group": {
+        "component": "buttongroup",
+        "path": "buttongroup"
+      },
+      "Card": {
+        "component": "card",
+        "path": "card"
+      },
+      "Carousel": {
+        "component": "carousel",
+        "path": "carousel"
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "checkbox"
+      },
+      "Color picker": null,
+      "Combobox": {
+        "component": "autocomplete",
+        "path": "autocomplete"
+      },
+      "Date input": null,
+      "Datepicker": {
+        "component": "datepicker",
+        "path": "datepicker"
+      },
+      "Drawer": {
+        "component": "drawer",
+        "path": "drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": {
+        "component": "fieldset",
+        "path": "fieldset"
+      },
+      "File": {
+        "component": "download",
+        "path": "gallery/download"
+      },
+      "File upload": {
+        "component": "fileupload",
+        "path": "fileupload"
+      },
+      "Footer": {
+        "component": "footer",
+        "path": "autocomplete/footer"
+      },
+      "Form": null,
+      "Header": {
+        "component": "header",
+        "path": "accordion/header"
+      },
+      "Heading": null,
+      "Hero": null,
+      "Icon": {
+        "component": "icon",
+        "path": "message/icon"
+      },
+      "Image": {
+        "component": "image",
+        "path": "avatar/image"
+      },
+      "Label": {
+        "component": "label",
+        "path": "label"
+      },
+      "Link": {
+        "component": "link",
+        "path": "breadcrumb/link"
+      },
+      "List": {
+        "component": "list",
+        "path": "autocomplete/list"
+      },
+      "Modal": {
+        "component": "dialog",
+        "path": "dialog"
+      },
+      "Navigation": {
+        "component": "menu",
+        "path": "menu"
+      },
+      "Pagination": {
+        "component": "pagination",
+        "path": "datatable/pagination"
+      },
+      "Popover": {
+        "component": "popover",
+        "path": "popover"
+      },
+      "Progress bar": {
+        "component": "progressbar",
+        "path": "progressbar"
+      },
+      "Progress indicator": {
+        "component": "timeline",
+        "path": "timeline"
+      },
+      "Quote": null,
+      "Radio button": {
+        "component": "radiobutton",
+        "path": "radiobutton"
+      },
+      "Rating": {
+        "component": "rating",
+        "path": "rating"
+      },
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": {
+        "component": "togglebuttongroup",
+        "path": "togglebuttongroup"
+      },
+      "Select": {
+        "component": "select",
+        "path": "select"
+      },
+      "Separator": {
+        "component": "separator",
+        "path": "breadcrumb/separator"
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "path": "skeleton"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "slider",
+        "path": "slider"
+      },
+      "Spinner": {
+        "component": "loading",
+        "path": "datatable/loading"
+      },
+      "Stack": null,
+      "Stepper": {
+        "component": "stepper",
+        "path": "stepper"
+      },
+      "Table": {
+        "component": "table",
+        "path": "datatable/table"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "tabs"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "textarea",
+        "path": "textarea"
+      },
+      "Toast": {
+        "component": "toast",
+        "path": "toast"
+      },
+      "Toggle": {
+        "component": "toggle",
+        "path": "organizationchart/toggle"
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "path": "tooltip"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": {
+        "component": "visuallyhidden",
+        "path": "visuallyhidden"
+      }
+    },
+    "names_seen": 1546,
     "source": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz"
   }
 }

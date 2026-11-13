@@ -37,7 +37,8 @@
   },
   "review": [
     "A2: inferred ci (jest-axe imported in vitest.setup.ts, tests run by .github/workflows/preview-build.yml); confirm that file runs in that workflow",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "covers_latest",
@@ -178,6 +179,182 @@
       "dist/antd.css",
       "dist/antd.min.js"
     ],
+    "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz"
+  },
+  "C_names": {
+    "covered": 36,
+    "points": 60,
+    "mapping": {
+      "Accordion": {
+        "component": "collapse",
+        "path": "es/collapse"
+      },
+      "Alert": {
+        "component": "alert",
+        "path": "es/alert"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "es/avatar"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "es/badge"
+      },
+      "Breadcrumbs": null,
+      "Button": {
+        "component": "button",
+        "path": "es/button"
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "path": "es/button/ButtonGroup.d.ts"
+      },
+      "Card": {
+        "component": "card",
+        "path": "es/card"
+      },
+      "Carousel": {
+        "component": "carousel",
+        "path": "es/carousel"
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "es/checkbox"
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "path": "es/color-picker"
+      },
+      "Combobox": {
+        "component": "auto-complete",
+        "path": "es/auto-complete"
+      },
+      "Date input": null,
+      "Datepicker": {
+        "component": "date-picker",
+        "path": "es/date-picker"
+      },
+      "Drawer": {
+        "component": "drawer",
+        "path": "es/drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": {
+        "component": "form",
+        "path": "es/form"
+      },
+      "Header": {
+        "component": "Header",
+        "path": "es/calendar/Header.d.ts"
+      },
+      "Heading": null,
+      "Hero": null,
+      "Icon": {
+        "component": "icon",
+        "path": "es/steps/style/icon.d.ts"
+      },
+      "Image": {
+        "component": "image",
+        "path": "es/image"
+      },
+      "Label": null,
+      "Link": {
+        "component": "Link",
+        "path": "es/typography/Link.d.ts"
+      },
+      "List": {
+        "component": "list",
+        "path": "es/list"
+      },
+      "Modal": {
+        "component": "modal",
+        "path": "es/modal"
+      },
+      "Navigation": {
+        "component": "menu",
+        "path": "es/menu"
+      },
+      "Pagination": {
+        "component": "pagination",
+        "path": "es/pagination"
+      },
+      "Popover": {
+        "component": "popover",
+        "path": "es/popover"
+      },
+      "Progress bar": {
+        "component": "Progress",
+        "path": "es/image/Progress.d.ts"
+      },
+      "Progress indicator": {
+        "component": "Steps",
+        "path": "es/progress/Steps.d.ts"
+      },
+      "Quote": null,
+      "Radio button": {
+        "component": "radioButton",
+        "path": "es/radio/radioButton.d.ts"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": {
+        "component": "Search",
+        "path": "es/input/Search.d.ts"
+      },
+      "Segmented control": null,
+      "Select": {
+        "component": "select",
+        "path": "es/select"
+      },
+      "Separator": {
+        "component": "divider",
+        "path": "es/divider"
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "path": "es/skeleton"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "slider",
+        "path": "es/slider"
+      },
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": {
+        "component": "table",
+        "path": "es/table"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "es/tabs"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "TextArea",
+        "path": "es/input/TextArea.d.ts"
+      },
+      "Toast": null,
+      "Toggle": {
+        "component": "switch",
+        "path": "es/switch"
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "path": "es/tooltip"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 497,
     "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz"
   }
 }

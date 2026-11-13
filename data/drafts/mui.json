@@ -53,7 +53,8 @@
   "review": [
     "A2: inferred ci (axe-core imported in scripts/a11yScorecard/axe.mjs, tests run by .circleci/config.yml); confirm that file runs in that workflow",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.5.0",
-    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound"
+    "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "exists",
@@ -181,6 +182,173 @@
       "Tooltip/Tooltip.js",
       "Tooltip/Tooltip.mjs"
     ],
+    "source": "https://registry.npmjs.org/@mui/material/-/material-9.5.0.tgz"
+  },
+  "C_names": {
+    "covered": 33,
+    "points": 55,
+    "mapping": {
+      "Accordion": {
+        "component": "Accordion",
+        "path": "Accordion"
+      },
+      "Alert": {
+        "component": "Alert",
+        "path": "Alert"
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "path": "Avatar"
+      },
+      "Badge": {
+        "component": "Badge",
+        "path": "Badge"
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "path": "Breadcrumbs"
+      },
+      "Button": {
+        "component": "Button",
+        "path": "Button"
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "path": "ButtonGroup"
+      },
+      "Card": {
+        "component": "Card",
+        "path": "Card"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "Checkbox",
+        "path": "Checkbox"
+      },
+      "Color picker": null,
+      "Combobox": {
+        "component": "Autocomplete",
+        "path": "Autocomplete"
+      },
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": {
+        "component": "Drawer",
+        "path": "Drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": {
+        "component": "Icon",
+        "path": "Icon"
+      },
+      "Image": null,
+      "Label": {
+        "component": "FormLabel",
+        "path": "FormLabel"
+      },
+      "Link": {
+        "component": "Link",
+        "path": "Link"
+      },
+      "List": {
+        "component": "List",
+        "path": "List"
+      },
+      "Modal": {
+        "component": "Modal",
+        "path": "Modal"
+      },
+      "Navigation": {
+        "component": "Menu",
+        "path": "Menu"
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "path": "Pagination"
+      },
+      "Popover": {
+        "component": "Popover",
+        "path": "Popover"
+      },
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": {
+        "component": "Radio",
+        "path": "Radio"
+      },
+      "Rating": {
+        "component": "Rating",
+        "path": "Rating"
+      },
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": {
+        "component": "ToggleButtonGroup",
+        "path": "ToggleButtonGroup"
+      },
+      "Select": {
+        "component": "Select",
+        "path": "Select"
+      },
+      "Separator": {
+        "component": "Divider",
+        "path": "Divider"
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "path": "Skeleton"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "Slider",
+        "path": "Slider"
+      },
+      "Spinner": null,
+      "Stack": {
+        "component": "Stack",
+        "path": "Stack"
+      },
+      "Stepper": {
+        "component": "Stepper",
+        "path": "Stepper"
+      },
+      "Table": {
+        "component": "Table",
+        "path": "Table"
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "path": "Tabs"
+      },
+      "Text input": null,
+      "Textarea": null,
+      "Toast": {
+        "component": "Snackbar",
+        "path": "Snackbar"
+      },
+      "Toggle": {
+        "component": "Switch",
+        "path": "Switch"
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "path": "Tooltip"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 472,
     "source": "https://registry.npmjs.org/@mui/material/-/material-9.5.0.tgz"
   }
 }

@@ -45,7 +45,9 @@
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 3.2.7",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
-    "E3: no logical property or direction selector found in the main package; the styles may come from another package"
+    "E3: no logical property or direction selector found in the main package; the styles may come from another package",
+    "C: only 117 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "exists",
@@ -137,6 +139,188 @@
     "present": false,
     "kinds": [],
     "files": [],
+    "source": "https://registry.npmjs.org/@heroui/react/-/react-3.2.7.tgz"
+  },
+  "C_names": {
+    "covered": 38,
+    "points": 63,
+    "mapping": {
+      "Accordion": {
+        "component": "accordion",
+        "path": "dist/components/accordion"
+      },
+      "Alert": {
+        "component": "alert",
+        "path": "dist/components/alert"
+      },
+      "Avatar": {
+        "component": "avatar",
+        "path": "dist/components/avatar"
+      },
+      "Badge": {
+        "component": "badge",
+        "path": "dist/components/badge"
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "path": "dist/components/breadcrumbs"
+      },
+      "Button": {
+        "component": "button",
+        "path": "dist/components/button"
+      },
+      "Button group": {
+        "component": "button-group",
+        "path": "dist/components/button-group"
+      },
+      "Card": {
+        "component": "card",
+        "path": "dist/components/card"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "checkbox",
+        "path": "dist/components/checkbox"
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "path": "dist/components/color-picker"
+      },
+      "Combobox": {
+        "component": "combo-box",
+        "path": "dist/components/combo-box"
+      },
+      "Date input": null,
+      "Datepicker": {
+        "component": "date-picker",
+        "path": "dist/components/date-picker"
+      },
+      "Drawer": {
+        "component": "drawer",
+        "path": "dist/components/drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": {
+        "component": "empty-state",
+        "path": "dist/components/empty-state"
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "path": "dist/components/fieldset"
+      },
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": {
+        "component": "form",
+        "path": "dist/components/form"
+      },
+      "Header": {
+        "component": "header",
+        "path": "dist/components/header"
+      },
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": {
+        "component": "label",
+        "path": "dist/components/label"
+      },
+      "Link": {
+        "component": "link",
+        "path": "dist/components/link"
+      },
+      "List": null,
+      "Modal": {
+        "component": "modal",
+        "path": "dist/components/modal"
+      },
+      "Navigation": {
+        "component": "menu",
+        "path": "dist/components/menu"
+      },
+      "Pagination": {
+        "component": "pagination",
+        "path": "dist/components/pagination"
+      },
+      "Popover": {
+        "component": "popover",
+        "path": "dist/components/popover"
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "path": "dist/components/progress-bar"
+      },
+      "Progress indicator": {
+        "component": "meter",
+        "path": "dist/components/meter"
+      },
+      "Quote": null,
+      "Radio button": {
+        "component": "radio",
+        "path": "dist/components/radio"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": {
+        "component": "toggle-button-group",
+        "path": "dist/components/toggle-button-group"
+      },
+      "Select": {
+        "component": "select",
+        "path": "dist/components/select"
+      },
+      "Separator": {
+        "component": "separator",
+        "path": "dist/components/separator"
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "path": "dist/components/skeleton"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "slider",
+        "path": "dist/components/slider"
+      },
+      "Spinner": {
+        "component": "spinner",
+        "path": "dist/components/spinner"
+      },
+      "Stack": null,
+      "Stepper": null,
+      "Table": {
+        "component": "table",
+        "path": "dist/components/table"
+      },
+      "Tabs": {
+        "component": "tabs",
+        "path": "dist/components/tabs"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "textarea",
+        "path": "dist/components/textarea"
+      },
+      "Toast": {
+        "component": "toast",
+        "path": "dist/components/toast"
+      },
+      "Toggle": {
+        "component": "switch",
+        "path": "dist/components/switch"
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "path": "dist/components/tooltip"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 117,
     "source": "https://registry.npmjs.org/@heroui/react/-/react-3.2.7.tgz"
   }
 }

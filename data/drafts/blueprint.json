@@ -45,7 +45,8 @@
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 6.22.0",
-    "D6: only directory and file names were checked; look for a decision log in the documentation site"
+    "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring"
   ],
   "D4": {
     "level": "exists",
@@ -189,6 +190,158 @@
       "lib/css/blueprint.css",
       "src/components/forms/_controls.scss"
     ],
+    "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz"
+  },
+  "C_names": {
+    "covered": 28,
+    "points": 47,
+    "mapping": {
+      "Accordion": {
+        "component": "collapse",
+        "path": "src/components/collapse"
+      },
+      "Alert": {
+        "component": "alert",
+        "path": "src/components/alert"
+      },
+      "Avatar": null,
+      "Badge": {
+        "component": "tag",
+        "path": "src/components/tag"
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "path": "src/components/breadcrumbs"
+      },
+      "Button": {
+        "component": "button",
+        "path": "src/components/button"
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "path": "src/components/button/ButtonGroup.stories.tsx"
+      },
+      "Card": {
+        "component": "card",
+        "path": "src/components/card"
+      },
+      "Carousel": null,
+      "Checkbox": {
+        "component": "Checkbox",
+        "path": "src/components/forms/Checkbox.stories.tsx"
+      },
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": {
+        "component": "drawer",
+        "path": "src/components/drawer"
+      },
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": {
+        "component": "FileInput",
+        "path": "src/components/forms/FileInput.stories.tsx"
+      },
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": {
+        "component": "icon",
+        "path": "src/components/icon"
+      },
+      "Image": null,
+      "Label": {
+        "component": "Label",
+        "path": "src/components/forms/Label.stories.tsx"
+      },
+      "Link": {
+        "component": "link",
+        "path": "src/components/link"
+      },
+      "List": null,
+      "Modal": {
+        "component": "dialog",
+        "path": "src/components/dialog"
+      },
+      "Navigation": {
+        "component": "menu",
+        "path": "src/components/menu"
+      },
+      "Pagination": null,
+      "Popover": {
+        "component": "popover",
+        "path": "src/components/popover"
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "path": "src/components/progress-bar"
+      },
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": {
+        "component": "RadioGroup",
+        "path": "src/components/forms/RadioGroup.stories.tsx"
+      },
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": {
+        "component": "segmented-control",
+        "path": "src/components/segmented-control"
+      },
+      "Select": null,
+      "Separator": {
+        "component": "divider",
+        "path": "src/components/divider"
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "path": "src/components/skeleton"
+      },
+      "Skip link": null,
+      "Slider": {
+        "component": "slider",
+        "path": "src/components/slider"
+      },
+      "Spinner": {
+        "component": "spinner",
+        "path": "src/components/spinner"
+      },
+      "Stack": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": {
+        "component": "tabs",
+        "path": "src/components/tabs"
+      },
+      "Text input": null,
+      "Textarea": {
+        "component": "textArea",
+        "path": "src/components/forms/textArea.test.tsx"
+      },
+      "Toast": {
+        "component": "toast",
+        "path": "src/components/toast"
+      },
+      "Toggle": {
+        "component": "Switch",
+        "path": "src/components/forms/Switch.stories.tsx"
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "path": "src/components/tooltip"
+      },
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "names_seen": 213,
     "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz"
   }
 }
