@@ -107,3 +107,21 @@ test('A2 counts a helper file that imports the tool, and a custom test runner, a
   });
   assert.deepEqual([found.level, found.via], ['ci', 'test-files']);
 });
+
+test('A2 sees test commands inside multi-line run blocks and in other CI services', () => {
+  const found = detectA11yCi({
+    workflows: [file('.circleci/config.yml', 'steps:\n  - run:\n      command: |\n        pnpm install\n        pnpm test --coverage')],
+    manifests: [file('package.json', '{"devDependencies":{"jest-axe":"^8"}}')],
+    testFiles: [file('src/a.test.tsx', "import { axe } from 'jest-axe'")],
+  });
+  assert.equal(found.level, 'ci');
+});
+
+test('A2 does not treat a build or lint command as a test run', () => {
+  const found = detectA11yCi({
+    workflows: [file('.github/workflows/ci.yml', 'run: |\n  pnpm install\n  pnpm build:lib')],
+    manifests: [file('package.json', '{"devDependencies":{"jest-axe":"^8"}}')],
+    testFiles: [file('src/a.test.tsx', "import { axe } from 'jest-axe'")],
+  });
+  assert.equal(found.level, 'present');
+});

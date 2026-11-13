@@ -49,7 +49,7 @@ function draftRepo(capture) {
   run('git', ['fetch', '-q', '--depth=1', 'origin', capture.commit], dir);
   run('git', ['checkout', '-q', 'FETCH_HEAD'], dir);
   const paths = walk(dir);
-  const workflows = readText(dir, paths.filter((p) => /^\.github\/workflows\/.+\.ya?ml$/.test(p)));
+  const workflows = readText(dir, paths.filter((p) => /^(\.github\/workflows\/.+\.ya?ml|\.circleci\/config\.ya?ml|\.gitlab-ci\.ya?ml|\.buildkite\/.+|azure-pipelines\.ya?ml|\.travis\.ya?ml)$/.test(p)));
   const manifests = readText(dir, paths.filter((p) => /(^|\/)package\.json$/.test(p)));
   const TEST_FILE = /(\.(test|spec)\.[cm]?[jt]sx?$|__tests__\/|(^|\/)(e2e|playwright|cypress|tests?|testing|test-utils|a11y)\/.+\.[cm]?[jt]sx?$|(setup|vitest|jest)[^\/]*\.[cm]?[jt]s$|(accessib|a11y|axe)[^\/]*\.[cm]?[jt]sx?$)/;
   const testFiles = readText(dir, paths.filter((p) => TEST_FILE.test(p)).slice(0, 4000));

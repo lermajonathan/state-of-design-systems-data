@@ -39,7 +39,7 @@ function scriptsRunningTools(manifests) {
 }
 
 // A workflow step that runs a test suite, directly or through a task runner.
-const RUNS_TESTS = /\brun:[^\n]*\b(?:test|tests|jest|vitest|playwright|cypress|karma)\b/;
+const RUNS_TESTS = /(?:^|[\s:|-])(?:(?:npm|yarn|pnpm|bun|ut|nx|turbo|lerna)\s+(?:run\s+)?(?:[\w@:./=-]+\s+)*?(?:test|tests)(?::[\w-]+)?\b|(?:jest|vitest|playwright\s+test|cypress\s+run|karma\s+start)\b)/m;
 
 /** A2: 'ci' when a workflow runs a tool, 'present' when only declared, else 'none'. */
 export function detectA11yCi({ workflows, manifests, testFiles = [] }) {
