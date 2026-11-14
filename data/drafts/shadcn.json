@@ -28,7 +28,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
+    "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/shadcn-ui/ui/discussions"
+      ],
+      "note": "GitHub Discussions categories: Announcements, Blocks Request, General, Ideas, Q&A, Request, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    }
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",

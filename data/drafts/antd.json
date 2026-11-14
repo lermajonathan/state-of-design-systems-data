@@ -33,7 +33,17 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee"
+    "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "records",
+      "evidence": [
+        "https://github.com/ant-design/ant-design/discussions/categories/rfcs",
+        "https://github.com/ant-design/ant-design/discussions/categories/rfcs-archive"
+      ],
+      "note": "Discussions categories \"RFCs\" (146 discussions) and \"RFCs - archive\"; examples #40221, #50592, #51919 (v6 planning). Whether each RFC records a decision with rationale is for the reviewer to open."
+    }
   },
   "review": [
     "A2: inferred ci (jest-axe imported in vitest.setup.ts, tests run by .github/workflows/preview-build.yml); confirm that file runs in that workflow",

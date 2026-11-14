@@ -40,7 +40,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5"
+    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "roadmap",
+      "evidence": [
+        "https://github.com/uswds/uswds/discussions/categories/proposals"
+      ],
+      "note": "Discussions category \"Proposals\" (proposal process, e.g. #5764, #5771) and \"USWDS: our priorities\" (#6992); no recorded decisions seen yet."
+    }
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",

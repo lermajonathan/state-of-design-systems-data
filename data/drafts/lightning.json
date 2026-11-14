@@ -33,7 +33,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
+    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/salesforce-ux/design-system/discussions"
+      ],
+      "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    }
   },
   "review": [
     "A2: inferred ci (@axe-core/playwright imported in __tests__/a11y/ava.test-template.js, tests run by .github/workflows/a11y.yml); confirm that file runs in that workflow",

@@ -42,7 +42,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93"
+    "source": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/chakra-ui/chakra-ui/discussions"
+      ],
+      "note": "GitHub Discussions categories: General, Ideas, Polls, Q&A, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    }
   },
   "review": [
     "A2: inferred ci (vitest-axe imported in vitest.setup.ts, tests run by .github/workflows/quality.yml); confirm that file runs in that workflow",

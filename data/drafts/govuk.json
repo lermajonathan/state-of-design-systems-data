@@ -37,7 +37,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef"
+    "source": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/alphagov/govuk-frontend/discussions"
+      ],
+      "note": "GitHub Discussions categories: Updates; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    }
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",

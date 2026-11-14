@@ -29,7 +29,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
+    "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/Khan/wonder-blocks/discussions"
+      ],
+      "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    }
   },
   "review": [
     "A2: inferred ci (@storybook/addon-a11y imported in .storybook/vitest.setup.ts, tests run by .github/workflows/chromatic-pr.yml); confirm that file runs in that workflow",

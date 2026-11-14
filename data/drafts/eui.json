@@ -40,7 +40,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b"
+    "source": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "records",
+      "evidence": [
+        "https://github.com/elastic/eui/discussions/categories/design-decision"
+      ],
+      "note": "Discussions category \"Design Decision\"; examples #10102, #8831, #8680. Whether each records rationale is for the reviewer to open."
+    }
   },
   "review": [
     "A2: inferred ci (cypress-axe imported in packages/eui/cypress/support/component.tsx, tests run by .buildkite/pipelines/pipeline_pull_request_test.yml); confirm that file runs in that workflow",

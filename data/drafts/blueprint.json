@@ -40,7 +40,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/palantir/blueprint/discussions"
+      ],
+      "note": "GitHub Discussions categories: Announcements, General, Ideas, Polls, Q&A, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    }
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",

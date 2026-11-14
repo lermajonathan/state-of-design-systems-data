@@ -41,3 +41,5 @@ Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las ob
 - `node scripts/observe.mjs --part tarball|repo|flags` regenera los borradores.
 - `npm run build` recalcula puntajes y tablas en `data/results/` a partir de `data/capture/` y `data/observations/`, sin red.
 - `npm run capture -- --refresh` vuelve a leer el registro de npm (cambia las versiones fijadas).
+
+- 2026-11-13 (noche): D6 a mano en GitHub (22 repos): propuesta `records` para Ant Design, CMS y EUI, `roadmap` para USWDS; el resto sin leer. Falta D6 en sitios de documentación y en los 4 sistemas sin repo. Decisión n.º 48.

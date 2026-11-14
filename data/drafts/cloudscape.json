@@ -33,7 +33,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b"
+    "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/cloudscape-design/components/discussions"
+      ],
+      "note": "GitHub Discussions categories: Announcements, General, Q&A, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    }
   },
   "review": [
     "A2: inferred ci (axe-core imported in src/__a11y__/a11y-page-object.ts, tests run by .github/workflows/visual-regression.yml); confirm that file runs in that workflow",

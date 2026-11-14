@@ -33,7 +33,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/patternfly/patternfly-react/tree/75b6b802bd91ee4bd622bfb0d7986747a2c36110"
+    "source": "https://github.com/patternfly/patternfly-react/tree/75b6b802bd91ee4bd622bfb0d7986747a2c36110",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/patternfly/patternfly-react/discussions"
+      ],
+      "note": "GitHub Discussions categories: General, Ideas, Polls, Q&A, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    }
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",

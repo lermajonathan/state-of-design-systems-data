@@ -37,7 +37,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
+    "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/agriculturegovau/agds-next/discussions"
+      ],
+      "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    }
   },
   "review": [
     "A2: inferred ci (jest-axe imported in jest.config.js, tests run by .github/workflows/test.yml); confirm that file runs in that workflow",

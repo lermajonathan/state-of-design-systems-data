@@ -35,7 +35,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2"
+    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/twbs/bootstrap/discussions"
+      ],
+      "note": "GitHub Discussions categories: Announcements, General, Ideas, Polls, Q&A, Show & Tell, v6 Feedback; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    }
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",

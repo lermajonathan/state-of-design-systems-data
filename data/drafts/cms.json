@@ -36,7 +36,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd"
+    "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "records",
+      "evidence": [
+        "https://github.com/CMSgov/design-system/discussions/categories/rfcs"
+      ],
+      "note": "Discussions category \"RFCs\"; examples #3642, #3453, #3525. Whether each RFC records a decision with rationale is for the reviewer to open."
+    }
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",

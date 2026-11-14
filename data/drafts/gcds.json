@@ -37,7 +37,16 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
+    "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/cds-snc/gcds-components/discussions"
+      ],
+      "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    }
   },
   "review": [
     "A2: inferred ci (@axe-core/playwright imported in packages/web/src/components/gcds-alert/test/gcds-alert.e2e.ts, tests run by .github/workflows/run-tests.yml); confirm that file runs in that workflow",
