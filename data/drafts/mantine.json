@@ -45,6 +45,7 @@
   "review": [
     "A2: inferred ci (jest-axe imported in packages/@mantine-tests/core/src/axe.tsx, tests run by .github/workflows/npm_test.yml); confirm that file runs in that workflow",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.8.0",
+    "C: 41 of 42 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (8 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
@@ -540,5 +541,306 @@
       ]
     },
     "source": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "Accordion",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/accordion.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "Alert",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/alert.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/avatar.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/badge.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/breadcrumbs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "Button",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/button.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "Card",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/card.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/checkbox.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Color picker": {
+        "component": "ColorPicker",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/color-picker.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "Combobox",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/combobox.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/drawer.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Empty state": {
+        "component": "EmptyState",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/empty-state.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Fieldset": {
+        "component": "Fieldset",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/fieldset.mdx"
+        ],
+        "lifecycle": null
+      },
+      "File upload": {
+        "component": "FileInput",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/file-input.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Image": {
+        "component": "Image",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/image.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "Anchor",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/anchor.mdx"
+        ],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "List",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/list.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/modal.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "Menu",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/menu.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/pagination.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/popover.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "Progress",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/progress.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "Timeline",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/timeline.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Quote": {
+        "component": "Blockquote",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/blockquote.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "Radio",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/radio.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Rating": {
+        "component": "Rating",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/rating.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/segmented-control.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "Select",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/select.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/divider.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/skeleton.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "Slider",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/slider.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "Loader",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/loader.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Stack": {
+        "component": "Stack",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/stack.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Stepper": {
+        "component": "Stepper",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/stepper.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "Table",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/table.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/tabs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Text input": {
+        "component": "TextInput",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/text-input.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "Textarea",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/textarea.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "Toggle",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/toggle.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/tooltip.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "docs": [
+          "apps/mantine.dev/src/pages/core/visually-hidden.mdx"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 42,
+    "with_page": 41,
+    "lifecycle": 0,
+    "tree_paths": 7200,
+    "source": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9"
   }
 }

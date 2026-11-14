@@ -54,6 +54,7 @@
     "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
     "C: only 3 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 0 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
+    "C: 0 of 0 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 8 of 10 sample components have a page in the repository files (4 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
@@ -384,5 +385,13 @@
     "files_found": 74,
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "C_docs": {
+    "pages": {},
+    "covered": 0,
+    "with_page": 0,
+    "lifecycle": 0,
+    "tree_paths": 4077,
+    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
   }
 }

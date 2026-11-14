@@ -38,6 +38,7 @@
   "review": [
     "A2: inferred ci (jest-axe imported in vitest.setup.ts, tests run by .github/workflows/preview-build.yml); confirm that file runs in that workflow",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "C: 30 of 36 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 8 of 10 sample components have a page in the repository files (2 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: 2 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
@@ -710,5 +711,298 @@
     },
     "dark": null,
     "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "collapse",
+        "docs": [
+          "components/collapse/index.en-US.md",
+          "components/collapse/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "alert",
+        "docs": [
+          "components/alert/index.$tab-design.en-US.md",
+          "components/alert/index.$tab-design.zh-CN.md",
+          "components/alert/index.en-US.md",
+          "components/alert/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "docs": [
+          "components/avatar/index.en-US.md",
+          "components/avatar/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "components/badge/index.en-US.md",
+          "components/badge/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "components/button/index.en-US.md",
+          "components/button/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "components/card/index.en-US.md",
+          "components/card/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "docs": [
+          "components/carousel/index.en-US.md",
+          "components/carousel/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "components/checkbox/index.en-US.md",
+          "components/checkbox/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "docs": [
+          "components/color-picker/index.en-US.md",
+          "components/color-picker/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "auto-complete",
+        "docs": [
+          "components/auto-complete/index.en-US.md",
+          "components/auto-complete/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "docs": [
+          "components/date-picker/index.$tab-design.en-US.md",
+          "components/date-picker/index.$tab-design.zh-CN.md",
+          "components/date-picker/index.en-US.md",
+          "components/date-picker/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "docs": [
+          "components/drawer/index.en-US.md",
+          "components/drawer/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Form": {
+        "component": "form",
+        "docs": [
+          "components/form/index.en-US.md",
+          "components/form/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "Header",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "icon",
+        "docs": [
+          "components/icon/index.en-US.md",
+          "components/icon/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Image": {
+        "component": "image",
+        "docs": [
+          "components/image/index.en-US.md",
+          "components/image/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "Link",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [
+          "components/list/index.en-US.md",
+          "components/list/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "modal",
+        "docs": [
+          "components/modal/index.en-US.md",
+          "components/modal/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "docs": [
+          "components/menu/index.en-US.md",
+          "components/menu/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "components/pagination/index.$tab-design.en-US.md",
+          "components/pagination/index.$tab-design.zh-CN.md",
+          "components/pagination/index.en-US.md",
+          "components/pagination/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [
+          "components/popover/index.en-US.md",
+          "components/popover/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "Progress",
+        "docs": [
+          "components/progress/index.$tab-design.en-US.md",
+          "components/progress/index.$tab-design.zh-CN.md",
+          "components/progress/index.en-US.md",
+          "components/progress/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "Steps",
+        "docs": [
+          "components/steps/index.en-US.md",
+          "components/steps/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radioButton",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Search input": {
+        "component": "Search",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "components/select/index.en-US.md",
+          "components/select/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "divider",
+        "docs": [
+          "components/divider/index.en-US.md",
+          "components/divider/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "docs": [
+          "components/skeleton/index.en-US.md",
+          "components/skeleton/index.zh-CN.md",
+          "components/skeleton/shared/sharedProps.en-US.md",
+          "components/skeleton/shared/sharedProps.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [
+          "components/slider/index.en-US.md",
+          "components/slider/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [
+          "components/table/index.en-US.md",
+          "components/table/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "components/tabs/index.en-US.md",
+          "components/tabs/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "docs": [
+          "components/switch/index.en-US.md",
+          "components/switch/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [
+          "components/tooltip/index.en-US.md",
+          "components/tooltip/index.zh-CN.md",
+          "components/tooltip/shared/sharedFAQ.en-US.md",
+          "components/tooltip/shared/sharedFAQ.zh-CN.md",
+          "components/tooltip/shared/sharedProps.en-US.md",
+          "components/tooltip/shared/sharedProps.zh-CN.md"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 36,
+    "with_page": 30,
+    "lifecycle": 0,
+    "tree_paths": 5069,
+    "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee"
   }
 }

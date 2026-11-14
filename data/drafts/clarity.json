@@ -45,6 +45,7 @@
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
     "C: only 96 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 1 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
+    "C: 1 of 1 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 8 of 10 sample components have a page in the repository files (2 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: 2 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
@@ -322,5 +323,26 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@clr/angular/-/angular-18.5.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Popover": {
+        "component": "popover",
+        "docs": [
+          "projects/angular/popover/common/GUIDE.md",
+          "projects/angular/popover/common/README.md",
+          "projects/angular/popover/dropdown/GUIDE.md",
+          "projects/angular/popover/dropdown/STYLES.md",
+          "projects/angular/popover/signpost/GUIDE.md",
+          "projects/angular/popover/signpost/STYLES.md"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 1,
+    "with_page": 1,
+    "lifecycle": 0,
+    "tree_paths": 12816,
+    "source": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f"
   }
 }

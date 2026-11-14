@@ -42,6 +42,7 @@
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 5.3.9",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "C: only 86 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
+    "C: 12 of 15 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
@@ -454,5 +455,113 @@
       }
     ],
     "llms_served": "seen"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "accordion",
+        "docs": [
+          "site/src/content/docs/components/accordion.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "alert",
+        "docs": [
+          "site/src/content/docs/components/alert.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "site/src/content/docs/components/badge.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "site/src/content/docs/components/button.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "docs": [
+          "site/src/content/docs/components/button-group.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "site/src/content/docs/components/card.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "docs": [
+          "site/src/content/docs/components/carousel.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "modal",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "nav",
+        "docs": [
+          "site/src/content/docs/components/nav.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "site/src/content/docs/components/pagination.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [
+          "site/src/content/docs/components/popover.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress",
+        "docs": [
+          "site/src/content/docs/components/progress.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "dropdown",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "toast",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [
+          "site/src/content/docs/components/tooltip.mdx"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 15,
+    "with_page": 12,
+    "lifecycle": 0,
+    "tree_paths": 998,
+    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2"
   }
 }

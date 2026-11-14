@@ -44,6 +44,7 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 41 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
+    "C: 17 of 19 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 7 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 3 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
@@ -341,5 +342,143 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "accordion",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/accordion/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "feedback",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/feedback/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "tag",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/tag/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/breadcrumbs/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/button/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Date input": {
+        "component": "date-input",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/date-input/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/fieldset/README.md"
+        ],
+        "lifecycle": null
+      },
+      "File upload": {
+        "component": "file-upload",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/file-upload/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Footer": {
+        "component": "footer",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/footer/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "header",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/header/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "label",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/label/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/pagination/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/select/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Skip link": {
+        "component": "skip-link",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/skip-link/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/table/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/tabs/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/textarea/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 19,
+    "with_page": 17,
+    "lifecycle": 0,
+    "tree_paths": 1054,
+    "source": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef"
   }
 }

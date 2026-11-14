@@ -247,3 +247,23 @@ export function detectTokenSource({ paths, samples, manifests }) {
   }
   return { B1, B5 };
 }
+
+// C: is each covered component documented in the repository, and does its path
+// carry a lifecycle word? Only paths are read. A component with no page here is
+// not "undocumented": its page may live on a site or in another repository.
+const LIFECYCLE = /(deprecated|legacy|unstable|experimental|labs|alpha|beta)/i;
+const squash = (s) => s.toLowerCase().replace(/[\s_-]+/g, '');
+const stem = (segment) => segment.replace(/(\.[a-z0-9]+)+$/i, '');
+
+export function detectComponentDocs({ mapping, paths }) {
+  const docs = paths.filter((p) => DOC_FILE.test(p) && !NOT_DOC.test(p));
+  const out = {};
+  for (const [pattern, found] of Object.entries(mapping)) {
+    if (!found) continue;
+    const want = squash(found.component);
+    const pages = docs.filter((p) => p.split('/').some((segment) => squash(stem(segment)) === want));
+    const word = (found.path.match(LIFECYCLE) || pages.map((p) => p.match(LIFECYCLE)).find(Boolean) || [])[1];
+    out[pattern] = { component: found.component, docs: pages.slice(0, 6), lifecycle: word ? word.toLowerCase() : null };
+  }
+  return out;
+}

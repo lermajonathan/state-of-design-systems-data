@@ -53,6 +53,7 @@
   },
   "review": [
     "A2: inferred ci (@axe-core/playwright imported in playwright/accessibility/expectAccessiblePage.ts, tests run by .github/workflows/ci.yml); confirm that file runs in that workflow",
+    "C: 0 of 33 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 0 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 10 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
@@ -542,5 +543,179 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "Accordion",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "Message",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "Button",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Color picker": {
+        "component": "ColorPicker",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "ComboBox",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Fieldset": {
+        "component": "Fieldset",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Footer": {
+        "component": "Footer",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "Header",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "Icon",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Image": {
+        "component": "Image",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "Label",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "Link",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "List",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "RadioButton",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "Dropdown",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "Spinner",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "Table",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "Toast",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "Switch",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Video": {
+        "component": "Video",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 33,
+    "with_page": 0,
+    "lifecycle": 0,
+    "tree_paths": 3948,
+    "source": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec"
   }
 }

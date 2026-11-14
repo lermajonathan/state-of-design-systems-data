@@ -59,6 +59,7 @@
     "A2: inferred ci (jest-axe imported in config/jest-config-carbon/setup/setup.js, tests run by .github/workflows/automerge.yml); confirm that file runs in that workflow",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 1.120.0",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "C: 32 of 37 covered components have a page in the repository files (1 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
@@ -490,5 +491,351 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@carbon/react/-/react-1.120.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "Accordion",
+        "docs": [
+          "packages/react/src/components/Accordion/Accordion.mdx",
+          "packages/react/src/components/Accordion/docs/overview.mdx",
+          "packages/web-components/src/components/accordion/accordion.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "Notification",
+        "docs": [
+          "packages/react/src/components/Notification/Notification.featureflag.mdx",
+          "packages/react/src/components/Notification/Notification.mdx",
+          "packages/react/src/components/Notification/docs/overview.mdx",
+          "packages/react/src/components/Notification/stories/StaticNotification.mdx",
+          "packages/web-components/src/components/notification/notification.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "Tag",
+        "docs": [
+          "packages/react/src/components/Tag/Tag.mdx",
+          "packages/react/src/components/Tag/docs/overview.mdx",
+          "packages/react/src/components/Tag/migrate-to-7.x.md",
+          "packages/web-components/src/components/tag/tag.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "Button",
+        "docs": [
+          "packages/react/src/components/Button/Button.mdx",
+          "packages/react/src/components/Button/docs/overview.mdx",
+          "packages/react/src/components/Button/migrate-to-7.x.md",
+          "packages/web-components/src/components/button/button.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "Card",
+        "docs": [
+          "packages/react/src/components/Card/Card.mdx",
+          "packages/web-components/src/components/card/card.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "docs": [
+          "packages/react/src/components/Checkbox/Checkbox.mdx",
+          "packages/react/src/components/Checkbox/docs/overview.mdx",
+          "packages/web-components/src/components/checkbox/checkbox.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "ComboBox",
+        "docs": [
+          "packages/react/src/components/ComboBox/ComboBox.mdx",
+          "packages/react/src/components/ComboBox/Combobox.DynamicStyles.featureflag.mdx",
+          "packages/react/src/components/ComboBox/docs/overview.mdx",
+          "packages/web-components/src/components/combo-box/combo-box.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "DatePicker",
+        "docs": [
+          "packages/react/src/components/DatePicker/DatePicker.mdx",
+          "packages/react/src/components/DatePicker/docs/overview.mdx",
+          "packages/react/src/components/DatePicker/migrate-to-7.x.md",
+          "packages/react/src/components/DatePicker/next/__stories__/DatePickerV2.mdx",
+          "packages/utilities/src/date-picker/primitives/README.md",
+          "packages/web-components/src/components/date-picker/date-picker.mdx"
+        ],
+        "lifecycle": null
+      },
+      "File upload": {
+        "component": "FileUploader",
+        "docs": [
+          "packages/react/src/components/FileUploader/FileUploader.featureflag.mdx",
+          "packages/react/src/components/FileUploader/FileUploader.mdx",
+          "packages/react/src/components/FileUploader/docs/overview.mdx",
+          "packages/web-components/src/components/file-uploader/file-uploader.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Form": {
+        "component": "Form",
+        "docs": [
+          "packages/react/src/components/Form/Form.mdx",
+          "packages/react/src/components/Form/docs/overview.mdx",
+          "packages/web-components/docs/form.md",
+          "packages/web-components/docs/form.mdx",
+          "packages/web-components/src/components/form/form-data.md",
+          "packages/web-components/src/components/form/form-participation.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "Header",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "docs": [
+          "packages/react/src/components/Heading/Heading.mdx",
+          "packages/react/src/components/Heading/Section.mdx",
+          "packages/react/src/components/Heading/docs/overview.mdx",
+          "packages/web-components/src/components/heading/heading.mdx",
+          "packages/web-components/src/components/heading/section.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "Icon",
+        "docs": [
+          "packages/react/src/components/Icon/migrate-to-7.x.md",
+          "packages/web-components/src/components/icon/icon.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "FormLabel",
+        "docs": [
+          "packages/react/src/components/FormLabel/FormLabel.mdx",
+          "packages/react/src/components/FormLabel/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "Link",
+        "docs": [
+          "packages/react/src/components/Link/Link.mdx",
+          "packages/react/src/components/Link/docs/overview.mdx",
+          "packages/web-components/src/components/link/link.mdx"
+        ],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [
+          "packages/web-components/src/components/list/ordered-list.mdx",
+          "packages/web-components/src/components/list/unordered-list.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "docs": [
+          "packages/react/src/components/Modal/Modal.featureflag.mdx",
+          "packages/react/src/components/Modal/Modal.mdx",
+          "packages/react/src/components/Modal/docs/overview.mdx",
+          "packages/web-components/src/components/modal/modal.feature-flag.mdx",
+          "packages/web-components/src/components/modal/modal.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "docs": [
+          "packages/react/src/components/Pagination/Pagination.mdx",
+          "packages/react/src/components/Pagination/docs/overview.mdx",
+          "packages/react/src/components/Pagination/experimental/docs/overview.mdx",
+          "packages/web-components/src/components/pagination/pagination.mdx"
+        ],
+        "lifecycle": "experimental"
+      },
+      "Popover": {
+        "component": "Popover",
+        "docs": [
+          "packages/react/src/components/Popover/Popover.DynamicStyles.featureflag.mdx",
+          "packages/react/src/components/Popover/Popover.mdx",
+          "packages/react/src/components/Popover/README.md",
+          "packages/react/src/components/Popover/docs/overview.mdx",
+          "packages/web-components/src/components/popover/autoalign.mdx",
+          "packages/web-components/src/components/popover/popover.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "docs": [
+          "packages/react/src/components/ProgressBar/ProgressBar.mdx",
+          "packages/react/src/components/ProgressBar/docs/overview.mdx",
+          "packages/web-components/src/components/progress-bar/progress-bar.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "ProgressIndicator",
+        "docs": [
+          "packages/react/src/components/ProgressIndicator/ProgressIndicator.mdx",
+          "packages/react/src/components/ProgressIndicator/docs/overview.mdx",
+          "packages/web-components/src/components/progress-indicator/progress-indicator.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "RadioButton",
+        "docs": [
+          "packages/react/src/components/RadioButton/RadioButton.mdx",
+          "packages/react/src/components/RadioButton/docs/overview.mdx",
+          "packages/react/src/components/RadioButton/migrate-to-7.x.md",
+          "packages/web-components/src/components/radio-button/radio-button.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Search input": {
+        "component": "Search",
+        "docs": [
+          "packages/react/src/components/Search/Search.mdx",
+          "packages/react/src/components/Search/docs/overview.mdx",
+          "packages/web-components/src/components/search/search.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "Select",
+        "docs": [
+          "packages/react/src/components/Select/Select.mdx",
+          "packages/react/src/components/Select/docs/overview.mdx",
+          "packages/web-components/src/components/select/select.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "Slider",
+        "docs": [
+          "packages/react/src/components/Slider/Slider.mdx",
+          "packages/react/src/components/Slider/docs/overview.mdx",
+          "packages/react/src/components/Slider/migrate-to-7.x.md",
+          "packages/web-components/src/components/slider/slider.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "Loading",
+        "docs": [
+          "packages/react/src/components/Loading/Loading.mdx",
+          "packages/react/src/components/Loading/docs/overview.mdx",
+          "packages/web-components/src/components/loading/loading.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Stack": {
+        "component": "Stack",
+        "docs": [
+          "packages/react/src/components/Stack/docs/overview.mdx",
+          "packages/web-components/src/components/stack/stack.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "Table",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "docs": [
+          "packages/react/src/components/Tabs/Tabs.mdx",
+          "packages/react/src/components/Tabs/docs/overview.mdx",
+          "packages/web-components/src/components/tabs/coding-conventions.md",
+          "packages/web-components/src/components/tabs/tabs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Text input": {
+        "component": "TextInput",
+        "docs": [
+          "packages/react/src/components/TextInput/TextInput.mdx",
+          "packages/react/src/components/TextInput/docs/overview.mdx",
+          "packages/web-components/src/components/text-input/text-input.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "docs": [
+          "packages/react/src/components/TextArea/TextArea.mdx",
+          "packages/react/src/components/TextArea/docs/overview.mdx",
+          "packages/web-components/src/components/textarea/textarea.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "Toggle",
+        "docs": [
+          "packages/react/src/components/Toggle/Toggle.featureflag.mdx",
+          "packages/react/src/components/Toggle/Toggle.mdx",
+          "packages/react/src/components/Toggle/docs/overview.mdx",
+          "packages/web-components/src/components/toggle/toggle.feature-flag.mdx",
+          "packages/web-components/src/components/toggle/toggle.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "docs": [
+          "packages/react/src/components/Tooltip/DefinitionTooltip.mdx",
+          "packages/react/src/components/Tooltip/Tooltip.DynamicStyles.featureflag.mdx",
+          "packages/react/src/components/Tooltip/Tooltip.mdx",
+          "packages/react/src/components/Tooltip/docs/definition-tooltip-overview.mdx",
+          "packages/react/src/components/Tooltip/docs/overview.mdx",
+          "packages/react/src/components/Tooltip/migrate-to-7.x.md"
+        ],
+        "lifecycle": null
+      },
+      "Tree view": {
+        "component": "TreeView",
+        "docs": [
+          "packages/react/src/components/TreeView/TreeView.featureflag.mdx",
+          "packages/react/src/components/TreeView/TreeView.mdx",
+          "packages/react/src/components/TreeView/docs/overview.mdx",
+          "packages/web-components/src/components/tree-view/tree-view.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 37,
+    "with_page": 32,
+    "lifecycle": 1,
+    "tree_paths": 10928,
+    "source": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba"
   }
 }

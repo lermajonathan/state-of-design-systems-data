@@ -63,6 +63,7 @@
   "review": [
     "A2: inferred ci (jest-axe imported in scripts/jest/setup.js, tests run by .github/workflows/_build.yml); confirm that file runs in that workflow",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 43.19.0",
+    "C: 0 of 12 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (3 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
@@ -699,5 +700,74 @@
       ]
     },
     "source": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "collapse",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "calendar",
+        "docs": [],
+        "lifecycle": null
+      },
+      "File": {
+        "component": "download",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Footer": {
+        "component": "Footer",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "Header",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Image": {
+        "component": "picture",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Search input": {
+        "component": "search",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Stepper": {
+        "component": "Nudger",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 12,
+    "with_page": 0,
+    "lifecycle": 0,
+    "tree_paths": 1911,
+    "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
   }
 }

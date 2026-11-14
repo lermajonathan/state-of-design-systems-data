@@ -44,6 +44,7 @@
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
+    "C: 13 of 16 covered components have a page in the repository files (3 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 6 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 4 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
@@ -347,5 +348,122 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Badge": {
+        "component": "badge",
+        "docs": [],
+        "lifecycle": "labs"
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "docs/components/button.md"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [],
+        "lifecycle": "labs"
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "docs/components/checkbox.md"
+        ],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "icon",
+        "docs": [
+          "docs/components/icon.md"
+        ],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "label",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [
+          "docs/components/list.md"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "docs": [
+          "docs/components/dialog.md"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "docs": [
+          "docs/components/menu.md"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress",
+        "docs": [
+          "docs/components/progress.md"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "docs": [
+          "docs/components/radio.md"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "docs/components/select.md"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "divider",
+        "docs": [
+          "docs/components/divider.md"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [
+          "docs/components/slider.md"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "docs/components/tabs.md",
+          "labs/gb/components/tabs/README.md"
+        ],
+        "lifecycle": "labs"
+      },
+      "Toggle": {
+        "component": "switch",
+        "docs": [
+          "docs/components/switch.md",
+          "switch/internal/README.md"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 16,
+    "with_page": 13,
+    "lifecycle": 3,
+    "tree_paths": 1580,
+    "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
   }
 }

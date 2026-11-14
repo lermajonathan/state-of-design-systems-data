@@ -54,6 +54,7 @@
     "A2: inferred ci (axe-core imported in scripts/a11yScorecard/axe.mjs, tests run by .circleci/config.yml); confirm that file runs in that workflow",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.5.0",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "C: 20 of 33 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
@@ -447,5 +448,221 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@mui/material/-/material-9.5.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "Accordion",
+        "docs": [
+          "docs/data/material/components/accordion/accordion.md",
+          "packages/mui-material/src/Accordion/accessibility.md"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "Alert",
+        "docs": [
+          "docs/data/material/components/alert/alert.md"
+        ],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "docs": [
+          "packages/mui-material/src/Avatar/accessibility.md"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "docs": [
+          "docs/data/material/components/breadcrumbs/breadcrumbs.md"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "Button",
+        "docs": [
+          "packages/mui-material/src/Button/accessibility.md"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "docs": [
+          "docs/data/material/components/button-group/button-group.md"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "Card",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "docs": [
+          "packages/mui-material/src/Checkbox/accessibility.md"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "Autocomplete",
+        "docs": [
+          "docs/data/material/components/autocomplete/autocomplete.md"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "Icon",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "FormLabel",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "Link",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "List",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "docs": [
+          "docs/data/material/components/modal/modal.md"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "Menu",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "docs": [
+          "docs/data/material/components/pagination/pagination.md"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "docs": [
+          "docs/data/material/components/popover/popover.md"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "Radio",
+        "docs": [
+          "packages/mui-material/src/Radio/accessibility.md"
+        ],
+        "lifecycle": null
+      },
+      "Rating": {
+        "component": "Rating",
+        "docs": [
+          "docs/data/material/components/rating/rating.md"
+        ],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "ToggleButtonGroup",
+        "docs": [
+          "packages/mui-material/src/ToggleButtonGroup/accessibility.md"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "Select",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "docs": [
+          "docs/data/material/components/skeleton/skeleton.md"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "Slider",
+        "docs": [
+          "docs/data/material/components/slider/slider.md"
+        ],
+        "lifecycle": null
+      },
+      "Stack": {
+        "component": "Stack",
+        "docs": [
+          "docs/data/material/components/stack/stack.md",
+          "docs/data/system/components/stack/stack.md"
+        ],
+        "lifecycle": null
+      },
+      "Stepper": {
+        "component": "Stepper",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "Table",
+        "docs": [
+          "docs/data/material/components/table/table.md"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "docs": [
+          "docs/data/material/components/tabs/tabs.md"
+        ],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "Snackbar",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "Switch",
+        "docs": [
+          "packages/mui-material/src/Switch/accessibility.md"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 33,
+    "with_page": 20,
+    "lifecycle": 0,
+    "tree_paths": 41586,
+    "source": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce"
   }
 }

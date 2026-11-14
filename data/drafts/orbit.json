@@ -45,6 +45,7 @@
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
+    "C: 31 of 34 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
@@ -463,5 +464,332 @@
     ],
     "checked": "2026-11-13",
     "confirmed": false
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "Accordion",
+        "docs": [
+          "docs/src/documentation/03-components/02-structure/accordion/01-guidelines.mdx",
+          "docs/src/documentation/03-components/02-structure/accordion/02-react.mdx",
+          "docs/src/documentation/03-components/02-structure/accordion/03-accessibility.mdx",
+          "packages/orbit-components/src/Accordion/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "Alert",
+        "docs": [
+          "docs/src/documentation/03-components/03-information/alert/01-guidelines.mdx",
+          "docs/src/documentation/03-components/03-information/alert/02-react.mdx",
+          "docs/src/documentation/03-components/03-information/alert/03-accessibility.mdx",
+          "packages/orbit-components/src/Alert/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "docs": [
+          "docs/src/documentation/03-components/03-information/badge/01-guidelines.mdx",
+          "docs/src/documentation/03-components/03-information/badge/02-react.mdx",
+          "docs/src/documentation/03-components/03-information/badge/03-accessibility.mdx",
+          "packages/orbit-components/src/Badge/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "docs": [
+          "docs/src/documentation/03-components/11-navigation/breadcrumbs/01-guidelines.mdx",
+          "docs/src/documentation/03-components/11-navigation/breadcrumbs/02-react.mdx",
+          "packages/orbit-components/src/Breadcrumbs/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "Button",
+        "docs": [
+          "docs/src/documentation/03-components/01-action/button/01-guidelines.mdx",
+          "docs/src/documentation/03-components/01-action/button/02-react.mdx",
+          "docs/src/documentation/03-components/01-action/button/03-accessibility.mdx",
+          "packages/orbit-components/src/Button/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "docs": [
+          "docs/src/documentation/03-components/01-action/buttongroup/01-guidelines.mdx",
+          "docs/src/documentation/03-components/01-action/buttongroup/02-react.mdx",
+          "packages/orbit-components/src/ButtonGroup/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "Card",
+        "docs": [
+          "docs/src/documentation/03-components/02-structure/card/01-guidelines.mdx",
+          "docs/src/documentation/03-components/02-structure/card/02-react.mdx",
+          "docs/src/documentation/03-components/02-structure/card/03-accessibility.mdx",
+          "packages/orbit-components/src/Card/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "docs": [
+          "docs/src/documentation/03-components/05-input/checkbox/01-guidelines.mdx",
+          "docs/src/documentation/03-components/05-input/checkbox/02-react.mdx",
+          "docs/src/documentation/03-components/05-input/checkbox/03-accessibility.mdx",
+          "packages/orbit-components/src/Checkbox/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "docs": [
+          "docs/src/documentation/03-components/04-overlay/drawer/01-guidelines.mdx",
+          "docs/src/documentation/03-components/04-overlay/drawer/02-react.mdx",
+          "docs/src/documentation/03-components/04-overlay/drawer/03-accessibility.mdx",
+          "packages/orbit-components/src/Drawer/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "Header",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "docs": [
+          "docs/src/documentation/03-components/09-text/heading/01-guidelines.mdx",
+          "docs/src/documentation/03-components/09-text/heading/02-react.mdx",
+          "docs/src/documentation/03-components/09-text/heading/03-accessibility.mdx",
+          "packages/orbit-components/src/Heading/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "Icon",
+        "docs": [
+          "docs/src/documentation/03-components/08-visuals/icon/01-guidelines.mdx",
+          "docs/src/documentation/03-components/08-visuals/icon/02-react.mdx",
+          "docs/src/documentation/03-components/08-visuals/icon/03-accessibility.mdx",
+          "packages/orbit-components/src/Icon/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Image": {
+        "component": "Image",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "FormLabel",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "List",
+        "docs": [
+          "docs/src/documentation/03-components/02-structure/list/01-guidelines.mdx",
+          "docs/src/documentation/03-components/02-structure/list/02-react.mdx",
+          "packages/orbit-components/src/List/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "docs": [
+          "docs/src/documentation/03-components/04-overlay/modal/01-guidelines.mdx",
+          "docs/src/documentation/03-components/04-overlay/modal/02-react.mdx",
+          "docs/src/documentation/03-components/04-overlay/modal/03-accessibility.mdx",
+          "packages/orbit-components/src/Modal/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "docs": [
+          "docs/src/documentation/03-components/11-navigation/pagination/01-guidelines.mdx",
+          "docs/src/documentation/03-components/11-navigation/pagination/02-react.mdx",
+          "packages/orbit-components/src/Pagination/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "docs": [
+          "docs/src/documentation/03-components/04-overlay/popover/01-guidelines.mdx",
+          "docs/src/documentation/03-components/04-overlay/popover/02-react.mdx",
+          "docs/src/documentation/03-components/04-overlay/popover/03-accessibility.mdx",
+          "packages/orbit-components/src/Popover/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "Timeline",
+        "docs": [
+          "docs/src/documentation/03-components/10-progress-indicators/timeline/01-guidelines.mdx",
+          "docs/src/documentation/03-components/10-progress-indicators/timeline/02-react.mdx",
+          "docs/src/documentation/03-components/10-progress-indicators/timeline/03-accessibility.mdx",
+          "packages/orbit-components/src/Timeline/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "Radio",
+        "docs": [
+          "docs/src/documentation/03-components/05-input/radio/01-guidelines.mdx",
+          "docs/src/documentation/03-components/05-input/radio/02-react.mdx",
+          "packages/orbit-components/src/Radio/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "Select",
+        "docs": [
+          "docs/src/documentation/03-components/05-input/select/01-guidelines.mdx",
+          "docs/src/documentation/03-components/05-input/select/02-react.mdx",
+          "docs/src/documentation/03-components/05-input/select/03-accessibility.mdx",
+          "packages/orbit-components/src/Select/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "Separator",
+        "docs": [
+          "docs/src/documentation/03-components/02-structure/separator/01-guidelines.mdx",
+          "docs/src/documentation/03-components/02-structure/separator/02-react.mdx",
+          "docs/src/documentation/03-components/02-structure/separator/03-accessibility.mdx",
+          "packages/orbit-components/src/Separator/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "docs": [
+          "docs/src/documentation/03-components/10-progress-indicators/skeleton/01-guidelines.mdx",
+          "docs/src/documentation/03-components/10-progress-indicators/skeleton/02-react.mdx",
+          "docs/src/documentation/03-components/10-progress-indicators/skeleton/03-accessibility.mdx",
+          "packages/orbit-components/src/Skeleton/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Skip link": {
+        "component": "SkipLink",
+        "docs": [
+          "docs/src/documentation/03-components/06-accessibility/skiplink/01-guidelines.mdx",
+          "docs/src/documentation/03-components/06-accessibility/skiplink/02-react.mdx",
+          "packages/orbit-components/src/SkipLink/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "Slider",
+        "docs": [
+          "docs/src/documentation/03-components/07-interaction/slider/01-guidelines.mdx",
+          "docs/src/documentation/03-components/07-interaction/slider/02-react.mdx",
+          "docs/src/documentation/03-components/07-interaction/slider/03-accessibility.mdx",
+          "packages/orbit-components/src/Slider/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "Loading",
+        "docs": [
+          "docs/src/documentation/03-components/10-progress-indicators/loading/01-guidelines.mdx",
+          "docs/src/documentation/03-components/10-progress-indicators/loading/02-react.mdx",
+          "docs/src/documentation/03-components/10-progress-indicators/loading/03-accessibility.mdx",
+          "packages/orbit-components/src/Loading/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Stack": {
+        "component": "Stack",
+        "docs": [
+          "docs/src/documentation/03-components/12-layout/stack/01-guidelines.mdx",
+          "docs/src/documentation/03-components/12-layout/stack/02-react.mdx",
+          "packages/orbit-components/src/Stack/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Stepper": {
+        "component": "Stepper",
+        "docs": [
+          "docs/src/documentation/03-components/07-interaction/stepper/01-guidelines.mdx",
+          "docs/src/documentation/03-components/07-interaction/stepper/02-react.mdx",
+          "docs/src/documentation/03-components/07-interaction/stepper/03-accessibility.mdx",
+          "packages/orbit-components/src/Stepper/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "Table",
+        "docs": [
+          "docs/src/documentation/03-components/02-structure/table/01-guidelines.mdx",
+          "docs/src/documentation/03-components/02-structure/table/02-react.mdx",
+          "docs/src/documentation/03-components/02-structure/table/03-accessibility.mdx",
+          "packages/orbit-components/src/Table/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "docs": [
+          "docs/src/documentation/03-components/02-structure/tabs/01-guidelines.mdx",
+          "docs/src/documentation/03-components/02-structure/tabs/02-react.mdx",
+          "docs/src/documentation/03-components/02-structure/tabs/03-accessibility.mdx",
+          "packages/orbit-components/src/Tabs/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "Textarea",
+        "docs": [
+          "docs/src/documentation/03-components/05-input/textarea/01-guidelines.mdx",
+          "docs/src/documentation/03-components/05-input/textarea/02-react.mdx",
+          "docs/src/documentation/03-components/05-input/textarea/03-accessibility.mdx",
+          "packages/orbit-components/src/Textarea/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "Toast",
+        "docs": [
+          "docs/src/documentation/03-components/03-information/toast/01-guidelines.mdx",
+          "docs/src/documentation/03-components/03-information/toast/02-react.mdx",
+          "docs/src/documentation/03-components/03-information/toast/03-accessibility.mdx",
+          "packages/orbit-components/src/Toast/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "Switch",
+        "docs": [
+          "docs/src/documentation/03-components/07-interaction/switch/01-guidelines.mdx",
+          "docs/src/documentation/03-components/07-interaction/switch/02-react.mdx",
+          "docs/src/documentation/03-components/07-interaction/switch/03-accessibility.mdx",
+          "packages/orbit-components/src/Switch/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "docs": [
+          "docs/src/documentation/03-components/04-overlay/tooltip/01-guidelines.mdx",
+          "docs/src/documentation/03-components/04-overlay/tooltip/02-react.mdx",
+          "docs/src/documentation/03-components/04-overlay/tooltip/03-accessibility.mdx",
+          "packages/orbit-components/src/Tooltip/README.md"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 34,
+    "with_page": 31,
+    "lifecycle": 0,
+    "tree_paths": 7466,
+    "source": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d"
   }
 }

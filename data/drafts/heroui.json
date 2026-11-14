@@ -47,6 +47,7 @@
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
     "C: only 117 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
+    "C: 35 of 38 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
@@ -460,5 +461,343 @@
       }
     ],
     "llms_served": "seen"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "accordion",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(navigation)/accordion.mdx",
+          "apps/docs/content/docs/cn/react/components/(navigation)/accordion.mdx",
+          "apps/docs/content/docs/en/native/components/(navigation)/accordion.mdx",
+          "apps/docs/content/docs/en/react/components/(navigation)/accordion.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "alert",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(feedback)/alert.mdx",
+          "apps/docs/content/docs/cn/react/components/(feedback)/alert.mdx",
+          "apps/docs/content/docs/en/native/components/(feedback)/alert.mdx",
+          "apps/docs/content/docs/en/react/components/(feedback)/alert.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(media)/avatar.mdx",
+          "apps/docs/content/docs/cn/react/components/(media)/avatar.mdx",
+          "apps/docs/content/docs/en/native/components/(media)/avatar.mdx",
+          "apps/docs/content/docs/en/react/components/(media)/avatar.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(data-display)/badge.mdx",
+          "apps/docs/content/docs/en/react/components/(data-display)/badge.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(navigation)/breadcrumbs.mdx",
+          "apps/docs/content/docs/en/react/components/(navigation)/breadcrumbs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(buttons)/button.mdx",
+          "apps/docs/content/docs/cn/react/components/(buttons)/button.mdx",
+          "apps/docs/content/docs/en/native/components/(buttons)/button.mdx",
+          "apps/docs/content/docs/en/react/components/(buttons)/button.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(buttons)/button-group.mdx",
+          "apps/docs/content/docs/en/react/components/(buttons)/button-group.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(layout)/card.mdx",
+          "apps/docs/content/docs/cn/react/components/(layout)/card.mdx",
+          "apps/docs/content/docs/en/native/components/(layout)/card.mdx",
+          "apps/docs/content/docs/en/react/components/(layout)/card.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(forms)/checkbox.mdx",
+          "apps/docs/content/docs/cn/react/components/(forms)/checkbox.mdx",
+          "apps/docs/content/docs/en/native/components/(forms)/checkbox.mdx",
+          "apps/docs/content/docs/en/react/components/(forms)/checkbox.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(colors)/color-picker.mdx",
+          "apps/docs/content/docs/en/react/components/(colors)/color-picker.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "combo-box",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(pickers)/combo-box.mdx",
+          "apps/docs/content/docs/en/react/components/(pickers)/combo-box.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(date-and-time)/date-picker.mdx",
+          "apps/docs/content/docs/en/react/components/(date-and-time)/date-picker.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(overlays)/drawer.mdx",
+          "apps/docs/content/docs/en/react/components/(overlays)/drawer.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Empty state": {
+        "component": "empty-state",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(forms)/fieldset.mdx",
+          "apps/docs/content/docs/en/react/components/(forms)/fieldset.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Form": {
+        "component": "form",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(forms)/form.mdx",
+          "apps/docs/content/docs/en/react/components/(forms)/form.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "header",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "label",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(forms)/label.mdx",
+          "apps/docs/content/docs/cn/react/components/(forms)/label.mdx",
+          "apps/docs/content/docs/en/native/components/(forms)/label.mdx",
+          "apps/docs/content/docs/en/react/components/(forms)/label.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "link",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(navigation)/link.mdx",
+          "apps/docs/content/docs/en/react/components/(navigation)/link.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "modal",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(overlays)/modal.mdx",
+          "apps/docs/content/docs/en/react/components/(overlays)/modal.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(collections)/menu.mdx",
+          "apps/docs/content/docs/en/native/components/(collections)/menu.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(navigation)/pagination.mdx",
+          "apps/docs/content/docs/en/react/components/(navigation)/pagination.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(overlays)/popover.mdx",
+          "apps/docs/content/docs/cn/react/components/(overlays)/popover.mdx",
+          "apps/docs/content/docs/en/native/components/(overlays)/popover.mdx",
+          "apps/docs/content/docs/en/react/components/(overlays)/popover.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(feedback)/progress-bar.mdx",
+          "apps/docs/content/docs/en/react/components/(feedback)/progress-bar.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "meter",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(feedback)/meter.mdx",
+          "apps/docs/content/docs/en/react/components/(feedback)/meter.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "toggle-button-group",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(buttons)/toggle-button-group.mdx",
+          "apps/docs/content/docs/en/react/components/(buttons)/toggle-button-group.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(forms)/select.mdx",
+          "apps/docs/content/docs/cn/react/components/(pickers)/select.mdx",
+          "apps/docs/content/docs/en/native/components/(forms)/select.mdx",
+          "apps/docs/content/docs/en/react/components/(pickers)/select.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "separator",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(layout)/separator.mdx",
+          "apps/docs/content/docs/cn/react/components/(layout)/separator.mdx",
+          "apps/docs/content/docs/en/native/components/(layout)/separator.mdx",
+          "apps/docs/content/docs/en/react/components/(layout)/separator.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(feedback)/skeleton.mdx",
+          "apps/docs/content/docs/cn/react/components/(feedback)/skeleton.mdx",
+          "apps/docs/content/docs/en/native/components/(feedback)/skeleton.mdx",
+          "apps/docs/content/docs/en/react/components/(feedback)/skeleton.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(controls)/slider.mdx",
+          "apps/docs/content/docs/cn/react/components/(controls)/slider.mdx",
+          "apps/docs/content/docs/en/native/components/(controls)/slider.mdx",
+          "apps/docs/content/docs/en/react/components/(controls)/slider.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(feedback)/spinner.mdx",
+          "apps/docs/content/docs/cn/react/components/(feedback)/spinner.mdx",
+          "apps/docs/content/docs/en/native/components/(feedback)/spinner.mdx",
+          "apps/docs/content/docs/en/react/components/(feedback)/spinner.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(data-display)/table.mdx",
+          "apps/docs/content/docs/en/react/components/(data-display)/table.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(navigation)/tabs.mdx",
+          "apps/docs/content/docs/cn/react/components/(navigation)/tabs.mdx",
+          "apps/docs/content/docs/en/native/components/(navigation)/tabs.mdx",
+          "apps/docs/content/docs/en/react/components/(navigation)/tabs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(forms)/text-area.mdx",
+          "apps/docs/content/docs/cn/react/components/(forms)/text-area.mdx",
+          "apps/docs/content/docs/en/native/components/(forms)/text-area.mdx",
+          "apps/docs/content/docs/en/react/components/(forms)/text-area.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "toast",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(overlays)/toast.mdx",
+          "apps/docs/content/docs/cn/react/components/(overlays)/toast.mdx",
+          "apps/docs/content/docs/en/native/components/(overlays)/toast.mdx",
+          "apps/docs/content/docs/en/react/components/(overlays)/toast.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "docs": [
+          "apps/docs/content/docs/cn/native/components/(controls)/switch.mdx",
+          "apps/docs/content/docs/cn/react/components/(controls)/switch.mdx",
+          "apps/docs/content/docs/en/native/components/(controls)/switch.mdx",
+          "apps/docs/content/docs/en/react/components/(controls)/switch.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [
+          "apps/docs/content/docs/cn/react/components/(overlays)/tooltip.mdx",
+          "apps/docs/content/docs/en/react/components/(overlays)/tooltip.mdx"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 38,
+    "with_page": 35,
+    "lifecycle": 0,
+    "tree_paths": 3359,
+    "source": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2"
   }
 }

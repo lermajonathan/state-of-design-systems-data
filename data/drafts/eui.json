@@ -47,6 +47,7 @@
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 123.4.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 4 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "C: 32 of 44 covered components have a page in the repository files (1 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (5 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
@@ -478,5 +479,336 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "accordion",
+        "docs": [
+          "packages/test-helpers/src/components/accordion/README.md",
+          "packages/website/docs/components/containers/accordion.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "banner",
+        "docs": [
+          "packages/website/docs/components/display/banner.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "docs": [
+          "packages/website/docs/components/display/avatar.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "packages/website/docs/components/display/badge/_beta_badge.mdx",
+          "packages/website/docs/components/display/badge/_guidelines.mdx",
+          "packages/website/docs/components/display/badge/_notification_badge.mdx",
+          "packages/website/docs/components/display/badge/index.mdx"
+        ],
+        "lifecycle": "beta"
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "docs": [
+          "packages/website/docs/components/navigation/breadcrumbs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "packages/test-helpers/src/components/button/button_group/README.md",
+          "packages/website/docs/components/navigation/buttons/button.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "button_group",
+        "docs": [
+          "packages/test-helpers/src/components/button/button_group/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "packages/test-helpers/src/components/card/README.md",
+          "packages/website/docs/components/containers/card.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "packages/test-helpers/src/components/form/checkbox/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Color picker": {
+        "component": "color_picker",
+        "docs": [
+          "packages/test-helpers/src/components/color_picker/README.md",
+          "packages/website/docs/components/forms/other/color-picker.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "combo_box",
+        "docs": [
+          "packages/test-helpers/src/components/combo_box/README.md",
+          "packages/website/docs/components/forms/selection/combo-box.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "date_picker",
+        "docs": [
+          "packages/eui/src/components/date_picker/react-datepicker/README.md",
+          "packages/eui/src/components/date_picker/react-datepicker/docs/calendar_container.md",
+          "packages/eui/src/components/date_picker/react-datepicker/docs/datepicker.md",
+          "packages/eui/src/components/date_picker/react-datepicker/docs/index.md",
+          "packages/eui/src/components/date_picker/react-datepicker/docs/month_dropdown.md",
+          "packages/eui/src/components/date_picker/react-datepicker/docs/month_dropdown_options.md"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "flyout",
+        "docs": [
+          "packages/eui/src/components/flyout/README.md",
+          "packages/eui/src/components/flyout/manager/README.md",
+          "packages/test-helpers/src/components/flyout/README.md",
+          "packages/website/docs/components/containers/flyout/_flyout_menu.mdx",
+          "packages/website/docs/components/containers/flyout/_flyout_menu_pagination.mdx",
+          "packages/website/docs/components/containers/flyout/_flyout_push.mdx"
+        ],
+        "lifecycle": null
+      },
+      "File": {
+        "component": "download",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Footer": {
+        "component": "footer",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Form": {
+        "component": "form",
+        "docs": [
+          "packages/test-helpers/src/components/form/checkbox/README.md",
+          "packages/test-helpers/src/components/form/field_search/README.md",
+          "packages/test-helpers/src/components/form/field_text/README.md",
+          "packages/test-helpers/src/components/form/range/README.md",
+          "packages/test-helpers/src/components/form/select/README.md",
+          "packages/test-helpers/src/components/form/super_select/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "header",
+        "docs": [
+          "packages/website/docs/components/layout/header.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "icon",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Image": {
+        "component": "image",
+        "docs": [
+          "packages/website/docs/components/display/image.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "form_label",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "link",
+        "docs": [
+          "packages/website/docs/components/navigation/link.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "modal",
+        "docs": [
+          "packages/test-helpers/src/components/modal/README.md",
+          "packages/website/docs/components/containers/modal/_confirm_modal.mdx",
+          "packages/website/docs/components/containers/modal/_guidelines.mdx",
+          "packages/website/docs/components/containers/modal/_patterns.mdx",
+          "packages/website/docs/components/containers/modal/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "packages/test-helpers/src/components/pagination/README.md",
+          "packages/website/docs/components/navigation/pagination/_guidelines.mdx",
+          "packages/website/docs/components/navigation/pagination/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [
+          "packages/test-helpers/src/components/popover/README.md",
+          "packages/website/docs/components/containers/popover.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress",
+        "docs": [
+          "packages/website/docs/components/display/progress.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "steps",
+        "docs": [
+          "packages/website/docs/components/navigation/steps/_horizontal_steps.mdx",
+          "packages/website/docs/components/navigation/steps/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Quote": {
+        "component": "quote",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "packages/test-helpers/src/components/form/select/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "horizontal_rule",
+        "docs": [
+          "packages/website/docs/components/layout/horizontal-rule.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "docs": [
+          "packages/website/docs/components/display/skeleton.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Skip link": {
+        "component": "skip_link",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "range_input",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "loading",
+        "docs": [
+          "packages/website/docs/components/display/loading.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [
+          "packages/test-helpers/src/components/table/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "packages/test-helpers/src/components/tabs/README.md",
+          "packages/website/docs/components/containers/tabs/_guidelines.mdx",
+          "packages/website/docs/components/containers/tabs/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "text_area",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "toast",
+        "docs": [
+          "packages/test-helpers/src/components/toast/README.md",
+          "packages/website/docs/components/display/toast/_guidelines.mdx",
+          "packages/website/docs/components/display/toast/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "docs": [
+          "packages/test-helpers/src/components/form/switch/README.md",
+          "packages/website/docs/components/forms/selection/switch.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tool_tip",
+        "docs": [
+          "packages/test-helpers/src/components/tool_tip/README.md",
+          "packages/website/docs/components/display/tooltip.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tree view": {
+        "component": "tree_view",
+        "docs": [
+          "packages/test-helpers/src/components/tree_view/README.md",
+          "packages/website/docs/components/navigation/tree-view.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Video": {
+        "component": "video_player",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "screen_reader_only",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 44,
+    "with_page": 32,
+    "lifecycle": 1,
+    "tree_paths": 6191,
+    "source": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b"
   }
 }

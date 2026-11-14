@@ -75,6 +75,7 @@
   "review": [
     "A2: inferred ci (axe-core imported in e2e/global.d.ts, tests run by .github/workflows/aat-reports.yml); confirm that file runs in that workflow",
     "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
+    "C: 1 of 33 covered components have a page in the repository files (1 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 2 of 10 sample components have a page in the repository files (2 with accessibility guidance); the other 8 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
@@ -442,5 +443,181 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "Details",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "Banner",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "Button",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "Card",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "Autocomplete",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "Header",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "Label",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "Link",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "List",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "Dialog",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "Timeline",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "Radio",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "Select",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "Spinner",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Stack": {
+        "component": "Stack",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "Table",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "docs": [
+          "packages/react/src/experimental/Tabs/README.mdx"
+        ],
+        "lifecycle": "experimental"
+      },
+      "Text input": {
+        "component": "TextInput",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "Textarea",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tree view": {
+        "component": "TreeView",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 33,
+    "with_page": 1,
+    "lifecycle": 1,
+    "tree_paths": 9448,
+    "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
   }
 }

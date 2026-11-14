@@ -39,6 +39,7 @@
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "C: 0 of 26 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 0 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 10 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
@@ -374,5 +375,144 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Alert": {
+        "component": "callout",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Dropdown menu": {
+        "component": "dropdown-menu",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Heading": {
+        "component": "heading",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "link",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Quote": {
+        "component": "quote",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio-group",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "separator",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "text-area",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 26,
+    "with_page": 0,
+    "lifecycle": 0,
+    "tree_paths": 668,
+    "source": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566"
   }
 }

@@ -48,6 +48,7 @@
     "A2: inferred ci (vitest-axe imported in vitest.setup.ts, tests run by .github/workflows/quality.yml); confirm that file runs in that workflow",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "C: 40 of 44 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (3 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
@@ -481,5 +482,316 @@
       }
     ],
     "llms_served": "seen"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "accordion",
+        "docs": [
+          "apps/www/content/docs/components/accordion.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "alert",
+        "docs": [
+          "apps/www/content/docs/components/alert.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "docs": [
+          "apps/www/content/docs/components/avatar.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "apps/www/content/docs/components/badge.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "apps/www/content/docs/components/button.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "apps/www/content/docs/components/card.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "docs": [
+          "apps/www/content/docs/components/carousel.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "apps/www/content/docs/components/checkbox.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "docs": [
+          "apps/www/content/docs/components/color-picker.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "combobox",
+        "docs": [
+          "apps/www/content/docs/components/combobox.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Date input": {
+        "component": "date-input",
+        "docs": [
+          "apps/www/content/docs/components/date-input.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "docs": [
+          "apps/www/content/docs/components/date-picker.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "docs": [
+          "apps/www/content/docs/components/drawer.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Empty state": {
+        "component": "empty-state",
+        "docs": [
+          "apps/www/content/docs/components/empty-state.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "docs": [
+          "apps/www/content/docs/components/fieldset.mdx"
+        ],
+        "lifecycle": null
+      },
+      "File upload": {
+        "component": "file-upload",
+        "docs": [
+          "apps/www/content/docs/components/file-upload.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Heading": {
+        "component": "heading",
+        "docs": [
+          "apps/www/content/docs/components/heading.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "icon",
+        "docs": [
+          "apps/www/content/docs/components/icon.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Image": {
+        "component": "image",
+        "docs": [
+          "apps/www/content/docs/components/image.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "link",
+        "docs": [
+          "apps/www/content/docs/components/link.mdx"
+        ],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [
+          "apps/www/content/docs/components/list.mdx",
+          "apps/www/content/docs/styling/style-props/list.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "docs": [
+          "apps/www/content/docs/components/dialog.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "docs": [
+          "apps/www/content/docs/components/menu.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "apps/www/content/docs/components/pagination.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [
+          "apps/www/content/docs/components/popover.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress",
+        "docs": [
+          "apps/www/content/docs/components/progress.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "steps",
+        "docs": [
+          "apps/www/content/docs/components/steps.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Quote": {
+        "component": "quote",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio-group",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "apps/www/content/docs/components/select.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "separator",
+        "docs": [
+          "apps/www/content/docs/components/separator.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "docs": [
+          "apps/www/content/docs/components/skeleton.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [
+          "apps/www/content/docs/components/slider.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "docs": [
+          "apps/www/content/docs/components/spinner.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Stack": {
+        "component": "stack",
+        "docs": [
+          "apps/www/content/docs/components/stack.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [
+          "apps/www/content/docs/components/table.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "apps/www/content/docs/components/tabs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "docs": [
+          "apps/www/content/docs/components/textarea.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "toast",
+        "docs": [
+          "apps/www/content/docs/components/toast.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "toggle",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [
+          "apps/www/content/docs/charts/tooltip.mdx",
+          "apps/www/content/docs/components/tooltip.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tree view": {
+        "component": "tree-view",
+        "docs": [
+          "apps/www/content/docs/components/tree-view.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "docs": [
+          "apps/www/content/docs/components/visually-hidden.mdx"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 44,
+    "with_page": 40,
+    "lifecycle": 0,
+    "tree_paths": 3922,
+    "source": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93"
   }
 }

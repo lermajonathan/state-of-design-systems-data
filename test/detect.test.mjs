@@ -356,3 +356,46 @@ test('B5 is generated when a build tool is declared in a manifest or a config fi
   assert.equal(cfg.B5.level, 'generated');
   assert.equal(detectTokenSource({ paths: [], samples: [], manifests: [file('package.json', '{"dependencies":{"react":"19"}}')] }).B5, null);
 });
+
+import { detectComponentDocs } from '../scripts/lib/detect.mjs';
+
+const mapping = {
+  Button: { component: 'Button', path: 'dist/Button.css' },
+  Accordion: { component: 'Accordion', path: 'dist/Accordion' },
+  Tooltip: null,
+  'Date input': { component: 'DateInput', path: 'dist/labs/DateInput' },
+};
+
+test('C docs: a covered component is documented when a doc page names it as a path segment or file', () => {
+  const out = detectComponentDocs({
+    mapping,
+    paths: ['docs/components/button.md', 'docs/components/accordion/index.mdx', 'docs/components/button/demo/basic.md', 'CHANGELOG.md'],
+  });
+  assert.deepEqual(out.Button.docs, ['docs/components/button.md']);
+  assert.deepEqual(out.Accordion.docs, ['docs/components/accordion/index.mdx']);
+});
+
+test('C docs: demos, changelogs, RFCs and migration guides are not documentation', () => {
+  const out = detectComponentDocs({
+    mapping,
+    paths: ['docs/rfcs/button.md', 'docs/migration/button.md', 'packages/button/CHANGELOG.md', 'examples/accordion.md'],
+  });
+  assert.deepEqual(out.Button.docs, []);
+  assert.deepEqual(out.Accordion.docs, []);
+});
+
+test('C docs: patterns the system does not cover are not listed', () => {
+  const out = detectComponentDocs({ mapping, paths: ['docs/tooltip.md'] });
+  assert.equal('Tooltip' in out, false);
+});
+
+test('C docs: a lifecycle word in the component path or doc page is flagged for the reviewer', () => {
+  const out = detectComponentDocs({ mapping, paths: ['docs/labs/date-input.md', 'docs/deprecated/button.md'] });
+  assert.equal(out['Date input'].lifecycle, 'labs');
+  assert.equal(out.Button.lifecycle, 'deprecated');
+});
+
+test('C docs: only the page path is read, so a component with no page has an empty list, not a verdict', () => {
+  const out = detectComponentDocs({ mapping, paths: [] });
+  assert.deepEqual(out.Button, { component: 'Button', docs: [], lifecycle: null });
+});

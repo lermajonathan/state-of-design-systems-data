@@ -46,6 +46,7 @@
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 6.22.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "C: 27 of 28 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (1 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
@@ -458,5 +459,211 @@
       }
     ],
     "llms_served": "none_at_root"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "collapse",
+        "docs": [
+          "packages/core/src/components/collapse/collapse.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "alert",
+        "docs": [
+          "packages/core/src/components/alert/alert.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "tag",
+        "docs": [
+          "packages/core/src/components/tag/compound-tag.mdx",
+          "packages/core/src/components/tag/tag.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "docs": [
+          "packages/core/src/components/breadcrumbs/breadcrumbs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "packages/core/src/components/button/button-group.mdx",
+          "packages/core/src/components/button/buttons.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "docs": [
+          "packages/core/src/components/button/button-group.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "packages/core/src/components/card/card.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "docs": [
+          "packages/core/src/components/forms/checkbox.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "docs": [
+          "packages/core/src/components/drawer/drawer.mdx"
+        ],
+        "lifecycle": null
+      },
+      "File upload": {
+        "component": "FileInput",
+        "docs": [
+          "packages/core/src/components/forms/file-input.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "icon",
+        "docs": [
+          "packages/core/src/components/icon/icon.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "Label",
+        "docs": [
+          "packages/core/src/components/forms/label.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "link",
+        "docs": [
+          "packages/core/src/components/link/link.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "docs": [
+          "packages/core/src/components/dialog/dialog.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "docs": [
+          "packages/core/src/components/menu/menu.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [
+          "packages/core/src/components/popover/menu-item.mdx",
+          "packages/core/src/components/popover/popover.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "docs": [
+          "packages/core/src/components/progress-bar/progress-bar.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "RadioGroup",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "docs": [
+          "packages/core/src/components/segmented-control/segmented-control.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "divider",
+        "docs": [
+          "packages/core/src/components/divider/divider.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "docs": [
+          "packages/core/src/components/skeleton/skeleton.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [
+          "packages/core/src/components/slider/sliders.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "docs": [
+          "packages/core/src/components/spinner/spinner.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "packages/core/src/components/tabs/tabs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "textArea",
+        "docs": [
+          "packages/core/src/components/forms/text-area.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "toast",
+        "docs": [
+          "packages/core/src/components/toast/toast.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "Switch",
+        "docs": [
+          "packages/core/src/components/forms/switch.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [
+          "packages/core/src/components/tooltip/tooltip.mdx"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 28,
+    "with_page": 27,
+    "lifecycle": 0,
+    "tree_paths": 4211,
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
   }
 }

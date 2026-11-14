@@ -42,6 +42,7 @@
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 18.2.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "C: 14 of 20 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files but 12 locale bundle file(s) in the package; the documentation site may have one, so this is unread, not zero",
@@ -390,5 +391,142 @@
     "light": null,
     "dark": null,
     "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "Accordion",
+        "docs": [
+          "packages/docs/content/components/accordion.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "Alert",
+        "docs": [
+          "packages/docs/content/components/alert.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "docs": [
+          "packages/docs/content/components/badge.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "Button",
+        "docs": [
+          "packages/docs/content/components/button.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "Card",
+        "docs": [
+          "packages/docs/content/components/card.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "Autocomplete",
+        "docs": [
+          "packages/docs/content/components/autocomplete.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Date input": {
+        "component": "DateInput",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "docs": [
+          "packages/docs/content/components/drawer.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Dropdown menu": {
+        "component": "DropdownMenu",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Form": {
+        "component": "form",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "Label",
+        "docs": [
+          "packages/docs/content/components/label.mdx"
+        ],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "List",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "Dialog",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "docs": [
+          "packages/docs/content/components/pagination.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "Dropdown",
+        "docs": [
+          "packages/docs/content/components/dropdown.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "Spinner",
+        "docs": [
+          "packages/docs/content/components/spinner.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "Table",
+        "docs": [
+          "packages/docs/content/components/table.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "docs": [
+          "packages/docs/content/components/tabs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Text input": {
+        "component": "TextInput",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "docs": [
+          "packages/docs/content/components/tooltip.mdx"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 20,
+    "with_page": 14,
+    "lifecycle": 0,
+    "tree_paths": 6370,
+    "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd"
   }
 }
