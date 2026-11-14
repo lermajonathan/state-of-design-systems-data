@@ -44,3 +44,4 @@ Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las ob
 
 - 2026-11-13 (noche): D6 a mano en GitHub (22 repos): propuesta `records` para Ant Design, CMS y EUI, `roadmap` para USWDS; el resto sin leer. Falta D6 en sitios de documentación y en los 4 sistemas sin repo. Decisión n.º 48.
 - 2026-11-13 (noche): D6 en sitios de documentación (25 de 26): propuesta roadmap para GOV.UK, USWDS, GCDS, DSFR y NLDS; HeroUI y Nord por abrir. Decisión n.º 49.
+- 2026-11-13: D6, páginas de HeroUI (404), DSFR (bloqueada por bot check) y Nord (proceso de backlog) abiertas; DSFR sin propuesta. Decisión n.º 50.

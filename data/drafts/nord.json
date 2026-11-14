@@ -312,7 +312,7 @@
       "evidence": [
         "https://nordhealth.design/resources/backlog-prioritization"
       ],
-      "note": "Page on backlog prioritization exists in the sitemap; content not read, so level not proposed."
+      "note": "Page documents how the backlog is created and prioritized (Product Manager decides); it is a process page, not a public roadmap or decision records: no level proposed."
     }
   }
 }

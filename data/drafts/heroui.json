@@ -53,9 +53,9 @@
       "seen": "2026-11-13",
       "proposed_level": null,
       "evidence": [
-        "https://www.heroui.com/roadmap"
+        "https://heroui.com/roadmap"
       ],
-      "note": "Roadmap page linked from the site navigation; page content not opened, so level not proposed."
+      "note": "The site navigation links to /roadmap but the page returns 404 (opened 2026-11-13): no roadmap found; unread, not zero."
     }
   },
   "review": [

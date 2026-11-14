@@ -57,11 +57,11 @@
     "site_check": {
       "confirmed": false,
       "seen": "2026-11-13",
-      "proposed_level": "roadmap",
+      "proposed_level": null,
       "evidence": [
         "https://www.systeme-de-design.gouv.fr/version-courante/fr/a-propos/feuille-de-route"
       ],
-      "note": "Roadmap page (\"Feuille de route\") linked from the site navigation; page content not opened."
+      "note": "Navigation links to a \"Feuille de route\" page, but opening it returned a Cloudflare bot check (403), which was not bypassed: page unread, so no level is proposed."
     }
   },
   "review": [
