@@ -46,6 +46,16 @@
         "https://github.com/alphagov/govuk-frontend/discussions"
       ],
       "note": "GitHub Discussions categories: Updates; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "roadmap",
+      "evidence": [
+        "https://design-system.service.gov.uk/community/roadmap/",
+        "https://design-system.service.gov.uk/community/propose-a-component-or-pattern/"
+      ],
+      "note": "Public roadmap page (last updated 21 Oct 2026) and a documented proposal process via GitHub discussions; no recorded decisions with rationale seen."
     }
   },
   "review": [

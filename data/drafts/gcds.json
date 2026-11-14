@@ -46,6 +46,15 @@
         "https://github.com/cds-snc/gcds-components/discussions"
       ],
       "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "roadmap",
+      "evidence": [
+        "https://design-system.canada.ca/en/roadmap/"
+      ],
+      "note": "Public roadmap page with 2026/2027 themes by quarter. No recorded decisions seen."
     }
   },
   "review": [

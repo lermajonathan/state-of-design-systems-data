@@ -51,6 +51,13 @@
         "https://github.com/chakra-ui/chakra-ui/discussions"
       ],
       "note": "GitHub Discussions categories: General, Ideas, Polls, Q&A, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://chakra-ui.com/ (home navigation; no sitemap) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
   },
   "review": [

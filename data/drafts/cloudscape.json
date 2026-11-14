@@ -42,6 +42,13 @@
         "https://github.com/cloudscape-design/components/discussions"
       ],
       "note": "GitHub Discussions categories: Announcements, General, Q&A, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://cloudscape.design/ (sitemap, 294 URLs) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
   },
   "review": [

@@ -303,5 +303,16 @@
       "candidate": false
     },
     "source": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz"
+  },
+  "D6": {
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://nordhealth.design/resources/backlog-prioritization"
+      ],
+      "note": "Page on backlog prioritization exists in the sitemap; content not read, so level not proposed."
+    }
   }
 }

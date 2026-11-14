@@ -54,6 +54,13 @@
         "https://github.com/shoelace-style/webawesome/discussions"
       ],
       "note": "GitHub Discussions categories: Announcements, Ask For Help, General, Ideas & Suggestions, Polls, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://webawesome.com/ (sitemap, 227 URLs; only a contributing guide) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
   },
   "review": [

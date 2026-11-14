@@ -49,6 +49,13 @@
         "https://github.com/elastic/eui/discussions/categories/design-decision"
       ],
       "note": "Discussions category \"Design Decision\"; examples #10102, #8831, #8680. Whether each records rationale is for the reviewer to open."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://eui.elastic.co/ (sitemap, 191 URLs) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
   },
   "review": [

@@ -53,6 +53,15 @@
         "https://github.com/GouvernementFR/dsfr/discussions"
       ],
       "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "roadmap",
+      "evidence": [
+        "https://www.systeme-de-design.gouv.fr/version-courante/fr/a-propos/feuille-de-route"
+      ],
+      "note": "Roadmap page (\"Feuille de route\") linked from the site navigation; page content not opened."
     }
   },
   "review": [

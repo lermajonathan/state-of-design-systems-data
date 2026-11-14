@@ -45,6 +45,13 @@
         "https://github.com/CMSgov/design-system/discussions/categories/rfcs"
       ],
       "note": "Discussions category \"RFCs\"; examples #3642, #3453, #3525. Whether each RFC records a decision with rationale is for the reviewer to open."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://design.cms.gov/ (sitemap and navigation) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
   },
   "review": [

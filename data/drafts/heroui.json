@@ -47,6 +47,15 @@
         "https://github.com/heroui-inc/heroui/discussions"
       ],
       "note": "GitHub Discussions categories: Announcements, Feature requests, Feedback, General, Help, Ideas, Polls, Q&A, Showcase; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://www.heroui.com/roadmap"
+      ],
+      "note": "Roadmap page linked from the site navigation; page content not opened, so level not proposed."
     }
   },
   "review": [

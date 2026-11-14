@@ -37,6 +37,13 @@
         "https://github.com/shadcn-ui/ui/discussions"
       ],
       "note": "GitHub Discussions categories: Announcements, Blocks Request, General, Ideas, Q&A, Request, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://ui.shadcn.com/ (sitemap, 405 URLs) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
   },
   "review": [

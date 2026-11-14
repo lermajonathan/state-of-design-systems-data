@@ -44,6 +44,13 @@
         "https://github.com/vmware-clarity/ng-clarity/discussions"
       ],
       "note": "GitHub Discussions categories: Announcements, General, Ideas, Polls, Q&A, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://clarity.design/ (home navigation) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
   },
   "review": [

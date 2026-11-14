@@ -54,6 +54,15 @@
         "https://github.com/nl-design-system/utrecht/discussions"
       ],
       "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "roadmap",
+      "evidence": [
+        "https://nldesignsystem.nl/project/kwaliteitsaanpak/product-backlog/"
+      ],
+      "note": "Page describing a product backlog kept as a GitHub Project with MoSCoW priority; describes the process, the backlog itself was not opened. Weak: reviewer decides if it is a public roadmap."
     }
   },
   "review": [

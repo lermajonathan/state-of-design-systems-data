@@ -42,6 +42,13 @@
         "https://github.com/salesforce-ux/design-system/discussions"
       ],
       "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://www.lightningdesignsystem.com/ (sitemap, 24 URLs; navigation) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
   },
   "review": [

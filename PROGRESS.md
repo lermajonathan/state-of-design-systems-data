@@ -43,3 +43,4 @@ Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las ob
 - `npm run capture -- --refresh` vuelve a leer el registro de npm (cambia las versiones fijadas).
 
 - 2026-11-13 (noche): D6 a mano en GitHub (22 repos): propuesta `records` para Ant Design, CMS y EUI, `roadmap` para USWDS; el resto sin leer. Falta D6 en sitios de documentación y en los 4 sistemas sin repo. Decisión n.º 48.
+- 2026-11-13 (noche): D6 en sitios de documentación (25 de 26): propuesta roadmap para GOV.UK, USWDS, GCDS, DSFR y NLDS; HeroUI y Nord por abrir. Decisión n.º 49.

@@ -43,6 +43,13 @@
         "https://github.com/ant-design/ant-design/discussions/categories/rfcs-archive"
       ],
       "note": "Discussions categories \"RFCs\" (146 discussions) and \"RFCs - archive\"; examples #40221, #50592, #51919 (v6 planning). Whether each RFC records a decision with rationale is for the reviewer to open."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://ant.design/ (sitemap, 364 URLs) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
   },
   "review": [

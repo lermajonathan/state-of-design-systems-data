@@ -38,6 +38,13 @@
         "https://github.com/Khan/wonder-blocks/discussions"
       ],
       "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://khan.github.io/wonder-blocks/ (Storybook only) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
   },
   "review": [

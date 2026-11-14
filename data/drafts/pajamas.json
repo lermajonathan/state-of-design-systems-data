@@ -296,5 +296,14 @@
       "candidate": false
     },
     "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
+  },
+  "D6": {
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://design.gitlab.com/ (navigation only; sitemap not reachable) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   }
 }
