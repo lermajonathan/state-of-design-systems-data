@@ -267,3 +267,25 @@ export function detectComponentDocs({ mapping, paths }) {
   }
   return out;
 }
+
+// B3, multiple brands or themes: named children of a themes/ or brands/ folder.
+// Only path names are read. Light, dark, contrast and density variants are modes,
+// not brands. The result is a candidate list for the reviewer, never a score.
+const BRAND_FOLDER = /(^|\/)(themes?|brands?)\/([^\/]+)(\/|$)/i;
+const NOT_BRAND_PATH = /(^|\/)(node_modules|docs?|examples?|demos?|tests?|__tests__|fixtures?|stories|\.storybook)\//i;
+const BRAND_FILE = /\.(css|scss|sass|less|json5?|ya?ml)$/i;
+const MODE_NAME = /^(theme|themes|brand|brands|styles?|package|src|lib|dist|assets|colors?|builtins|plugins?|internal|interface|context|hooks?|provider|readme|changelog|config|default|base|index|common|shared|light|dark|auto|system|contrast|high-?contrast|hc|compact|comfortable|dense|density|mixins?|utils?|types?|tokens?|variables?)$/i;
+
+export function detectBrands(paths) {
+  const names = new Set();
+  for (const path of paths) {
+    if (NOT_BRAND_PATH.test(path) || !BRAND_FILE.test(path) || /\.d\.[a-z]+$/.test(path)) continue;
+    const hit = path.match(BRAND_FOLDER);
+    if (!hit) continue;
+    const name = stem(hit[3]).toLowerCase();
+    if (name.startsWith('_') || /(config|styles?|story|stories|test|mixin|project|telemetry|scss|doc|tokens?)$/.test(name) || name.length < 2 || MODE_NAME.test(name) || /^(light|dark)[-_]|[-_](light|dark)$/.test(name)) continue;
+    names.add(name);
+  }
+  const list = [...names].sort();
+  return { names: list.slice(0, 12), count: list.length, candidate: list.length >= 2 };
+}

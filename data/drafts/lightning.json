@@ -39,6 +39,7 @@
     "A2: inferred ci (@axe-core/playwright imported in __tests__/a11y/ava.test-template.js, tests run by .github/workflows/a11y.yml); confirm that file runs in that workflow",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 2.264.3",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
     "C: 20 of 28 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
@@ -643,5 +644,22 @@
     "lifecycle": 0,
     "tree_paths": 1837,
     "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [
+        "onesalesforce"
+      ],
+      "count": 1,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz",
+    "repo": {
+      "names": [
+        "onesalesforce"
+      ],
+      "count": 1,
+      "candidate": false
+    }
   }
 }

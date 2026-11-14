@@ -36,6 +36,7 @@
     "tokens: only 25 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "C: only 8 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 0 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
+    "B3 brands: theme or brand folders with several names (gray, neutral, slate, stone, zinc); open them to confirm they are separate brands and not modes or demos",
     "C: 0 of 0 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (4 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
@@ -358,5 +359,24 @@
     "lifecycle": 0,
     "tree_paths": 6411,
     "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz",
+    "repo": {
+      "names": [
+        "gray",
+        "neutral",
+        "slate",
+        "stone",
+        "zinc"
+      ],
+      "count": 5,
+      "candidate": true
+    }
   }
 }

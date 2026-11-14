@@ -399,3 +399,41 @@ test('C docs: only the page path is read, so a component with no page has an emp
   const out = detectComponentDocs({ mapping, paths: [] });
   assert.deepEqual(out.Button, { component: 'Button', docs: [], lifecycle: null });
 });
+
+import { detectBrands } from '../scripts/lib/detect.mjs';
+
+test('B3 brands: two or more named children under a themes or brands folder are candidates', () => {
+  const out = detectBrands(['packages/tokens/themes/acme/colors.json', 'packages/tokens/themes/globex/colors.json', 'packages/tokens/themes/globex/type.json']);
+  assert.deepEqual(out.names, ['acme', 'globex']);
+  assert.equal(out.candidate, true);
+});
+
+test('B3 brands: a single theme, or only light and dark, is not multiple brands', () => {
+  assert.equal(detectBrands(['src/themes/default/a.css']).candidate, false);
+  assert.equal(detectBrands(['src/themes/light.css', 'src/themes/dark.css']).candidate, false);
+});
+
+test('B3 brands: tests, examples, docs and node_modules do not count', () => {
+  const out = detectBrands(['docs/themes/a/x.md', 'examples/themes/b/x.css', 'node_modules/p/themes/c/x.css', 'test/themes/d/x.js']);
+  assert.deepEqual(out.names, []);
+});
+
+test('B3 brands: file names are used when themes holds files, minus light, dark and contrast variants', () => {
+  const out = detectBrands(['src/brands/acme.css', 'src/brands/globex.css', 'src/brands/dark.css']);
+  assert.deepEqual(out.names, ['acme', 'globex']);
+});
+
+test('B3 brands: only style or token files count, not source code under a themes folder', () => {
+  const out = detectBrands(['src/themes/context.tsx', 'src/themes/hooks/useTheme.ts', 'src/themes/provider/index.js', 'src/themes/classic/theme.css', 'src/themes/modern/theme.scss']);
+  assert.deepEqual(out.names, ['classic', 'modern']);
+});
+
+test('B3 brands: declaration files and generic words are ignored', () => {
+  const out = detectBrands(['themes/index.d.ts', 'themes/theme/a.css', 'themes/package/a.json', 'themes/styles/a.css', 'themes/brand/a.css']);
+  assert.deepEqual(out.names, []);
+});
+
+test('B3 brands: partials, config, story and test files are not brands', () => {
+  const out = detectBrands(['themes/_index.scss', 'themes/_theme.scss', 'themes/tsconfig.json', 'themes/theme-story.css', 'themes/text-styles.json', 'themes/acme-mixin.scss', 'themes/acme/a.css', 'themes/globex/a.css']);
+  assert.deepEqual(out.names, ['acme', 'globex']);
+});

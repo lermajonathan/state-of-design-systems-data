@@ -35,6 +35,7 @@
     "A4: nothing found in the main package; it may re-export other packages that carry the styles",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 11.2.3",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "B3 brands: theme or brand folders with several names (arya-blue, arya-green, arya-orange, arya-purple, bootstrap4-dark-blue, bootstrap4-dark-purple, bootstrap4-light-blue, bootstrap4-light-purple, lara-dark-amber, lara-dark-blue, lara-dark-cyan, lara-dark-green); open them to confirm they are separate brands and not modes or demos",
     "C: 0 of 44 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 0 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 10 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
@@ -622,5 +623,31 @@
     "lifecycle": 0,
     "tree_paths": 3117,
     "source": "https://github.com/primefaces/primereact/tree/5cd9b145ce7d8b498e745002624ba958f307897e"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz",
+    "repo": {
+      "names": [
+        "arya-blue",
+        "arya-green",
+        "arya-orange",
+        "arya-purple",
+        "bootstrap4-dark-blue",
+        "bootstrap4-dark-purple",
+        "bootstrap4-light-blue",
+        "bootstrap4-light-purple",
+        "lara-dark-amber",
+        "lara-dark-blue",
+        "lara-dark-cyan",
+        "lara-dark-green"
+      ],
+      "count": 50,
+      "candidate": true
+    }
   }
 }

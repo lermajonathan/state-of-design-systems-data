@@ -38,6 +38,7 @@
     "tokens: only 43 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "C: only 14 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 1 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
     "C: 0 of 1 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 6 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 4 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
@@ -325,5 +326,18 @@
     "lifecycle": 0,
     "tree_paths": 1601,
     "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

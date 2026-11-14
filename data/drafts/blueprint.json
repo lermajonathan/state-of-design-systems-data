@@ -46,6 +46,7 @@
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 6.22.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
     "C: 27 of 28 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (1 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
@@ -665,5 +666,18 @@
     "lifecycle": 0,
     "tree_paths": 4211,
     "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

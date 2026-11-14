@@ -44,6 +44,7 @@
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
     "C: 13 of 16 covered components have a page in the repository files (3 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 6 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 4 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
@@ -465,5 +466,18 @@
     "lifecycle": 3,
     "tree_paths": 1580,
     "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

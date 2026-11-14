@@ -155,6 +155,7 @@
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
     "C: only 4 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 0 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
     "C: 0 of 0 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (7 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
@@ -464,5 +465,18 @@
     "lifecycle": 0,
     "tree_paths": 20148,
     "source": "https://github.com/microsoft/fluentui/tree/f9720c35ba893c9630f4c0389d07dc6d6fd6068d"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@fluentui/react-components/-/react-components-9.75.2.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

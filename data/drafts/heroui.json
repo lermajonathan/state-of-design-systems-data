@@ -47,6 +47,7 @@
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
     "C: only 117 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
     "C: 35 of 38 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
@@ -799,5 +800,18 @@
     "lifecycle": 0,
     "tree_paths": 3359,
     "source": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@heroui/react/-/react-3.2.7.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

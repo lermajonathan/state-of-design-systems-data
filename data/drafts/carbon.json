@@ -59,6 +59,7 @@
     "A2: inferred ci (jest-axe imported in config/jest-config-carbon/setup/setup.js, tests run by .github/workflows/automerge.yml); confirm that file runs in that workflow",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 1.120.0",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
     "C: 32 of 37 covered components have a page in the repository files (1 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
@@ -837,5 +838,18 @@
     "lifecycle": 1,
     "tree_paths": 10928,
     "source": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@carbon/react/-/react-1.120.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

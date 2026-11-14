@@ -54,6 +54,7 @@
     "A2: inferred ci (axe-core imported in scripts/a11yScorecard/axe.mjs, tests run by .circleci/config.yml); confirm that file runs in that workflow",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 9.5.0",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
     "C: 20 of 33 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
@@ -664,5 +665,18 @@
     "lifecycle": 0,
     "tree_paths": 41586,
     "source": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@mui/material/-/material-9.5.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

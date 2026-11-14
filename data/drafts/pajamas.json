@@ -20,6 +20,7 @@
     "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
   },
   "review": [
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
     "A1: no system-level text/page-background token pair in the 5 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero",
@@ -286,6 +287,14 @@
     "css_files": 5,
     "light": null,
     "dark": null,
+    "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
     "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
   }
 }
