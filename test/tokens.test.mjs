@@ -133,3 +133,44 @@ test('a dark mode that overrides only one of the two tokens keeps the other one\
   assert.equal(m.dark.pairs[0].text_source.line, 1);
   assert.equal(m.dark.pairs[0].background_source.line, 2);
 });
+
+import { declarePairs } from '../scripts/lib/tokens.mjs';
+
+test('declared pairs: on-X text on X (Material shape), keeping the background role as the pair name', () => {
+  const pairs = declarePairs(names('--md-sys-color-primary --md-sys-color-on-primary --md-sys-color-primary-container --md-sys-color-on-primary-container --md-sys-color-surface --md-sys-color-on-surface --md-sys-color-outline'));
+  assert.deepEqual(pairs.map((p) => `${p.text} on ${p.background}`).sort(), [
+    '--md-sys-color-on-primary on --md-sys-color-primary',
+    '--md-sys-color-on-primary-container on --md-sys-color-primary-container',
+    '--md-sys-color-on-surface on --md-sys-color-surface',
+  ]);
+  assert.ok(pairs.every((p) => p.kind === 'text' && p.pair_rule === 'declared'));
+});
+
+test('declared pairs: X-foreground on X (shadcn shape)', () => {
+  const pairs = declarePairs(names('--background --foreground --primary --primary-foreground --card --card-foreground --border'));
+  assert.deepEqual(pairs.map((p) => `${p.text} on ${p.background}`).sort(), [
+    '--card-foreground on --card',
+    '--foreground on --background',
+    '--primary-foreground on --primary',
+  ]);
+});
+
+test('declared pairs leave disabled tokens out and need both halves to exist', () => {
+  const pairs = declarePairs(names('--x-on-disabled --x-disabled --x-on-ghost --x-accent'));
+  assert.deepEqual(pairs, []);
+});
+
+test('measureContrast prefers declared pairs over derived ones and says which rule it used', () => {
+  const m = measureContrast(':root{--primary:#0b3d91;--primary-foreground:#ffffff;--background:#fff;--foreground:#111}');
+  assert.equal(m.measurable, true);
+  assert.ok(m.light.pairs.every((p) => p.pair_rule === 'declared'));
+  assert.equal(m.light.pairs.length, 2);
+});
+
+test('declared pairs on icon or border tokens are non-text, everything else is text', () => {
+  const pairs = declarePairs(names('--pf-icon-brand --pf-icon-on-brand --pf-text-brand --pf-text-on-brand --pf-border-brand --pf-border-on-brand'));
+  const kind = Object.fromEntries(pairs.map((p) => [p.text, p.kind]));
+  assert.equal(kind['--pf-icon-on-brand'], 'non-text');
+  assert.equal(kind['--pf-border-on-brand'], 'non-text');
+  assert.equal(kind['--pf-text-on-brand'], 'text');
+});

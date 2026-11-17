@@ -423,10 +423,1344 @@
     "source": "https://github.com/patternfly/patternfly-react/tree/75b6b802bd91ee4bd622bfb0d7986747a2c36110"
   },
   "A1": {
-    "measurable": false,
+    "measurable": true,
     "css_files": 25,
-    "light": null,
-    "dark": null,
+    "light": {
+      "mean_ratio": 11.79,
+      "pairs": [
+        {
+          "text": "--pf-t--global--icon--color--on-brand--accent--clicked",
+          "background": "--pf-t--global--icon--color--brand--accent--clicked",
+          "background_role": "pf-t--global--icon--color--brand--accent--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 8.01,
+          "apca": -90,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2692
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2812
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--on-brand--accent--default",
+          "background": "--pf-t--global--icon--color--brand--accent--default",
+          "background_role": "pf-t--global--icon--color--brand--accent--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 4.53,
+          "apca": -73.9,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2693
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2813
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--on-brand--accent--hover",
+          "background": "--pf-t--global--icon--color--brand--accent--hover",
+          "background_role": "pf-t--global--icon--color--brand--accent--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 8.01,
+          "apca": -90,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2694
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2814
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--on-brand--clicked",
+          "background": "--pf-t--global--icon--color--brand--clicked",
+          "background_role": "pf-t--global--icon--color--brand--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 12.6,
+          "apca": -101.5,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2695
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2920
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--on-brand--default",
+          "background": "--pf-t--global--icon--color--brand--default",
+          "background_role": "pf-t--global--icon--color--brand--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 8.32,
+          "apca": -92.7,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2696
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2921
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--on-brand--hover",
+          "background": "--pf-t--global--icon--color--brand--hover",
+          "background_role": "pf-t--global--icon--color--brand--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 12.6,
+          "apca": -101.5,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2697
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2922
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-custom--clicked",
+          "background": "--pf-t--global--icon--color--status--custom--clicked",
+          "background_role": "pf-t--global--icon--color--status--custom--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 13.8,
+          "apca": -103.2,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2707
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2701
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-custom--default",
+          "background": "--pf-t--global--icon--color--status--custom--default",
+          "background_role": "pf-t--global--icon--color--status--custom--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 9.68,
+          "apca": -96.2,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2708
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2702
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-custom--hover",
+          "background": "--pf-t--global--icon--color--status--custom--hover",
+          "background_role": "pf-t--global--icon--color--status--custom--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 13.8,
+          "apca": -103.2,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2709
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2703
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-danger--clicked",
+          "background": "--pf-t--global--icon--color--status--danger--clicked",
+          "background_role": "pf-t--global--icon--color--status--danger--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 10.9,
+          "apca": -98.2,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2710
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2928
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-danger--default",
+          "background": "--pf-t--global--icon--color--status--danger--default",
+          "background_role": "pf-t--global--icon--color--status--danger--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 6.1,
+          "apca": -84.6,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2711
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2929
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-danger--hover",
+          "background": "--pf-t--global--icon--color--status--danger--hover",
+          "background_role": "pf-t--global--icon--color--status--danger--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 10.9,
+          "apca": -98.2,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2712
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2930
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-info--clicked",
+          "background": "--pf-t--global--icon--color--status--info--clicked",
+          "background_role": "pf-t--global--icon--color--status--info--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 16.6,
+          "apca": -105.7,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2713
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2704
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-info--default",
+          "background": "--pf-t--global--icon--color--status--info--default",
+          "background_role": "pf-t--global--icon--color--status--info--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 11.49,
+          "apca": -99.7,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2714
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2705
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-info--hover",
+          "background": "--pf-t--global--icon--color--status--info--hover",
+          "background_role": "pf-t--global--icon--color--status--info--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 16.6,
+          "apca": -105.7,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2715
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2706
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-success--clicked",
+          "background": "--pf-t--global--icon--color--status--success--clicked",
+          "background_role": "pf-t--global--icon--color--status--success--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 13.88,
+          "apca": -103.4,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2716
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2722
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-success--default",
+          "background": "--pf-t--global--icon--color--status--success--default",
+          "background_role": "pf-t--global--icon--color--status--success--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 9.89,
+          "apca": -96.8,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2717
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2723
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-success--hover",
+          "background": "--pf-t--global--icon--color--status--success--hover",
+          "background_role": "pf-t--global--icon--color--status--success--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 13.88,
+          "apca": -103.4,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2718
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2724
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-warning--clicked",
+          "background": "--pf-t--global--icon--color--status--warning--clicked",
+          "background_role": "pf-t--global--icon--color--status--warning--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 11.31,
+          "apca": -99.7,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2955
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2931
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-warning--default",
+          "background": "--pf-t--global--icon--color--status--warning--default",
+          "background_role": "pf-t--global--icon--color--status--warning--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 7.89,
+          "apca": -91.8,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2956
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2932
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-warning--hover",
+          "background": "--pf-t--global--icon--color--status--warning--hover",
+          "background_role": "pf-t--global--icon--color--status--warning--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 11.31,
+          "apca": -99.7,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2957
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2933
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--on-brand--clicked",
+          "background": "--pf-t--global--text--color--brand--clicked",
+          "background_role": "pf-t--global--text--color--brand--clicked",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 16.15,
+          "apca": -105.4,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2770
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2935
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--on-brand--default",
+          "background": "--pf-t--global--text--color--brand--default",
+          "background_role": "pf-t--global--text--color--brand--default",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 12.6,
+          "apca": -101.5,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2771
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2936
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--on-brand--hover",
+          "background": "--pf-t--global--text--color--brand--hover",
+          "background_role": "pf-t--global--text--color--brand--hover",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 16.15,
+          "apca": -105.4,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2772
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2937
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-custom--clicked",
+          "background": "--pf-t--global--text--color--status--custom--clicked",
+          "background_role": "pf-t--global--text--color--status--custom--clicked",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 13.8,
+          "apca": -103.2,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2786
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2777
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-custom--default",
+          "background": "--pf-t--global--text--color--status--custom--default",
+          "background_role": "pf-t--global--text--color--status--custom--default",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 9.68,
+          "apca": -96.2,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2787
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2778
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-custom--hover",
+          "background": "--pf-t--global--text--color--status--custom--hover",
+          "background_role": "pf-t--global--text--color--status--custom--hover",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 13.8,
+          "apca": -103.2,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2788
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2779
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-danger--clicked",
+          "background": "--pf-t--global--text--color--status--danger--clicked",
+          "background_role": "pf-t--global--text--color--status--danger--clicked",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 10.9,
+          "apca": -98.2,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2789
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2780
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-danger--default",
+          "background": "--pf-t--global--text--color--status--danger--default",
+          "background_role": "pf-t--global--text--color--status--danger--default",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 10.9,
+          "apca": -98.2,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2790
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2781
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-danger--hover",
+          "background": "--pf-t--global--text--color--status--danger--hover",
+          "background_role": "pf-t--global--text--color--status--danger--hover",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 10.9,
+          "apca": -98.2,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2791
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2782
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-info--clicked",
+          "background": "--pf-t--global--text--color--status--info--clicked",
+          "background_role": "pf-t--global--text--color--status--info--clicked",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 16.6,
+          "apca": -105.7,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2792
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2783
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-info--default",
+          "background": "--pf-t--global--text--color--status--info--default",
+          "background_role": "pf-t--global--text--color--status--info--default",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 11.49,
+          "apca": -99.7,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2793
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2784
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-info--hover",
+          "background": "--pf-t--global--text--color--status--info--hover",
+          "background_role": "pf-t--global--text--color--status--info--hover",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 16.6,
+          "apca": -105.7,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2794
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2785
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-success--clicked",
+          "background": "--pf-t--global--text--color--status--success--clicked",
+          "background_role": "pf-t--global--text--color--status--success--clicked",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 13.88,
+          "apca": -103.4,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2795
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2942
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-success--default",
+          "background": "--pf-t--global--text--color--status--success--default",
+          "background_role": "pf-t--global--text--color--status--success--default",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 9.89,
+          "apca": -96.8,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2796
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2943
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-success--hover",
+          "background": "--pf-t--global--text--color--status--success--hover",
+          "background_role": "pf-t--global--text--color--status--success--hover",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 13.88,
+          "apca": -103.4,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2797
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2944
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-warning--clicked",
+          "background": "--pf-t--global--text--color--status--warning--clicked",
+          "background_role": "pf-t--global--text--color--status--warning--clicked",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 11.31,
+          "apca": -99.7,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2958
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2945
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-warning--default",
+          "background": "--pf-t--global--text--color--status--warning--default",
+          "background_role": "pf-t--global--text--color--status--warning--default",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 7.89,
+          "apca": -91.8,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2959
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2946
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-warning--hover",
+          "background": "--pf-t--global--text--color--status--warning--hover",
+          "background_role": "pf-t--global--text--color--status--warning--hover",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 11.31,
+          "apca": -99.7,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 2960
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 2947
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 10.58,
+      "pairs": [
+        {
+          "text": "--pf-t--global--icon--color--on-brand--accent--clicked",
+          "background": "--pf-t--global--icon--color--brand--accent--clicked",
+          "background_role": "pf-t--global--icon--color--brand--accent--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 2.55,
+          "apca": -50.9,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3987
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3984
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--on-brand--accent--default",
+          "background": "--pf-t--global--icon--color--brand--accent--default",
+          "background_role": "pf-t--global--icon--color--brand--accent--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 4.04,
+          "apca": -65.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3988
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3886
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--on-brand--accent--hover",
+          "background": "--pf-t--global--icon--color--brand--accent--hover",
+          "background_role": "pf-t--global--icon--color--brand--accent--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 2.55,
+          "apca": -50.9,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3989
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3985
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--on-brand--clicked",
+          "background": "--pf-t--global--icon--color--brand--clicked",
+          "background_role": "pf-t--global--icon--color--brand--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 14.18,
+          "apca": 93.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3769
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3672
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--on-brand--default",
+          "background": "--pf-t--global--icon--color--brand--default",
+          "background_role": "pf-t--global--icon--color--brand--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 11.37,
+          "apca": 79.7,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3770
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3673
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--on-brand--hover",
+          "background": "--pf-t--global--icon--color--brand--hover",
+          "background_role": "pf-t--global--icon--color--brand--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 14.18,
+          "apca": 93.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3771
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3674
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-custom--clicked",
+          "background": "--pf-t--global--icon--color--status--custom--clicked",
+          "background_role": "pf-t--global--icon--color--status--custom--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 12.08,
+          "apca": 83.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3784
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3775
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-custom--default",
+          "background": "--pf-t--global--icon--color--status--custom--default",
+          "background_role": "pf-t--global--icon--color--status--custom--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 10.35,
+          "apca": 74.4,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3785
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3776
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-custom--hover",
+          "background": "--pf-t--global--icon--color--status--custom--hover",
+          "background_role": "pf-t--global--icon--color--status--custom--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 12.08,
+          "apca": 83.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3786
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3777
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-danger--clicked",
+          "background": "--pf-t--global--icon--color--status--danger--clicked",
+          "background_role": "pf-t--global--icon--color--status--danger--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 7.81,
+          "apca": 60.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3787
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3778
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-danger--default",
+          "background": "--pf-t--global--icon--color--status--danger--default",
+          "background_role": "pf-t--global--icon--color--status--danger--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 5.99,
+          "apca": 48.8,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3788
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3779
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-danger--hover",
+          "background": "--pf-t--global--icon--color--status--danger--hover",
+          "background_role": "pf-t--global--icon--color--status--danger--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 7.81,
+          "apca": 60.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3789
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3780
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-info--clicked",
+          "background": "--pf-t--global--icon--color--status--info--clicked",
+          "background_role": "pf-t--global--icon--color--status--info--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 10.18,
+          "apca": 73.5,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3790
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3781
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-info--default",
+          "background": "--pf-t--global--icon--color--status--info--default",
+          "background_role": "pf-t--global--icon--color--status--info--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 7.55,
+          "apca": 58.5,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3791
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3782
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-info--hover",
+          "background": "--pf-t--global--icon--color--status--info--hover",
+          "background_role": "pf-t--global--icon--color--status--info--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 10.18,
+          "apca": 73.5,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3792
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3783
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-success--clicked",
+          "background": "--pf-t--global--icon--color--status--success--clicked",
+          "background_role": "pf-t--global--icon--color--status--success--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 13.35,
+          "apca": 89.4,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3793
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3799
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-success--default",
+          "background": "--pf-t--global--icon--color--status--success--default",
+          "background_role": "pf-t--global--icon--color--status--success--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 10.56,
+          "apca": 75.6,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3794
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3800
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-success--hover",
+          "background": "--pf-t--global--icon--color--status--success--hover",
+          "background_role": "pf-t--global--icon--color--status--success--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 13.35,
+          "apca": 89.4,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3795
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3801
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-warning--clicked",
+          "background": "--pf-t--global--icon--color--status--warning--clicked",
+          "background_role": "pf-t--global--icon--color--status--warning--clicked",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 12.68,
+          "apca": 86.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3796
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3808
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-warning--default",
+          "background": "--pf-t--global--icon--color--status--warning--default",
+          "background_role": "pf-t--global--icon--color--status--warning--default",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 10.91,
+          "apca": 77.6,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3797
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3809
+          }
+        },
+        {
+          "text": "--pf-t--global--icon--color--status--on-warning--hover",
+          "background": "--pf-t--global--icon--color--status--warning--hover",
+          "background_role": "pf-t--global--icon--color--status--warning--hover",
+          "kind": "non-text",
+          "pair_rule": "declared",
+          "ratio": 12.68,
+          "apca": 86.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3798
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3810
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--on-brand--clicked",
+          "background": "--pf-t--global--text--color--brand--clicked",
+          "background_role": "pf-t--global--text--color--brand--clicked",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 14.18,
+          "apca": 93.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3841
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3686
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--on-brand--default",
+          "background": "--pf-t--global--text--color--brand--default",
+          "background_role": "pf-t--global--text--color--brand--default",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 11.37,
+          "apca": 79.7,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3842
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3687
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--on-brand--hover",
+          "background": "--pf-t--global--text--color--brand--hover",
+          "background_role": "pf-t--global--text--color--brand--hover",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 14.18,
+          "apca": 93.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3843
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3688
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-custom--clicked",
+          "background": "--pf-t--global--text--color--status--custom--clicked",
+          "background_role": "pf-t--global--text--color--status--custom--clicked",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 12.08,
+          "apca": 83.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3854
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3848
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-custom--default",
+          "background": "--pf-t--global--text--color--status--custom--default",
+          "background_role": "pf-t--global--text--color--status--custom--default",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 10.35,
+          "apca": 74.4,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3855
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3849
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-custom--hover",
+          "background": "--pf-t--global--text--color--status--custom--hover",
+          "background_role": "pf-t--global--text--color--status--custom--hover",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 12.08,
+          "apca": 83.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3856
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3850
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-danger--clicked",
+          "background": "--pf-t--global--text--color--status--danger--clicked",
+          "background_role": "pf-t--global--text--color--status--danger--clicked",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 10.22,
+          "apca": 73.8,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3857
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3698
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-danger--default",
+          "background": "--pf-t--global--text--color--status--danger--default",
+          "background_role": "pf-t--global--text--color--status--danger--default",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 10.22,
+          "apca": 73.8,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3858
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3953
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-danger--hover",
+          "background": "--pf-t--global--text--color--status--danger--hover",
+          "background_role": "pf-t--global--text--color--status--danger--hover",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 10.22,
+          "apca": 73.8,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3859
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3700
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-info--clicked",
+          "background": "--pf-t--global--text--color--status--info--clicked",
+          "background_role": "pf-t--global--text--color--status--info--clicked",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 10.18,
+          "apca": 73.5,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3860
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3851
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-info--default",
+          "background": "--pf-t--global--text--color--status--info--default",
+          "background_role": "pf-t--global--text--color--status--info--default",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 7.55,
+          "apca": 58.5,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3861
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3852
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-info--hover",
+          "background": "--pf-t--global--text--color--status--info--hover",
+          "background_role": "pf-t--global--text--color--status--info--hover",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 10.18,
+          "apca": 73.5,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3862
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3853
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-success--clicked",
+          "background": "--pf-t--global--text--color--status--success--clicked",
+          "background_role": "pf-t--global--text--color--status--success--clicked",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 13.35,
+          "apca": 89.4,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3863
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3869
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-success--default",
+          "background": "--pf-t--global--text--color--status--success--default",
+          "background_role": "pf-t--global--text--color--status--success--default",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 10.56,
+          "apca": 75.6,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3864
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3870
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-success--hover",
+          "background": "--pf-t--global--text--color--status--success--hover",
+          "background_role": "pf-t--global--text--color--status--success--hover",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 13.35,
+          "apca": 89.4,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3865
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3871
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-warning--clicked",
+          "background": "--pf-t--global--text--color--status--warning--clicked",
+          "background_role": "pf-t--global--text--color--status--warning--clicked",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 12.68,
+          "apca": 86.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3866
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3878
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-warning--default",
+          "background": "--pf-t--global--text--color--status--warning--default",
+          "background_role": "pf-t--global--text--color--status--warning--default",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 10.91,
+          "apca": 77.6,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3867
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3879
+          }
+        },
+        {
+          "text": "--pf-t--global--text--color--status--on-warning--hover",
+          "background": "--pf-t--global--text--color--status--warning--hover",
+          "background_role": "pf-t--global--text--color--status--warning--hover",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 12.68,
+          "apca": 86.3,
+          "text_source": {
+            "file": "dist/styles/base.css",
+            "line": 3868
+          },
+          "background_source": {
+            "file": "dist/styles/base.css",
+            "line": 3880
+          }
+        }
+      ]
+    },
     "source": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz"
   },
   "C_docs": {

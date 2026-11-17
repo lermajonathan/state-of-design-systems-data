@@ -112,6 +112,25 @@ export function derivePairs(names) {
   return texts.flatMap((text) => backgrounds.map((bg) => ({ text, background: bg.token, background_role: bg.role, kind: 'text', pair_rule: 'derived' })));
 }
 
+const DISABLED = /disabled|inactive/;
+
+/** Pairs the system names itself: on-X on X (Material) and X-foreground on X (shadcn). Text only; both halves must exist. */
+export function declarePairs(names) {
+  const all = new Set(names);
+  const pairs = [];
+  for (const text of names) {
+    if (DISABLED.test(text)) continue;
+    let background;
+    if (/(^|-)on-/.test(text)) background = text.replace(/(^|-)on-/, '$1').replace(/^--(?=-)/, '--');
+    else if (/-(?:foreground|fg)$/.test(text)) {
+      background = text.replace(/-(?:foreground|fg)$/, '');
+      if (!all.has(background)) background = text.replace(/foreground$/, 'background').replace(/fg$/, 'bg');
+    }
+    if (background && background !== text && all.has(background)) pairs.push({ text, background, background_role: background.replace(/^--/, ''), kind: /(?:^|-)(?:icon|border|outline|stroke)(?:-|$)/.test(text) ? 'non-text' : 'text', pair_rule: 'declared' });
+  }
+  return pairs;
+}
+
 function measureMode(resolved, pairs, sources = {}) {
   const rows = [];
   for (const p of pairs) {
@@ -134,7 +153,8 @@ function measureMode(resolved, pairs, sources = {}) {
 export function measureContrastFiles(files) {
   const declarations = files.flatMap((f) => parseDeclarations(f.text, f.path));
   const light = resolveMode(declarations, 'light');
-  const pairs = derivePairs(Object.keys(light));
+  const declared = declarePairs(Object.keys(light));
+  const pairs = declared.length > 0 ? declared : derivePairs(Object.keys(light));
   if (pairs.length === 0) return { measurable: false, light: null, dark: null };
   const hasDark = declarations.some((d) => d.mode === 'dark');
   return {
