@@ -434,6 +434,7 @@
           "background_role": "pf-t--global--icon--color--brand--accent--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 8.01,
           "apca": -90,
           "text_source": {
@@ -451,6 +452,7 @@
           "background_role": "pf-t--global--icon--color--brand--accent--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 4.53,
           "apca": -73.9,
           "text_source": {
@@ -468,6 +470,7 @@
           "background_role": "pf-t--global--icon--color--brand--accent--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 8.01,
           "apca": -90,
           "text_source": {
@@ -485,6 +488,7 @@
           "background_role": "pf-t--global--icon--color--brand--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 12.6,
           "apca": -101.5,
           "text_source": {
@@ -502,6 +506,7 @@
           "background_role": "pf-t--global--icon--color--brand--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 8.32,
           "apca": -92.7,
           "text_source": {
@@ -519,6 +524,7 @@
           "background_role": "pf-t--global--icon--color--brand--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 12.6,
           "apca": -101.5,
           "text_source": {
@@ -536,6 +542,7 @@
           "background_role": "pf-t--global--icon--color--status--custom--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 13.8,
           "apca": -103.2,
           "text_source": {
@@ -553,6 +560,7 @@
           "background_role": "pf-t--global--icon--color--status--custom--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 9.68,
           "apca": -96.2,
           "text_source": {
@@ -570,6 +578,7 @@
           "background_role": "pf-t--global--icon--color--status--custom--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 13.8,
           "apca": -103.2,
           "text_source": {
@@ -587,6 +596,7 @@
           "background_role": "pf-t--global--icon--color--status--danger--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.9,
           "apca": -98.2,
           "text_source": {
@@ -604,6 +614,7 @@
           "background_role": "pf-t--global--icon--color--status--danger--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 6.1,
           "apca": -84.6,
           "text_source": {
@@ -621,6 +632,7 @@
           "background_role": "pf-t--global--icon--color--status--danger--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.9,
           "apca": -98.2,
           "text_source": {
@@ -638,6 +650,7 @@
           "background_role": "pf-t--global--icon--color--status--info--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 16.6,
           "apca": -105.7,
           "text_source": {
@@ -655,6 +668,7 @@
           "background_role": "pf-t--global--icon--color--status--info--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 11.49,
           "apca": -99.7,
           "text_source": {
@@ -672,6 +686,7 @@
           "background_role": "pf-t--global--icon--color--status--info--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 16.6,
           "apca": -105.7,
           "text_source": {
@@ -689,6 +704,7 @@
           "background_role": "pf-t--global--icon--color--status--success--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 13.88,
           "apca": -103.4,
           "text_source": {
@@ -706,6 +722,7 @@
           "background_role": "pf-t--global--icon--color--status--success--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 9.89,
           "apca": -96.8,
           "text_source": {
@@ -723,6 +740,7 @@
           "background_role": "pf-t--global--icon--color--status--success--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 13.88,
           "apca": -103.4,
           "text_source": {
@@ -740,6 +758,7 @@
           "background_role": "pf-t--global--icon--color--status--warning--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 11.31,
           "apca": -99.7,
           "text_source": {
@@ -757,6 +776,7 @@
           "background_role": "pf-t--global--icon--color--status--warning--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 7.89,
           "apca": -91.8,
           "text_source": {
@@ -774,6 +794,7 @@
           "background_role": "pf-t--global--icon--color--status--warning--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 11.31,
           "apca": -99.7,
           "text_source": {
@@ -791,6 +812,7 @@
           "background_role": "pf-t--global--text--color--brand--clicked",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 16.15,
           "apca": -105.4,
           "text_source": {
@@ -808,6 +830,7 @@
           "background_role": "pf-t--global--text--color--brand--default",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 12.6,
           "apca": -101.5,
           "text_source": {
@@ -825,6 +848,7 @@
           "background_role": "pf-t--global--text--color--brand--hover",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 16.15,
           "apca": -105.4,
           "text_source": {
@@ -842,6 +866,7 @@
           "background_role": "pf-t--global--text--color--status--custom--clicked",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 13.8,
           "apca": -103.2,
           "text_source": {
@@ -859,6 +884,7 @@
           "background_role": "pf-t--global--text--color--status--custom--default",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 9.68,
           "apca": -96.2,
           "text_source": {
@@ -876,6 +902,7 @@
           "background_role": "pf-t--global--text--color--status--custom--hover",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 13.8,
           "apca": -103.2,
           "text_source": {
@@ -893,6 +920,7 @@
           "background_role": "pf-t--global--text--color--status--danger--clicked",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.9,
           "apca": -98.2,
           "text_source": {
@@ -910,6 +938,7 @@
           "background_role": "pf-t--global--text--color--status--danger--default",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.9,
           "apca": -98.2,
           "text_source": {
@@ -927,6 +956,7 @@
           "background_role": "pf-t--global--text--color--status--danger--hover",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.9,
           "apca": -98.2,
           "text_source": {
@@ -944,6 +974,7 @@
           "background_role": "pf-t--global--text--color--status--info--clicked",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 16.6,
           "apca": -105.7,
           "text_source": {
@@ -961,6 +992,7 @@
           "background_role": "pf-t--global--text--color--status--info--default",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 11.49,
           "apca": -99.7,
           "text_source": {
@@ -978,6 +1010,7 @@
           "background_role": "pf-t--global--text--color--status--info--hover",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 16.6,
           "apca": -105.7,
           "text_source": {
@@ -995,6 +1028,7 @@
           "background_role": "pf-t--global--text--color--status--success--clicked",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 13.88,
           "apca": -103.4,
           "text_source": {
@@ -1012,6 +1046,7 @@
           "background_role": "pf-t--global--text--color--status--success--default",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 9.89,
           "apca": -96.8,
           "text_source": {
@@ -1029,6 +1064,7 @@
           "background_role": "pf-t--global--text--color--status--success--hover",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 13.88,
           "apca": -103.4,
           "text_source": {
@@ -1046,6 +1082,7 @@
           "background_role": "pf-t--global--text--color--status--warning--clicked",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 11.31,
           "apca": -99.7,
           "text_source": {
@@ -1063,6 +1100,7 @@
           "background_role": "pf-t--global--text--color--status--warning--default",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 7.89,
           "apca": -91.8,
           "text_source": {
@@ -1080,6 +1118,7 @@
           "background_role": "pf-t--global--text--color--status--warning--hover",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 11.31,
           "apca": -99.7,
           "text_source": {
@@ -1102,6 +1141,7 @@
           "background_role": "pf-t--global--icon--color--brand--accent--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 2.55,
           "apca": -50.9,
           "text_source": {
@@ -1119,6 +1159,7 @@
           "background_role": "pf-t--global--icon--color--brand--accent--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 4.04,
           "apca": -65.3,
           "text_source": {
@@ -1136,6 +1177,7 @@
           "background_role": "pf-t--global--icon--color--brand--accent--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 2.55,
           "apca": -50.9,
           "text_source": {
@@ -1153,6 +1195,7 @@
           "background_role": "pf-t--global--icon--color--brand--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 14.18,
           "apca": 93.3,
           "text_source": {
@@ -1170,6 +1213,7 @@
           "background_role": "pf-t--global--icon--color--brand--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 11.37,
           "apca": 79.7,
           "text_source": {
@@ -1187,6 +1231,7 @@
           "background_role": "pf-t--global--icon--color--brand--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 14.18,
           "apca": 93.3,
           "text_source": {
@@ -1204,6 +1249,7 @@
           "background_role": "pf-t--global--icon--color--status--custom--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 12.08,
           "apca": 83.3,
           "text_source": {
@@ -1221,6 +1267,7 @@
           "background_role": "pf-t--global--icon--color--status--custom--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.35,
           "apca": 74.4,
           "text_source": {
@@ -1238,6 +1285,7 @@
           "background_role": "pf-t--global--icon--color--status--custom--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 12.08,
           "apca": 83.3,
           "text_source": {
@@ -1255,6 +1303,7 @@
           "background_role": "pf-t--global--icon--color--status--danger--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 7.81,
           "apca": 60.3,
           "text_source": {
@@ -1272,6 +1321,7 @@
           "background_role": "pf-t--global--icon--color--status--danger--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 5.99,
           "apca": 48.8,
           "text_source": {
@@ -1289,6 +1339,7 @@
           "background_role": "pf-t--global--icon--color--status--danger--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 7.81,
           "apca": 60.3,
           "text_source": {
@@ -1306,6 +1357,7 @@
           "background_role": "pf-t--global--icon--color--status--info--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.18,
           "apca": 73.5,
           "text_source": {
@@ -1323,6 +1375,7 @@
           "background_role": "pf-t--global--icon--color--status--info--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 7.55,
           "apca": 58.5,
           "text_source": {
@@ -1340,6 +1393,7 @@
           "background_role": "pf-t--global--icon--color--status--info--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.18,
           "apca": 73.5,
           "text_source": {
@@ -1357,6 +1411,7 @@
           "background_role": "pf-t--global--icon--color--status--success--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 13.35,
           "apca": 89.4,
           "text_source": {
@@ -1374,6 +1429,7 @@
           "background_role": "pf-t--global--icon--color--status--success--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.56,
           "apca": 75.6,
           "text_source": {
@@ -1391,6 +1447,7 @@
           "background_role": "pf-t--global--icon--color--status--success--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 13.35,
           "apca": 89.4,
           "text_source": {
@@ -1408,6 +1465,7 @@
           "background_role": "pf-t--global--icon--color--status--warning--clicked",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 12.68,
           "apca": 86.3,
           "text_source": {
@@ -1425,6 +1483,7 @@
           "background_role": "pf-t--global--icon--color--status--warning--default",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.91,
           "apca": 77.6,
           "text_source": {
@@ -1442,6 +1501,7 @@
           "background_role": "pf-t--global--icon--color--status--warning--hover",
           "kind": "non-text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 12.68,
           "apca": 86.3,
           "text_source": {
@@ -1459,6 +1519,7 @@
           "background_role": "pf-t--global--text--color--brand--clicked",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 14.18,
           "apca": 93.3,
           "text_source": {
@@ -1476,6 +1537,7 @@
           "background_role": "pf-t--global--text--color--brand--default",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 11.37,
           "apca": 79.7,
           "text_source": {
@@ -1493,6 +1555,7 @@
           "background_role": "pf-t--global--text--color--brand--hover",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 14.18,
           "apca": 93.3,
           "text_source": {
@@ -1510,6 +1573,7 @@
           "background_role": "pf-t--global--text--color--status--custom--clicked",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 12.08,
           "apca": 83.3,
           "text_source": {
@@ -1527,6 +1591,7 @@
           "background_role": "pf-t--global--text--color--status--custom--default",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.35,
           "apca": 74.4,
           "text_source": {
@@ -1544,6 +1609,7 @@
           "background_role": "pf-t--global--text--color--status--custom--hover",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 12.08,
           "apca": 83.3,
           "text_source": {
@@ -1561,6 +1627,7 @@
           "background_role": "pf-t--global--text--color--status--danger--clicked",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.22,
           "apca": 73.8,
           "text_source": {
@@ -1578,6 +1645,7 @@
           "background_role": "pf-t--global--text--color--status--danger--default",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.22,
           "apca": 73.8,
           "text_source": {
@@ -1595,6 +1663,7 @@
           "background_role": "pf-t--global--text--color--status--danger--hover",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.22,
           "apca": 73.8,
           "text_source": {
@@ -1612,6 +1681,7 @@
           "background_role": "pf-t--global--text--color--status--info--clicked",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.18,
           "apca": 73.5,
           "text_source": {
@@ -1629,6 +1699,7 @@
           "background_role": "pf-t--global--text--color--status--info--default",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 7.55,
           "apca": 58.5,
           "text_source": {
@@ -1646,6 +1717,7 @@
           "background_role": "pf-t--global--text--color--status--info--hover",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.18,
           "apca": 73.5,
           "text_source": {
@@ -1663,6 +1735,7 @@
           "background_role": "pf-t--global--text--color--status--success--clicked",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 13.35,
           "apca": 89.4,
           "text_source": {
@@ -1680,6 +1753,7 @@
           "background_role": "pf-t--global--text--color--status--success--default",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.56,
           "apca": 75.6,
           "text_source": {
@@ -1697,6 +1771,7 @@
           "background_role": "pf-t--global--text--color--status--success--hover",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 13.35,
           "apca": 89.4,
           "text_source": {
@@ -1714,6 +1789,7 @@
           "background_role": "pf-t--global--text--color--status--warning--clicked",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 12.68,
           "apca": 86.3,
           "text_source": {
@@ -1731,6 +1807,7 @@
           "background_role": "pf-t--global--text--color--status--warning--default",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 10.91,
           "apca": 77.6,
           "text_source": {
@@ -1748,6 +1825,7 @@
           "background_role": "pf-t--global--text--color--status--warning--hover",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 12.68,
           "apca": 86.3,
           "text_source": {

@@ -180,3 +180,15 @@ test('a pair whose tokens do not resolve to colours leaves the system unread, no
   assert.equal(m.measurable, false);
   assert.equal(m.light, null);
 });
+
+test('every declared pair says how it was declared: by name here, by docs when a published table is added', () => {
+  const pairs = declarePairs(names('--a --on-a --b --b-foreground'));
+  assert.ok(pairs.length >= 2);
+  assert.ok(pairs.every((p) => p.declared_via === 'name'));
+});
+
+test('every measured pair counts, including hover and clicked variants (no state is dropped)', () => {
+  const m = measureContrast(':root{--t-brand:#0b3d91;--t-on-brand:#fff;--t-brand-hover:#0a3377;--t-on-brand-hover:#fff;--t-brand-clicked:#e0e0ff;--t-on-brand-clicked:#fff}');
+  assert.equal(m.light.pairs.length, 3);
+  assert.equal(m.light.pairs.filter((p) => p.ratio < 4.5).length, 1);
+});

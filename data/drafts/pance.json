@@ -361,6 +361,7 @@
           "background_role": "pance-color-intent-primary-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 5.35,
           "apca": -81.6,
           "text_source": {
@@ -378,6 +379,7 @@
           "background_role": "pance-color-intent-secondary-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 7.57,
           "apca": -91.1,
           "text_source": {
@@ -395,6 +397,7 @@
           "background_role": "pance-color-intent-success-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 5.48,
           "apca": -82.2,
           "text_source": {
@@ -412,6 +415,7 @@
           "background_role": "pance-color-intent-info-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 5.93,
           "apca": -84.3,
           "text_source": {
@@ -429,6 +433,7 @@
           "background_role": "pance-color-intent-warning-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 5.02,
           "apca": -79.5,
           "text_source": {
@@ -446,6 +451,7 @@
           "background_role": "pance-color-intent-help-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 5.69,
           "apca": -82.8,
           "text_source": {
@@ -463,6 +469,7 @@
           "background_role": "pance-color-intent-danger-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 4.69,
           "apca": -76,
           "text_source": {
@@ -480,6 +487,7 @@
           "background_role": "pance-color-intent-contrast-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 17.85,
           "apca": -106.8,
           "text_source": {
@@ -502,6 +510,7 @@
           "background_role": "pance-color-intent-primary-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 5.35,
           "apca": -81.6,
           "text_source": {
@@ -519,6 +528,7 @@
           "background_role": "pance-color-intent-secondary-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 7.57,
           "apca": -91.1,
           "text_source": {
@@ -536,6 +546,7 @@
           "background_role": "pance-color-intent-success-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 5.48,
           "apca": -82.2,
           "text_source": {
@@ -553,6 +564,7 @@
           "background_role": "pance-color-intent-info-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 5.93,
           "apca": -84.3,
           "text_source": {
@@ -570,6 +582,7 @@
           "background_role": "pance-color-intent-warning-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 5.02,
           "apca": -79.5,
           "text_source": {
@@ -587,6 +600,7 @@
           "background_role": "pance-color-intent-help-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 5.69,
           "apca": -82.8,
           "text_source": {
@@ -604,6 +618,7 @@
           "background_role": "pance-color-intent-danger-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 4.69,
           "apca": -76,
           "text_source": {
@@ -621,6 +636,7 @@
           "background_role": "pance-color-intent-contrast-solid",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 17.06,
           "apca": 101.4,
           "text_source": {

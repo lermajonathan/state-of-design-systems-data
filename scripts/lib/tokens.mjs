@@ -126,7 +126,7 @@ export function declarePairs(names) {
       background = text.replace(/-(?:foreground|fg)$/, '');
       if (!all.has(background)) background = text.replace(/foreground$/, 'background').replace(/fg$/, 'bg');
     }
-    if (background && background !== text && all.has(background)) pairs.push({ text, background, background_role: background.replace(/^--/, ''), kind: /(?:^|-)(?:icon|border|outline|stroke)(?:-|$)/.test(text) ? 'non-text' : 'text', pair_rule: 'declared' });
+    if (background && background !== text && all.has(background)) pairs.push({ text, background, background_role: background.replace(/^--/, ''), kind: /(?:^|-)(?:icon|border|outline|stroke)(?:-|$)/.test(text) ? 'non-text' : 'text', pair_rule: 'declared', declared_via: 'name' });
   }
   return pairs;
 }

@@ -390,6 +390,7 @@
           "background_role": "of-page-footer-bg",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 5.88,
           "apca": -81.9,
           "text_source": {
@@ -412,6 +413,7 @@
           "background_role": "of-page-footer-bg",
           "kind": "text",
           "pair_rule": "declared",
+          "declared_via": "name",
           "ratio": 5.88,
           "apca": -81.9,
           "text_source": {

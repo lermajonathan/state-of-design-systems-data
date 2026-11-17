@@ -198,6 +198,16 @@ together, the whole group is re-measured.
   derived from its semantic text and background tokens. The two are not
   strictly comparable. The rule used for each system is stored with its result
   (`pair_rule`: `declared` or `derived`) and shown wherever A1 is reported.
+- A1 declared pairs are read from the token names (`on-X` on `X`, `X-foreground`
+  on `X`) unless the system publishes a pairing table, which then takes
+  precedence. Each declared pair stores `declared_via`: `name` or `docs`. Pairs
+  on icon, border, outline or stroke tokens are non-text (3:1); the rest are
+  text (4.5:1).
+- A1 counts every pair a system declares, including its hover, clicked and other
+  interactive states. Only disabled tokens are left out. A system that publishes
+  its states as tokens therefore has more pairs, and weighs more in its own
+  share, than one that computes them in CSS. A failure shared by several states
+  is counted once per state.
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
