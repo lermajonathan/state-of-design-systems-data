@@ -203,6 +203,15 @@ together, the whole group is re-measured.
   precedence. Each declared pair stores `declared_via`: `name` or `docs`. Pairs
   on icon, border, outline or stroke tokens are non-text (3:1); the rest are
   text (4.5:1).
+- A1 reads the default light and dark theme only. Files for high-contrast,
+  colour-blind, tritanopia, dimmed and brand themes are other themes (B3) and are
+  left out, except folders named light, dark or default. A file in a dark folder
+  or with dark in its name is the dark theme; a file named light is the light
+  theme even where a selector or media query mentions dark. `light-dark()` gives
+  light its first colour and dark its second. A dark result is stored only when
+  a token of a measured pair is overridden for dark. Declared pairs are taken
+  from tokens of the package's own prefix, or from bare names (two segments or
+  fewer).
 - A1 counts every pair a system declares, including its hover, clicked and other
   interactive states. Only disabled tokens are left out. A system that publishes
   its states as tokens therefore has more pairs, and weighs more in its own

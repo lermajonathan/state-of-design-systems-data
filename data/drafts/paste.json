@@ -395,9 +395,9 @@
   },
   "A1": {
     "measurable": true,
-    "css_files": 12,
+    "css_files": 4,
     "light": {
-      "mean_ratio": 7.83,
+      "mean_ratio": 8.91,
       "pairs": [
         {
           "text": "--color-text-warning",
@@ -405,14 +405,14 @@
           "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
-          "ratio": 8.75,
-          "apca": -67.9,
+          "ratio": 7.39,
+          "apca": 80.8,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
-            "line": 784
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 785
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -422,14 +422,14 @@
           "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
-          "ratio": 4.52,
-          "apca": -38.2,
+          "ratio": 4.94,
+          "apca": 69.7,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
-            "line": 806
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 807
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -439,14 +439,14 @@
           "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
-          "ratio": 12.05,
-          "apca": -87.5,
+          "ratio": 4.82,
+          "apca": 69.3,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
-            "line": 808
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 809
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -456,14 +456,14 @@
           "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
-          "ratio": 4.52,
-          "apca": -38.2,
+          "ratio": 4.94,
+          "apca": 69.7,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
-            "line": 820
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 821
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -473,14 +473,14 @@
           "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
-          "ratio": 1.11,
-          "apca": 0,
+          "ratio": 15.54,
+          "apca": 97.5,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
-            "line": 826
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 827
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -490,14 +490,14 @@
           "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
-          "ratio": 4.54,
-          "apca": -38.3,
+          "ratio": 4.61,
+          "apca": 66.2,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
-            "line": 830
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 831
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -507,14 +507,14 @@
           "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
-          "ratio": 8.65,
-          "apca": -67.2,
+          "ratio": 6.67,
+          "apca": 76.9,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
-            "line": 834
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 835
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -524,14 +524,14 @@
           "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
-          "ratio": 9.15,
-          "apca": -70.3,
+          "ratio": 13.08,
+          "apca": 93.2,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
-            "line": 842
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 843
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -541,14 +541,14 @@
           "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
-          "ratio": 13.96,
-          "apca": -97.8,
+          "ratio": 15.54,
+          "apca": 97.5,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
-            "line": 856
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 857
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -558,14 +558,14 @@
           "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
-          "ratio": 9.15,
-          "apca": -70.3,
+          "ratio": 13.08,
+          "apca": 93.2,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
-            "line": 868
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 869
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -575,14 +575,14 @@
           "background_role": "page",
           "kind": "text",
           "pair_rule": "derived",
-          "ratio": 9.7,
-          "apca": -73.7,
+          "ratio": 7.39,
+          "apca": 80.8,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
-            "line": 880
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 881
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
             "line": 102
           }
         }
@@ -600,11 +600,11 @@
           "ratio": 8.75,
           "apca": -67.9,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
-            "line": 784
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 785
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -617,11 +617,11 @@
           "ratio": 4.52,
           "apca": -38.2,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
-            "line": 806
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 807
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -634,11 +634,11 @@
           "ratio": 12.05,
           "apca": -87.5,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
-            "line": 808
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 809
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -651,11 +651,11 @@
           "ratio": 4.52,
           "apca": -38.2,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
-            "line": 820
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 821
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -668,11 +668,11 @@
           "ratio": 1.11,
           "apca": 0,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
-            "line": 826
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 827
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -685,11 +685,11 @@
           "ratio": 4.54,
           "apca": -38.3,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
-            "line": 830
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 831
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -702,11 +702,11 @@
           "ratio": 8.65,
           "apca": -67.2,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
-            "line": 834
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 835
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -719,11 +719,11 @@
           "ratio": 9.15,
           "apca": -70.3,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
-            "line": 842
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 843
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -736,11 +736,11 @@
           "ratio": 13.96,
           "apca": -97.8,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
-            "line": 856
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 857
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -753,11 +753,11 @@
           "ratio": 9.15,
           "apca": -70.3,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
-            "line": 868
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 869
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
             "line": 102
           }
         },
@@ -770,11 +770,11 @@
           "ratio": 9.7,
           "apca": -73.7,
           "text_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
-            "line": 880
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 881
           },
           "background_source": {
-            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.data-theme.css",
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
             "line": 102
           }
         }

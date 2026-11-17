@@ -15,7 +15,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { measureContrastFiles } from './lib/tokens.mjs';
+import { measureContrastFiles, isDefaultThemeFile } from './lib/tokens.mjs';
 import { isTokenPackage, stableVersionOnOrBefore } from './lib/registry.mjs';
 import { A3_COMPONENTS, detectComponentDocs, detectBrands, CHANGELOG_FILE, detectA11yCi, detectA11yDocs, detectLocalisation, detectChangelog, detectContributing, detectDecisionRecords, detectLogicalProperties, detectMediaFeatures, detectTokenFacts, detectTokenSource, TOKEN_FILE, TOKEN_BUILD_FILE } from './lib/detect.mjs';
 import { candidateMapping, coverage, normalise } from './lib/coverage.mjs';
@@ -237,7 +237,7 @@ function companionTokenFiles(capture, system) {
       mkdirSync(`${dir}/package`, { recursive: true });
       run('curl', ['-sS', '--fail', '-o', `${dir}/package.tgz`, doc.versions[pin.version].dist.tarball]);
       run('tar', ['-xzf', `${dir}/package.tgz`, '-C', `${dir}/package`, '--strip-components=1']);
-      const files = readText(`${dir}/package`, walk(`${dir}/package`)).filter((f) => /\.css$/.test(f.path) && !/\.min\./.test(f.path))
+      const files = readText(`${dir}/package`, walk(`${dir}/package`)).filter((f) => /\.css$/.test(f.path) && !/\.min\./.test(f.path) && isDefaultThemeFile(f.path))
         .map((f) => ({ ...f, path: `${name}@${pin.version}/${f.path}` }));
       found.push({ name, version: pin.version, published: pin.published, files });
     } catch (error) {
@@ -250,7 +250,7 @@ function companionTokenFiles(capture, system) {
 function draftContrast(capture) {
   const system = list.systems ? list.systems.find((x) => x.id === capture.id) : list.find((x) => x.id === capture.id);
   const dir = unpackTarball(capture);
-  const own = readText(dir, walk(dir)).filter((f) => /\.css$/.test(f.path) && !/\.min\./.test(f.path));
+  const own = readText(dir, walk(dir)).filter((f) => /\.css$/.test(f.path) && !/\.min\./.test(f.path) && isDefaultThemeFile(f.path));
   const mainResult = measureContrastFiles(own);
   const trim = (m) => (m ? { mean_ratio: m.mean_ratio, pairs: m.pairs } : null);
   const base = { measurable: mainResult.measurable, css_files: own.length, light: trim(mainResult.light), dark: trim(mainResult.dark), source: capture.sources.tarball };

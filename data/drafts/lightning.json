@@ -423,9 +423,193 @@
     "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
   },
   "A1": {
-    "measurable": false,
+    "measurable": true,
     "css_files": 218,
-    "light": null,
+    "light": {
+      "mean_ratio": 8.3,
+      "pairs": [
+        {
+          "text": "--slds-g-color-on-surface-1",
+          "background": "--slds-g-color-surface-1",
+          "background_role": "slds-g-color-surface-1",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.6,
+          "apca": 72,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 680
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 670
+          }
+        },
+        {
+          "text": "--slds-g-color-on-surface-2",
+          "background": "--slds-g-color-surface-2",
+          "background_role": "slds-g-color-surface-2",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.23,
+          "apca": 93,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 681
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 671
+          }
+        },
+        {
+          "text": "--slds-g-color-on-surface-3",
+          "background": "--slds-g-color-surface-3",
+          "background_role": "slds-g-color-surface-3",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.09,
+          "apca": 89.2,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 682
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 672
+          }
+        },
+        {
+          "text": "--slds-g-color-on-surface-inverse-1",
+          "background": "--slds-g-color-surface-inverse-1",
+          "background_role": "slds-g-color-surface-inverse-1",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.56,
+          "apca": -102.8,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 683
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 678
+          }
+        },
+        {
+          "text": "--slds-g-color-on-surface-inverse-2",
+          "background": "--slds-g-color-surface-inverse-2",
+          "background_role": "slds-g-color-surface-inverse-2",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.06,
+          "apca": -57.2,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 684
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 679
+          }
+        },
+        {
+          "text": "--slds-g-color-on-accent-3",
+          "background": "--slds-g-color-accent-3",
+          "background_role": "slds-g-color-accent-3",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.7,
+          "apca": -87.5,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 687
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 698
+          }
+        },
+        {
+          "text": "--slds-g-color-on-error-1",
+          "background": "--slds-g-color-error-1",
+          "background_role": "slds-g-color-error-1",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.72,
+          "apca": -85.8,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 688
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 706
+          }
+        },
+        {
+          "text": "--slds-g-color-on-warning-1",
+          "background": "--slds-g-color-warning-1",
+          "background_role": "slds-g-color-warning-1",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 2.64,
+          "apca": 19.8,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 690
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 722
+          }
+        },
+        {
+          "text": "--slds-g-color-on-success-1",
+          "background": "--slds-g-color-success-1",
+          "background_role": "slds-g-color-success-1",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.65,
+          "apca": -77.4,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 691
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 737
+          }
+        },
+        {
+          "text": "--slds-g-color-on-info-1",
+          "background": "--slds-g-color-info-1",
+          "background_role": "slds-g-color-info-1",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.73,
+          "apca": -96.8,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 693
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 753
+          }
+        }
+      ]
+    },
     "dark": null,
     "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
   },

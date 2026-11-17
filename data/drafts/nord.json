@@ -291,7 +291,7 @@
   },
   "A1": {
     "measurable": true,
-    "css_files": 20,
+    "css_files": 16,
     "light": {
       "mean_ratio": 8.15,
       "pairs": [

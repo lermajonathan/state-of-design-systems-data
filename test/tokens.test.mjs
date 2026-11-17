@@ -176,7 +176,7 @@ test('declared pairs on icon or border tokens are non-text, everything else is t
 });
 
 test('a pair whose tokens do not resolve to colours leaves the system unread, not measurable with no rows', () => {
-  const m = measureContrast(':root{--primary:light-dark(#fff,#000);--primary-foreground:#fff}');
+  const m = measureContrast(':root{--primary:color-mix(in srgb, red, blue);--primary-foreground:#fff}');
   assert.equal(m.measurable, false);
   assert.equal(m.light, null);
 });
@@ -191,4 +191,103 @@ test('every measured pair counts, including hover and clicked variants (no state
   const m = measureContrast(':root{--t-brand:#0b3d91;--t-on-brand:#fff;--t-brand-hover:#0a3377;--t-on-brand-hover:#fff;--t-brand-clicked:#e0e0ff;--t-on-brand-clicked:#fff}');
   assert.equal(m.light.pairs.length, 3);
   assert.equal(m.light.pairs.filter((p) => p.ratio < 4.5).length, 1);
+});
+
+import { isDefaultThemeFile } from '../scripts/lib/tokens.mjs';
+
+test('only the default light and dark theme files are read: contrast, colour-blind and dimmed variants are other themes', () => {
+  assert.equal(isDefaultThemeFile('dist/css/functional/themes/light.css'), true);
+  assert.equal(isDefaultThemeFile('dist/css/functional/themes/dark.css'), true);
+  assert.equal(isDefaultThemeFile('dist/css/functional/themes/dark-high-contrast.css'), false);
+  assert.equal(isDefaultThemeFile('dist/css/functional/themes/light-colorblind.css'), false);
+  assert.equal(isDefaultThemeFile('dist/css/functional/themes/dark-dimmed.css'), false);
+  assert.equal(isDefaultThemeFile('dist/internalCss/dark.css'), false);
+  assert.equal(isDefaultThemeFile('dist/antd.css'), true);
+});
+
+test('declared pairs: camelCase onEmphasis text on every emphasis background of the same family (Primer shape)', () => {
+  const pairs = declarePairs(names('--fgColor-onEmphasis --bgColor-emphasis --bgColor-accent-emphasis --bgColor-success-emphasis --bgColor-muted --fgColor-default --bgColor-default'));
+  assert.deepEqual(pairs.map((p) => p.background).sort(), ['--bgColor-accent-emphasis', '--bgColor-emphasis', '--bgColor-success-emphasis']);
+  assert.ok(pairs.every((p) => p.text === '--fgColor-onEmphasis' && p.declared_via === 'name'));
+});
+
+test('derived pairs read fgColor and bgColor as spellings of fg and bg', () => {
+  const pairs = derivePairs(names('--fgColor-default --fgColor-muted --bgColor-default --bgColor-muted --fgColor-disabled'));
+  assert.deepEqual(pairs.map((p) => p.text).sort(), ['--fgColor-default', '--fgColor-muted']);
+  assert.ok(pairs.every((p) => p.background === '--bgColor-default'));
+});
+
+test('light-dark() gives light its first colour and dark its second, so one rule measures both modes', () => {
+  const m = measureContrast(':root{--surface:light-dark(#ffffff,#000000);--on-surface:light-dark(#111111,#eeeeee)}');
+  assert.equal(m.measurable, true);
+  assert.equal(m.light.pairs[0].ratio, 18.88);
+  assert.ok(m.dark, 'dark mode is present when a value uses light-dark()');
+  assert.equal(m.dark.pairs[0].ratio, 18.09);
+});
+
+test('light-dark() works through var() chains', () => {
+  const m = measureContrast(':root{--p20:#381e72;--p100:#ffffff;--primary:light-dark(#6750a4,#d0bcff);--on-primary:light-dark(var(--p100),var(--p20))}');
+  assert.equal(m.light.pairs[0].text, '--on-primary');
+  assert.equal(m.light.pairs[0].ratio, 6.44);
+});
+
+test('a file under a dark folder or named dark declares dark mode, so it cannot overwrite light', () => {
+  const light = parseDeclarations(':root{--a:#fff}', 'pkg/dist/theme.css');
+  const dark = parseDeclarations(':root{--a:#000}', 'pkg/dist/dark/theme.css');
+  const darkNamed = parseDeclarations(':root{--a:#000}', 'pkg/theme-backpack-dark.css');
+  assert.equal(light[0].mode, 'light');
+  assert.equal(dark[0].mode, 'dark');
+  assert.equal(darkNamed[0].mode, 'dark');
+  const merged = resolveMode([...light, ...dark], 'light');
+  assert.equal(merged['--a'], '#fff');
+});
+
+test('brand theme folders are other themes, only light, dark and default folders are read', () => {
+  assert.equal(isDefaultThemeFile('@twilio-paste/design-tokens@10.15.0/dist/themes/twilio/tokens.custom-properties.css'), false);
+  assert.equal(isDefaultThemeFile('@twilio-paste/design-tokens@10.15.0/dist/themes/twilio-dark/tokens.custom-properties.css'), false);
+  assert.equal(isDefaultThemeFile('@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.custom-properties.css'), true);
+  assert.equal(isDefaultThemeFile('@twilio-paste/design-tokens@10.15.0/dist/tokens.custom-properties.css'), true);
+});
+
+test('a file named light keeps light mode even when a selector mentions dark (Primer: data-dark-theme="light")', () => {
+  const css = '[data-color-mode="light"][data-light-theme="light"]{--a:#fff}\n[data-color-mode="auto"][data-dark-theme="light"]{--a:#fff}';
+  const d = parseDeclarations(css, 'pkg/dist/themes/light.css');
+  assert.deepEqual(d.map((x) => x.mode), ['light', 'light']);
+  const merged = resolveMode([...parseDeclarations('[data-color-mode="dark"]{--a:#000}', 'pkg/dist/themes/dark.css'), ...d], 'dark');
+  assert.equal(merged['--a'], '#000');
+});
+
+test('a light-named file stays light even inside a prefers-color-scheme: dark block (it is the light palette applied in auto mode)', () => {
+  const d = parseDeclarations('@media (prefers-color-scheme: dark){[data-color-mode="auto"][data-dark-theme="light"]{--a:#fff}}', 'pkg/themes/light.css');
+  assert.equal(d[0].mode, 'light');
+});
+
+test('declared pairs skip a token from another family than the package (NLDS: --of-page-footer-fg beside --utrecht-*)', () => {
+  const list = names('--utrecht-a-b --utrecht-c-d --utrecht-e-f --utrecht-g-h --of-page-footer-fg --of-page-footer');
+  assert.deepEqual(declarePairs(list), []);
+});
+
+test('bare shadcn-style names stay declared whatever the dominant prefix', () => {
+  const pairs = declarePairs(names('--primary --primary-foreground --card --card-foreground --primary-hover --primary-x'));
+  assert.deepEqual(pairs.map((p) => p.text).sort(), ['--card-foreground', '--primary-foreground']);
+});
+
+test('dark mode is reported only when a token of a measured pair is overridden in dark', () => {
+  const same = measureContrast(':root{--primary:#0b3d91;--primary-foreground:#fff}[data-theme="dark"]{--unrelated:#000}');
+  assert.equal(same.measurable, true);
+  assert.equal(same.dark, null);
+  const diff = measureContrast(':root{--primary:#0b3d91;--primary-foreground:#fff}[data-theme="dark"]{--primary:#7aa7ff;--primary-foreground:#111}');
+  assert.ok(diff.dark);
+});
+
+test('declarations inside @layer are read (Material Web ships its colour tokens in a layer)', () => {
+  const m = measureContrast('@layer md.sys.color{:root{--md-sys-color-primary: light-dark(#6750a4,#d0bcff);--md-sys-color-on-primary: light-dark(#fff,#381e72);}}');
+  assert.equal(m.measurable, true);
+  assert.equal(m.light.pairs[0].pair_rule, 'declared');
+  assert.ok(m.dark);
+});
+
+test('an at-rule that is neither @layer nor a dark media query still hides its declarations', () => {
+  const d = parseDeclarations('@supports (color: red){:root{--a:#fff}} @media print{:root{--b:#000}}');
+  assert.deepEqual(d, []);
 });

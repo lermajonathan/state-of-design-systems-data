@@ -439,10 +439,522 @@
     "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 44,
-    "light": null,
-    "dark": null,
+    "measurable": true,
+    "css_files": 18,
+    "light": {
+      "mean_ratio": 6.53,
+      "pairs": [
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-success-emphasis",
+          "background_role": "bgColor-success-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.51,
+          "apca": -76.4,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 971
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-accent-emphasis",
+          "background_role": "bgColor-accent-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.19,
+          "apca": -80.3,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 997
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-attention-emphasis",
+          "background_role": "bgColor-attention-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.86,
+          "apca": -78.9,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 999
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-danger-emphasis",
+          "background_role": "bgColor-danger-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.35,
+          "apca": -80.2,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1001
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-done-emphasis",
+          "background_role": "bgColor-done-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.04,
+          "apca": -79.7,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1004
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-emphasis",
+          "background_role": "bgColor-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.63,
+          "apca": -104.3,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1006
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-neutral-emphasis",
+          "background_role": "bgColor-neutral-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.11,
+          "apca": -85.7,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1009
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-open-emphasis",
+          "background_role": "bgColor-open-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.51,
+          "apca": -76.4,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1011
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-severe-emphasis",
+          "background_role": "bgColor-severe-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.03,
+          "apca": -79.3,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1012
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-sponsors-emphasis",
+          "background_role": "bgColor-sponsors-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.04,
+          "apca": -79.2,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1014
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-closed-emphasis",
+          "background_role": "bgColor-closed-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.35,
+          "apca": -80.2,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1616
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-draft-emphasis",
+          "background_role": "bgColor-draft-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.11,
+          "apca": -85.7,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1619
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-upsell-emphasis",
+          "background_role": "bgColor-upsell-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.04,
+          "apca": -79.7,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1623
+          }
+        },
+        {
+          "text": "--fgColor-onInverse",
+          "background": "--bgColor-inverse",
+          "background_role": "bgColor-inverse",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.63,
+          "apca": -104.3,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1791
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1007
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 6.22,
+      "pairs": [
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-success-emphasis",
+          "background_role": "bgColor-success-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.63,
+          "apca": -77.2,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1015
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-accent-emphasis",
+          "background_role": "bgColor-accent-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.63,
+          "apca": -77,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 997
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-attention-emphasis",
+          "background_role": "bgColor-attention-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.64,
+          "apca": -77.5,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 999
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-danger-emphasis",
+          "background_role": "bgColor-danger-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.6,
+          "apca": -76,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1001
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-done-emphasis",
+          "background_role": "bgColor-done-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.6,
+          "apca": -77,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1005
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-emphasis",
+          "background_role": "bgColor-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.84,
+          "apca": -97,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1007
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-neutral-emphasis",
+          "background_role": "bgColor-neutral-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.3,
+          "apca": -81.7,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1009
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-open-emphasis",
+          "background_role": "bgColor-open-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.63,
+          "apca": -77.2,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1630
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-severe-emphasis",
+          "background_role": "bgColor-severe-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.65,
+          "apca": -77.1,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1011
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-sponsors-emphasis",
+          "background_role": "bgColor-sponsors-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.57,
+          "apca": -76.6,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1013
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-closed-emphasis",
+          "background_role": "bgColor-closed-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.6,
+          "apca": -76,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1624
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-draft-emphasis",
+          "background_role": "bgColor-draft-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.3,
+          "apca": -81.7,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1626
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-upsell-emphasis",
+          "background_role": "bgColor-upsell-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.6,
+          "apca": -77,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1632
+          }
+        },
+        {
+          "text": "--fgColor-onInverse",
+          "background": "--bgColor-inverse",
+          "background_role": "bgColor-inverse",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 20.53,
+          "apca": 106,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1807
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1629
+          }
+        }
+      ]
+    },
     "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz",
     "companion_packages": [
       {
