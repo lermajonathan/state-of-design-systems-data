@@ -108,4 +108,4 @@ export function stableVersionOnOrBefore(time, day) {
 }
 
 /** Companion packages that carry design tokens: named tokens, design-tokens, primitives, theme or css. */
-export const isTokenPackage = (name) => !name.includes('*') && /(?:^|[/-])(?:design-)?tokens$|primitives$|[/-]theme$|[/-]css$/.test(name);
+export const isTokenPackage = (name) => !name.includes('*') && /(?:^|[/-])(?:design-)?tokens$|primitives$|[/-]themes?$|[/-]css$/.test(name);

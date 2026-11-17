@@ -67,3 +67,9 @@ test('recognises companion token packages by name and skips wildcards', () => {
   assert.equal(isTokenPackage('@khanacademy/wonder-blocks-*'), false);
   assert.equal(isTokenPackage('@primer/react'), false);
 });
+
+test('recognises plural themes and the Fluent tokens package as companions', () => {
+  assert.equal(isTokenPackage('@carbon/themes'), true);
+  assert.equal(isTokenPackage('@fluentui/tokens'), true);
+  assert.equal(isTokenPackage('@carbon/react'), false);
+});
