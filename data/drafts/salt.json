@@ -417,10 +417,17 @@
   },
   "A1": {
     "measurable": false,
-    "css_files": 1,
+    "css_files": 7,
     "light": null,
     "dark": null,
-    "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz"
+    "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz",
+    "companion_packages": [
+      {
+        "name": "@salt-ds/theme",
+        "version": "1.48.0",
+        "published": "2026-10-15T19:35:32.729Z"
+      }
+    ]
   },
   "C_docs": {
     "pages": {

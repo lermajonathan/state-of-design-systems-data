@@ -174,3 +174,9 @@ test('declared pairs on icon or border tokens are non-text, everything else is t
   assert.equal(kind['--pf-border-on-brand'], 'non-text');
   assert.equal(kind['--pf-text-on-brand'], 'text');
 });
+
+test('a pair whose tokens do not resolve to colours leaves the system unread, not measurable with no rows', () => {
+  const m = measureContrast(':root{--primary:light-dark(#fff,#000);--primary-foreground:#fff}');
+  assert.equal(m.measurable, false);
+  assert.equal(m.light, null);
+});

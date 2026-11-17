@@ -157,9 +157,11 @@ export function measureContrastFiles(files) {
   const pairs = declared.length > 0 ? declared : derivePairs(Object.keys(light));
   if (pairs.length === 0) return { measurable: false, light: null, dark: null };
   const hasDark = declarations.some((d) => d.mode === 'dark');
+  const lightRows = measureMode(light, pairs, sourcesFor(declarations, 'light'));
+  if (!lightRows) return { measurable: false, light: null, dark: null };
   return {
     measurable: true,
-    light: measureMode(light, pairs, sourcesFor(declarations, 'light')),
+    light: lightRows,
     dark: hasDark ? measureMode(resolveMode(declarations, 'dark'), pairs, sourcesFor(declarations, 'dark')) : null,
   };
 }

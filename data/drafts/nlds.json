@@ -379,11 +379,60 @@
     "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 3,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz"
+    "measurable": true,
+    "css_files": 13,
+    "light": {
+      "mean_ratio": 5.88,
+      "pairs": [
+        {
+          "text": "--of-page-footer-fg",
+          "background": "--of-page-footer-bg",
+          "background_role": "of-page-footer-bg",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 5.88,
+          "apca": -81.9,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/theme-prince-xml.css",
+            "line": 1294
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/theme-prince-xml.css",
+            "line": 1293
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 5.88,
+      "pairs": [
+        {
+          "text": "--of-page-footer-fg",
+          "background": "--of-page-footer-bg",
+          "background_role": "of-page-footer-bg",
+          "kind": "text",
+          "pair_rule": "declared",
+          "ratio": 5.88,
+          "apca": -81.9,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/variables.css",
+            "line": 1169
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/variables.css",
+            "line": 1168
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz",
+    "companion_packages": [
+      {
+        "name": "@utrecht/design-tokens",
+        "version": "8.1.0",
+        "published": "2026-11-10T15:39:27.431Z"
+      }
+    ]
   },
   "B1": {
     "level": "dtcg",

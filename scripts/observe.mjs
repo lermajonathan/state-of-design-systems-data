@@ -16,6 +16,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { measureContrastFiles } from './lib/tokens.mjs';
+import { isTokenPackage, stableVersionOnOrBefore } from './lib/registry.mjs';
 import { A3_COMPONENTS, detectComponentDocs, detectBrands, CHANGELOG_FILE, detectA11yCi, detectA11yDocs, detectLocalisation, detectChangelog, detectContributing, detectDecisionRecords, detectLogicalProperties, detectMediaFeatures, detectTokenFacts, detectTokenSource, TOKEN_FILE, TOKEN_BUILD_FILE } from './lib/detect.mjs';
 import { candidateMapping, coverage, normalise } from './lib/coverage.mjs';
 
@@ -224,12 +225,42 @@ function draftTokenSource(capture, draft) {
 }
 
 // A1: pairs derived from token names in the shipped CSS (.css only: preprocessor sources are not resolved).
+// Companion token packages are pinned to the newest stable version published on or before the capture day (DECISIONES.md n.º 52).
+function companionTokenFiles(capture, system) {
+  const found = [];
+  for (const name of system.packages.filter((n) => n !== system.main_package && isTokenPackage(n))) {
+    try {
+      const doc = JSON.parse(run('curl', ['-sS', '--fail', `https://registry.npmjs.org/${name.replace('/', '%2f')}`]));
+      const pin = stableVersionOnOrBefore(doc.time, capture.captured);
+      if (!pin) continue;
+      const dir = `${root}.cache/${capture.id}/companion-${name.replace(/\W+/g, '_')}`;
+      mkdirSync(`${dir}/package`, { recursive: true });
+      run('curl', ['-sS', '--fail', '-o', `${dir}/package.tgz`, doc.versions[pin.version].dist.tarball]);
+      run('tar', ['-xzf', `${dir}/package.tgz`, '-C', `${dir}/package`, '--strip-components=1']);
+      const files = readText(`${dir}/package`, walk(`${dir}/package`)).filter((f) => /\.css$/.test(f.path) && !/\.min\./.test(f.path))
+        .map((f) => ({ ...f, path: `${name}@${pin.version}/${f.path}` }));
+      found.push({ name, version: pin.version, published: pin.published, files });
+    } catch (error) {
+      console.error(`  companion ${name} skipped: ${error.message.split('\n')[0]}`);
+    }
+  }
+  return found;
+}
+
 function draftContrast(capture) {
+  const system = list.systems ? list.systems.find((x) => x.id === capture.id) : list.find((x) => x.id === capture.id);
   const dir = unpackTarball(capture);
-  const files = readText(dir, walk(dir)).filter((f) => /\.css$/.test(f.path) && !/\.min\./.test(f.path));
-  const result = measureContrastFiles(files);
+  const own = readText(dir, walk(dir)).filter((f) => /\.css$/.test(f.path) && !/\.min\./.test(f.path));
+  const mainResult = measureContrastFiles(own);
   const trim = (m) => (m ? { mean_ratio: m.mean_ratio, pairs: m.pairs } : null);
-  return { A1: { measurable: result.measurable, css_files: files.length, light: trim(result.light), dark: trim(result.dark), source: capture.sources.tarball } };
+  const base = { measurable: mainResult.measurable, css_files: own.length, light: trim(mainResult.light), dark: trim(mainResult.dark), source: capture.sources.tarball };
+  if (mainResult.measurable) return { A1: base };
+  const companions = companionTokenFiles(capture, system);
+  const files = companions.flatMap((c) => c.files);
+  if (files.length === 0) return { A1: base };
+  const result = measureContrastFiles(files);
+  return { A1: { ...base, measurable: result.measurable, css_files: files.length, light: trim(result.light), dark: trim(result.dark),
+    companion_packages: companions.map((c) => ({ name: c.name, version: c.version, published: c.published })) } };
 }
 
 // Reasons a draft is only a lower bound. Written into each draft as `review`.

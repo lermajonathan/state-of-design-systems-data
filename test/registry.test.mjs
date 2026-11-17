@@ -44,3 +44,26 @@ test('detects ES modules and bundled types from package.json', () => {
   );
   assert.deepEqual(packageFormat({ typings: 'index.d.ts', main: 'index.js' }), { esm: false, types: true });
 });
+
+import { stableVersionOnOrBefore, isTokenPackage } from '../scripts/lib/registry.mjs';
+
+test('pins the newest stable version published on or before the capture day', () => {
+  const time = {
+    created: '2020-01-01T00:00:00.000Z', modified: '2026-11-20T00:00:00.000Z',
+    '1.0.0': '2026-01-01T00:00:00.000Z',
+    '1.1.0-beta.1': '2026-11-10T00:00:00.000Z',
+    '1.1.0': '2026-11-12T23:00:00.000Z',
+    '1.2.0': '2026-11-13T00:00:01.000Z',
+  };
+  assert.deepEqual(stableVersionOnOrBefore(time, '2026-11-12'), { version: '1.1.0', published: '2026-11-12T23:00:00.000Z' });
+  assert.equal(stableVersionOnOrBefore(time, '2019-01-01'), null);
+});
+
+test('recognises companion token packages by name and skips wildcards', () => {
+  assert.equal(isTokenPackage('@primer/primitives'), true);
+  assert.equal(isTokenPackage('@cloudscape-design/design-tokens'), true);
+  assert.equal(isTokenPackage('@salt-ds/theme'), true);
+  assert.equal(isTokenPackage('@nordhealth/css'), true);
+  assert.equal(isTokenPackage('@khanacademy/wonder-blocks-*'), false);
+  assert.equal(isTokenPackage('@primer/react'), false);
+});

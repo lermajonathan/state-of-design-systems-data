@@ -440,10 +440,17 @@
   },
   "A1": {
     "measurable": false,
-    "css_files": 105,
+    "css_files": 44,
     "light": null,
     "dark": null,
-    "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz"
+    "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz",
+    "companion_packages": [
+      {
+        "name": "@primer/primitives",
+        "version": "11.10.0",
+        "published": "2026-07-30T21:14:34.004Z"
+      }
+    ]
   },
   "C_docs": {
     "pages": {

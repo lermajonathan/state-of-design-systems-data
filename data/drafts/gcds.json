@@ -339,10 +339,17 @@
   },
   "A1": {
     "measurable": false,
-    "css_files": 42,
+    "css_files": 57,
     "light": null,
     "dark": null,
-    "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz"
+    "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz",
+    "companion_packages": [
+      {
+        "name": "@gcds-core/tokens",
+        "version": "1.6.0",
+        "published": "2026-08-10T18:52:31.848Z"
+      }
+    ]
   },
   "C_docs": {
     "pages": {

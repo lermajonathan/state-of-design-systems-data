@@ -290,11 +290,299 @@
     "source": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 0,
-    "light": null,
+    "measurable": true,
+    "css_files": 20,
+    "light": {
+      "mean_ratio": 8.15,
+      "pairs": [
+        {
+          "text": "--n-color-text",
+          "background": "--n-color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.45,
+          "apca": 101.3,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 34
+          }
+        },
+        {
+          "text": "--n-color-text",
+          "background": "--n-color-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 17.06,
+          "apca": 103.8,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 33
+          }
+        },
+        {
+          "text": "--n-color-text-link",
+          "background": "--n-color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 5.94,
+          "apca": 77.8,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 5
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 34
+          }
+        },
+        {
+          "text": "--n-color-text-link",
+          "background": "--n-color-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.16,
+          "apca": 80.3,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 5
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 33
+          }
+        },
+        {
+          "text": "--n-color-text-error",
+          "background": "--n-color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.5,
+          "apca": 68.7,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 10
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 34
+          }
+        },
+        {
+          "text": "--n-color-text-error",
+          "background": "--n-color-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.66,
+          "apca": 71.2,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 10
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 33
+          }
+        },
+        {
+          "text": "--n-color-text-danger",
+          "background": "--n-color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.08,
+          "apca": 77.6,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 11
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 34
+          }
+        },
+        {
+          "text": "--n-color-text-danger",
+          "background": "--n-color-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.31,
+          "apca": 80.1,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 11
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 33
+          }
+        },
+        {
+          "text": "--n-color-text-success",
+          "background": "--n-color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 5.55,
+          "apca": 75.8,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 12
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 34
+          }
+        },
+        {
+          "text": "--n-color-text-success",
+          "background": "--n-color-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 5.76,
+          "apca": 78.3,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 12
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 33
+          }
+        },
+        {
+          "text": "--n-color-text-warning",
+          "background": "--n-color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.73,
+          "apca": 71.2,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 15
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 34
+          }
+        },
+        {
+          "text": "--n-color-text-warning",
+          "background": "--n-color-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.9,
+          "apca": 73.7,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 15
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 33
+          }
+        },
+        {
+          "text": "--n-color-text-warning-strong",
+          "background": "--n-color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 13.95,
+          "apca": 98.7,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 16
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 34
+          }
+        },
+        {
+          "text": "--n-color-text-warning-strong",
+          "background": "--n-color-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 14.46,
+          "apca": 101.2,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 16
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 33
+          }
+        },
+        {
+          "text": "--n-color-text-info",
+          "background": "--n-color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.82,
+          "apca": 81.6,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 18
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 34
+          }
+        },
+        {
+          "text": "--n-color-text-info",
+          "background": "--n-color-surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 7.08,
+          "apca": 84.1,
+          "text_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 18
+          },
+          "background_source": {
+            "file": "@nordhealth/css@5.3.2/lib/nord.css",
+            "line": 33
+          }
+        }
+      ]
+    },
     "dark": null,
-    "source": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz"
+    "source": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz",
+    "companion_packages": [
+      {
+        "name": "@nordhealth/tokens",
+        "version": "9.0.6",
+        "published": "2026-11-05T09:33:21.178Z"
+      },
+      {
+        "name": "@nordhealth/css",
+        "version": "5.3.2",
+        "published": "2026-11-05T09:34:15.056Z"
+      }
+    ]
   },
   "B3_brands": {
     "package": {
