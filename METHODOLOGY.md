@@ -212,6 +212,10 @@ together, the whole group is re-measured.
   a token of a measured pair is overridden for dark. Declared pairs are taken
   from tokens of the package's own prefix, or from bare names (two segments or
   fewer).
+- When a system declares pairs, only those are measured; the derived text-on-page
+  pairs are not added. A system whose declared pairs sit on filled surfaces only
+  (Primer: `onEmphasis` on emphasis backgrounds) is therefore not measured on
+  body text over the page background.
 - A1 counts every pair a system declares, including its hover, clicked and other
   interactive states. Only disabled tokens are left out. A system that publishes
   its states as tokens therefore has more pairs, and weighs more in its own
