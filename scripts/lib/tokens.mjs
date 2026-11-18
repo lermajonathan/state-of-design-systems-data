@@ -173,7 +173,7 @@ export function declarePairs(names) {
   return pairs;
 }
 
-function measureMode(resolved, pairs, sources = {}) {
+export function measureMode(resolved, pairs, sources = {}) {
   const rows = [];
   for (const p of pairs) {
     const fg = resolved[p.text];

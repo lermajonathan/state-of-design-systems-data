@@ -16,6 +16,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { measureContrastFiles, isDefaultThemeFile } from './lib/tokens.mjs';
+import { measureThemeObjects, THEME_OBJECTS } from './lib/jstokens.mjs';
 import { isTokenPackage, stableVersionOnOrBefore } from './lib/registry.mjs';
 import { A3_COMPONENTS, detectComponentDocs, detectBrands, CHANGELOG_FILE, detectA11yCi, detectA11yDocs, detectLocalisation, detectChangelog, detectContributing, detectDecisionRecords, detectLogicalProperties, detectMediaFeatures, detectTokenFacts, detectTokenSource, TOKEN_FILE, TOKEN_BUILD_FILE } from './lib/detect.mjs';
 import { candidateMapping, coverage, normalise } from './lib/coverage.mjs';
@@ -237,7 +238,8 @@ function companionTokenFiles(capture, system) {
       mkdirSync(`${dir}/package`, { recursive: true });
       run('curl', ['-sS', '--fail', '-o', `${dir}/package.tgz`, doc.versions[pin.version].dist.tarball]);
       run('tar', ['-xzf', `${dir}/package.tgz`, '-C', `${dir}/package`, '--strip-components=1']);
-      const files = readText(`${dir}/package`, walk(`${dir}/package`)).filter((f) => /\.css$/.test(f.path) && !/\.min\./.test(f.path) && isDefaultThemeFile(f.path))
+      const themeObjects = THEME_OBJECTS[system.id]?.package === name ? THEME_OBJECTS[system.id].files : null;
+      const files = readText(`${dir}/package`, walk(`${dir}/package`)).filter((f) => themeObjects ? themeObjects.test(f.path) : /\.css$/.test(f.path) && !/\.min\./.test(f.path) && isDefaultThemeFile(f.path))
         .map((f) => ({ ...f, path: `${name}@${pin.version}/${f.path}` }));
       found.push({ name, version: pin.version, published: pin.published, files });
     } catch (error) {
@@ -258,7 +260,8 @@ function draftContrast(capture) {
   const companions = companionTokenFiles(capture, system);
   const files = companions.flatMap((c) => c.files);
   if (files.length === 0) return { A1: base };
-  const result = measureContrastFiles(files);
+  const themes = THEME_OBJECTS[system.id];
+  const result = themes ? measureThemeObjects(files, themes) : measureContrastFiles(files);
   return { A1: { ...base, measurable: result.measurable, css_files: files.length, light: trim(result.light), dark: trim(result.dark),
     companion_packages: companions.map((c) => ({ name: c.name, version: c.version, published: c.published })) } };
 }

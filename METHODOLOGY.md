@@ -221,6 +221,15 @@ together, the whole group is re-measured.
   its states as tokens therefore has more pairs, and weighs more in its own
   share, than one that computes them in CSS. A failure shared by several states
   is counted once per state.
+- A1 reads Carbon from the JavaScript theme files of `@carbon/themes`
+  (`white` as light, `g100` as dark; `g10` and `g90` are other themes). Carbon
+  does not name pairs as `on-X` on `X`, so the pairs come from this reading of
+  its token names, which is ours and not Carbon's table: `textPrimary`,
+  `textSecondary`, `textHelper` and `textError` on `background` and `layer01`;
+  `textOnColor` on `backgroundBrand`; `textInverse` on `backgroundInverse`.
+  Disabled and placeholder text are left out. `textOnColor` on `supportError`
+  is not used: in the dark theme that colour is meant for text and not as a fill.
+  If Carbon publishes a pair table, it replaces this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
