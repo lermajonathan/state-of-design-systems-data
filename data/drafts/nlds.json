@@ -379,10 +379,234 @@
     "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 13,
-    "light": null,
-    "dark": null,
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 9.21,
+      "pairs": [
+        {
+          "text": "--utrecht-document-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 21,
+          "apca": 106,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 745
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 744
+          }
+        },
+        {
+          "text": "--utrecht-link-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.37,
+          "apca": 85.3,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 834
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 744
+          }
+        },
+        {
+          "text": "--utrecht-link-hover-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.09,
+          "apca": 80.1,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 1254
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 744
+          }
+        },
+        {
+          "text": "--utrecht-link-focus-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.09,
+          "apca": 80.1,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 835
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 744
+          }
+        },
+        {
+          "text": "--utrecht-link-active-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.37,
+          "apca": 85.3,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 1253
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 744
+          }
+        },
+        {
+          "text": "--utrecht-link-visited-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.37,
+          "apca": 85.3,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 1255
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 744
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 7.71,
+      "pairs": [
+        {
+          "text": "--utrecht-document-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.5,
+          "apca": -96.4,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 723
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 722
+          }
+        },
+        {
+          "text": "--utrecht-link-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.92,
+          "apca": -41.3,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 811
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 722
+          }
+        },
+        {
+          "text": "--utrecht-link-hover-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.99,
+          "apca": -70.1,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 1243
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 722
+          }
+        },
+        {
+          "text": "--utrecht-link-focus-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.99,
+          "apca": -70.1,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 812
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 722
+          }
+        },
+        {
+          "text": "--utrecht-link-active-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.92,
+          "apca": -41.3,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 1242
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 722
+          }
+        },
+        {
+          "text": "--utrecht-link-visited-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.92,
+          "apca": -41.3,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 1244
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 722
+          }
+        }
+      ]
+    },
     "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz",
     "companion_packages": [
       {

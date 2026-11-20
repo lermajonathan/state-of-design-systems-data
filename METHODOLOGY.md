@@ -295,6 +295,17 @@ together, the whole group is re-measured.
   backgrounds (`white` on `accent-background-color-default`) is not paired,
   because no token name states it. If Spectrum publishes a pair table, it
   replaces this reading (`declared_via: docs`).
+- A1 reads NLDS from `@utrecht/design-tokens@8.1.0` (newest stable on the capture
+  day, a companion package of the Utrecht library), files `dist/index.css`
+  (light) and `dist/dark/index.css` (dark), read as plain CSS custom properties
+  and never compiled. Almost all its colours are component tokens that sit on
+  their own backgrounds, so only the system level is paired, as for Atlassian and
+  Carbon: `document-color` and the five `link-*` colours (`link`, `hover`,
+  `focus`, `active`, `visited`) on `document-background-color`. Component tokens
+  (`heading-*`, `blockquote-content`, `code-block`, `mark`, `link-social`,
+  buttons, alerts) are not paired, so NLDS is not read on its components. NLDS
+  publishes no pair table, so the token list is our reading of its names; if it
+  publishes one, it replaces this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
