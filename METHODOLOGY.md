@@ -317,6 +317,20 @@ together, the whole group is re-measured.
   (alternative box backgrounds) and `ForegroundFocus` (a focus colour, not text)
   are not paired. If AgDS publishes a pair table, it replaces this reading
   (`declared_via: docs`).
+- A1 reads Base Web from `baseui@18.2.0` (newest stable on the capture day, the
+  main package), default light and dark themes (the `Move` themes are other
+  themes and are not read). Its colours are compiled CommonJS: primitive literals
+  in `tokens/color-primitive-tokens.js`, a foundation file per theme
+  (`themes/{light,dark}-theme/color-foundation-tokens.js`) and a semantic file per
+  theme (`color-semantic-tokens.js`). The files are read as text, never run, and
+  a semantic entry counts only if it is a plain reference to the foundation or to
+  a primitive; computed values (`hexToRgb(...)`) are left out. Base Web publishes
+  no pair table, so the pairs come from this reading of its names, which is ours:
+  `contentPrimary`, `contentSecondary` and `contentTertiary` on
+  `backgroundPrimary` (page) and `backgroundSecondary` (default surface). The
+  brand pairs (`brandContentOn*` on `brandBackground*`) and the inverse pairs are
+  not paired. If Base Web publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the

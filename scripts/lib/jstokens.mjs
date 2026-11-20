@@ -6,6 +6,7 @@ import { measureGovukTheme, measureUswdsTheme } from './scssthemes.mjs';
 import { measureSpectrumThemes } from './spectrum.mjs';
 import { measureUtrechtThemes } from './utrecht.mjs';
 import { measureAgdsTheme } from './agds.mjs';
+import { measureBaseWebThemes } from './baseweb.mjs';
 
 /** `export const name = 'value'` lines as name to value. Comments, imports and non-string exports are ignored. */
 export function parseExportedColors(text) {
@@ -129,10 +130,11 @@ export const THEME_OBJECTS = {
   spectrum: { kind: 'spectrum', package: '@adobe/spectrum-tokens', files: /^dist\/json\/variables\.json$/ },
   govuk: { kind: 'govuk', package: 'govuk-frontend', files: /^dist\/govuk\/settings\/_colours-(?:palette--internal|functional)\.scss$/ },
   uswds: { kind: 'uswds', package: '@uswds/uswds', files: /^packages\/uswds-core\/src\/styles\/(?:settings\/_settings-color|tokens\/color\/_[\w-]+)\.scss$/ },
+  'base-web': { kind: 'baseweb', package: 'baseui', files: /^(?:tokens\/color-primitive-tokens|themes\/(?:light|dark)-theme\/color-(?:foundation|semantic)-tokens)\.js$/ },
   agds: { kind: 'agds', package: '@ag.ds-next/react', files: /^src\/core\/goldTheme\.ts$/ },
   nlds: { kind: 'utrecht', package: '@utrecht/design-tokens', files: /^dist\/(?:dark\/)?index\.css$/ },
   'fluent-2': { kind: 'fluent', package: '@fluentui/tokens', pin: '1.0.0-alpha.24', files: /^lib\/(?:global\/(?:colors|brandColors)|alias\/(?:light|dark)Color)\.js$/, brand: 'brandWeb' },
 };
 
-const MEASURERS = { fluent: measureFluentThemes, atlassian: measureAtlassianThemes, govuk: measureGovukTheme, spectrum: measureSpectrumThemes, uswds: measureUswdsTheme, utrecht: measureUtrechtThemes, agds: measureAgdsTheme, constants: measureThemeObjects };
+const MEASURERS = { fluent: measureFluentThemes, atlassian: measureAtlassianThemes, govuk: measureGovukTheme, spectrum: measureSpectrumThemes, uswds: measureUswdsTheme, utrecht: measureUtrechtThemes, agds: measureAgdsTheme, baseweb: measureBaseWebThemes, constants: measureThemeObjects };
 export const measureThemeFiles = (files, config) => MEASURERS[config.kind](files, config);
