@@ -496,6 +496,24 @@ together, the whole group is re-measured.
   the `feedback-*` and `status-*` tokens, which Pajamas does pair by name (text on
   its own background) but which are state tokens, not page text. If Pajamas
   publishes a pair table, it replaces this reading (`declared_via: docs`).
+- A1 reads PrimeReact from `@primeuix/themes@3.1.1` (newest stable on the capture
+  day), file `dist/aura/base/index.mjs`, the Aura preset. The main package,
+  `primereact@11.2.3`, is unstyled and carries no colour values, and does not
+  depend on `@primeuix/themes` (the user installs a preset separately); the
+  package was not in the package list and was added for A1 only, an exception to
+  «the packages listed for each system» (like HeroUI, EUI, Spectrum and Fluent 2).
+  The file is a minified JavaScript module whose `primitive` and `semantic`
+  objects are scanned and parsed as data, never run; `{path}` aliases and
+  `light-dark(light, dark)` values are resolved for each mode. Only Aura is read:
+  Lara, Material and Nora are other presets of the same package and are not
+  measured, so the result describes Aura, not every PrimeReact theme. PrimeReact
+  publishes no pair table, and Aura names no page background, so the pairs come
+  from this reading, which is ours: `text.color`, `text.hoverColor`,
+  `text.mutedColor` and `text.hoverMutedColor` on `formField.background` (page;
+  `surface.0` in light, `surface.950` in dark) and `content.background` (surface).
+  In light both backgrounds are white, so each ratio repeats and weighs twice in
+  the mean. If PrimeReact publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the

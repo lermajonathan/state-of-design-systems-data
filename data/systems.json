@@ -561,12 +561,13 @@
       "maintainer": "PrimeTek",
       "repository": "https://github.com/primefaces/primereact",
       "packages": [
-        "primereact"
+        "primereact",
+        "@primeuix/themes"
       ],
       "main_package": "primereact",
       "head_seen": "5cd9b14 2026-09-24",
       "npm_latest_seen": "11.2.3 2026-11-11",
-      "note": "public repo is security-fixes only; v11 is developed elsewhere under a custom licence; measured from the npm package"
+      "note": "public repo is security-fixes only; v11 is developed elsewhere under a custom licence; measured from the npm package; @primeuix/themes (holds the colours; primereact is unstyled and does not depend on it) added for A1 only (decision 78)"
     },
     {
       "id": "webawesome",
