@@ -599,6 +599,23 @@ together, the whole group is re-measured.
   paired, so Wonder Blocks' text on filled buttons and banners is not measured.
   If Wonder Blocks publishes a pair table, it replaces this reading
   (`declared_via: docs`).
+- A1 reads Zendesk Garden from `@zendeskgarden/react-theming@9.16.1` (newest
+  stable on the capture day), the package that holds the colours (the listed main
+  package, the button, carries none). This is not an exception of package: the
+  list already covered it with the wildcard `@zendeskgarden/react-*`, and its exact
+  name was added to `data/systems.json` only so the companion-package rule finds
+  it. Two JavaScript files are read as text, never run: `dist/esm/elements/palette/index.js`
+  (hex values by hue and shade) and `dist/esm/elements/theme/index.js` (the light
+  and dark variables written as `neutralHue.900` or `palette.white`); `rgba()`
+  values are left out. Garden publishes no pair table, so the pairs come from this
+  reading, which is ours: `foreground.default` and `foreground.subtle` on
+  `background.default` (page) and `background.raised` (surface); `foreground.onEmphasis`
+  on the five emphasis fills; and `foreground.successEmphasis`, `warningEmphasis`
+  and `dangerEmphasis` on the matching status background. The coloured text on the
+  page (`foreground.primary`, `success`, `warning`, `danger`) and the disabled
+  text are not paired, and the 8 emphasis pairs weigh more in the mean than the 4
+  base-text pairs. If Garden publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the

@@ -290,12 +290,13 @@
       "maintainer": "Zendesk",
       "repository": "https://github.com/zendeskgarden/react-components",
       "packages": [
-        "@zendeskgarden/react-*"
+        "@zendeskgarden/react-*",
+        "@zendeskgarden/react-theming"
       ],
       "main_package": "@zendeskgarden/react-buttons",
       "head_seen": "2bdc8f8 2026-11-10",
       "npm_latest_seen": "buttons 9.16.1 2026-09-25",
-      "note": ""
+      "note": "the exact name of the theming package (already covered by the wildcard) was added so A1 can find the colours (decision 85)"
     },
     {
       "id": "wix",
