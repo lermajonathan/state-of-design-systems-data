@@ -387,11 +387,308 @@
     "source": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 190,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz"
+    "measurable": true,
+    "css_files": 3,
+    "light": {
+      "mean_ratio": 10.35,
+      "pairs": [
+        {
+          "text": "--gray-11",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.91,
+          "apca": 79.6,
+          "text_source": {
+            "file": "tokens/colors/gray.css",
+            "line": 12
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 58
+          }
+        },
+        {
+          "text": "--gray-11",
+          "background": "--color-panel-solid",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.91,
+          "apca": 79.6,
+          "text_source": {
+            "file": "tokens/colors/gray.css",
+            "line": 12
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 60
+          }
+        },
+        {
+          "text": "--gray-12",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.29,
+          "apca": 103.3,
+          "text_source": {
+            "file": "tokens/colors/gray.css",
+            "line": 13
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 58
+          }
+        },
+        {
+          "text": "--gray-12",
+          "background": "--color-panel-solid",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.29,
+          "apca": 103.3,
+          "text_source": {
+            "file": "tokens/colors/gray.css",
+            "line": 13
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 60
+          }
+        },
+        {
+          "text": "--indigo-11",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.99,
+          "apca": 79.5,
+          "text_source": {
+            "file": "tokens/colors/indigo.css",
+            "line": 12
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 58
+          }
+        },
+        {
+          "text": "--indigo-11",
+          "background": "--color-panel-solid",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.99,
+          "apca": 79.5,
+          "text_source": {
+            "file": "tokens/colors/indigo.css",
+            "line": 12
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 60
+          }
+        },
+        {
+          "text": "--indigo-12",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.22,
+          "apca": 99.4,
+          "text_source": {
+            "file": "tokens/colors/indigo.css",
+            "line": 13
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 58
+          }
+        },
+        {
+          "text": "--indigo-12",
+          "background": "--color-panel-solid",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.22,
+          "apca": 99.4,
+          "text_source": {
+            "file": "tokens/colors/indigo.css",
+            "line": 13
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 60
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 11.82,
+      "pairs": [
+        {
+          "text": "--gray-11",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.1,
+          "apca": -61.3,
+          "text_source": {
+            "file": "tokens/colors/gray.css",
+            "line": 72
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 73
+          }
+        },
+        {
+          "text": "--gray-11",
+          "background": "--color-panel-solid",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.47,
+          "apca": -60.6,
+          "text_source": {
+            "file": "tokens/colors/gray.css",
+            "line": 72
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 75
+          }
+        },
+        {
+          "text": "--gray-12",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.27,
+          "apca": -96.3,
+          "text_source": {
+            "file": "tokens/colors/gray.css",
+            "line": 73
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 73
+          }
+        },
+        {
+          "text": "--gray-12",
+          "background": "--color-panel-solid",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.15,
+          "apca": -95.5,
+          "text_source": {
+            "file": "tokens/colors/gray.css",
+            "line": 73
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 75
+          }
+        },
+        {
+          "text": "--indigo-11",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.15,
+          "apca": -61.6,
+          "text_source": {
+            "file": "tokens/colors/indigo.css",
+            "line": 72
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 73
+          }
+        },
+        {
+          "text": "--indigo-11",
+          "background": "--color-panel-solid",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.52,
+          "apca": -60.9,
+          "text_source": {
+            "file": "tokens/colors/indigo.css",
+            "line": 72
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 75
+          }
+        },
+        {
+          "text": "--indigo-12",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.45,
+          "apca": -88.1,
+          "text_source": {
+            "file": "tokens/colors/indigo.css",
+            "line": 73
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 73
+          }
+        },
+        {
+          "text": "--indigo-12",
+          "background": "--color-panel-solid",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.45,
+          "apca": -87.4,
+          "text_source": {
+            "file": "tokens/colors/indigo.css",
+            "line": 73
+          },
+          "background_source": {
+            "file": "tokens/base.css",
+            "line": 75
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz",
+    "read_from": "@radix-ui/themes"
   },
   "C_docs": {
     "pages": {
