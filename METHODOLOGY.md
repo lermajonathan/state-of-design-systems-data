@@ -257,6 +257,30 @@ together, the whole group is re-measured.
   theme the page and raised surfaces are both white, so those pairs repeat the
   same ratio. If Atlassian publishes a pair table, it replaces this reading
   (`declared_via: docs`).
+- A1 reads GOV.UK from the SCSS inside `govuk-frontend` itself:
+  `dist/govuk/settings/_colours-palette--internal.scss` (the palette) and
+  `_colours-functional.scss` (the functional colours, each one a palette name and
+  variant). The files are read as text; Sass is not compiled, so a project that
+  overrides `$govuk-functional-colours` is not seen. GOV.UK publishes no pair
+  table, so the pairs come from this reading of its names, which is ours:
+  `text`, `secondary-text`, `link`, `link-visited`, `link-hover`, `link-active`
+  and `error` on `body-background`; `surface-text` on `surface-background`;
+  `inverse-text` on `brand`; `focus-text` on `focus`. `print-text` is left out.
+  It has one light theme, so there is no dark reading. If GOV.UK publishes a
+  pair table, it replaces this reading (`declared_via: docs`).
+- A1 reads USWDS from the SCSS inside `@uswds/uswds` itself:
+  `packages/uswds-core/src/styles/settings/_settings-color.scss` (the default
+  theme settings) and the system palettes in `tokens/color/_<family>.scss`. A
+  setting such as `$theme-link-color: "primary"` is followed through the theme
+  alias (`$theme-color-primary: "blue-60v"`) to the palette (`blue`, vivid, 60).
+  Files are read as text and Sass is not compiled, so a project that changes the
+  theme settings is not seen. USWDS publishes no pair table, so the pairs come
+  from this reading of its names, which is ours: `theme-text-color` and the four
+  `theme-link-*` colours on `theme-body-background-color`; `theme-text-reverse-color`
+  and the three `theme-link-reverse-*` colours on `theme-color-base-darker`,
+  the background `usa-dark-background` puts them on. It has one light theme, so
+  there is no dark reading. If USWDS publishes a pair table, it replaces this
+  reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the

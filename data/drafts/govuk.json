@@ -357,11 +357,176 @@
     "source": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 0,
-    "light": null,
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 11.86,
+      "pairs": [
+        {
+          "text": "text",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.58,
+          "apca": 105.8,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "secondary-text",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.03,
+          "apca": 90.8,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "link",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.07,
+          "apca": 79.9,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "link-visited",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.06,
+          "apca": 90.2,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "link-hover",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.06,
+          "apca": 97.3,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "link-active",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.58,
+          "apca": 105.8,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "error",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.15,
+          "apca": 74.2,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "surface-text",
+          "background": "surface-background",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.34,
+          "apca": 101.2,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "inverse-text",
+          "background": "brand",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.16,
+          "apca": -80.5,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "focus-text",
+          "background": "focus",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.54,
+          "apca": 86.6,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        }
+      ]
+    },
     "dark": null,
-    "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz"
+    "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz",
+    "read_from": "govuk-frontend"
   },
   "C_docs": {
     "pages": {

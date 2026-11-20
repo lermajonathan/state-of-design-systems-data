@@ -258,10 +258,16 @@ function draftContrast(capture) {
   const trim = (m) => (m ? { mean_ratio: m.mean_ratio, pairs: m.pairs } : null);
   const base = { measurable: mainResult.measurable, css_files: own.length, light: trim(mainResult.light), dark: trim(mainResult.dark), source: capture.sources.tarball };
   if (mainResult.measurable) return { A1: base };
+  const themes = THEME_OBJECTS[system.id];
+  if (themes && themes.package === system.main_package) {
+    // The values are SCSS settings inside the main package itself (GOV.UK, USWDS): read as text, never compiled.
+    const scss = readText(dir, walk(dir)).filter((f) => themes.files.test(f.path));
+    const result = measureThemeFiles(scss, themes);
+    return { A1: { ...base, measurable: result.measurable, css_files: scss.length, light: trim(result.light), dark: trim(result.dark), read_from: system.main_package } };
+  }
   const companions = companionTokenFiles(capture, system);
   const files = companions.flatMap((c) => c.files);
   if (files.length === 0) return { A1: base };
-  const themes = THEME_OBJECTS[system.id];
   const result = themes ? measureThemeFiles(files, themes) : measureContrastFiles(files);
   return { A1: { ...base, measurable: result.measurable, css_files: files.length, light: trim(result.light), dark: trim(result.dark),
     companion_packages: companions.map((c) => ({ name: c.name, version: c.version, published: c.published })) } };

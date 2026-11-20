@@ -323,11 +323,160 @@
     "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 2,
-    "light": null,
+    "measurable": true,
+    "css_files": 30,
+    "light": {
+      "mean_ratio": 10.28,
+      "pairs": [
+        {
+          "text": "theme-text-color",
+          "background": "theme-body-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.22,
+          "apca": 104.1,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-color",
+          "background": "theme-body-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.72,
+          "apca": 82.5,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-visited-color",
+          "background": "theme-body-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.17,
+          "apca": 92.9,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-hover-color",
+          "background": "theme-body-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.62,
+          "apca": 91.9,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-active-color",
+          "background": "theme-body-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.6,
+          "apca": 99.9,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-text-reverse-color",
+          "background": "theme-color-base-darker",
+          "background_role": "inverse",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.68,
+          "apca": -96.7,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-reverse-color",
+          "background": "theme-color-base-darker",
+          "background_role": "inverse",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.38,
+          "apca": -77.1,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-reverse-hover-color",
+          "background": "theme-color-base-darker",
+          "background_role": "inverse",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.49,
+          "apca": -86.8,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-reverse-active-color",
+          "background": "theme-color-base-darker",
+          "background_role": "inverse",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.68,
+          "apca": -96.7,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        }
+      ]
+    },
     "dark": null,
-    "source": "https://registry.npmjs.org/@uswds/uswds/-/uswds-3.14.0.tgz"
+    "source": "https://registry.npmjs.org/@uswds/uswds/-/uswds-3.14.0.tgz",
+    "read_from": "@uswds/uswds"
   },
   "C_docs": {
     "pages": {},
