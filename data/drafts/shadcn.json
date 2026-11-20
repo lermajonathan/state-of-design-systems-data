@@ -28,7 +28,23 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
+    "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/shadcn-ui/ui/discussions"
+      ],
+      "note": "GitHub Discussions categories: Announcements, Blocks Request, General, Ideas, Q&A, Request, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://ui.shadcn.com/ (sitemap, 405 URLs) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
@@ -36,7 +52,12 @@
     "tokens: only 25 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "C: only 8 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 0 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: theme or brand folders with several names (gray, neutral, slate, stone, zinc); open them to confirm they are separate brands and not modes or demos",
+    "C: 0 of 0 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (4 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 1 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -215,5 +236,163 @@
     },
     "names_seen": 8,
     "source": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "apps/v4/content/docs/components/aria/button-group.mdx",
+          "apps/v4/content/docs/components/aria/button.mdx",
+          "apps/v4/content/docs/components/base/button-group.mdx",
+          "apps/v4/content/docs/components/base/button.mdx",
+          "apps/v4/content/docs/components/radix/button-group.mdx",
+          "apps/v4/content/docs/components/radix/button.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "apps/v4/content/docs/components/aria/checkbox.mdx",
+          "apps/v4/content/docs/components/base/checkbox.mdx",
+          "apps/v4/content/docs/components/radix/checkbox.mdx"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "apps/v4/content/docs/components/aria/alert-dialog.mdx",
+          "apps/v4/content/docs/components/aria/dialog.mdx",
+          "apps/v4/content/docs/components/base/alert-dialog.mdx",
+          "apps/v4/content/docs/components/base/dialog.mdx",
+          "apps/v4/content/docs/components/radix/alert-dialog.mdx",
+          "apps/v4/content/docs/components/radix/dialog.mdx"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [
+          "apps/v4/content/docs/components/aria/tabs.mdx",
+          "apps/v4/content/docs/components/base/tabs.mdx",
+          "apps/v4/content/docs/components/radix/tabs.mdx"
+        ],
+        "guidance": false
+      },
+      "select": {
+        "docs": [
+          "apps/v4/content/docs/components/aria/combobox.mdx",
+          "apps/v4/content/docs/components/aria/dropdown-menu.mdx",
+          "apps/v4/content/docs/components/aria/native-select.mdx",
+          "apps/v4/content/docs/components/aria/select.mdx",
+          "apps/v4/content/docs/components/base/combobox.mdx",
+          "apps/v4/content/docs/components/base/dropdown-menu.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "apps/v4/content/docs/components/aria/tooltip.mdx",
+          "apps/v4/content/docs/components/base/tooltip.mdx",
+          "apps/v4/content/docs/components/radix/tooltip.mdx"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "apps/v4/content/docs/components/aria/accordion.mdx",
+          "apps/v4/content/docs/components/aria/collapsible.mdx",
+          "apps/v4/content/docs/components/base/accordion.mdx",
+          "apps/v4/content/docs/components/base/collapsible.mdx",
+          "apps/v4/content/docs/components/radix/accordion.mdx",
+          "apps/v4/content/docs/components/radix/collapsible.mdx"
+        ],
+        "guidance": false
+      },
+      "text-input": {
+        "docs": [
+          "apps/v4/content/docs/ai-elements/aria/prompt-input.mdx",
+          "apps/v4/content/docs/ai-elements/base/prompt-input.mdx",
+          "apps/v4/content/docs/ai-elements/radix/prompt-input.mdx",
+          "apps/v4/content/docs/components/aria/input-group.mdx",
+          "apps/v4/content/docs/components/aria/input-otp.mdx",
+          "apps/v4/content/docs/components/aria/input.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "apps/v4/content/docs/components/aria/data-table.mdx",
+          "apps/v4/content/docs/components/aria/table.mdx",
+          "apps/v4/content/docs/components/base/data-table.mdx",
+          "apps/v4/content/docs/components/base/table.mdx",
+          "apps/v4/content/docs/components/radix/data-table.mdx",
+          "apps/v4/content/docs/components/radix/table.mdx"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [
+          "apps/v4/content/docs/components/aria/toast.mdx",
+          "apps/v4/content/docs/components/base/toast.mdx",
+          "apps/v4/content/docs/components/radix/toast.mdx"
+        ],
+        "guidance": false
+      }
+    },
+    "read": 10,
+    "with_guidance": 4,
+    "unread": [],
+    "pages_in_repo": 62,
+    "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 1,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz"
+  },
+  "E5_site": {
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "evidence": [
+      {
+        "url": "https://ui.shadcn.com/llms.txt",
+        "note": "The documentation site returns an llms.txt index (components, theming, CLI, skills)."
+      }
+    ],
+    "llms_served": "seen"
+  },
+  "C_docs": {
+    "pages": {},
+    "covered": 0,
+    "with_page": 0,
+    "lifecycle": 0,
+    "tree_paths": 6411,
+    "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz",
+    "repo": {
+      "names": [
+        "gray",
+        "neutral",
+        "slate",
+        "stone",
+        "zinc"
+      ],
+      "count": 5,
+      "candidate": true
+    }
   }
 }

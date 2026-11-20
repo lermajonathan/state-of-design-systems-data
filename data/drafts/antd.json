@@ -33,12 +33,34 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee"
+    "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "records",
+      "evidence": [
+        "https://github.com/ant-design/ant-design/discussions/categories/rfcs",
+        "https://github.com/ant-design/ant-design/discussions/categories/rfcs-archive"
+      ],
+      "note": "Discussions categories \"RFCs\" (146 discussions) and \"RFCs - archive\"; examples #40221, #50592, #51919 (v6 planning). Whether each RFC records a decision with rationale is for the reviewer to open."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://ant.design/ (sitemap, 364 URLs) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   },
   "review": [
     "A2: inferred ci (jest-axe imported in vitest.setup.ts, tests run by .github/workflows/preview-build.yml); confirm that file runs in that workflow",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 30 of 36 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 8 of 10 sample components have a page in the repository files (2 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: 2 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
+    "A1: 12 derived pair(s) in light, dark not detected; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -376,7 +398,644 @@
       {
         "url": "https://ant.design/changelog",
         "note": "Documentation navigation has an «AI» section listing For Agents, design.md, LLMs.txt, MCP Server and CLI."
+      },
+      {
+        "url": "https://ant.design/docs/react/llms/",
+        "note": "Documentation page lists llms.txt (navigation file) and llms-full.txt as served files; the file itself was not opened."
+      },
+      {
+        "url": "https://ant.design/llms.txt",
+        "note": "Opened in the browser: returns an llms.txt index (title, navigation, docs list)."
       }
-    ]
+    ],
+    "llms_served": "seen"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "components/button/index.en-US.md",
+          "components/button/index.zh-CN.md",
+          "components/float-button/index.en-US.md",
+          "components/float-button/index.zh-CN.md",
+          "docs/blog/button-loading-animation.en-US.md",
+          "docs/blog/button-loading-animation.zh-CN.md"
+        ],
+        "guidance": false
+      },
+      "checkbox": {
+        "docs": [
+          "components/checkbox/index.en-US.md",
+          "components/checkbox/index.zh-CN.md"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "components/modal/index.en-US.md",
+          "components/modal/index.zh-CN.md",
+          "docs/blog/modal-hook-order.en-US.md",
+          "docs/blog/modal-hook-order.zh-CN.md"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [
+          "components/tabs/index.en-US.md",
+          "components/tabs/index.zh-CN.md"
+        ],
+        "guidance": false
+      },
+      "select": {
+        "docs": [
+          "components/dropdown/index.en-US.md",
+          "components/dropdown/index.zh-CN.md",
+          "components/select/index.en-US.md",
+          "components/select/index.zh-CN.md",
+          "components/tree-select/index.en-US.md",
+          "components/tree-select/index.zh-CN.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "components/tooltip/index.en-US.md",
+          "components/tooltip/index.zh-CN.md",
+          "components/tooltip/shared/sharedFAQ.en-US.md",
+          "components/tooltip/shared/sharedFAQ.zh-CN.md",
+          "components/tooltip/shared/sharedProps.en-US.md",
+          "components/tooltip/shared/sharedProps.zh-CN.md"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [
+          "components/input-number/index.en-US.md",
+          "components/input-number/index.zh-CN.md",
+          "components/input/index.en-US.md",
+          "components/input/index.zh-CN.md"
+        ],
+        "guidance": false
+      },
+      "table": {
+        "docs": [
+          "components/table/index.en-US.md",
+          "components/table/index.zh-CN.md",
+          "docs/blog/table-scroll-ghost.en-US.md",
+          "docs/blog/table-scroll-ghost.zh-CN.md",
+          "docs/blog/virtual-table.en-US.md",
+          "docs/blog/virtual-table.zh-CN.md"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 8,
+    "with_guidance": 2,
+    "unread": [
+      "accordion",
+      "toast"
+    ],
+    "pages_in_repo": 341,
+    "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee"
+  },
+  "E4_read": {
+    "level": "documented",
+    "pages": [
+      "docs/react/i18n.en-US.md",
+      "docs/react/i18n.zh-CN.md"
+    ],
+    "bundles": 1282,
+    "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 11.04,
+      "pairs": [
+        {
+          "text": "--ant-color-text-base",
+          "background": "--ant-color-bg-base",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": 106,
+          "text_source": {
+            "file": "dist/antd.css",
+            "line": 69
+          },
+          "background_source": {
+            "file": "dist/antd.css",
+            "line": 69
+          }
+        },
+        {
+          "text": "--ant-color-text-base",
+          "background": "--ant-color-bg-container",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 21,
+          "apca": 106,
+          "text_source": {
+            "file": "dist/antd.css",
+            "line": 69
+          },
+          "background_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          }
+        },
+        {
+          "text": "--ant-color-text",
+          "background": "--ant-color-bg-base",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5,
+          "text_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          },
+          "background_source": {
+            "file": "dist/antd.css",
+            "line": 69
+          }
+        },
+        {
+          "text": "--ant-color-text",
+          "background": "--ant-color-bg-container",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5,
+          "text_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          },
+          "background_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          }
+        },
+        {
+          "text": "--ant-color-text-secondary",
+          "background": "--ant-color-bg-base",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.97,
+          "apca": 84.2,
+          "text_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          },
+          "background_source": {
+            "file": "dist/antd.css",
+            "line": 69
+          }
+        },
+        {
+          "text": "--ant-color-text-secondary",
+          "background": "--ant-color-bg-container",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.97,
+          "apca": 84.2,
+          "text_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          },
+          "background_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          }
+        },
+        {
+          "text": "--ant-color-text-tertiary",
+          "background": "--ant-color-bg-base",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.35,
+          "apca": 61,
+          "text_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          },
+          "background_source": {
+            "file": "dist/antd.css",
+            "line": 69
+          }
+        },
+        {
+          "text": "--ant-color-text-tertiary",
+          "background": "--ant-color-bg-container",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 3.35,
+          "apca": 61,
+          "text_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          },
+          "background_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          }
+        },
+        {
+          "text": "--ant-color-text-quaternary",
+          "background": "--ant-color-bg-base",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.83,
+          "apca": 34.4,
+          "text_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          },
+          "background_source": {
+            "file": "dist/antd.css",
+            "line": 69
+          }
+        },
+        {
+          "text": "--ant-color-text-quaternary",
+          "background": "--ant-color-bg-container",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.83,
+          "apca": 34.4,
+          "text_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          },
+          "background_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          }
+        },
+        {
+          "text": "--ant-color-text-heading",
+          "background": "--ant-color-bg-base",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5,
+          "text_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          },
+          "background_source": {
+            "file": "dist/antd.css",
+            "line": 69
+          }
+        },
+        {
+          "text": "--ant-color-text-heading",
+          "background": "--ant-color-bg-container",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.55,
+          "apca": 103.5,
+          "text_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          },
+          "background_source": {
+            "file": "dist/antd.css",
+            "line": 71
+          }
+        }
+      ]
+    },
+    "dark": null,
+    "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "collapse",
+        "docs": [
+          "components/collapse/index.en-US.md",
+          "components/collapse/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "alert",
+        "docs": [
+          "components/alert/index.$tab-design.en-US.md",
+          "components/alert/index.$tab-design.zh-CN.md",
+          "components/alert/index.en-US.md",
+          "components/alert/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "docs": [
+          "components/avatar/index.en-US.md",
+          "components/avatar/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "components/badge/index.en-US.md",
+          "components/badge/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "components/button/index.en-US.md",
+          "components/button/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "components/card/index.en-US.md",
+          "components/card/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "docs": [
+          "components/carousel/index.en-US.md",
+          "components/carousel/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "components/checkbox/index.en-US.md",
+          "components/checkbox/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "docs": [
+          "components/color-picker/index.en-US.md",
+          "components/color-picker/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "auto-complete",
+        "docs": [
+          "components/auto-complete/index.en-US.md",
+          "components/auto-complete/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "docs": [
+          "components/date-picker/index.$tab-design.en-US.md",
+          "components/date-picker/index.$tab-design.zh-CN.md",
+          "components/date-picker/index.en-US.md",
+          "components/date-picker/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "docs": [
+          "components/drawer/index.en-US.md",
+          "components/drawer/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Form": {
+        "component": "form",
+        "docs": [
+          "components/form/index.en-US.md",
+          "components/form/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "Header",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "icon",
+        "docs": [
+          "components/icon/index.en-US.md",
+          "components/icon/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Image": {
+        "component": "image",
+        "docs": [
+          "components/image/index.en-US.md",
+          "components/image/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "Link",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [
+          "components/list/index.en-US.md",
+          "components/list/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "modal",
+        "docs": [
+          "components/modal/index.en-US.md",
+          "components/modal/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "docs": [
+          "components/menu/index.en-US.md",
+          "components/menu/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "components/pagination/index.$tab-design.en-US.md",
+          "components/pagination/index.$tab-design.zh-CN.md",
+          "components/pagination/index.en-US.md",
+          "components/pagination/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [
+          "components/popover/index.en-US.md",
+          "components/popover/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "Progress",
+        "docs": [
+          "components/progress/index.$tab-design.en-US.md",
+          "components/progress/index.$tab-design.zh-CN.md",
+          "components/progress/index.en-US.md",
+          "components/progress/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "Steps",
+        "docs": [
+          "components/steps/index.en-US.md",
+          "components/steps/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radioButton",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Search input": {
+        "component": "Search",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "components/select/index.en-US.md",
+          "components/select/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "divider",
+        "docs": [
+          "components/divider/index.en-US.md",
+          "components/divider/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "docs": [
+          "components/skeleton/index.en-US.md",
+          "components/skeleton/index.zh-CN.md",
+          "components/skeleton/shared/sharedProps.en-US.md",
+          "components/skeleton/shared/sharedProps.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [
+          "components/slider/index.en-US.md",
+          "components/slider/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [
+          "components/table/index.en-US.md",
+          "components/table/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "components/tabs/index.en-US.md",
+          "components/tabs/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "docs": [
+          "components/switch/index.en-US.md",
+          "components/switch/index.zh-CN.md"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [
+          "components/tooltip/index.en-US.md",
+          "components/tooltip/index.zh-CN.md",
+          "components/tooltip/shared/sharedFAQ.en-US.md",
+          "components/tooltip/shared/sharedFAQ.zh-CN.md",
+          "components/tooltip/shared/sharedProps.en-US.md",
+          "components/tooltip/shared/sharedProps.zh-CN.md"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 36,
+    "with_page": 30,
+    "lifecycle": 0,
+    "tree_paths": 5069,
+    "source": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz",
+    "repo": {
+      "names": [
+        "locales"
+      ],
+      "count": 1,
+      "candidate": false
+    }
   }
 }

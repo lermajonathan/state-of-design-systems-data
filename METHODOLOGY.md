@@ -198,6 +198,134 @@ together, the whole group is re-measured.
   derived from its semantic text and background tokens. The two are not
   strictly comparable. The rule used for each system is stored with its result
   (`pair_rule`: `declared` or `derived`) and shown wherever A1 is reported.
+- A1 declared pairs are read from the token names (`on-X` on `X`, `X-foreground`
+  on `X`) unless the system publishes a pairing table, which then takes
+  precedence. Each declared pair stores `declared_via`: `name` or `docs`. Pairs
+  on icon, border, outline or stroke tokens are non-text (3:1); the rest are
+  text (4.5:1).
+- A1 reads the default light and dark theme only. Files for high-contrast,
+  colour-blind, tritanopia, dimmed and brand themes are other themes (B3) and are
+  left out, except folders named light, dark or default. A file in a dark folder
+  or with dark in its name is the dark theme; a file named light is the light
+  theme even where a selector or media query mentions dark. `light-dark()` gives
+  light its first colour and dark its second. A dark result is stored only when
+  a token of a measured pair is overridden for dark. Declared pairs are taken
+  from tokens of the package's own prefix, or from bare names (two segments or
+  fewer).
+- When a system declares pairs, only those are measured; the derived text-on-page
+  pairs are not added. A system whose declared pairs sit on filled surfaces only
+  (Primer: `onEmphasis` on emphasis backgrounds) is therefore not measured on
+  body text over the page background.
+- A1 counts every pair a system declares, including its hover, clicked and other
+  interactive states. Only disabled tokens are left out. A system that publishes
+  its states as tokens therefore has more pairs, and weighs more in its own
+  share, than one that computes them in CSS. A failure shared by several states
+  is counted once per state.
+- A1 reads Carbon from the JavaScript theme files of `@carbon/themes`
+  (`white` as light, `g100` as dark; `g10` and `g90` are other themes). Carbon
+  does not name pairs as `on-X` on `X`, so the pairs come from this reading of
+  its token names, which is ours and not Carbon's table: `textPrimary`,
+  `textSecondary`, `textHelper` and `textError` on `background` and `layer01`;
+  `textOnColor` on `backgroundBrand`; `textInverse` on `backgroundInverse`.
+  Disabled and placeholder text are left out. `textOnColor` on `supportError`
+  is not used: in the dark theme that colour is meant for text and not as a fill.
+  If Carbon publishes a pair table, it replaces this reading (`declared_via: docs`).
+- A1 reads Fluent 2 from `@fluentui/tokens`, the package that holds the values
+  of `webLightTheme` and `webDarkTheme`. It has no stable release, so it is
+  pinned to `1.0.0-alpha.24`, the exact version the stable
+  `@fluentui/react-theme@9.2.2` depends on. This is the only package in A1 that
+  is not the newest stable version on the capture day. The files are read as
+  text, not run. Pairs come from Fluent's token names, our reading and not a
+  Fluent table, on base tokens only (no Hover, Pressed, Selected or Disabled):
+  `colorNeutralForeground1`, `2`, `3` and `colorBrandForegroundLink` on
+  `colorNeutralBackground1` and `2`; `colorNeutralForegroundOnBrand` on
+  `colorBrandBackground`; `colorNeutralForegroundInverted` on
+  `colorNeutralBackgroundInverted`. Teams and high-contrast themes are other
+  themes. If Fluent publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
+- A1 reads Atlassian from `@atlaskit/tokens` (newest stable version on the
+  capture day), in `dist/esm/artifacts/tokens-raw/atlassian-light.js` and
+  `atlassian-dark.js`. Each file is a JSON array of resolved tokens; it is parsed
+  as data, not run. Increased-contrast, legacy, future and brand-refresh themes
+  are other themes. Atlassian does not publish a pair table (its
+  `*-token-value-for-contrast-check.js` files list seven tokens for custom
+  themes and are not used), so the pairs come from this reading of its token
+  names, which is ours: `color.text`, `color.text.subtle`, `color.text.subtlest`,
+  `color.text.danger` and `color.link` on `elevation.surface` and
+  `elevation.surface.raised`; `color.text.inverse` on `color.background.brand.bold`.
+  Disabled text and the sunken and overlay surfaces are left out. In the light
+  theme the page and raised surfaces are both white, so those pairs repeat the
+  same ratio. If Atlassian publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
+- A1 reads GOV.UK from the SCSS inside `govuk-frontend` itself:
+  `dist/govuk/settings/_colours-palette--internal.scss` (the palette) and
+  `_colours-functional.scss` (the functional colours, each one a palette name and
+  variant). The files are read as text; Sass is not compiled, so a project that
+  overrides `$govuk-functional-colours` is not seen. GOV.UK publishes no pair
+  table, so the pairs come from this reading of its names, which is ours:
+  `text`, `secondary-text`, `link`, `link-visited`, `link-hover`, `link-active`
+  and `error` on `body-background`; `surface-text` on `surface-background`;
+  `inverse-text` on `brand`; `focus-text` on `focus`. `print-text` is left out.
+  It has one light theme, so there is no dark reading. If GOV.UK publishes a
+  pair table, it replaces this reading (`declared_via: docs`).
+- A1 reads USWDS from the SCSS inside `@uswds/uswds` itself:
+  `packages/uswds-core/src/styles/settings/_settings-color.scss` (the default
+  theme settings) and the system palettes in `tokens/color/_<family>.scss`. A
+  setting such as `$theme-link-color: "primary"` is followed through the theme
+  alias (`$theme-color-primary: "blue-60v"`) to the palette (`blue`, vivid, 60).
+  Files are read as text and Sass is not compiled, so a project that changes the
+  theme settings is not seen. USWDS publishes no pair table, so the pairs come
+  from this reading of its names, which is ours: `theme-text-color` and the four
+  `theme-link-*` colours on `theme-body-background-color`; `theme-text-reverse-color`
+  and the three `theme-link-reverse-*` colours on `theme-color-base-darker`,
+  the background `usa-dark-background` puts them on. It has one light theme, so
+  there is no dark reading. If USWDS publishes a pair table, it replaces this
+  reading (`declared_via: docs`).
+- A1 reads Spectrum from `@adobe/spectrum-tokens@15.7.0` (newest stable on the
+  capture day), file `dist/json/variables.json`, read as JSON data. Spectrum 2
+  (`@react-spectrum/s2`, the main package) imports its colours from that package
+  at build time but does not declare it as a dependency, and it was not in the
+  original package list: it was added for A1 only, which is an exception to
+  «the packages listed for each system». A token has a value per colour theme;
+  light and dark are read, the wireframe theme is not. Spectrum publishes no pair
+  table, so the pairs come from this reading of its token names, which is ours:
+  `heading-color`, `body-color`, `neutral-subdued-content-color-default`,
+  `accent-content-color-default` and `negative-content-color-default` on
+  `background-base-color` and `background-layer-1-color`. Content on filled
+  backgrounds (`white` on `accent-background-color-default`) is not paired,
+  because no token name states it. If Spectrum publishes a pair table, it
+  replaces this reading (`declared_via: docs`).
+- A1 reads NLDS from `@utrecht/design-tokens@8.1.0` (newest stable on the capture
+  day, a companion package of the Utrecht library), files `dist/index.css`
+  (light) and `dist/dark/index.css` (dark), read as plain CSS custom properties
+  and never compiled. Almost all its colours are component tokens that sit on
+  their own backgrounds, so only the system level is paired, as for Atlassian and
+  Carbon: `document-color` and the five `link-*` colours (`link`, `hover`,
+  `focus`, `active`, `visited`) on `document-background-color`. Component tokens
+  (`heading-*`, `blockquote-content`, `code-block`, `mark`, `link-social`,
+  buttons, alerts) are not paired, so NLDS is not read on its components. NLDS
+  publishes no pair table, so the token list is our reading of its names; if it
+  publishes one, it replaces this reading (`declared_via: docs`).
+- A1 reads AgDS from `@ag.ds-next/react@1.36.0` (newest stable on the capture
+  day, the main package), file `src/core/goldTheme.ts`, its default theme (GOLD),
+  read as text and never run. The `ag-branding` and `daff-branding` themes are
+  other brands and are not read here. The theme has `light*` and `dark*` colours
+  with semantic names. AgDS publishes no pair table, so the pairs come from this
+  reading of its names, which is ours: `ForegroundText`, `ForegroundMuted` and
+  `ForegroundAction` on `BackgroundBody` (page) and `BackgroundShade` (default
+  surface), in light and in dark. `BackgroundBodyAlt` and `BackgroundShadeAlt`
+  (alternative box backgrounds) and `ForegroundFocus` (a focus colour, not text)
+  are not paired. If AgDS publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
+- A1 derived pairs use system-level tokens only. A token counts when, after the
+  package's most common name prefix and an optional `color-`, it starts with a
+  role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
+  page background (`bg`, `background`, `canvas`, `body`, bare or with `default`,
+  `base`, `page`, `main`) and the default surface (`surface`, `container`,
+  `panel`). Component tokens (for example `--ant-calendar-full-bg`) and brand
+  fills called `primary` are left out. A system with no such pair is unread by
+  this method, not zero. For each measured pair the file and line of both tokens
+  are stored, never their values.
 - Presence checks (A2, A4, D5, D6, E3 to E5) report what was found. "None
   found" is not proof of absence.
 - Coverage counts names. It does not measure the quality of a component.

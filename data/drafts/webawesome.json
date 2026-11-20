@@ -45,12 +45,33 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012"
+    "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/shoelace-style/webawesome/discussions"
+      ],
+      "note": "GitHub Discussions categories: Announcements, Ask For Help, General, Ideas & Suggestions, Polls, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://webawesome.com/ (sitemap, 227 URLs; only a contributing guide) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: theme or brand folders with several names (awesome, shoelace); open them to confirm they are separate brands and not modes or demos",
+    "C: 29 of 30 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 9 of 10 sample components have a page in the repository files (4 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: 2 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
+    "A1: no system-level text/page-background token pair in the 62 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -325,5 +346,362 @@
     },
     "names_seen": 864,
     "source": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://webawesome.com/docs/resources/changelog",
+        "note": "Changelog page: says Web Awesome follows Semantic Versioning, and that a «Stable» status means breaking changes land only in major releases and deprecated features stay available through the next major version."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "documentation site"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/button-group.md",
+          "packages/webawesome/docs/docs/components/button.md",
+          "packages/webawesome/docs/docs/components/copy-button.md"
+        ],
+        "guidance": false
+      },
+      "checkbox": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/checkbox-group.md",
+          "packages/webawesome/docs/docs/components/checkbox.md"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/dialog.md"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/tab-group.md",
+          "packages/webawesome/docs/docs/components/tab-panel.md",
+          "packages/webawesome/docs/docs/components/tab.md"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/dropdown-item.md",
+          "packages/webawesome/docs/docs/components/dropdown.md",
+          "packages/webawesome/docs/docs/components/select.md"
+        ],
+        "guidance": false
+      },
+      "tooltip": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/tooltip.md"
+        ],
+        "guidance": false
+      },
+      "accordion": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/accordion-item.md",
+          "packages/webawesome/docs/docs/components/accordion.md"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/input.md",
+          "packages/webawesome/docs/docs/components/number-input.md",
+          "packages/webawesome/docs/docs/components/otp-input.md",
+          "packages/webawesome/docs/docs/components/tag-input.md",
+          "packages/webawesome/docs/docs/components/time-input.md"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [],
+        "guidance": null
+      },
+      "toast": {
+        "docs": [
+          "packages/webawesome/docs/docs/components/toast-item.md",
+          "packages/webawesome/docs/docs/components/toast.md"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 9,
+    "with_guidance": 4,
+    "unread": [
+      "table"
+    ],
+    "pages_in_repo": 22,
+    "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012"
+  },
+  "E4_read": {
+    "level": "documented",
+    "pages": [
+      "packages/webawesome/docs/_faqs/usage/submitting-translations.md",
+      "packages/webawesome/docs/docs/localization.md"
+    ],
+    "bundles": 124,
+    "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 62,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz"
+  },
+  "E5_site": {
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "evidence": [
+      {
+        "url": "https://webawesome.com/docs/ai/llms/",
+        "note": "Page says llms.txt is emitted in every build (dist/llms.txt) and found in node_modules; no site-root file is described."
+      }
+    ],
+    "llms_served": "package_only"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "accordion",
+        "docs": [
+          "packages/webawesome/docs/docs/components/accordion.md"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "callout",
+        "docs": [
+          "packages/webawesome/docs/docs/components/callout.md"
+        ],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "docs": [
+          "packages/webawesome/docs/docs/components/avatar.md"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "packages/webawesome/docs/docs/components/badge.md"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "packages/webawesome/docs/docs/components/button.md"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "docs": [
+          "packages/webawesome/docs/docs/components/button-group.md"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "packages/webawesome/docs/docs/components/card.md"
+        ],
+        "lifecycle": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "docs": [
+          "packages/webawesome/docs/docs/components/carousel.md"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "packages/webawesome/docs/docs/components/checkbox.md"
+        ],
+        "lifecycle": null
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "docs": [
+          "packages/webawesome/docs/docs/components/color-picker.md"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "docs": [
+          "packages/webawesome/docs/docs/components/drawer.md"
+        ],
+        "lifecycle": null
+      },
+      "Form": {
+        "component": "form",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "icon",
+        "docs": [
+          "packages/webawesome/docs/docs/components/icon.md"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "docs": [
+          "packages/webawesome/docs/docs/components/dialog.md"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "packages/webawesome/docs/docs/components/pagination.md"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [
+          "packages/webawesome/docs/docs/components/popover.md"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "docs": [
+          "packages/webawesome/docs/docs/components/progress-bar.md"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "docs": [
+          "packages/webawesome/docs/docs/components/radio.md"
+        ],
+        "lifecycle": null
+      },
+      "Rating": {
+        "component": "rating",
+        "docs": [
+          "packages/webawesome/docs/docs/components/rating.md"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "packages/webawesome/docs/docs/components/select.md"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "divider",
+        "docs": [
+          "packages/webawesome/docs/docs/components/divider.md"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "docs": [
+          "packages/webawesome/docs/docs/components/skeleton.md"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [
+          "packages/webawesome/docs/docs/components/slider.md"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "docs": [
+          "packages/webawesome/docs/docs/components/spinner.md"
+        ],
+        "lifecycle": null
+      },
+      "Stepper": {
+        "component": "stepper",
+        "docs": [
+          "packages/webawesome/docs/docs/components/stepper.md"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "docs": [
+          "packages/webawesome/docs/docs/components/textarea.md"
+        ],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "toast",
+        "docs": [
+          "packages/webawesome/docs/docs/components/toast.md"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "docs": [
+          "packages/webawesome/docs/docs/components/switch.md"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [
+          "packages/webawesome/docs/docs/components/tooltip.md"
+        ],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "docs": [
+          "packages/webawesome/docs/docs/utilities/visually-hidden.md"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 30,
+    "with_page": 29,
+    "lifecycle": 0,
+    "tree_paths": 1802,
+    "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [
+        "awesome",
+        "shoelace"
+      ],
+      "count": 2,
+      "candidate": true
+    },
+    "source": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+    "repo": {
+      "names": [
+        "awesome",
+        "shoelace"
+      ],
+      "count": 2,
+      "candidate": true
+    }
   }
 }

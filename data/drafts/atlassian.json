@@ -16,7 +16,10 @@
     "tokens: only 2 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "C: only 53 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 5 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
     "C: matched by name only; check that each component is stable and documented before scoring",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 27 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero",
     "repo checks missing: no public repository at the capture date"
   ],
   "tokens": {
@@ -169,5 +172,414 @@
     },
     "names_seen": 53,
     "source": "https://registry.npmjs.org/@atlaskit/button/-/button-25.8.1.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://atlassian.design/release-phases",
+        "note": "Release phases page: for Beta and General Availability features, breaking changes are made only in major releases; Early Access (0.x) features may break in minor releases. Does not name semver explicitly."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "documentation site"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://registry.npmjs.org/@atlaskit/button/-/button-25.8.1.tgz"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 7.55,
+      "pairs": [
+        {
+          "text": "color.text",
+          "background": "elevation.surface",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.33,
+          "apca": 101.1,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          }
+        },
+        {
+          "text": "color.text",
+          "background": "elevation.surface.raised",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.33,
+          "apca": 101.1,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          }
+        },
+        {
+          "text": "color.text.subtle",
+          "background": "elevation.surface",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.8,
+          "apca": 87.1,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          }
+        },
+        {
+          "text": "color.text.subtle",
+          "background": "elevation.surface.raised",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.8,
+          "apca": 87.1,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          }
+        },
+        {
+          "text": "color.text.subtlest",
+          "background": "elevation.surface",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.1,
+          "apca": 75.2,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          }
+        },
+        {
+          "text": "color.text.subtlest",
+          "background": "elevation.surface.raised",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.1,
+          "apca": 75.2,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          }
+        },
+        {
+          "text": "color.text.danger",
+          "background": "elevation.surface",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.52,
+          "apca": 81.1,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          }
+        },
+        {
+          "text": "color.text.danger",
+          "background": "elevation.surface.raised",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.52,
+          "apca": 81.1,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          }
+        },
+        {
+          "text": "color.link",
+          "background": "elevation.surface",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.19,
+          "apca": 75.1,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          }
+        },
+        {
+          "text": "color.link",
+          "background": "elevation.surface.raised",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.19,
+          "apca": 75.1,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          }
+        },
+        {
+          "text": "color.text.inverse",
+          "background": "color.background.brand.bold",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.19,
+          "apca": -80.4,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-light.js"
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 7.1,
+      "pairs": [
+        {
+          "text": "color.text",
+          "background": "elevation.surface",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.56,
+          "apca": -75.5,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          }
+        },
+        {
+          "text": "color.text",
+          "background": "elevation.surface.raised",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.83,
+          "apca": -74.6,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          }
+        },
+        {
+          "text": "color.text.subtle",
+          "background": "elevation.surface",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.15,
+          "apca": -54.7,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          }
+        },
+        {
+          "text": "color.text.subtle",
+          "background": "elevation.surface.raised",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.66,
+          "apca": -53.8,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          }
+        },
+        {
+          "text": "color.text.subtlest",
+          "background": "elevation.surface",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": -45.1,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          }
+        },
+        {
+          "text": "color.text.subtlest",
+          "background": "elevation.surface.raised",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.36,
+          "apca": -44.1,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          }
+        },
+        {
+          "text": "color.text.danger",
+          "background": "elevation.surface",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.89,
+          "apca": -59.8,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          }
+        },
+        {
+          "text": "color.text.danger",
+          "background": "elevation.surface.raised",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.35,
+          "apca": -58.9,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          }
+        },
+        {
+          "text": "color.link",
+          "background": "elevation.surface",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6,
+          "apca": -47,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          }
+        },
+        {
+          "text": "color.link",
+          "background": "elevation.surface.raised",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.58,
+          "apca": -46.1,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          }
+        },
+        {
+          "text": "color.text.inverse",
+          "background": "color.background.brand.bold",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6,
+          "apca": 48.6,
+          "text_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          },
+          "background_source": {
+            "file": "@atlaskit/tokens@20.11.0/dist/esm/artifacts/tokens-raw/atlassian-dark.js"
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@atlaskit/button/-/button-25.8.1.tgz",
+    "companion_packages": [
+      {
+        "name": "@atlaskit/tokens",
+        "version": "20.11.0",
+        "published": "2026-11-09T11:17:11.615Z"
+      }
+    ]
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@atlaskit/button/-/button-25.8.1.tgz"
+  },
+  "D6": {
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://atlassian.design/ (navigation only; no sitemap) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   }
 }

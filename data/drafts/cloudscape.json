@@ -33,13 +33,34 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b"
+    "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/cloudscape-design/components/discussions"
+      ],
+      "note": "GitHub Discussions categories: Announcements, General, Q&A, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://cloudscape.design/ (sitemap, 294 URLs) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   },
   "review": [
     "A2: inferred ci (axe-core imported in src/__a11y__/a11y-page-object.ts, tests run by .github/workflows/visual-regression.yml); confirm that file runs in that workflow",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 3.0.1413",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 1 of 39 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 1 of 10 sample components have a page in the repository files (1 with accessibility guidance); the other 9 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files but 20 locale bundle file(s) in the package; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 243 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "none",
@@ -355,5 +376,298 @@
     },
     "names_seen": 646,
     "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [],
+        "guidance": null
+      },
+      "checkbox": {
+        "docs": [],
+        "guidance": null
+      },
+      "modal": {
+        "docs": [],
+        "guidance": null
+      },
+      "tabs": {
+        "docs": [],
+        "guidance": null
+      },
+      "select": {
+        "docs": [],
+        "guidance": null
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [],
+        "guidance": null
+      },
+      "table": {
+        "docs": [
+          "src/table/table-role/grid-navigation.md"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 1,
+    "with_guidance": 1,
+    "unread": [
+      "button",
+      "checkbox",
+      "modal",
+      "tabs",
+      "select",
+      "tooltip",
+      "accordion",
+      "text-input",
+      "toast"
+    ],
+    "pages_in_repo": 1,
+    "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 20,
+    "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 243,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Alert": {
+        "component": "alert",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "tile",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "autosuggest",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Date input": {
+        "component": "date-input",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Empty state": {
+        "component": "empty-state",
+        "docs": [],
+        "lifecycle": null
+      },
+      "File upload": {
+        "component": "file-upload",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Form": {
+        "component": "form",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "header",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "icon",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "link",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "modal",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "steps",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio-button",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Search input": {
+        "component": "search-input",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "divider",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [
+          "src/table/table-role/grid-navigation.md"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "toggle",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tree view": {
+        "component": "tree-view",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "screenreader-only",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 39,
+    "with_page": 1,
+    "lifecycle": 0,
+    "tree_paths": 4152,
+    "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

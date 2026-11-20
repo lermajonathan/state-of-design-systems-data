@@ -29,7 +29,23 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
+    "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/Khan/wonder-blocks/discussions"
+      ],
+      "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://khan.github.io/wonder-blocks/ (Storybook only) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   },
   "review": [
     "A2: inferred ci (@storybook/addon-a11y imported in .storybook/vitest.setup.ts, tests run by .github/workflows/chromatic-pr.yml); confirm that file runs in that workflow",
@@ -38,7 +54,12 @@
     "tokens: only 43 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "C: only 14 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 1 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 0 of 1 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 6 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 4 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 1 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -212,5 +233,127 @@
     },
     "names_seen": 14,
     "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "__docs__/tools/eslint-plugin-wonder-blocks/no-raw-button.mdx",
+          "__docs__/wonder-blocks-button/_overview_.mdx",
+          "__docs__/wonder-blocks-button/accessibility.mdx",
+          "__docs__/wonder-blocks-button/best-practices.mdx",
+          "__docs__/wonder-blocks-button/navigation-callbacks.mdx",
+          "__docs__/wonder-blocks-icon-button/_overview_.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "__docs__/wonder-blocks-form/checkbox-accessibility.mdx"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "__docs__/wonder-blocks-modal/_overview_.mdx"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "__docs__/tools/eslint-plugin-wonder-blocks/no-custom-tab-role.mdx",
+          "__docs__/wonder-blocks-tabs/_overview_.mdx",
+          "__docs__/wonder-blocks-tabs/navigation-tabs.accessibility.mdx",
+          "__docs__/wonder-blocks-tabs/tabs-dropdown.accessibility.mdx",
+          "__docs__/wonder-blocks-tabs/tabs.accessibility.mdx",
+          "packages/eslint-plugin-wonder-blocks/docs/no-custom-tab-role.md"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "__docs__/wonder-blocks-dropdown/_overview_.mdx",
+          "__docs__/wonder-blocks-dropdown/action-menu.accessibility.mdx",
+          "__docs__/wonder-blocks-dropdown/combobox-accessibility.mdx",
+          "__docs__/wonder-blocks-dropdown/multi-select.accessibility.mdx",
+          "__docs__/wonder-blocks-dropdown/single-select.accessibility.mdx",
+          "__docs__/wonder-blocks-tabs/tabs-dropdown.accessibility.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [
+          "__docs__/wonder-blocks-accordion/accessibility.mdx",
+          "packages/eslint-plugin-wonder-blocks/docs/no-heading-in-accordion-header.md"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [],
+        "guidance": null
+      },
+      "table": {
+        "docs": [],
+        "guidance": null
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 6,
+    "with_guidance": 6,
+    "unread": [
+      "tooltip",
+      "text-input",
+      "table",
+      "toast"
+    ],
+    "pages_in_repo": 29,
+    "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 1,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Button": {
+        "component": "button",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 1,
+    "with_page": 0,
+    "lifecycle": 0,
+    "tree_paths": 1601,
+    "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

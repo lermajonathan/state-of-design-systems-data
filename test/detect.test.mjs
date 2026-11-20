@@ -227,3 +227,213 @@ test('E3 reports nothing for physical properties only', () => {
   assert.equal(found.present, false);
   assert.deepEqual(found.files, []);
 });
+
+import { detectA11yDocs, A3_COMPONENTS } from '../scripts/lib/detect.mjs';
+
+test('A3 sample is the ten fixed components', () => {
+  assert.deepEqual(Object.keys(A3_COMPONENTS), ['button', 'checkbox', 'modal', 'tabs', 'select', 'tooltip', 'accordion', 'text-input', 'table', 'toast']);
+});
+
+test('A3 finds a doc page per component and checks it for accessibility guidance', () => {
+  const docs = [
+    file('docs/components/button.md', '# Button\n## Accessibility\nUse a real button element.'),
+    file('docs/components/modal/index.mdx', '# Modal\nPress Esc to close. The keyboard focus is trapped and aria-modal is set.'),
+    file('docs/components/tabs.md', '# Tabs\nUse tabs for related content.'),
+  ];
+  const out = detectA11yDocs(docs);
+  assert.equal(out.components.button.guidance, true);
+  assert.equal(out.components.modal.guidance, true);
+  assert.equal(out.components.tabs.guidance, false);
+  assert.deepEqual(out.components.button.docs, ['docs/components/button.md']);
+});
+
+test('A3 leaves a component unread, not zero, when no doc page is in the files', () => {
+  const out = detectA11yDocs([file('docs/button.md', '# Button\n## Keyboard\nEnter activates it.')]);
+  assert.equal(out.components.checkbox.guidance, null);
+  assert.equal(out.read, 1);
+  assert.equal(out.with_guidance, 1);
+  assert.deepEqual(out.unread.includes('checkbox'), true);
+});
+
+test('A3 ignores changelogs, tests and files under node_modules', () => {
+  const out = detectA11yDocs([
+    file('CHANGELOG.md', '# Changelog\nButton: keyboard and aria fixes, screen reader'),
+    file('node_modules/x/button.md', '# Button\n## Accessibility'),
+    file('src/button/button.test.md', '# Accessibility'),
+  ]);
+  assert.equal(out.components.button.guidance, null);
+});
+
+test('A3 counts the best page when a component has several', () => {
+  const out = detectA11yDocs([
+    file('docs/button/overview.md', '# Button\nOverview only.'),
+    file('docs/button/accessibility.md', '# Button accessibility\n## Keyboard\nTab focuses it. Screen reader announces the label with aria-label.'),
+  ]);
+  assert.equal(out.components.button.guidance, true);
+  assert.equal(out.components.button.docs.length, 2);
+});
+
+test('A3 does not count demos, specs, RFCs, API reports or contributing notes as documentation pages', () => {
+  const out = detectA11yDocs([
+    file('components/button/demo/basic.md', '# Basic\nKeyboard users and aria-label screen reader.'),
+    file('docs/react-v9/contributing/rfcs/button/rfc.md', '# Accessibility\nkeyboard aria'),
+    file('packages/react-button/library/docs/Spec.md', '## Accessibility\nkeyboard aria'),
+    file('packages/react-button/library/etc/react-button.api.md', '## Keyboard aria screen reader'),
+  ]);
+  assert.equal(out.components.button.guidance, null);
+});
+
+test('A3 still counts an index page next to its demos', () => {
+  const out = detectA11yDocs([
+    file('components/button/demo/basic.md', '# Basic'),
+    file('components/button/index.en-US.md', '# Button\n## Accessibility\nKeyboard and ARIA notes.'),
+  ]);
+  assert.equal(out.components.button.guidance, true);
+  assert.deepEqual(out.components.button.docs, ['components/button/index.en-US.md']);
+});
+
+import { detectLocalisation } from '../scripts/lib/detect.mjs';
+
+test('E4 reads a localisation page for a way to translate the strings components ship with', () => {
+  const out = detectLocalisation({
+    pages: [file('docs/guides/localization.md', '# Localization\nWrap your app in LocaleProvider and pass a locale or message bundle to translate the default text of every component.')],
+    packagePaths: ['dist/locale/es.js', 'dist/locale/fr.js'],
+  });
+  assert.equal(out.level, 'documented');
+  assert.deepEqual(out.pages, ['docs/guides/localization.md']);
+  assert.equal(out.bundles, 2);
+});
+
+test('E4 does not call a right-to-left or date-format page a translation mechanism', () => {
+  const out = detectLocalisation({ pages: [file('docs/rtl.md', '# Right to left\nSet dir="rtl" to mirror the layout.')], packagePaths: [] });
+  assert.equal(out.level, null);
+  assert.deepEqual(out.pages, []);
+});
+
+test('E4 stays unread when there is no page and no locale bundle', () => {
+  const out = detectLocalisation({ pages: [], packagePaths: ['dist/index.js'] });
+  assert.equal(out.level, null);
+  assert.equal(out.bundles, 0);
+});
+
+test('E4 notes shipped locale bundles even when no page was found', () => {
+  const out = detectLocalisation({ pages: [], packagePaths: ['lib/locales/de.json', 'lib/locales/en.json'] });
+  assert.equal(out.level, null);
+  assert.equal(out.bundles, 2);
+});
+
+// B1 and B5 from the repository: only evidence is recorded, absence stays unread (DECISIONES n.º 32).
+import { TOKEN_FILE, TOKEN_BUILD_FILE, detectTokenSource } from '../scripts/lib/detect.mjs';
+
+test('token file and build-config paths are recognised, ordinary JSON is not', () => {
+  for (const p of ['tokens/color.json', 'packages/tokens/src/spacing.tokens.json', 'design-tokens/base.json5', 'src/tokens/theme.yaml']) assert.ok(TOKEN_FILE.test(p), p);
+  for (const p of ['package.json', 'src/data/users.json', 'tsconfig.json', 'node_modules/x/tokens/a.json']) assert.ok(!TOKEN_FILE.test(p), p);
+  for (const p of ['sd.config.js', 'packages/colors/style-dictionary/sd.config.mjs', 'style-dictionary.config.json', 'terrazzo.config.ts', 'tokens-studio.config.json']) assert.ok(TOKEN_BUILD_FILE.test(p), p);
+  assert.ok(!TOKEN_BUILD_FILE.test('src/config.js'));
+});
+
+test('B1 is dtcg when a token file uses $value and structured when it uses value', () => {
+  const dtcg = detectTokenSource({ paths: ['tokens/c.json'], samples: [file('tokens/c.json', '{"color":{"red":{"$value":"#f00","$type":"color"}}}')], manifests: [] });
+  assert.equal(dtcg.B1.level, 'dtcg');
+  assert.deepEqual(dtcg.B1.files, ['tokens/c.json']);
+  const sd = detectTokenSource({ paths: ['tokens/c.json'], samples: [file('tokens/c.json', '{"color":{"red":{"value":"#f00","type":"color"}}}')], manifests: [] });
+  assert.equal(sd.B1.level, 'structured');
+});
+
+test('B1 is not recorded when token-looking files could not be classified', () => {
+  const r = detectTokenSource({ paths: ['tokens/readme.json'], samples: [file('tokens/readme.json', '{"name":"x"}')], manifests: [] });
+  assert.equal(r.B1, null);
+  assert.equal(detectTokenSource({ paths: ['src/a.ts'], samples: [], manifests: [] }).B1, null);
+});
+
+test('B5 is generated when a build tool is declared in a manifest or a config file exists, with the evidence', () => {
+  const manifest = file('packages/tokens/package.json', '{"devDependencies":{"style-dictionary":"^4.0.0"},"scripts":{"build":"style-dictionary build"}}');
+  const r = detectTokenSource({ paths: [], samples: [], manifests: [manifest] });
+  assert.equal(r.B5.level, 'generated');
+  assert.equal(r.B5.tool, 'style-dictionary');
+  assert.deepEqual(r.B5.files, ['packages/tokens/package.json']);
+  const cfg = detectTokenSource({ paths: ['sd.config.mjs'], samples: [], manifests: [] });
+  assert.equal(cfg.B5.level, 'generated');
+  assert.equal(detectTokenSource({ paths: [], samples: [], manifests: [file('package.json', '{"dependencies":{"react":"19"}}')] }).B5, null);
+});
+
+import { detectComponentDocs } from '../scripts/lib/detect.mjs';
+
+const mapping = {
+  Button: { component: 'Button', path: 'dist/Button.css' },
+  Accordion: { component: 'Accordion', path: 'dist/Accordion' },
+  Tooltip: null,
+  'Date input': { component: 'DateInput', path: 'dist/labs/DateInput' },
+};
+
+test('C docs: a covered component is documented when a doc page names it as a path segment or file', () => {
+  const out = detectComponentDocs({
+    mapping,
+    paths: ['docs/components/button.md', 'docs/components/accordion/index.mdx', 'docs/components/button/demo/basic.md', 'CHANGELOG.md'],
+  });
+  assert.deepEqual(out.Button.docs, ['docs/components/button.md']);
+  assert.deepEqual(out.Accordion.docs, ['docs/components/accordion/index.mdx']);
+});
+
+test('C docs: demos, changelogs, RFCs and migration guides are not documentation', () => {
+  const out = detectComponentDocs({
+    mapping,
+    paths: ['docs/rfcs/button.md', 'docs/migration/button.md', 'packages/button/CHANGELOG.md', 'examples/accordion.md'],
+  });
+  assert.deepEqual(out.Button.docs, []);
+  assert.deepEqual(out.Accordion.docs, []);
+});
+
+test('C docs: patterns the system does not cover are not listed', () => {
+  const out = detectComponentDocs({ mapping, paths: ['docs/tooltip.md'] });
+  assert.equal('Tooltip' in out, false);
+});
+
+test('C docs: a lifecycle word in the component path or doc page is flagged for the reviewer', () => {
+  const out = detectComponentDocs({ mapping, paths: ['docs/labs/date-input.md', 'docs/deprecated/button.md'] });
+  assert.equal(out['Date input'].lifecycle, 'labs');
+  assert.equal(out.Button.lifecycle, 'deprecated');
+});
+
+test('C docs: only the page path is read, so a component with no page has an empty list, not a verdict', () => {
+  const out = detectComponentDocs({ mapping, paths: [] });
+  assert.deepEqual(out.Button, { component: 'Button', docs: [], lifecycle: null });
+});
+
+import { detectBrands } from '../scripts/lib/detect.mjs';
+
+test('B3 brands: two or more named children under a themes or brands folder are candidates', () => {
+  const out = detectBrands(['packages/tokens/themes/acme/colors.json', 'packages/tokens/themes/globex/colors.json', 'packages/tokens/themes/globex/type.json']);
+  assert.deepEqual(out.names, ['acme', 'globex']);
+  assert.equal(out.candidate, true);
+});
+
+test('B3 brands: a single theme, or only light and dark, is not multiple brands', () => {
+  assert.equal(detectBrands(['src/themes/default/a.css']).candidate, false);
+  assert.equal(detectBrands(['src/themes/light.css', 'src/themes/dark.css']).candidate, false);
+});
+
+test('B3 brands: tests, examples, docs and node_modules do not count', () => {
+  const out = detectBrands(['docs/themes/a/x.md', 'examples/themes/b/x.css', 'node_modules/p/themes/c/x.css', 'test/themes/d/x.js']);
+  assert.deepEqual(out.names, []);
+});
+
+test('B3 brands: file names are used when themes holds files, minus light, dark and contrast variants', () => {
+  const out = detectBrands(['src/brands/acme.css', 'src/brands/globex.css', 'src/brands/dark.css']);
+  assert.deepEqual(out.names, ['acme', 'globex']);
+});
+
+test('B3 brands: only style or token files count, not source code under a themes folder', () => {
+  const out = detectBrands(['src/themes/context.tsx', 'src/themes/hooks/useTheme.ts', 'src/themes/provider/index.js', 'src/themes/classic/theme.css', 'src/themes/modern/theme.scss']);
+  assert.deepEqual(out.names, ['classic', 'modern']);
+});
+
+test('B3 brands: declaration files and generic words are ignored', () => {
+  const out = detectBrands(['themes/index.d.ts', 'themes/theme/a.css', 'themes/package/a.json', 'themes/styles/a.css', 'themes/brand/a.css']);
+  assert.deepEqual(out.names, []);
+});
+
+test('B3 brands: partials, config, story and test files are not brands', () => {
+  const out = detectBrands(['themes/_index.scss', 'themes/_theme.scss', 'themes/tsconfig.json', 'themes/theme-story.css', 'themes/text-styles.json', 'themes/acme-mixin.scss', 'themes/acme/a.css', 'themes/globex/a.css']);
+  assert.deepEqual(out.names, ['acme', 'globex']);
+});

@@ -53,7 +53,12 @@
   },
   "review": [
     "A2: inferred ci (@axe-core/playwright imported in playwright/accessibility/expectAccessiblePage.ts, tests run by .github/workflows/ci.yml); confirm that file runs in that workflow",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 0 of 33 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 0 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 10 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: 6 derived pair(s) in light, dark not detected; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -328,5 +333,403 @@
     "checked": "2026-11-13",
     "confirmed": false,
     "source": "documentation site"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [],
+        "guidance": null
+      },
+      "checkbox": {
+        "docs": [],
+        "guidance": null
+      },
+      "modal": {
+        "docs": [],
+        "guidance": null
+      },
+      "tabs": {
+        "docs": [],
+        "guidance": null
+      },
+      "select": {
+        "docs": [],
+        "guidance": null
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [],
+        "guidance": null
+      },
+      "table": {
+        "docs": [],
+        "guidance": null
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 0,
+    "with_guidance": 0,
+    "unread": [
+      "button",
+      "checkbox",
+      "modal",
+      "tabs",
+      "select",
+      "tooltip",
+      "accordion",
+      "text-input",
+      "table",
+      "toast"
+    ],
+    "pages_in_repo": 0,
+    "source": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 86,
+    "light": {
+      "mean_ratio": 8.28,
+      "pairs": [
+        {
+          "text": "--color-text-link",
+          "background": "--color-background-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 8.14,
+          "apca": 87.3,
+          "text_source": {
+            "file": "dist/gestalt.css",
+            "line": 7
+          },
+          "background_source": {
+            "file": "dist/gestalt.css",
+            "line": 7
+          }
+        },
+        {
+          "text": "--color-text-warning",
+          "background": "--color-background-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.5,
+          "apca": 70.6,
+          "text_source": {
+            "file": "dist/gestalt.css",
+            "line": 7
+          },
+          "background_source": {
+            "file": "dist/gestalt.css",
+            "line": 7
+          }
+        },
+        {
+          "text": "--color-text-error",
+          "background": "--color-background-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 5.88,
+          "apca": 76.5,
+          "text_source": {
+            "file": "dist/gestalt.css",
+            "line": 7
+          },
+          "background_source": {
+            "file": "dist/gestalt.css",
+            "line": 7
+          }
+        },
+        {
+          "text": "--color-text-success",
+          "background": "--color-background-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 7.75,
+          "apca": 86.4,
+          "text_source": {
+            "file": "dist/gestalt.css",
+            "line": 7
+          },
+          "background_source": {
+            "file": "dist/gestalt.css",
+            "line": 7
+          }
+        },
+        {
+          "text": "--color-text-subtle",
+          "background": "--color-background-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.54,
+          "apca": 71.6,
+          "text_source": {
+            "file": "dist/gestalt.css",
+            "line": 7
+          },
+          "background_source": {
+            "file": "dist/gestalt.css",
+            "line": 7
+          }
+        },
+        {
+          "text": "--color-text-default",
+          "background": "--color-background-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 18.88,
+          "apca": 105.4,
+          "text_source": {
+            "file": "dist/gestalt.css",
+            "line": 7
+          },
+          "background_source": {
+            "file": "dist/gestalt.css",
+            "line": 7
+          }
+        }
+      ]
+    },
+    "dark": null,
+    "source": "https://registry.npmjs.org/gestalt/-/gestalt-177.0.12.tgz"
+  },
+  "B1": {
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens/classic/base-color-dataviz-dark.json",
+        "note": "Token file with `value` (structured source)."
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens/classic/base-color-dataviz-light.json",
+        "note": "Token file with `value` (structured source)."
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens/classic/base-color.json",
+        "note": "Token file with `value` (structured source)."
+      }
+    ],
+    "files_found": 65,
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "B5": {
+    "level": "generated",
+    "tool": "style-dictionary",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/package.json",
+        "note": "Declares or configures style-dictionary."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "Accordion",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "Message",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "Button",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Color picker": {
+        "component": "ColorPicker",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "ComboBox",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Fieldset": {
+        "component": "Fieldset",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Footer": {
+        "component": "Footer",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "Header",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "Icon",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Image": {
+        "component": "Image",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "Label",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "Link",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "List",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "RadioButton",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "Dropdown",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "Spinner",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "Table",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "Toast",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "Switch",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Video": {
+        "component": "Video",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 33,
+    "with_page": 0,
+    "lifecycle": 0,
+    "tree_paths": 3948,
+    "source": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/gestalt/-/gestalt-177.0.12.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

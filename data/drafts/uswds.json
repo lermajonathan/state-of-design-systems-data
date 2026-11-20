@@ -40,7 +40,25 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5"
+    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "roadmap",
+      "evidence": [
+        "https://github.com/uswds/uswds/discussions/categories/proposals"
+      ],
+      "note": "Discussions category \"Proposals\" (proposal process, e.g. #5764, #5771) and \"USWDS: our priorities\" (#6992); no recorded decisions seen yet."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "roadmap",
+      "evidence": [
+        "https://designsystem.digital.gov/about/product-roadmap/"
+      ],
+      "note": "Product roadmap page on the site; also the Proposals category in Discussions. No recorded decisions seen."
+    }
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
@@ -48,7 +66,12 @@
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 40 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "C: only 0 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 0 of 0 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 0 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 10 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 2 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "none",
@@ -220,5 +243,260 @@
     },
     "names_seen": 405,
     "source": "https://registry.npmjs.org/@uswds/uswds/-/uswds-3.14.0.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/wiki/Release-process",
+        "note": "Wiki «Release process», sections Versioning and The public API: defines major.minor.patch and says any change to a .usa- class name, to the HTML structure of .usa- elements or to the HTML API of interactive components triggers a major version. The page marks its release checklist as historical; the versioning definitions are not marked so. Wiki page, not pinned to a commit."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "repository wiki"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [],
+        "guidance": null
+      },
+      "checkbox": {
+        "docs": [],
+        "guidance": null
+      },
+      "modal": {
+        "docs": [],
+        "guidance": null
+      },
+      "tabs": {
+        "docs": [],
+        "guidance": null
+      },
+      "select": {
+        "docs": [],
+        "guidance": null
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [],
+        "guidance": null
+      },
+      "table": {
+        "docs": [],
+        "guidance": null
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 0,
+    "with_guidance": 0,
+    "unread": [
+      "button",
+      "checkbox",
+      "modal",
+      "tabs",
+      "select",
+      "tooltip",
+      "accordion",
+      "text-input",
+      "table",
+      "toast"
+    ],
+    "pages_in_repo": 0,
+    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 30,
+    "light": {
+      "mean_ratio": 10.28,
+      "pairs": [
+        {
+          "text": "theme-text-color",
+          "background": "theme-body-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.22,
+          "apca": 104.1,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-color",
+          "background": "theme-body-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.72,
+          "apca": 82.5,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-visited-color",
+          "background": "theme-body-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.17,
+          "apca": 92.9,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-hover-color",
+          "background": "theme-body-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.62,
+          "apca": 91.9,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-active-color",
+          "background": "theme-body-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.6,
+          "apca": 99.9,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-text-reverse-color",
+          "background": "theme-color-base-darker",
+          "background_role": "inverse",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.68,
+          "apca": -96.7,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-reverse-color",
+          "background": "theme-color-base-darker",
+          "background_role": "inverse",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.38,
+          "apca": -77.1,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-reverse-hover-color",
+          "background": "theme-color-base-darker",
+          "background_role": "inverse",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.49,
+          "apca": -86.8,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        },
+        {
+          "text": "theme-link-reverse-active-color",
+          "background": "theme-color-base-darker",
+          "background_role": "inverse",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.68,
+          "apca": -96.7,
+          "text_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          },
+          "background_source": {
+            "file": "packages/uswds-core/src/styles/settings/_settings-color.scss"
+          }
+        }
+      ]
+    },
+    "dark": null,
+    "source": "https://registry.npmjs.org/@uswds/uswds/-/uswds-3.14.0.tgz",
+    "read_from": "@uswds/uswds"
+  },
+  "C_docs": {
+    "pages": {},
+    "covered": 0,
+    "with_page": 0,
+    "lifecycle": 0,
+    "tree_paths": 1645,
+    "source": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@uswds/uswds/-/uswds-3.14.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

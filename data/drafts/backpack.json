@@ -63,7 +63,12 @@
   "review": [
     "A2: inferred ci (jest-axe imported in scripts/jest/setup.js, tests run by .github/workflows/_build.yml); confirm that file runs in that workflow",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 43.19.0",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 0 of 12 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 9 of 10 sample components have a page in the repository files (3 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: 8 derived pair(s) in light, 8 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "none",
@@ -315,5 +320,468 @@
     },
     "names_seen": 778,
     "source": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/backpack-web/src/bpk-component-button/README.md",
+          "packages/backpack-web/src/bpk-component-button/docs/button-link-type.md",
+          "packages/backpack-web/src/bpk-component-card-button/README.md",
+          "packages/backpack-web/src/bpk-component-close-button/README.md",
+          "packages/backpack-web/src/bpk-component-loading-button/README.md",
+          "packages/backpack-web/src/bpk-component-swap-button/README.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "packages/backpack-web/src/bpk-component-checkbox-card/README.md",
+          "packages/backpack-web/src/bpk-component-checkbox/README.md",
+          "packages/backpack-web/src/bpk-component-checkbox/src/BpkCheckboxV2/README.md"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "packages/backpack-web/src/bpk-component-dialog/README.md",
+          "packages/backpack-web/src/bpk-component-modal/README.md",
+          "packages/backpack-web/src/bpk-component-modal/src/BpkModalV2/README.md",
+          "packages/backpack-web/src/bpk-component-modal/src/BpkModalV3/README.md"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "packages/backpack-web/src/bpk-component-navigation-tab-group/README.md"
+        ],
+        "guidance": false
+      },
+      "select": {
+        "docs": [
+          "packages/backpack-web/src/bpk-component-select/README.md"
+        ],
+        "guidance": false
+      },
+      "tooltip": {
+        "docs": [
+          "packages/backpack-web/src/bpk-component-tooltip/README.md"
+        ],
+        "guidance": false
+      },
+      "accordion": {
+        "docs": [
+          "packages/backpack-web/src/bpk-component-accordion/README.md",
+          "packages/backpack-web/src/bpk-component-collapsible/README.md"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "packages/backpack-web/src/bpk-component-chatbot-input/README.md",
+          "packages/backpack-web/src/bpk-component-input/README.md",
+          "packages/backpack-web/src/bpk-component-phone-input/README.md",
+          "packages/backpack-web/src/bpk-component-split-input/README.md"
+        ],
+        "guidance": false
+      },
+      "table": {
+        "docs": [
+          "packages/backpack-web/src/bpk-component-comparison-table/README.md",
+          "packages/backpack-web/src/bpk-component-comparison-table/src/BpkComparisonTable/README.md",
+          "packages/backpack-web/src/bpk-component-comparison-table/src/BpkComparisonTray/README.md",
+          "packages/backpack-web/src/bpk-component-datatable/README.md",
+          "packages/backpack-web/src/bpk-component-datatable/docs/migrating.md",
+          "packages/backpack-web/src/bpk-component-table/README.md"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 9,
+    "with_guidance": 3,
+    "unread": [
+      "toast"
+    ],
+    "pages_in_repo": 29,
+    "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 170,
+    "light": {
+      "mean_ratio": 8.18,
+      "pairs": [
+        {
+          "text": "--bpk-text-error",
+          "background": "--bpk-canvas-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.54,
+          "apca": 69,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 203
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-error",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.54,
+          "apca": 69,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 203
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 190
+          }
+        },
+        {
+          "text": "--bpk-text-primary",
+          "background": "--bpk-canvas-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 18.09,
+          "apca": 104.8,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 207
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-primary",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 18.09,
+          "apca": 104.8,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 207
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 190
+          }
+        },
+        {
+          "text": "--bpk-text-secondary",
+          "background": "--bpk-canvas-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 5.55,
+          "apca": 77.8,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 208
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-secondary",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 5.55,
+          "apca": 77.8,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 208
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 190
+          }
+        },
+        {
+          "text": "--bpk-text-success",
+          "background": "--bpk-canvas-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.53,
+          "apca": 71,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 210
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-success",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.53,
+          "apca": 71,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 210
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-light.css",
+            "line": 190
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 12.18,
+      "pairs": [
+        {
+          "text": "--bpk-text-error",
+          "background": "--bpk-canvas-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 7.19,
+          "apca": -49,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 203
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-error",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.1,
+          "apca": -47.4,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 203
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 190
+          }
+        },
+        {
+          "text": "--bpk-text-primary",
+          "background": "--bpk-canvas-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 20,
+          "apca": -107.8,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 207
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-primary",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 16.95,
+          "apca": -106.2,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 207
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 190
+          }
+        },
+        {
+          "text": "--bpk-text-secondary",
+          "background": "--bpk-canvas-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 11.35,
+          "apca": -70.3,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 208
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-secondary",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 9.62,
+          "apca": -68.7,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 208
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 190
+          }
+        },
+        {
+          "text": "--bpk-text-success",
+          "background": "--bpk-canvas-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 14.2,
+          "apca": -83.9,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 210
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 23
+          }
+        },
+        {
+          "text": "--bpk-text-success",
+          "background": "--bpk-surface-default",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 12.04,
+          "apca": -82.4,
+          "text_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 210
+          },
+          "background_source": {
+            "file": "bpk-stylesheets/theme-backpack-dark.css",
+            "line": 190
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "collapse",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "calendar",
+        "docs": [],
+        "lifecycle": null
+      },
+      "File": {
+        "component": "download",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Footer": {
+        "component": "Footer",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "Header",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Image": {
+        "component": "picture",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Search input": {
+        "component": "search",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Stepper": {
+        "component": "Nudger",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 12,
+    "with_page": 0,
+    "lifecycle": 0,
+    "tree_paths": 1911,
+    "source": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

@@ -44,7 +44,12 @@
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 13 of 16 covered components have a page in the repository files (3 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 6 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 4 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 101 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -263,5 +268,692 @@
     },
     "names_seen": 741,
     "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "docs/components/button.md",
+          "docs/components/icon-button.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "docs/components/checkbox.md"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "docs/components/dialog.md"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "docs/components/tabs.md",
+          "labs/gb/components/tabs/README.md"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "docs/components/select.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [
+          "docs/components/text-field.md"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [],
+        "guidance": null
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 6,
+    "with_guidance": 6,
+    "unread": [
+      "tooltip",
+      "accordion",
+      "table",
+      "toast"
+    ],
+    "pages_in_repo": 8,
+    "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 101,
+    "light": {
+      "mean_ratio": 9.4,
+      "pairs": [
+        {
+          "text": "--md-sys-color-on-primary",
+          "background": "--md-sys-color-primary",
+          "background_role": "md-sys-color-primary",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.44,
+          "apca": -86.9,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-primary-container",
+          "background": "--md-sys-color-primary-container",
+          "background_role": "md-sys-color-primary-container",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.23,
+          "apca": 74.4,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-primary-fixed",
+          "background": "--md-sys-color-primary-fixed",
+          "background_role": "md-sys-color-primary-fixed",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.31,
+          "apca": 86.1,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-secondary",
+          "background": "--md-sys-color-secondary",
+          "background_role": "md-sys-color-secondary",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.45,
+          "apca": -87.1,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-secondary-container",
+          "background": "--md-sys-color-secondary-container",
+          "background_role": "md-sys-color-secondary-container",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.18,
+          "apca": 74.5,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-secondary-fixed",
+          "background": "--md-sys-color-secondary-fixed",
+          "background_role": "md-sys-color-secondary-fixed",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.24,
+          "apca": 87,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-tertiary",
+          "background": "--md-sys-color-tertiary",
+          "background_role": "md-sys-color-tertiary",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.46,
+          "apca": -87.1,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-tertiary-container",
+          "background": "--md-sys-color-tertiary-container",
+          "background_role": "md-sys-color-tertiary-container",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.19,
+          "apca": 74.3,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-tertiary-fixed",
+          "background": "--md-sys-color-tertiary-fixed",
+          "background_role": "md-sys-color-tertiary-fixed",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.18,
+          "apca": 86.6,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-error",
+          "background": "--md-sys-color-error",
+          "background_role": "md-sys-color-error",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.53,
+          "apca": -86,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-error-container",
+          "background": "--md-sys-color-error-container",
+          "background_role": "md-sys-color-error-container",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.16,
+          "apca": 73.6,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-surface",
+          "background": "--md-sys-color-surface",
+          "background_role": "md-sys-color-surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.23,
+          "apca": 100.5,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-inverse-on-surface",
+          "background": "--md-sys-color-inverse-surface",
+          "background_role": "md-sys-color-inverse-surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.65,
+          "apca": -93.5,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 9.53,
+      "pairs": [
+        {
+          "text": "--md-sys-color-on-primary",
+          "background": "--md-sys-color-primary",
+          "background_role": "md-sys-color-primary",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.71,
+          "apca": 66.2,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-primary-container",
+          "background": "--md-sys-color-primary-container",
+          "background_role": "md-sys-color-primary-container",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.23,
+          "apca": -77.1,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-primary-fixed",
+          "background": "--md-sys-color-primary-fixed",
+          "background_role": "md-sys-color-primary-fixed",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.31,
+          "apca": 86.1,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-secondary",
+          "background": "--md-sys-color-secondary",
+          "background_role": "md-sys-color-secondary",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.73,
+          "apca": 66.8,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-secondary-container",
+          "background": "--md-sys-color-secondary-container",
+          "background_role": "md-sys-color-secondary-container",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.18,
+          "apca": -77.1,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-secondary-fixed",
+          "background": "--md-sys-color-secondary-fixed",
+          "background_role": "md-sys-color-secondary-fixed",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.24,
+          "apca": 87,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-tertiary",
+          "background": "--md-sys-color-tertiary",
+          "background_role": "md-sys-color-tertiary",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.75,
+          "apca": 66.8,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-tertiary-container",
+          "background": "--md-sys-color-tertiary-container",
+          "background_role": "md-sys-color-tertiary-container",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.19,
+          "apca": -77,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-tertiary-fixed",
+          "background": "--md-sys-color-tertiary-fixed",
+          "background_role": "md-sys-color-tertiary-fixed",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.18,
+          "apca": 86.6,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-error",
+          "background": "--md-sys-color-error",
+          "background_role": "md-sys-color-error",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.66,
+          "apca": 65.6,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-error-container",
+          "background": "--md-sys-color-error-container",
+          "background_role": "md-sys-color-error-container",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.16,
+          "apca": -76.6,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-on-surface",
+          "background": "--md-sys-color-surface",
+          "background_role": "md-sys-color-surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.34,
+          "apca": -88.5,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        },
+        {
+          "text": "--md-sys-color-inverse-on-surface",
+          "background": "--md-sys-color-inverse-surface",
+          "background_role": "md-sys-color-inverse-surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.16,
+          "apca": 82.4,
+          "text_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          },
+          "background_source": {
+            "file": "labs/gb/styles/color/md-color-tokens.css",
+            "line": 4
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Badge": {
+        "component": "badge",
+        "docs": [],
+        "lifecycle": "labs"
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "docs/components/button.md"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [],
+        "lifecycle": "labs"
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "docs/components/checkbox.md"
+        ],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "icon",
+        "docs": [
+          "docs/components/icon.md"
+        ],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "label",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [
+          "docs/components/list.md"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "docs": [
+          "docs/components/dialog.md"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "docs": [
+          "docs/components/menu.md"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress",
+        "docs": [
+          "docs/components/progress.md"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "docs": [
+          "docs/components/radio.md"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "docs/components/select.md"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "divider",
+        "docs": [
+          "docs/components/divider.md"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [
+          "docs/components/slider.md"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "docs/components/tabs.md",
+          "labs/gb/components/tabs/README.md"
+        ],
+        "lifecycle": "labs"
+      },
+      "Toggle": {
+        "component": "switch",
+        "docs": [
+          "docs/components/switch.md",
+          "switch/internal/README.md"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 16,
+    "with_page": 13,
+    "lifecycle": 3,
+    "tree_paths": 1580,
+    "source": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

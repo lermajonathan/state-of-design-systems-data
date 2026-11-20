@@ -44,12 +44,35 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022"
+    "source": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/GouvernementFR/dsfr/discussions"
+      ],
+      "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://www.systeme-de-design.gouv.fr/version-courante/fr/a-propos/feuille-de-route"
+      ],
+      "note": "Navigation links to a \"Feuille de route\" page, but opening it returned a Cloudflare bot check (403), which was not bypassed: page unread, so no level is proposed."
+    }
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 25 of 32 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 9 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 258 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -301,5 +324,418 @@
     },
     "names_seen": 829,
     "source": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "src/dsfr/component/button/_part/doc/accessibility/index.md",
+          "src/dsfr/component/button/_part/doc/code/index.md",
+          "src/dsfr/component/button/_part/doc/design/index.md",
+          "src/dsfr/component/button/_part/doc/index.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "src/dsfr/component/checkbox/_part/doc/accessibility/index.md",
+          "src/dsfr/component/checkbox/_part/doc/code/index.md",
+          "src/dsfr/component/checkbox/_part/doc/design/index.md",
+          "src/dsfr/component/checkbox/_part/doc/index.md"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "src/dsfr/component/modal/_part/doc/accessibility/index.md",
+          "src/dsfr/component/modal/_part/doc/code/index.md",
+          "src/dsfr/component/modal/_part/doc/design/index.md",
+          "src/dsfr/component/modal/_part/doc/index.md"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "src/dsfr/component/tab/_part/doc/accessibility/index.md",
+          "src/dsfr/component/tab/_part/doc/code/index.md",
+          "src/dsfr/component/tab/_part/doc/design/index.md",
+          "src/dsfr/component/tab/_part/doc/index.md"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "src/dsfr/component/combobox/_part/doc/design/index.md",
+          "src/dsfr/component/combobox/_part/doc/index.md",
+          "src/dsfr/component/dropdown/_part/doc/design/index.md",
+          "src/dsfr/component/dropdown/_part/doc/index.md",
+          "src/dsfr/component/select/_part/doc/accessibility/index.md",
+          "src/dsfr/component/select/_part/doc/code/index.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "src/dsfr/component/tooltip/_part/doc/accessibility/index.md",
+          "src/dsfr/component/tooltip/_part/doc/code/index.md",
+          "src/dsfr/component/tooltip/_part/doc/design/index.md",
+          "src/dsfr/component/tooltip/_part/doc/index.md"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "src/dsfr/component/accordion/_part/doc/accessibility/index.md",
+          "src/dsfr/component/accordion/_part/doc/code/index.md",
+          "src/dsfr/component/accordion/_part/doc/design/index.md",
+          "src/dsfr/component/accordion/_part/doc/index.md"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "src/dsfr/component/input/_part/doc/accessibility/index.md",
+          "src/dsfr/component/input/_part/doc/code/index.md",
+          "src/dsfr/component/input/_part/doc/design/index.md",
+          "src/dsfr/component/input/_part/doc/index.md"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "src/dsfr/component/table/_part/doc/accessibility/index.md",
+          "src/dsfr/component/table/_part/doc/code/index.md",
+          "src/dsfr/component/table/_part/doc/design/index.md",
+          "src/dsfr/component/table/_part/doc/index.md"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 9,
+    "with_guidance": 9,
+    "unread": [
+      "toast"
+    ],
+    "pages_in_repo": 49,
+    "source": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 258,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "accordion",
+        "docs": [
+          "src/dsfr/component/accordion/_part/doc/accessibility/index.md",
+          "src/dsfr/component/accordion/_part/doc/code/index.md",
+          "src/dsfr/component/accordion/_part/doc/design/index.md",
+          "src/dsfr/component/accordion/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "alert",
+        "docs": [
+          "src/dsfr/component/alert/_part/doc/accessibility/index.md",
+          "src/dsfr/component/alert/_part/doc/code/index.md",
+          "src/dsfr/component/alert/_part/doc/design/index.md",
+          "src/dsfr/component/alert/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "src/dsfr/component/badge/_part/doc/accessibility/index.md",
+          "src/dsfr/component/badge/_part/doc/code/index.md",
+          "src/dsfr/component/badge/_part/doc/design/index.md",
+          "src/dsfr/component/badge/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "src/dsfr/component/button/_part/doc/accessibility/index.md",
+          "src/dsfr/component/button/_part/doc/code/index.md",
+          "src/dsfr/component/button/_part/doc/design/index.md",
+          "src/dsfr/component/button/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "src/dsfr/component/card/_part/doc/accessibility/index.md",
+          "src/dsfr/component/card/_part/doc/code/index.md",
+          "src/dsfr/component/card/_part/doc/design/index.md",
+          "src/dsfr/component/card/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "src/dsfr/component/checkbox/_part/doc/accessibility/index.md",
+          "src/dsfr/component/checkbox/_part/doc/code/index.md",
+          "src/dsfr/component/checkbox/_part/doc/design/index.md",
+          "src/dsfr/component/checkbox/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "combobox",
+        "docs": [
+          "src/dsfr/component/combobox/_part/doc/design/index.md",
+          "src/dsfr/component/combobox/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "docs": [],
+        "lifecycle": null
+      },
+      "File": {
+        "component": "download",
+        "docs": [
+          "src/dsfr/component/download/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Footer": {
+        "component": "footer",
+        "docs": [
+          "src/dsfr/component/footer/_part/doc/accessibility/index.md",
+          "src/dsfr/component/footer/_part/doc/code/index.md",
+          "src/dsfr/component/footer/_part/doc/design/index.md",
+          "src/dsfr/component/footer/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Form": {
+        "component": "form",
+        "docs": [
+          "src/dsfr/component/form/_part/doc/accessibility/index.md",
+          "src/dsfr/component/form/_part/doc/code/index.md",
+          "src/dsfr/component/form/_part/doc/design/index.md",
+          "src/dsfr/component/form/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "header",
+        "docs": [
+          "src/dsfr/component/header/_part/doc/accessibility/index.md",
+          "src/dsfr/component/header/_part/doc/code/index.md",
+          "src/dsfr/component/header/_part/doc/design/index.md",
+          "src/dsfr/component/header/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Heading": {
+        "component": "heading",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Hero": {
+        "component": "banner",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "icon",
+        "docs": [
+          "src/dsfr/core/_part/doc/icon/index.md",
+          "src/dsfr/core/_part/doc/icon/search/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Image": {
+        "component": "image",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "label",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "link",
+        "docs": [
+          "src/dsfr/component/link/_part/doc/accessibility/index.md",
+          "src/dsfr/component/link/_part/doc/code/index.md",
+          "src/dsfr/component/link/_part/doc/design/index.md",
+          "src/dsfr/component/link/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "modal",
+        "docs": [
+          "src/dsfr/component/modal/_part/doc/accessibility/index.md",
+          "src/dsfr/component/modal/_part/doc/code/index.md",
+          "src/dsfr/component/modal/_part/doc/design/index.md",
+          "src/dsfr/component/modal/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "docs": [
+          "src/dsfr/component/navigation/_part/doc/accessibility/index.md",
+          "src/dsfr/component/navigation/_part/doc/code/index.md",
+          "src/dsfr/component/navigation/_part/doc/design/index.md",
+          "src/dsfr/component/navigation/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "src/dsfr/component/pagination/_part/doc/accessibility/index.md",
+          "src/dsfr/component/pagination/_part/doc/code/index.md",
+          "src/dsfr/component/pagination/_part/doc/design/index.md",
+          "src/dsfr/component/pagination/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Quote": {
+        "component": "quote",
+        "docs": [
+          "src/dsfr/component/quote/_part/doc/accessibility/index.md",
+          "src/dsfr/component/quote/_part/doc/code/index.md",
+          "src/dsfr/component/quote/_part/doc/design/index.md",
+          "src/dsfr/component/quote/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "docs": [
+          "src/dsfr/component/radio/_part/doc/accessibility/index.md",
+          "src/dsfr/component/radio/_part/doc/code/index.md",
+          "src/dsfr/component/radio/_part/doc/design/index.md",
+          "src/dsfr/component/radio/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Search input": {
+        "component": "search",
+        "docs": [
+          "src/dsfr/analytics/_part/doc/code/collector/search/index.md",
+          "src/dsfr/component/search/_part/doc/accessibility/index.md",
+          "src/dsfr/component/search/_part/doc/code/index.md",
+          "src/dsfr/component/search/_part/doc/design/index.md",
+          "src/dsfr/component/search/_part/doc/index.md",
+          "src/dsfr/core/_part/doc/color/search/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "src/dsfr/component/select/_part/doc/accessibility/index.md",
+          "src/dsfr/component/select/_part/doc/code/index.md",
+          "src/dsfr/component/select/_part/doc/design/index.md",
+          "src/dsfr/component/select/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Skip link": {
+        "component": "skiplink",
+        "docs": [
+          "src/dsfr/component/skiplink/_part/doc/accessibility/index.md",
+          "src/dsfr/component/skiplink/_part/doc/code/index.md",
+          "src/dsfr/component/skiplink/_part/doc/design/index.md",
+          "src/dsfr/component/skiplink/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "range-input",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Stepper": {
+        "component": "stepper",
+        "docs": [
+          "src/dsfr/component/stepper/_part/doc/accessibility/index.md",
+          "src/dsfr/component/stepper/_part/doc/code/index.md",
+          "src/dsfr/component/stepper/_part/doc/design/index.md",
+          "src/dsfr/component/stepper/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [
+          "src/dsfr/component/table/_part/doc/accessibility/index.md",
+          "src/dsfr/component/table/_part/doc/code/index.md",
+          "src/dsfr/component/table/_part/doc/design/index.md",
+          "src/dsfr/component/table/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "toggle",
+        "docs": [
+          "src/dsfr/component/toggle/_part/doc/accessibility/index.md",
+          "src/dsfr/component/toggle/_part/doc/code/index.md",
+          "src/dsfr/component/toggle/_part/doc/design/index.md",
+          "src/dsfr/component/toggle/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [
+          "src/dsfr/component/tooltip/_part/doc/accessibility/index.md",
+          "src/dsfr/component/tooltip/_part/doc/code/index.md",
+          "src/dsfr/component/tooltip/_part/doc/design/index.md",
+          "src/dsfr/component/tooltip/_part/doc/index.md"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 32,
+    "with_page": 25,
+    "lifecycle": 0,
+    "tree_paths": 4770,
+    "source": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

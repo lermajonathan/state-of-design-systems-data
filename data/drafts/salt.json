@@ -39,7 +39,12 @@
   },
   "review": [
     "A2: inferred ci (axe-core imported in test/browser/accessibility.tsx, tests run by .github/workflows/browsers-cron.yml); confirm that file runs in that workflow",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 29 of 31 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: 3 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
+    "A1: no system-level text/page-background token pair in the 1 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -290,5 +295,462 @@
     },
     "names_seen": 468,
     "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "site/docs/components/button/accessibility.mdx",
+          "site/docs/components/button/examples.mdx",
+          "site/docs/components/button/index.mdx",
+          "site/docs/components/button/usage.mdx",
+          "site/docs/components/link-button/accessibility.mdx",
+          "site/docs/components/link-button/examples.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "site/docs/components/checkbox/accessibility.mdx",
+          "site/docs/components/checkbox/examples.mdx",
+          "site/docs/components/checkbox/index.mdx",
+          "site/docs/components/checkbox/usage.mdx"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "site/docs/components/dialog/accessibility.mdx",
+          "site/docs/components/dialog/examples.mdx",
+          "site/docs/components/dialog/index.mdx",
+          "site/docs/components/dialog/usage.mdx",
+          "site/docs/patterns/announcement-dialog.mdx",
+          "site/docs/patterns/preferences-dialog.mdx"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "site/docs/components/tabs/accessibility.mdx",
+          "site/docs/components/tabs/examples.mdx",
+          "site/docs/components/tabs/index.mdx",
+          "site/docs/components/tabs/usage.mdx"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "site/docs/components/combo-box/accessibility.mdx",
+          "site/docs/components/combo-box/examples.mdx",
+          "site/docs/components/combo-box/index.mdx",
+          "site/docs/components/combo-box/usage.mdx",
+          "site/docs/components/dropdown/accessibility.mdx",
+          "site/docs/components/dropdown/examples.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "site/docs/components/tooltip/accessibility.mdx",
+          "site/docs/components/tooltip/examples.mdx",
+          "site/docs/components/tooltip/index.mdx",
+          "site/docs/components/tooltip/usage.mdx"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "site/docs/components/accordion/accessibility.mdx",
+          "site/docs/components/accordion/examples.mdx",
+          "site/docs/components/accordion/index.mdx",
+          "site/docs/components/accordion/usage.mdx",
+          "site/docs/components/collapsible/accessibility.mdx",
+          "site/docs/components/collapsible/examples.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "site/docs/components/date-input/accessibility.mdx",
+          "site/docs/components/date-input/examples.mdx",
+          "site/docs/components/date-input/index.mdx",
+          "site/docs/components/date-input/usage.mdx",
+          "site/docs/components/input/accessibility.mdx",
+          "site/docs/components/input/examples.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "site/docs/components/table/accessibility.mdx",
+          "site/docs/components/table/examples.mdx",
+          "site/docs/components/table/index.mdx",
+          "site/docs/components/table/usage.mdx"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "site/docs/components/toast/accessibility.mdx",
+          "site/docs/components/toast/examples.mdx",
+          "site/docs/components/toast/index.mdx",
+          "site/docs/components/toast/usage.mdx"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 10,
+    "with_guidance": 10,
+    "unread": [],
+    "pages_in_repo": 87,
+    "source": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888"
+  },
+  "E4_read": {
+    "level": "documented",
+    "pages": [
+      "site/docs/components/localization-provider/examples.mdx",
+      "site/docs/components/localization-provider/index.mdx",
+      "site/docs/components/localization-provider/usage.mdx"
+    ],
+    "bundles": 0,
+    "source": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 7,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz",
+    "companion_packages": [
+      {
+        "name": "@salt-ds/theme",
+        "version": "1.48.0",
+        "published": "2026-10-15T19:35:32.729Z"
+      }
+    ]
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "accordion",
+        "docs": [
+          "site/docs/components/accordion/accessibility.mdx",
+          "site/docs/components/accordion/examples.mdx",
+          "site/docs/components/accordion/index.mdx",
+          "site/docs/components/accordion/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "banner",
+        "docs": [
+          "site/docs/components/banner/accessibility.mdx",
+          "site/docs/components/banner/examples.mdx",
+          "site/docs/components/banner/index.mdx",
+          "site/docs/components/banner/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "docs": [
+          "site/docs/components/avatar/accessibility.mdx",
+          "site/docs/components/avatar/examples.mdx",
+          "site/docs/components/avatar/index.mdx",
+          "site/docs/components/avatar/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "site/docs/components/badge/accessibility.mdx",
+          "site/docs/components/badge/examples.mdx",
+          "site/docs/components/badge/index.mdx",
+          "site/docs/components/badge/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "docs": [
+          "site/docs/components/breadcrumbs/accessibility.mdx",
+          "site/docs/components/breadcrumbs/examples.mdx",
+          "site/docs/components/breadcrumbs/index.mdx",
+          "site/docs/components/breadcrumbs/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "site/docs/components/button/accessibility.mdx",
+          "site/docs/components/button/examples.mdx",
+          "site/docs/components/button/index.mdx",
+          "site/docs/components/button/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "toolbar",
+        "docs": [
+          "site/docs/components/toolbar/accessibility.mdx",
+          "site/docs/components/toolbar/examples.mdx",
+          "site/docs/components/toolbar/index.mdx",
+          "site/docs/components/toolbar/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "site/docs/components/card/accessibility.mdx",
+          "site/docs/components/card/examples.mdx",
+          "site/docs/components/card/index.mdx",
+          "site/docs/components/card/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "site/docs/components/checkbox/accessibility.mdx",
+          "site/docs/components/checkbox/examples.mdx",
+          "site/docs/components/checkbox/index.mdx",
+          "site/docs/components/checkbox/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "combo-box",
+        "docs": [
+          "site/docs/components/combo-box/accessibility.mdx",
+          "site/docs/components/combo-box/examples.mdx",
+          "site/docs/components/combo-box/index.mdx",
+          "site/docs/components/combo-box/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "docs": [
+          "site/docs/components/drawer/accessibility.mdx",
+          "site/docs/components/drawer/examples.mdx",
+          "site/docs/components/drawer/index.mdx",
+          "site/docs/components/drawer/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "Label",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "link",
+        "docs": [
+          "site/docs/components/link/accessibility.mdx",
+          "site/docs/components/link/examples.mdx",
+          "site/docs/components/link/index.mdx",
+          "site/docs/components/link/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "docs": [
+          "site/docs/components/dialog/accessibility.mdx",
+          "site/docs/components/dialog/examples.mdx",
+          "site/docs/components/dialog/index.mdx",
+          "site/docs/components/dialog/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "docs": [
+          "site/docs/components/menu/accessibility.mdx",
+          "site/docs/components/menu/examples.mdx",
+          "site/docs/components/menu/index.mdx",
+          "site/docs/components/menu/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "site/docs/components/pagination/accessibility.mdx",
+          "site/docs/components/pagination/examples.mdx",
+          "site/docs/components/pagination/index.mdx",
+          "site/docs/components/pagination/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress",
+        "docs": [
+          "site/docs/components/progress/accessibility.mdx",
+          "site/docs/components/progress/examples.mdx",
+          "site/docs/components/progress/index.mdx",
+          "site/docs/components/progress/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio-button",
+        "docs": [
+          "site/docs/components/radio-button/accessibility.mdx",
+          "site/docs/components/radio-button/examples.mdx",
+          "site/docs/components/radio-button/index.mdx",
+          "site/docs/components/radio-button/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Rating": {
+        "component": "rating",
+        "docs": [
+          "site/docs/components/rating/accessibility.mdx",
+          "site/docs/components/rating/examples.mdx",
+          "site/docs/components/rating/index.mdx",
+          "site/docs/components/rating/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "toggle-button-group",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "dropdown",
+        "docs": [
+          "site/docs/components/dropdown/accessibility.mdx",
+          "site/docs/components/dropdown/examples.mdx",
+          "site/docs/components/dropdown/index.mdx",
+          "site/docs/components/dropdown/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "divider",
+        "docs": [
+          "site/docs/components/divider/accessibility.mdx",
+          "site/docs/components/divider/examples.mdx",
+          "site/docs/components/divider/index.mdx",
+          "site/docs/components/divider/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Skip link": {
+        "component": "skip-link",
+        "docs": [
+          "site/docs/components/skip-link/accessibility.mdx",
+          "site/docs/components/skip-link/examples.mdx",
+          "site/docs/components/skip-link/index.mdx",
+          "site/docs/components/skip-link/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [
+          "site/docs/components/slider/accessibility.mdx",
+          "site/docs/components/slider/examples.mdx",
+          "site/docs/components/slider/index.mdx",
+          "site/docs/components/slider/range-slider/accessibility.mdx",
+          "site/docs/components/slider/range-slider/examples.mdx",
+          "site/docs/components/slider/range-slider/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "docs": [
+          "site/docs/components/spinner/accessibility.mdx",
+          "site/docs/components/spinner/examples.mdx",
+          "site/docs/components/spinner/index.mdx",
+          "site/docs/components/spinner/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Stepper": {
+        "component": "stepper",
+        "docs": [
+          "site/docs/components/stepper/accessibility.mdx",
+          "site/docs/components/stepper/examples.mdx",
+          "site/docs/components/stepper/index.mdx",
+          "site/docs/components/stepper/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [
+          "site/docs/components/table/accessibility.mdx",
+          "site/docs/components/table/examples.mdx",
+          "site/docs/components/table/index.mdx",
+          "site/docs/components/table/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "site/docs/components/tabs/accessibility.mdx",
+          "site/docs/components/tabs/examples.mdx",
+          "site/docs/components/tabs/index.mdx",
+          "site/docs/components/tabs/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "toast",
+        "docs": [
+          "site/docs/components/toast/accessibility.mdx",
+          "site/docs/components/toast/examples.mdx",
+          "site/docs/components/toast/index.mdx",
+          "site/docs/components/toast/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "docs": [
+          "site/docs/components/switch/accessibility.mdx",
+          "site/docs/components/switch/examples.mdx",
+          "site/docs/components/switch/index.mdx",
+          "site/docs/components/switch/usage.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [
+          "site/docs/components/tooltip/accessibility.mdx",
+          "site/docs/components/tooltip/examples.mdx",
+          "site/docs/components/tooltip/index.mdx",
+          "site/docs/components/tooltip/usage.mdx"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 31,
+    "with_page": 29,
+    "lifecycle": 0,
+    "tree_paths": 6471,
+    "source": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

@@ -37,14 +37,35 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
+    "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/agriculturegovau/agds-next/discussions"
+      ],
+      "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://design-system.agriculture.gov.au/about for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   },
   "review": [
     "A2: inferred ci (jest-axe imported in jest.config.js, tests run by .github/workflows/test.yml); confirm that file runs in that workflow",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 35 of 38 covered components have a page in the repository files (1 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 8 of 10 sample components have a page in the repository files (3 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -295,5 +316,700 @@
     },
     "names_seen": 791,
     "source": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://design-system.agriculture.gov.au/guides/change-management",
+        "note": "Change management guide: changes are classified with Semantic Versioning as patch, minor or major, with a Changesets file required in every pull request that changes a component."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "documentation site"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/react/src/button/docs/accessibility.mdx",
+          "packages/react/src/button/docs/code.mdx",
+          "packages/react/src/button/docs/content.mdx",
+          "packages/react/src/button/docs/overview.mdx",
+          "packages/react/src/button/docs/rationale.mdx",
+          "packages/react/src/toggle-button/docs/accessibility.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "packages/react/src/checkbox/docs/accessibility.mdx",
+          "packages/react/src/checkbox/docs/code.mdx",
+          "packages/react/src/checkbox/docs/overview.mdx"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "packages/react/src/modal/docs/code.mdx",
+          "packages/react/src/modal/docs/overview.mdx",
+          "packages/react/src/modal/docs/rationale.mdx"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [
+          "packages/react/src/tabs/docs/accessibility.mdx",
+          "packages/react/src/tabs/docs/code.mdx",
+          "packages/react/src/tabs/docs/overview.mdx"
+        ],
+        "guidance": false
+      },
+      "select": {
+        "docs": [
+          "packages/react/src/combobox/docs/accessibility.mdx",
+          "packages/react/src/combobox/docs/code.mdx",
+          "packages/react/src/combobox/docs/overview.mdx",
+          "packages/react/src/dropdown-menu/docs/accessibility.mdx",
+          "packages/react/src/dropdown-menu/docs/code.mdx",
+          "packages/react/src/dropdown-menu/docs/overview.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [
+          "packages/react/src/accordion/docs/accessibility.mdx",
+          "packages/react/src/accordion/docs/code.mdx",
+          "packages/react/src/accordion/docs/content.mdx",
+          "packages/react/src/accordion/docs/overview.mdx",
+          "packages/react/src/accordion/docs/rationale.mdx"
+        ],
+        "guidance": false
+      },
+      "text-input": {
+        "docs": [
+          "packages/react/src/control-input/docs/overview.mdx",
+          "packages/react/src/file-input/docs/code.mdx",
+          "packages/react/src/file-input/docs/overview.mdx",
+          "packages/react/src/password-input/docs/accessibility.mdx",
+          "packages/react/src/password-input/docs/code.mdx",
+          "packages/react/src/password-input/docs/overview.mdx"
+        ],
+        "guidance": false
+      },
+      "table": {
+        "docs": [
+          "docs/content/patterns/crud-data-tables/index.mdx",
+          "docs/content/patterns/selectable-table-with-batch-actions/index.mdx",
+          "packages/react/src/table/docs/accessibility.mdx",
+          "packages/react/src/table/docs/code.mdx",
+          "packages/react/src/table/docs/content.mdx",
+          "packages/react/src/table/docs/overview.mdx"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 8,
+    "with_guidance": 3,
+    "unread": [
+      "tooltip",
+      "toast"
+    ],
+    "pages_in_repo": 52,
+    "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 8.06,
+      "pairs": [
+        {
+          "text": "lightForegroundText",
+          "background": "lightBackgroundBody",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13,
+          "apca": 99.3,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 5
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 9
+          }
+        },
+        {
+          "text": "lightForegroundText",
+          "background": "lightBackgroundShade",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.93,
+          "apca": 93.3,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 5
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 10
+          }
+        },
+        {
+          "text": "lightForegroundMuted",
+          "background": "lightBackgroundBody",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.09,
+          "apca": 80.5,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 8
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 9
+          }
+        },
+        {
+          "text": "lightForegroundMuted",
+          "background": "lightBackgroundShade",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.59,
+          "apca": 74.5,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 8
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 10
+          }
+        },
+        {
+          "text": "lightForegroundAction",
+          "background": "lightBackgroundBody",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.14,
+          "apca": 80.1,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 6
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 9
+          }
+        },
+        {
+          "text": "lightForegroundAction",
+          "background": "lightBackgroundShade",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.63,
+          "apca": 74.1,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 6
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 10
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 6.17,
+      "pairs": [
+        {
+          "text": "darkForegroundText",
+          "background": "darkBackgroundBody",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.33,
+          "apca": -90,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 28
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 32
+          }
+        },
+        {
+          "text": "darkForegroundText",
+          "background": "darkBackgroundShade",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.1,
+          "apca": -95,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 28
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 33
+          }
+        },
+        {
+          "text": "darkForegroundMuted",
+          "background": "darkBackgroundBody",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.66,
+          "apca": -59.1,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 31
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 32
+          }
+        },
+        {
+          "text": "darkForegroundMuted",
+          "background": "darkBackgroundShade",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.79,
+          "apca": -64.1,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 31
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 33
+          }
+        },
+        {
+          "text": "darkForegroundAction",
+          "background": "darkBackgroundBody",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.53,
+          "apca": -57.7,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 29
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 32
+          }
+        },
+        {
+          "text": "darkForegroundAction",
+          "background": "darkBackgroundShade",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.62,
+          "apca": -62.7,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 29
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 33
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz",
+    "read_from": "@ag.ds-next/react"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "accordion",
+        "docs": [
+          "packages/react/src/accordion/docs/accessibility.mdx",
+          "packages/react/src/accordion/docs/code.mdx",
+          "packages/react/src/accordion/docs/content.mdx",
+          "packages/react/src/accordion/docs/overview.mdx",
+          "packages/react/src/accordion/docs/rationale.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "callout",
+        "docs": [
+          "packages/react/src/callout/docs/accessibility.mdx",
+          "packages/react/src/callout/docs/code.mdx",
+          "packages/react/src/callout/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "docs": [
+          "packages/react/src/avatar/docs/code.mdx",
+          "packages/react/src/avatar/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "packages/react/src/badge/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "docs": [
+          "packages/react/src/breadcrumbs/docs/code.mdx",
+          "packages/react/src/breadcrumbs/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "packages/react/src/button/docs/accessibility.mdx",
+          "packages/react/src/button/docs/code.mdx",
+          "packages/react/src/button/docs/content.mdx",
+          "packages/react/src/button/docs/overview.mdx",
+          "packages/react/src/button/docs/rationale.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "packages/react/src/card/docs/code.mdx",
+          "packages/react/src/card/docs/content.mdx",
+          "packages/react/src/card/docs/legacy.mdx",
+          "packages/react/src/card/docs/overview.mdx"
+        ],
+        "lifecycle": "legacy"
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "packages/react/src/checkbox/docs/accessibility.mdx",
+          "packages/react/src/checkbox/docs/code.mdx",
+          "packages/react/src/checkbox/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "combobox",
+        "docs": [
+          "packages/react/src/combobox/docs/accessibility.mdx",
+          "packages/react/src/combobox/docs/code.mdx",
+          "packages/react/src/combobox/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "docs": [
+          "packages/react/src/date-picker/docs/accessibility.mdx",
+          "packages/react/src/date-picker/docs/code.mdx",
+          "packages/react/src/date-picker/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "docs": [
+          "packages/react/src/drawer/docs/accessibility.mdx",
+          "packages/react/src/drawer/docs/code.mdx",
+          "packages/react/src/drawer/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Dropdown menu": {
+        "component": "dropdown-menu",
+        "docs": [
+          "packages/react/src/dropdown-menu/docs/accessibility.mdx",
+          "packages/react/src/dropdown-menu/docs/code.mdx",
+          "packages/react/src/dropdown-menu/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "docs": [
+          "packages/react/src/fieldset/docs/accessibility.mdx",
+          "packages/react/src/fieldset/docs/code.mdx",
+          "packages/react/src/fieldset/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "File upload": {
+        "component": "file-upload",
+        "docs": [
+          "packages/react/src/file-upload/docs/accessibility.mdx",
+          "packages/react/src/file-upload/docs/code.mdx",
+          "packages/react/src/file-upload/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Footer": {
+        "component": "footer",
+        "docs": [
+          "packages/react/src/footer/docs/code.mdx",
+          "packages/react/src/footer/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "header",
+        "docs": [
+          "packages/react/src/header/docs/code.mdx",
+          "packages/react/src/header/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Heading": {
+        "component": "heading",
+        "docs": [
+          "packages/react/src/heading/docs/code.mdx",
+          "packages/react/src/heading/docs/content.mdx",
+          "packages/react/src/heading/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "icon",
+        "docs": [
+          "packages/react/src/icon/docs/code.mdx",
+          "packages/react/src/icon/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [
+          "packages/react/src/list/docs/code.mdx",
+          "packages/react/src/list/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "modal",
+        "docs": [
+          "packages/react/src/modal/docs/code.mdx",
+          "packages/react/src/modal/docs/overview.mdx",
+          "packages/react/src/modal/docs/rationale.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "packages/react/src/pagination/docs/code.mdx",
+          "packages/react/src/pagination/docs/content.mdx",
+          "packages/react/src/pagination/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "progress-indicator",
+        "docs": [
+          "packages/react/src/progress-indicator/docs/accessibility.mdx",
+          "packages/react/src/progress-indicator/docs/code.mdx",
+          "packages/react/src/progress-indicator/docs/content.mdx",
+          "packages/react/src/progress-indicator/docs/overview.mdx",
+          "packages/react/src/progress-indicator/docs/rationale.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "docs": [
+          "packages/react/src/radio/docs/accessibility.mdx",
+          "packages/react/src/radio/docs/code.mdx",
+          "packages/react/src/radio/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Search input": {
+        "component": "search-input",
+        "docs": [
+          "packages/react/src/search-input/docs/code.mdx",
+          "packages/react/src/search-input/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "packages/react/src/select/docs/accessibility.mdx",
+          "packages/react/src/select/docs/code.mdx",
+          "packages/react/src/select/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "divider",
+        "docs": [
+          "packages/react/src/divider/docs/code.mdx",
+          "packages/react/src/divider/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "docs": [
+          "packages/react/src/skeleton/docs/accessibility.mdx",
+          "packages/react/src/skeleton/docs/code.mdx",
+          "packages/react/src/skeleton/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Skip link": {
+        "component": "skip-link",
+        "docs": [
+          "packages/react/src/skip-link/docs/code.mdx",
+          "packages/react/src/skip-link/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "loading",
+        "docs": [
+          "packages/react/src/loading/docs/code.mdx",
+          "packages/react/src/loading/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Stack": {
+        "component": "stack",
+        "docs": [
+          "packages/react/src/stack/docs/code.mdx",
+          "packages/react/src/stack/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [
+          "packages/react/src/table/docs/accessibility.mdx",
+          "packages/react/src/table/docs/code.mdx",
+          "packages/react/src/table/docs/content.mdx",
+          "packages/react/src/table/docs/overview.mdx",
+          "packages/react/src/table/docs/rationale.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "packages/react/src/tabs/docs/accessibility.mdx",
+          "packages/react/src/tabs/docs/code.mdx",
+          "packages/react/src/tabs/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Text input": {
+        "component": "text-input",
+        "docs": [
+          "packages/react/src/text-input/docs/accessibility.mdx",
+          "packages/react/src/text-input/docs/code.mdx",
+          "packages/react/src/text-input/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "docs": [
+          "packages/react/src/textarea/docs/accessibility.mdx",
+          "packages/react/src/textarea/docs/code.mdx",
+          "packages/react/src/textarea/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "docs": [
+          "packages/react/src/switch/docs/code.mdx",
+          "packages/react/src/switch/docs/overview.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 38,
+    "with_page": 35,
+    "lifecycle": 1,
+    "tree_paths": 1854,
+    "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

@@ -20,7 +20,10 @@
     "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
   },
   "review": [
+    "B3 brands: theme or brand folders with several names (odeditor, studio, wixel); open them to confirm they are separate brands and not modes or demos",
     "C: matched by name only; check that each component is stable and documented before scoring",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 61 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero",
     "repo checks missing: no public repository at the capture date"
   ],
   "tokens": {
@@ -315,5 +318,39 @@
     },
     "names_seen": 2480,
     "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 61,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [
+        "odeditor",
+        "studio",
+        "wixel"
+      ],
+      "count": 3,
+      "candidate": true
+    },
+    "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
+  },
+  "D6": {
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://www.wix.com/wix-design-system (404) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   }
 }

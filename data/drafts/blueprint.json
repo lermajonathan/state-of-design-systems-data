@@ -40,13 +40,34 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/palantir/blueprint/discussions"
+      ],
+      "note": "GitHub Discussions categories: Announcements, General, Ideas, Polls, Q&A, Show and tell; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://blueprintjs.com/ (home navigation; no sitemap) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D4: exists in the repository files; release notes may live in GitHub releases or the documentation site, check there for 6.22.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 27 of 28 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 9 of 10 sample components have a page in the repository files (1 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 4 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "exists",
@@ -343,5 +364,336 @@
     },
     "names_seen": 213,
     "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/core/src/components/button/button-group.mdx",
+          "packages/core/src/components/button/buttons.mdx"
+        ],
+        "guidance": false
+      },
+      "checkbox": {
+        "docs": [
+          "packages/core/src/components/forms/checkbox.mdx"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "packages/core/src/components/dialog/dialog.mdx"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [
+          "packages/core/src/components/tabs/tabs.mdx"
+        ],
+        "guidance": false
+      },
+      "select": {
+        "docs": [
+          "packages/core/src/components/html-select/html-select.mdx",
+          "packages/datetime/src/components/timezone-select/timezone-select.mdx",
+          "packages/select/README.md",
+          "packages/select/src/components/multi-select/multi-select.mdx",
+          "packages/select/src/components/omnibar/omnibar.mdx",
+          "packages/select/src/components/query-list/query-list.mdx"
+        ],
+        "guidance": false
+      },
+      "tooltip": {
+        "docs": [
+          "packages/core/src/components/tooltip/tooltip.mdx"
+        ],
+        "guidance": false
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [
+          "packages/core/src/components/forms/file-input.mdx",
+          "packages/core/src/components/forms/input-group.mdx",
+          "packages/core/src/components/forms/numeric-input.mdx",
+          "packages/core/src/components/tag-input/tag-input.mdx",
+          "packages/datetime/src/components/date-input/date-input.mdx",
+          "packages/datetime/src/components/date-range-input/date-range-input.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "packages/core/src/components/html-table/html-table.mdx",
+          "packages/table/README.md",
+          "packages/table/src/docs/table-api.mdx",
+          "packages/table/src/docs/table-features.mdx",
+          "packages/table/src/docs/table.mdx"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [
+          "packages/core/src/components/toast/toast.mdx"
+        ],
+        "guidance": false
+      }
+    },
+    "read": 9,
+    "with_guidance": 1,
+    "unread": [
+      "accordion"
+    ],
+    "pages_in_repo": 27,
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 4,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz"
+  },
+  "E5_site": {
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "evidence": [
+      {
+        "url": "https://blueprintjs.com/",
+        "note": "Search restricted to blueprintjs.com returned no page mentioning llms.txt; llms.txt exists only as a file in the repository root. Not opened on the site."
+      },
+      {
+        "url": "https://blueprintjs.com/llms.txt",
+        "note": "Opened in the browser: HTTP 404 (GitHub Pages). The file exists in the repository root only."
+      }
+    ],
+    "llms_served": "none_at_root"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "collapse",
+        "docs": [
+          "packages/core/src/components/collapse/collapse.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "alert",
+        "docs": [
+          "packages/core/src/components/alert/alert.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "tag",
+        "docs": [
+          "packages/core/src/components/tag/compound-tag.mdx",
+          "packages/core/src/components/tag/tag.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "docs": [
+          "packages/core/src/components/breadcrumbs/breadcrumbs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "packages/core/src/components/button/button-group.mdx",
+          "packages/core/src/components/button/buttons.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "docs": [
+          "packages/core/src/components/button/button-group.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "packages/core/src/components/card/card.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "docs": [
+          "packages/core/src/components/forms/checkbox.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "docs": [
+          "packages/core/src/components/drawer/drawer.mdx"
+        ],
+        "lifecycle": null
+      },
+      "File upload": {
+        "component": "FileInput",
+        "docs": [
+          "packages/core/src/components/forms/file-input.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "icon",
+        "docs": [
+          "packages/core/src/components/icon/icon.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "Label",
+        "docs": [
+          "packages/core/src/components/forms/label.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "link",
+        "docs": [
+          "packages/core/src/components/link/link.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "docs": [
+          "packages/core/src/components/dialog/dialog.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "docs": [
+          "packages/core/src/components/menu/menu.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [
+          "packages/core/src/components/popover/menu-item.mdx",
+          "packages/core/src/components/popover/popover.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "docs": [
+          "packages/core/src/components/progress-bar/progress-bar.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "RadioGroup",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "docs": [
+          "packages/core/src/components/segmented-control/segmented-control.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "divider",
+        "docs": [
+          "packages/core/src/components/divider/divider.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "docs": [
+          "packages/core/src/components/skeleton/skeleton.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [
+          "packages/core/src/components/slider/sliders.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "docs": [
+          "packages/core/src/components/spinner/spinner.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "packages/core/src/components/tabs/tabs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "textArea",
+        "docs": [
+          "packages/core/src/components/forms/text-area.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "toast",
+        "docs": [
+          "packages/core/src/components/toast/toast.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "Switch",
+        "docs": [
+          "packages/core/src/components/forms/switch.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [
+          "packages/core/src/components/tooltip/tooltip.mdx"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 28,
+    "with_page": 27,
+    "lifecycle": 0,
+    "tree_paths": 4211,
+    "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

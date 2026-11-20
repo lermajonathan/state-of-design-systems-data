@@ -35,14 +35,35 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2"
+    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/twbs/bootstrap/discussions"
+      ],
+      "note": "GitHub Discussions categories: Announcements, General, Ideas, Polls, Q&A, Show & Tell, v6 Feedback; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://getbootstrap.com/ (sitemap, 221 URLs; only contribute and migration guides) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   },
   "review": [
     "A2: nothing found in the root workflows and manifests; check monorepo packages and other CI services",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 5.3.9",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "C: only 86 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 12 of 15 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: 1 derived pair(s) in light, 1 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "none",
@@ -307,5 +328,270 @@
     },
     "names_seen": 86,
     "source": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "site/src/content/docs/components/button-group.mdx",
+          "site/src/content/docs/components/button.mdx",
+          "site/src/content/docs/components/close-button.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "site/src/content/docs/forms/checkbox.mdx"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "site/src/content/docs/components/dialog.mdx"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "site/src/content/docs/components/tab.mdx"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "site/src/content/docs/forms/combobox.mdx",
+          "site/src/content/docs/utilities/user-select.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "site/src/content/docs/components/tooltip.mdx"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "site/src/content/docs/components/accordion.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "site/src/content/callouts/warning-input-support.md",
+          "site/src/content/docs/forms/input-group.mdx",
+          "site/src/content/docs/forms/otp-input.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "site/src/content/docs/content/tables.mdx"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "site/src/content/docs/components/toasts.mdx"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 10,
+    "with_guidance": 9,
+    "unread": [],
+    "pages_in_repo": 15,
+    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 8,
+    "light": {
+      "mean_ratio": 15.42,
+      "pairs": [
+        {
+          "text": "--bs-body-color",
+          "background": "--bs-body-bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 15.42,
+          "apca": 102.4,
+          "text_source": {
+            "file": "dist/css/bootstrap.rtl.css",
+            "line": 81
+          },
+          "background_source": {
+            "file": "dist/css/bootstrap.rtl.css",
+            "line": 83
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 11.84,
+      "pairs": [
+        {
+          "text": "--bs-body-color",
+          "background": "--bs-body-bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 11.84,
+          "apca": -86,
+          "text_source": {
+            "file": "dist/css/bootstrap.rtl.css",
+            "line": 130
+          },
+          "background_source": {
+            "file": "dist/css/bootstrap.rtl.css",
+            "line": 132
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz"
+  },
+  "E5_site": {
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "evidence": [
+      {
+        "url": "https://getbootstrap.com/docs/6.0/getting-started/ai/",
+        "note": "v6.0 documentation lists /llms.txt and /llms-full.txt; the file itself was not opened. Version-specific: the page is under the v6.0 docs."
+      },
+      {
+        "url": "https://getbootstrap.com/llms.txt",
+        "note": "Opened in the browser: returns an llms.txt that links to the v6.0 docs and llms-full.txt."
+      }
+    ],
+    "llms_served": "seen"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "accordion",
+        "docs": [
+          "site/src/content/docs/components/accordion.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "alert",
+        "docs": [
+          "site/src/content/docs/components/alert.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "site/src/content/docs/components/badge.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "site/src/content/docs/components/button.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "docs": [
+          "site/src/content/docs/components/button-group.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "site/src/content/docs/components/card.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "docs": [
+          "site/src/content/docs/components/carousel.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "modal",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "nav",
+        "docs": [
+          "site/src/content/docs/components/nav.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "site/src/content/docs/components/pagination.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [
+          "site/src/content/docs/components/popover.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress",
+        "docs": [
+          "site/src/content/docs/components/progress.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "dropdown",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "toast",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [
+          "site/src/content/docs/components/tooltip.mdx"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 15,
+    "with_page": 12,
+    "lifecycle": 0,
+    "tree_paths": 998,
+    "source": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

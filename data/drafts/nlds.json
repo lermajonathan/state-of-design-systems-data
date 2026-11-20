@@ -45,7 +45,25 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
+    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/nl-design-system/utrecht/discussions"
+      ],
+      "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "roadmap",
+      "evidence": [
+        "https://nldesignsystem.nl/project/kwaliteitsaanpak/product-backlog/"
+      ],
+      "note": "Page describing a product backlog kept as a GitHub Project with MoSCoW priority; describes the process, the backlog itself was not opened. Weak: reviewer decides if it is a public roadmap."
+    }
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
@@ -54,7 +72,12 @@
     "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
     "C: only 3 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 0 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: theme or brand folders with several names (mdxcomponents, searchbar, utrecht); open them to confirm they are separate brands and not modes or demos",
+    "C: 0 of 0 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 8 of 10 sample components have a page in the repository files (4 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 3 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "exists",
@@ -254,5 +277,388 @@
     },
     "names_seen": 3,
     "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "components/button-group/README.md",
+          "components/button-link/README.md",
+          "components/button/README.md",
+          "components/button/docs/accessibility.md",
+          "components/button/docs/anatomy.nl.md",
+          "components/button/docs/description.nl.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "components/checkbox/README.md",
+          "components/checkbox/docs/anatomy.en.md",
+          "components/checkbox/docs/best-practices.en.md",
+          "components/checkbox/docs/content.nl.md",
+          "components/checkbox/docs/keyboard.en.md",
+          "components/checkbox/docs/references.nl.md"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "components/alert-dialog/README.md",
+          "components/alert-dialog/docs/usage.nl.md"
+        ],
+        "guidance": false
+      },
+      "tabs": {
+        "docs": [],
+        "guidance": null
+      },
+      "select": {
+        "docs": [
+          "components/combobox/README.md",
+          "components/combobox/_default.md",
+          "components/combobox/_expanded.md",
+          "components/combobox/_option-active.md",
+          "components/combobox/_option-selected.md",
+          "components/select/README.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "components/tooltip/README.md"
+        ],
+        "guidance": false
+      },
+      "accordion": {
+        "docs": [
+          "components/accordion/README.md",
+          "packages/astro/docs/components/accordion.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "components/customizable-text-input/README.md",
+          "components/customizable-text-input/_clickable.md",
+          "components/customizable-text-input/_described-by.md",
+          "components/customizable-text-input/_label.md",
+          "components/customizable-text-input/_sizing-classes.md",
+          "components/customizable-text-input/docs/anatomy.nl.md"
+        ],
+        "guidance": false
+      },
+      "table": {
+        "docs": [
+          "components/table-of-contents/README.md",
+          "components/table-of-contents/docs/technology-pdf.nl.md",
+          "components/table/README.md",
+          "components/table/_table-row-action.md",
+          "components/table/docs/technology-pdf.nl.md"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 8,
+    "with_guidance": 4,
+    "unread": [
+      "tabs",
+      "toast"
+    ],
+    "pages_in_repo": 97,
+    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 9.21,
+      "pairs": [
+        {
+          "text": "--utrecht-document-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 21,
+          "apca": 106,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 745
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 744
+          }
+        },
+        {
+          "text": "--utrecht-link-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.37,
+          "apca": 85.3,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 834
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 744
+          }
+        },
+        {
+          "text": "--utrecht-link-hover-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.09,
+          "apca": 80.1,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 1254
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 744
+          }
+        },
+        {
+          "text": "--utrecht-link-focus-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.09,
+          "apca": 80.1,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 835
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 744
+          }
+        },
+        {
+          "text": "--utrecht-link-active-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.37,
+          "apca": 85.3,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 1253
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 744
+          }
+        },
+        {
+          "text": "--utrecht-link-visited-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.37,
+          "apca": 85.3,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 1255
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/index.css",
+            "line": 744
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 7.71,
+      "pairs": [
+        {
+          "text": "--utrecht-document-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.5,
+          "apca": -96.4,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 723
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 722
+          }
+        },
+        {
+          "text": "--utrecht-link-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.92,
+          "apca": -41.3,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 811
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 722
+          }
+        },
+        {
+          "text": "--utrecht-link-hover-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.99,
+          "apca": -70.1,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 1243
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 722
+          }
+        },
+        {
+          "text": "--utrecht-link-focus-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.99,
+          "apca": -70.1,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 812
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 722
+          }
+        },
+        {
+          "text": "--utrecht-link-active-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.92,
+          "apca": -41.3,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 1242
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 722
+          }
+        },
+        {
+          "text": "--utrecht-link-visited-color",
+          "background": "--utrecht-document-background-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.92,
+          "apca": -41.3,
+          "text_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 1244
+          },
+          "background_source": {
+            "file": "@utrecht/design-tokens@8.1.0/dist/dark/index.css",
+            "line": 722
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz",
+    "companion_packages": [
+      {
+        "name": "@utrecht/design-tokens",
+        "version": "8.1.0",
+        "published": "2026-11-10T15:39:27.431Z"
+      }
+    ]
+  },
+  "B1": {
+    "level": "dtcg",
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/proprietary/design-tokens/src/brand/utrecht/color.tokens.json",
+        "note": "Token file with `$value`."
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/proprietary/design-tokens/src/brand/utrecht/icon.tokens.json",
+        "note": "Token file with `$value`."
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/proprietary/design-tokens/src/brand/utrecht/typography.tokens.json",
+        "note": "Token file with `$value`."
+      }
+    ],
+    "files_found": 74,
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "C_docs": {
+    "pages": {},
+    "covered": 0,
+    "with_page": 0,
+    "lifecycle": 0,
+    "tree_paths": 4077,
+    "source": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz",
+    "repo": {
+      "names": [
+        "mdxcomponents",
+        "searchbar",
+        "utrecht"
+      ],
+      "count": 3,
+      "candidate": true
+    }
   }
 }

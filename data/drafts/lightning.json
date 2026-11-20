@@ -33,13 +33,34 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
+    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/salesforce-ux/design-system/discussions"
+      ],
+      "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://www.lightningdesignsystem.com/ (sitemap, 24 URLs; navigation) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   },
   "review": [
     "A2: inferred ci (@axe-core/playwright imported in __tests__/a11y/ava.test-template.js, tests run by .github/workflows/a11y.yml); confirm that file runs in that workflow",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 2.264.3",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 20 of 28 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 218 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "none",
@@ -294,5 +315,551 @@
     },
     "names_seen": 367,
     "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "__fixtures__/ui/components/buttons/docs.mdx",
+          "ui/components/button-groups/RELEASENOTES.md",
+          "ui/components/button-groups/docs.mdx",
+          "ui/components/button-icons/RELEASENOTES.md",
+          "ui/components/button-icons/docs.mdx",
+          "ui/components/buttons/RELEASENOTES.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "ui/components/checkbox-button-group/RELEASENOTES.md",
+          "ui/components/checkbox-button-group/docs.mdx",
+          "ui/components/checkbox-button/RELEASENOTES.md",
+          "ui/components/checkbox-button/docs.mdx",
+          "ui/components/checkbox-toggle/RELEASENOTES.md",
+          "ui/components/checkbox-toggle/docs.mdx"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "ui/components/modals/RELEASENOTES.md",
+          "ui/components/modals/docs.mdx",
+          "ui/components/toast/modal-toast/index.markup.md",
+          "ui/touch/forms/edit-dialog/index.markup.md"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "ui/components/scoped-tabs/RELEASENOTES.md",
+          "ui/components/scoped-tabs/docs.mdx",
+          "ui/components/tabs/RELEASENOTES.md",
+          "ui/components/tabs/docs.mdx",
+          "ui/components/tabs/scrolling/index.markup.md",
+          "ui/components/vertical-tabs/RELEASENOTES.md"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "ui/components/combobox/RELEASENOTES.md",
+          "ui/components/combobox/docs.mdx",
+          "ui/components/menus/dropdown-height/index.markup.md",
+          "ui/components/menus/dropdown-positioning/index.markup.md",
+          "ui/components/select/RELEASENOTES.md",
+          "ui/components/select/docs.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "ui/components/tooltips/RELEASENOTES.md",
+          "ui/components/tooltips/docs.mdx"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "ui/components/accordion/RELEASENOTES.md",
+          "ui/components/accordion/docs.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "ui/components/input/RELEASENOTES.md",
+          "ui/components/input/docs.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "__fixtures__/ui/components/data-tables/fixed-header/index.markup.md",
+          "ui/components/data-tables/RELEASENOTES.md",
+          "ui/components/data-tables/docs.mdx",
+          "ui/components/data-tables/fixed-header/index.markup.md"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "ui/components/toast/RELEASENOTES.md",
+          "ui/components/toast/docs.mdx",
+          "ui/components/toast/modal-toast/index.markup.md"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 10,
+    "with_guidance": 10,
+    "unread": [],
+    "pages_in_repo": 46,
+    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 218,
+    "light": {
+      "mean_ratio": 8.3,
+      "pairs": [
+        {
+          "text": "--slds-g-color-on-surface-1",
+          "background": "--slds-g-color-surface-1",
+          "background_role": "slds-g-color-surface-1",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.6,
+          "apca": 72,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 680
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 670
+          }
+        },
+        {
+          "text": "--slds-g-color-on-surface-2",
+          "background": "--slds-g-color-surface-2",
+          "background_role": "slds-g-color-surface-2",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.23,
+          "apca": 93,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 681
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 671
+          }
+        },
+        {
+          "text": "--slds-g-color-on-surface-3",
+          "background": "--slds-g-color-surface-3",
+          "background_role": "slds-g-color-surface-3",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.09,
+          "apca": 89.2,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 682
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 672
+          }
+        },
+        {
+          "text": "--slds-g-color-on-surface-inverse-1",
+          "background": "--slds-g-color-surface-inverse-1",
+          "background_role": "slds-g-color-surface-inverse-1",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.56,
+          "apca": -102.8,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 683
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 678
+          }
+        },
+        {
+          "text": "--slds-g-color-on-surface-inverse-2",
+          "background": "--slds-g-color-surface-inverse-2",
+          "background_role": "slds-g-color-surface-inverse-2",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.06,
+          "apca": -57.2,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 684
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 679
+          }
+        },
+        {
+          "text": "--slds-g-color-on-accent-3",
+          "background": "--slds-g-color-accent-3",
+          "background_role": "slds-g-color-accent-3",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.7,
+          "apca": -87.5,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 687
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 698
+          }
+        },
+        {
+          "text": "--slds-g-color-on-error-1",
+          "background": "--slds-g-color-error-1",
+          "background_role": "slds-g-color-error-1",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.72,
+          "apca": -85.8,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 688
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 706
+          }
+        },
+        {
+          "text": "--slds-g-color-on-warning-1",
+          "background": "--slds-g-color-warning-1",
+          "background_role": "slds-g-color-warning-1",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 2.64,
+          "apca": 19.8,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 690
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 722
+          }
+        },
+        {
+          "text": "--slds-g-color-on-success-1",
+          "background": "--slds-g-color-success-1",
+          "background_role": "slds-g-color-success-1",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.65,
+          "apca": -77.4,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 691
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 737
+          }
+        },
+        {
+          "text": "--slds-g-color-on-info-1",
+          "background": "--slds-g-color-info-1",
+          "background_role": "slds-g-color-info-1",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.73,
+          "apca": -96.8,
+          "text_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 693
+          },
+          "background_source": {
+            "file": "assets/styles/salesforce-lightning-design-system.sanitized.css",
+            "line": 753
+          }
+        }
+      ]
+    },
+    "dark": null,
+    "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
+  },
+  "B1": {
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/salesforce-ux/design-system/blob/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/design-tokens/bg-actions.yml",
+        "note": "Token file with `value` (structured source)."
+      },
+      {
+        "url": "https://github.com/salesforce-ux/design-system/blob/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/design-tokens/bg-custom.yml",
+        "note": "Token file with `value` (structured source)."
+      },
+      {
+        "url": "https://github.com/salesforce-ux/design-system/blob/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/design-tokens/bg-icons.yml",
+        "note": "Token file with `value` (structured source)."
+      }
+    ],
+    "files_found": 54,
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "accordion",
+        "docs": [
+          "ui/components/accordion/RELEASENOTES.md",
+          "ui/components/accordion/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "alert",
+        "docs": [
+          "ui/components/alert/RELEASENOTES.md",
+          "ui/components/alert/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "docs": [
+          "ui/components/avatar/RELEASENOTES.md",
+          "ui/components/avatar/docs.mdx",
+          "ui/components/tiles/avatar/index.markup.md"
+        ],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "docs": [
+          "ui/components/breadcrumbs/RELEASENOTES.md",
+          "ui/components/breadcrumbs/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "toolbar",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "docs": [
+          "ui/components/carousel/RELEASENOTES.md",
+          "ui/components/carousel/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "ui/components/checkbox/RELEASENOTES.md",
+          "ui/components/checkbox/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "docs": [
+          "ui/components/color-picker/RELEASENOTES.md",
+          "ui/components/color-picker/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "combobox",
+        "docs": [
+          "ui/components/combobox/RELEASENOTES.md",
+          "ui/components/combobox/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "datetime-picker",
+        "docs": [
+          "ui/components/datetime-picker/RELEASENOTES.md",
+          "ui/components/datetime-picker/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "File upload": {
+        "component": "drop-zone",
+        "docs": [
+          "ui/components/drop-zone/RELEASENOTES.md",
+          "ui/components/drop-zone/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "header",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Image": {
+        "component": "image",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "link",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "docs": [
+          "ui/components/progress-bar/RELEASENOTES.md",
+          "ui/components/progress-bar/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "progress-indicator",
+        "docs": [
+          "ui/components/progress-indicator/RELEASENOTES.md",
+          "ui/components/progress-indicator/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio-group",
+        "docs": [
+          "ui/components/radio-group/RELEASENOTES.md",
+          "ui/components/radio-group/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Rich text editor": {
+        "component": "rich-text-editor",
+        "docs": [
+          "ui/components/rich-text-editor/RELEASENOTES.md",
+          "ui/components/rich-text-editor/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "ui/components/select/RELEASENOTES.md",
+          "ui/components/select/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [
+          "ui/components/slider/RELEASENOTES.md",
+          "ui/components/slider/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Stepper": {
+        "component": "counter",
+        "docs": [
+          "ui/components/counter/RELEASENOTES.md",
+          "ui/components/counter/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "ui/components/tabs/RELEASENOTES.md",
+          "ui/components/tabs/docs.mdx",
+          "ui/components/tabs/scrolling/index.markup.md"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "docs": [
+          "ui/components/textarea/RELEASENOTES.md",
+          "ui/components/textarea/docs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "toast",
+        "docs": [
+          "ui/components/toast/RELEASENOTES.md",
+          "ui/components/toast/docs.mdx",
+          "ui/components/toast/modal-toast/index.markup.md"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 28,
+    "with_page": 20,
+    "lifecycle": 0,
+    "tree_paths": 1837,
+    "source": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [
+        "onesalesforce"
+      ],
+      "count": 1,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz",
+    "repo": {
+      "names": [
+        "onesalesforce"
+      ],
+      "count": 1,
+      "candidate": false
+    }
   }
 }

@@ -37,7 +37,12 @@
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
     "C: only 121 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: theme or brand folders with several names (evergreen, sendgrid, twilio); open them to confirm they are separate brands and not modes or demos",
+    "C: 37 of 37 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
+    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -285,5 +290,859 @@
     },
     "names_seen": 121,
     "source": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/paste-core/components/button/README.md",
+          "packages/paste-website/src/pages/components/button-group/api.mdx",
+          "packages/paste-website/src/pages/components/button-group/index.mdx",
+          "packages/paste-website/src/pages/components/button/api.mdx",
+          "packages/paste-website/src/pages/components/button/index.mdx",
+          "packages/paste-website/src/pages/components/radio-button-group/api.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "packages/paste-website/src/pages/components/checkbox/api.mdx",
+          "packages/paste-website/src/pages/components/checkbox/index.mdx"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "packages/paste-website/src/pages/components/alert-dialog/api.mdx",
+          "packages/paste-website/src/pages/components/alert-dialog/index.mdx",
+          "packages/paste-website/src/pages/components/minimizable-dialog/api.mdx",
+          "packages/paste-website/src/pages/components/minimizable-dialog/index.mdx",
+          "packages/paste-website/src/pages/components/modal/api.mdx",
+          "packages/paste-website/src/pages/components/modal/index.mdx"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "packages/paste-website/src/pages/components/tabs/api.mdx",
+          "packages/paste-website/src/pages/components/tabs/index.mdx",
+          "packages/paste-website/src/pages/primitives/tabs-primitive/index.mdx"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "packages/paste-website/src/pages/components/combobox/api.mdx",
+          "packages/paste-website/src/pages/components/combobox/index.mdx",
+          "packages/paste-website/src/pages/components/multiselect-combobox/api.mdx",
+          "packages/paste-website/src/pages/components/multiselect-combobox/index.mdx",
+          "packages/paste-website/src/pages/components/select/api.mdx",
+          "packages/paste-website/src/pages/components/select/index.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "packages/paste-website/src/pages/components/tooltip/api.mdx",
+          "packages/paste-website/src/pages/components/tooltip/index.mdx",
+          "packages/paste-website/src/pages/primitives/tooltip-primitive/index.mdx"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "packages/paste-website/src/pages/components/disclosure/api.mdx",
+          "packages/paste-website/src/pages/components/disclosure/index.mdx",
+          "packages/paste-website/src/pages/primitives/disclosure-primitive/index.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "packages/paste-website/src/pages/components/input/api.mdx",
+          "packages/paste-website/src/pages/components/input/index.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "packages/paste-website/src/pages/components/table/api.mdx",
+          "packages/paste-website/src/pages/components/table/index.mdx"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "packages/paste-website/src/pages/components/toast/api.mdx",
+          "packages/paste-website/src/pages/components/toast/index.mdx"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 10,
+    "with_guidance": 10,
+    "unread": [],
+    "pages_in_repo": 88,
+    "source": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85"
+  },
+  "E4_read": {
+    "level": "documented",
+    "pages": [
+      "packages/paste-website/src/pages/foundations/localization/index.mdx"
+    ],
+    "bundles": 0,
+    "source": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 4,
+    "light": {
+      "mean_ratio": 8.91,
+      "pairs": [
+        {
+          "text": "--color-text-warning",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 7.39,
+          "apca": 80.8,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 785
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-primary",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.94,
+          "apca": 69.7,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 807
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-success",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.82,
+          "apca": 69.3,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 809
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-link",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.94,
+          "apca": 69.7,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 821
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-brand",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 15.54,
+          "apca": 97.5,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 827
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-error",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.61,
+          "apca": 66.2,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 831
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-error-strong",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 6.67,
+          "apca": 76.9,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 835
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-link-strong",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 13.08,
+          "apca": 93.2,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 843
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 15.54,
+          "apca": 97.5,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 857
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-primary-strong",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 13.08,
+          "apca": 93.2,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 869
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-warning-strong",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 7.39,
+          "apca": 80.8,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 881
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/tokens.data-theme.css",
+            "line": 102
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 7.83,
+      "pairs": [
+        {
+          "text": "--color-text-warning",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 8.75,
+          "apca": -67.9,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 785
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-primary",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.52,
+          "apca": -38.2,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 807
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-success",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 12.05,
+          "apca": -87.5,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 809
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-link",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.52,
+          "apca": -38.2,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 821
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-brand",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 1.11,
+          "apca": 0,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 827
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-error",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 4.54,
+          "apca": -38.3,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 831
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-error-strong",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 8.65,
+          "apca": -67.2,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 835
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-link-strong",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 9.15,
+          "apca": -70.3,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 843
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 13.96,
+          "apca": -97.8,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 857
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-primary-strong",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 9.15,
+          "apca": -70.3,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 869
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 102
+          }
+        },
+        {
+          "text": "--color-text-warning-strong",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "derived",
+          "ratio": 9.7,
+          "apca": -73.7,
+          "text_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 881
+          },
+          "background_source": {
+            "file": "@twilio-paste/design-tokens@10.15.0/dist/themes/dark/tokens.data-theme.css",
+            "line": 102
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz",
+    "companion_packages": [
+      {
+        "name": "@twilio-paste/design-tokens",
+        "version": "10.15.0",
+        "published": "2025-08-13T04:01:29.431Z"
+      }
+    ]
+  },
+  "B1": {
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/tokens/global/background-color.yml",
+        "note": "Token file with `value` (structured source)."
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/tokens/global/border-color.yml",
+        "note": "Token file with `value` (structured source)."
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/tokens/global/border-radius.yml",
+        "note": "Token file with `value` (structured source)."
+      }
+    ],
+    "files_found": 30,
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "B5": {
+    "level": "generated",
+    "tool": "theo",
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/package.json",
+        "note": "Declares or configures theo."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "disclosure",
+        "docs": [
+          "packages/paste-website/src/pages/components/disclosure/api.mdx",
+          "packages/paste-website/src/pages/components/disclosure/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "alert",
+        "docs": [
+          "packages/paste-website/src/pages/components/alert/api.mdx",
+          "packages/paste-website/src/pages/components/alert/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "docs": [
+          "packages/paste-website/src/pages/components/avatar/api.mdx",
+          "packages/paste-website/src/pages/components/avatar/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "packages/paste-website/src/pages/components/badge/api.mdx",
+          "packages/paste-website/src/pages/components/badge/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "packages/paste-core/components/button/README.md",
+          "packages/paste-website/src/pages/components/button/api.mdx",
+          "packages/paste-website/src/pages/components/button/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "docs": [
+          "packages/paste-website/src/pages/components/button-group/api.mdx",
+          "packages/paste-website/src/pages/components/button-group/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "packages/paste-website/src/pages/components/card/api.mdx",
+          "packages/paste-website/src/pages/components/card/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "packages/paste-website/src/pages/components/checkbox/api.mdx",
+          "packages/paste-website/src/pages/components/checkbox/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "combobox",
+        "docs": [
+          "packages/paste-website/src/pages/components/combobox/api.mdx",
+          "packages/paste-website/src/pages/components/combobox/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "docs": [
+          "packages/paste-website/src/pages/components/date-picker/api.mdx",
+          "packages/paste-website/src/pages/components/date-picker/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "File upload": {
+        "component": "file-uploader",
+        "docs": [
+          "packages/paste-website/src/pages/components/file-uploader/api.mdx",
+          "packages/paste-website/src/pages/components/file-uploader/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Form": {
+        "component": "form",
+        "docs": [
+          "packages/paste-website/src/pages/patterns/form/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Heading": {
+        "component": "heading",
+        "docs": [
+          "packages/paste-website/src/pages/components/heading/api.mdx",
+          "packages/paste-website/src/pages/components/heading/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "label",
+        "docs": [
+          "packages/paste-website/src/pages/components/label/api.mdx",
+          "packages/paste-website/src/pages/components/label/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "anchor",
+        "docs": [
+          "packages/paste-core/components/anchor/README.md",
+          "packages/paste-website/src/pages/components/anchor/api.mdx",
+          "packages/paste-website/src/pages/components/anchor/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [
+          "packages/paste-website/src/pages/components/list/api.mdx",
+          "packages/paste-website/src/pages/components/list/index.mdx",
+          "packages/paste-website/src/pages/tokens/list/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "modal",
+        "docs": [
+          "packages/paste-website/src/pages/components/modal/api.mdx",
+          "packages/paste-website/src/pages/components/modal/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "docs": [
+          "packages/paste-website/src/pages/components/menu/api.mdx",
+          "packages/paste-website/src/pages/components/menu/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "packages/paste-website/src/pages/components/pagination/api.mdx",
+          "packages/paste-website/src/pages/components/pagination/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [
+          "packages/paste-website/src/pages/components/popover/api.mdx",
+          "packages/paste-website/src/pages/components/popover/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "docs": [
+          "packages/paste-website/src/pages/components/progress-bar/api.mdx",
+          "packages/paste-website/src/pages/components/progress-bar/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "meter",
+        "docs": [
+          "packages/paste-website/src/pages/components/meter/api.mdx",
+          "packages/paste-website/src/pages/components/meter/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Quote": {
+        "component": "blockquote",
+        "docs": [
+          "packages/paste-website/src/pages/components/blockquote/api.mdx",
+          "packages/paste-website/src/pages/components/blockquote/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio-group",
+        "docs": [
+          "packages/paste-website/src/pages/components/radio-group/api.mdx",
+          "packages/paste-website/src/pages/components/radio-group/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "packages/paste-website/src/pages/components/select/api.mdx",
+          "packages/paste-website/src/pages/components/select/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "separator",
+        "docs": [
+          "packages/paste-website/src/pages/components/separator/api.mdx",
+          "packages/paste-website/src/pages/components/separator/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton-loader",
+        "docs": [
+          "packages/paste-website/src/pages/components/skeleton-loader/api.mdx",
+          "packages/paste-website/src/pages/components/skeleton-loader/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [
+          "packages/paste-website/src/pages/components/slider/api.mdx",
+          "packages/paste-website/src/pages/components/slider/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "docs": [
+          "packages/paste-website/src/pages/components/spinner/api.mdx",
+          "packages/paste-website/src/pages/components/spinner/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Stack": {
+        "component": "stack",
+        "docs": [
+          "packages/paste-website/src/pages/components/stack/api.mdx",
+          "packages/paste-website/src/pages/components/stack/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [
+          "packages/paste-website/src/pages/components/table/api.mdx",
+          "packages/paste-website/src/pages/components/table/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "packages/paste-website/src/pages/components/tabs/api.mdx",
+          "packages/paste-website/src/pages/components/tabs/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "docs": [
+          "packages/paste-website/src/pages/components/textarea/api.mdx",
+          "packages/paste-website/src/pages/components/textarea/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "toast",
+        "docs": [
+          "packages/paste-website/src/pages/components/toast/api.mdx",
+          "packages/paste-website/src/pages/components/toast/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "docs": [
+          "packages/paste-website/src/pages/components/switch/api.mdx",
+          "packages/paste-website/src/pages/components/switch/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [
+          "packages/paste-website/src/pages/components/tooltip/api.mdx",
+          "packages/paste-website/src/pages/components/tooltip/index.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "screen-reader-only",
+        "docs": [
+          "packages/paste-website/src/pages/components/screen-reader-only/api.mdx",
+          "packages/paste-website/src/pages/components/screen-reader-only/index.mdx"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 37,
+    "with_page": 37,
+    "lifecycle": 0,
+    "tree_paths": 4211,
+    "source": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz",
+    "repo": {
+      "names": [
+        "evergreen",
+        "sendgrid",
+        "twilio"
+      ],
+      "count": 3,
+      "candidate": true
+    }
   }
 }

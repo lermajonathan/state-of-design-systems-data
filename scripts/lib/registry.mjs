@@ -96,3 +96,16 @@ export function refineWithFiles(facts, { files, entrySource }) {
     esm: hasJavaScript && esm,
   };
 }
+
+/** The newest stable version published on or before the end of `day` (YYYY-MM-DD, UTC), or null. */
+export function stableVersionOnOrBefore(time, day) {
+  const to = Date.parse(`${day}T23:59:59.999Z`);
+  const hit = versionTimes(time)
+    .filter(([version]) => isStableSemver(version))
+    .filter(([, date]) => Date.parse(date) <= to)
+    .sort((a, b) => Date.parse(b[1]) - Date.parse(a[1]))[0];
+  return hit ? { version: hit[0], published: hit[1] } : null;
+}
+
+/** Companion packages that carry design tokens: named tokens, design-tokens, primitives, theme or css. */
+export const isTokenPackage = (name) => !name.includes('*') && /(?:^|[/-])(?:design-)?tokens$|primitives$|[/-]themes?$|[/-]css$/.test(name);

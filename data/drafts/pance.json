@@ -64,7 +64,12 @@
   "review": [
     "C: only 24 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 6 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 3 of 6 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: 12 derived pair(s) in light, 12 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -255,5 +260,474 @@
     },
     "names_seen": 24,
     "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "docs/components/button-group.md",
+          "docs/components/button.md",
+          "docs/components/icon-button.md",
+          "docs/components/split-button.md",
+          "docs/components/toggle-button.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "docs/components/checkbox-group.md",
+          "docs/components/checkbox.md"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "docs/components/confirm-dialog.md",
+          "docs/components/modal.md"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "docs/components/tab-panel.md",
+          "docs/components/tabs.md"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "docs/components/combobox.md",
+          "docs/components/dropdown-menu.md",
+          "docs/components/select.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "docs/components/tooltip.md"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "docs/components/accordion.md"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "docs/components/input-group.md",
+          "docs/components/input.md",
+          "docs/components/pin-input.md",
+          "docs/components/tag-input.md"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "docs/components/data-table.md"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "docs/components/toast-stack.md",
+          "docs/components/toast.md"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 10,
+    "with_guidance": 10,
+    "unread": [],
+    "pages_in_repo": 23,
+    "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 7.2,
+      "pairs": [
+        {
+          "text": "--pance-color-intent-primary-on-solid",
+          "background": "--pance-color-intent-primary-solid",
+          "background_role": "pance-color-intent-primary-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.35,
+          "apca": -81.6,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 270
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 267
+          }
+        },
+        {
+          "text": "--pance-color-intent-secondary-on-solid",
+          "background": "--pance-color-intent-secondary-solid",
+          "background_role": "pance-color-intent-secondary-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.57,
+          "apca": -91.1,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 281
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 278
+          }
+        },
+        {
+          "text": "--pance-color-intent-success-on-solid",
+          "background": "--pance-color-intent-success-solid",
+          "background_role": "pance-color-intent-success-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.48,
+          "apca": -82.2,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 292
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 289
+          }
+        },
+        {
+          "text": "--pance-color-intent-info-on-solid",
+          "background": "--pance-color-intent-info-solid",
+          "background_role": "pance-color-intent-info-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.93,
+          "apca": -84.3,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 303
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 300
+          }
+        },
+        {
+          "text": "--pance-color-intent-warning-on-solid",
+          "background": "--pance-color-intent-warning-solid",
+          "background_role": "pance-color-intent-warning-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.02,
+          "apca": -79.5,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 314
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 311
+          }
+        },
+        {
+          "text": "--pance-color-intent-help-on-solid",
+          "background": "--pance-color-intent-help-solid",
+          "background_role": "pance-color-intent-help-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.69,
+          "apca": -82.8,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 325
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 322
+          }
+        },
+        {
+          "text": "--pance-color-intent-danger-on-solid",
+          "background": "--pance-color-intent-danger-solid",
+          "background_role": "pance-color-intent-danger-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.69,
+          "apca": -76,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 336
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 333
+          }
+        },
+        {
+          "text": "--pance-color-intent-contrast-on-solid",
+          "background": "--pance-color-intent-contrast-solid",
+          "background_role": "pance-color-intent-contrast-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.85,
+          "apca": -106.8,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 347
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 344
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 7.1,
+      "pairs": [
+        {
+          "text": "--pance-color-intent-primary-on-solid",
+          "background": "--pance-color-intent-primary-solid",
+          "background_role": "pance-color-intent-primary-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.35,
+          "apca": -81.6,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1062
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1061
+          }
+        },
+        {
+          "text": "--pance-color-intent-secondary-on-solid",
+          "background": "--pance-color-intent-secondary-solid",
+          "background_role": "pance-color-intent-secondary-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.57,
+          "apca": -91.1,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1071
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1070
+          }
+        },
+        {
+          "text": "--pance-color-intent-success-on-solid",
+          "background": "--pance-color-intent-success-solid",
+          "background_role": "pance-color-intent-success-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.48,
+          "apca": -82.2,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1080
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1079
+          }
+        },
+        {
+          "text": "--pance-color-intent-info-on-solid",
+          "background": "--pance-color-intent-info-solid",
+          "background_role": "pance-color-intent-info-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.93,
+          "apca": -84.3,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1089
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1088
+          }
+        },
+        {
+          "text": "--pance-color-intent-warning-on-solid",
+          "background": "--pance-color-intent-warning-solid",
+          "background_role": "pance-color-intent-warning-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.02,
+          "apca": -79.5,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1098
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1097
+          }
+        },
+        {
+          "text": "--pance-color-intent-help-on-solid",
+          "background": "--pance-color-intent-help-solid",
+          "background_role": "pance-color-intent-help-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.69,
+          "apca": -82.8,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1107
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1106
+          }
+        },
+        {
+          "text": "--pance-color-intent-danger-on-solid",
+          "background": "--pance-color-intent-danger-solid",
+          "background_role": "pance-color-intent-danger-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.69,
+          "apca": -76,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1116
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1115
+          }
+        },
+        {
+          "text": "--pance-color-intent-contrast-on-solid",
+          "background": "--pance-color-intent-contrast-solid",
+          "background_role": "pance-color-intent-contrast-solid",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.06,
+          "apca": 101.4,
+          "text_source": {
+            "file": "dist/tailwind.css",
+            "line": 1127
+          },
+          "background_source": {
+            "file": "dist/tailwind.css",
+            "line": 1124
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
+  },
+  "B1": {
+    "level": "dtcg",
+    "evidence": [
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/components.json",
+        "note": "Token file with `$value`."
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/primitives.json",
+        "note": "Token file with `$value`."
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/semantic.json",
+        "note": "Token file with `$value`."
+      }
+    ],
+    "files_found": 3,
+    "checked": "2026-11-13",
+    "confirmed": false
+  },
+  "C_docs": {
+    "pages": {
+      "Alert": {
+        "component": "feedback",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "docs": [
+          "docs/components/avatar.md"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "docs/components/badge.md"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "docs/components/button.md"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 6,
+    "with_page": 3,
+    "lifecycle": 0,
+    "tree_paths": 276,
+    "source": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

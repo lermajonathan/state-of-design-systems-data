@@ -30,7 +30,23 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/uber/baseweb/tree/ed21081e33f7db2770922b4e04d16dcf5bbdfa85"
+    "source": "https://github.com/uber/baseweb/tree/ed21081e33f7db2770922b4e04d16dcf5bbdfa85",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/uber/baseweb/discussions"
+      ],
+      "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://baseweb.design/ (home navigation; no sitemap) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
@@ -38,7 +54,12 @@
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 18.2.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 0 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 38 of 40 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (7 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
+    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "none",
@@ -340,5 +361,405 @@
     },
     "names_seen": 544,
     "source": "https://registry.npmjs.org/baseui/-/baseui-18.2.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "documentation-site/pages/components/button-dock.mdx",
+          "documentation-site/pages/components/button-group.mdx",
+          "documentation-site/pages/components/button-timed.mdx",
+          "documentation-site/pages/components/button.mdx",
+          "documentation-site/pages/components/sliding-button.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "documentation-site/pages/components/checkbox-v2.mdx",
+          "documentation-site/pages/components/checkbox.mdx"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [
+          "documentation-site/pages/components/dialog.mdx",
+          "documentation-site/pages/components/modal.mdx"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "documentation-site/pages/components/tabs-motion.mdx",
+          "documentation-site/pages/components/tabs.mdx"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "documentation-site/pages/components/combobox.mdx",
+          "documentation-site/pages/components/select.mdx"
+        ],
+        "guidance": false
+      },
+      "tooltip": {
+        "docs": [
+          "documentation-site/pages/components/tooltip.mdx"
+        ],
+        "guidance": false
+      },
+      "accordion": {
+        "docs": [
+          "documentation-site/pages/components/accordion.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "documentation-site/pages/blog/phone-input/index.mdx",
+          "documentation-site/pages/components/input.mdx",
+          "documentation-site/pages/components/phone-input.mdx",
+          "src/phone-input/README.md"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "documentation-site/pages/components/data-table.mdx",
+          "documentation-site/pages/components/table-grid.mdx",
+          "documentation-site/pages/components/table-semantic.mdx",
+          "documentation-site/pages/components/table.mdx",
+          "documentation-site/pages/guides/tables.mdx"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "documentation-site/pages/components/snackbar.mdx",
+          "documentation-site/pages/components/toast.mdx"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 10,
+    "with_guidance": 7,
+    "unread": [],
+    "pages_in_repo": 26,
+    "source": "https://github.com/uber/baseweb/tree/ed21081e33f7db2770922b4e04d16dcf5bbdfa85"
+  },
+  "E4_read": {
+    "level": "documented",
+    "pages": [
+      "documentation-site/pages/guides/internationalization.mdx"
+    ],
+    "bundles": 10,
+    "source": "https://github.com/uber/baseweb/tree/ed21081e33f7db2770922b4e04d16dcf5bbdfa85"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 0,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/baseui/-/baseui-18.2.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "accordion",
+        "docs": [
+          "documentation-site/pages/components/accordion.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "alert",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "docs": [
+          "documentation-site/pages/components/avatar.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "badge",
+        "docs": [
+          "documentation-site/pages/components/badge.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "docs": [
+          "documentation-site/pages/components/breadcrumbs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "documentation-site/pages/components/button.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "docs": [
+          "documentation-site/pages/components/button-group.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "card",
+        "docs": [
+          "documentation-site/pages/components/card.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [
+          "documentation-site/pages/components/checkbox.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "combobox",
+        "docs": [
+          "documentation-site/pages/components/combobox.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "datepicker",
+        "docs": [
+          "documentation-site/pages/components/datepicker.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "docs": [
+          "documentation-site/pages/components/drawer.mdx"
+        ],
+        "lifecycle": null
+      },
+      "File upload": {
+        "component": "file-uploader",
+        "docs": [
+          "documentation-site/pages/blog/file-uploader/index.mdx",
+          "documentation-site/pages/components/file-uploader.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Heading": {
+        "component": "heading",
+        "docs": [
+          "documentation-site/pages/components/heading.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Hero": {
+        "component": "banner",
+        "docs": [
+          "documentation-site/pages/components/banner.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "icon",
+        "docs": [
+          "documentation-site/pages/components/icon.mdx",
+          "src/icon/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "link",
+        "docs": [
+          "documentation-site/pages/components/link.mdx"
+        ],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "list",
+        "docs": [
+          "documentation-site/pages/components/list.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "modal",
+        "docs": [
+          "documentation-site/pages/components/modal.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "docs": [
+          "documentation-site/pages/components/menu.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "documentation-site/pages/components/pagination.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "popover",
+        "docs": [
+          "documentation-site/pages/components/popover.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "docs": [
+          "documentation-site/pages/components/progress-bar.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "docs": [
+          "documentation-site/pages/components/radio.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Rating": {
+        "component": "rating",
+        "docs": [
+          "documentation-site/pages/components/rating.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Search input": {
+        "component": "search",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "docs": [
+          "documentation-site/pages/components/segmented-control.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "documentation-site/pages/components/select.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "divider",
+        "docs": [
+          "documentation-site/pages/components/divider.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "docs": [
+          "documentation-site/pages/components/skeleton.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "slider",
+        "docs": [
+          "documentation-site/pages/components/slider.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "docs": [
+          "documentation-site/pages/components/spinner.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Stepper": {
+        "component": "stepper",
+        "docs": [
+          "documentation-site/pages/components/stepper.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [
+          "documentation-site/pages/components/table.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "documentation-site/pages/components/tabs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "docs": [
+          "documentation-site/pages/components/textarea.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "toast",
+        "docs": [
+          "documentation-site/pages/components/toast.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "docs": [
+          "documentation-site/pages/components/switch.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "docs": [
+          "documentation-site/pages/components/tooltip.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tree view": {
+        "component": "tree-view",
+        "docs": [
+          "documentation-site/pages/components/tree-view.mdx"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 40,
+    "with_page": 38,
+    "lifecycle": 0,
+    "tree_paths": 2870,
+    "source": "https://github.com/uber/baseweb/tree/ed21081e33f7db2770922b4e04d16dcf5bbdfa85"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/baseui/-/baseui-18.2.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

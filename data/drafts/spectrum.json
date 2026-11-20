@@ -79,7 +79,12 @@
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 1.8.2",
     "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 34 of 37 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: 6 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
+    "A1: no system-level text/page-background token pair in the 95 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "none",
@@ -390,5 +395,871 @@
     },
     "names_seen": 1977,
     "source": "https://registry.npmjs.org/@react-spectrum/s2/-/s2-1.8.2.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/button/ActionButton.mdx",
+          "packages/@adobe/react-spectrum/docs/button/Button.mdx",
+          "packages/@adobe/react-spectrum/docs/button/LogicButton.mdx",
+          "packages/@adobe/react-spectrum/docs/button/ToggleButton.mdx",
+          "packages/@react-aria/button/README.md",
+          "packages/@react-spectrum/button/README.md"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/checkbox/Checkbox.mdx",
+          "packages/@adobe/react-spectrum/docs/checkbox/CheckboxGroup.mdx",
+          "packages/@react-aria/checkbox/README.md",
+          "packages/@react-spectrum/checkbox/README.md",
+          "packages/@react-stately/checkbox/README.md",
+          "packages/@react-types/checkbox/README.md"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/dialog/AlertDialog.mdx",
+          "packages/@adobe/react-spectrum/docs/dialog/Dialog.mdx",
+          "packages/@adobe/react-spectrum/docs/dialog/DialogContainer.mdx",
+          "packages/@adobe/react-spectrum/docs/dialog/DialogTrigger.mdx",
+          "packages/@react-aria/aria-modal-polyfill/README.md",
+          "packages/@react-aria/dialog/README.md"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/tabs/Tabs.mdx",
+          "packages/@react-aria/tabs/README.md",
+          "packages/@react-spectrum/tabs/README.md",
+          "packages/@react-stately/tabs/README.md",
+          "packages/@react-types/tabs/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Tabs.mdx"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/combobox/ComboBox.mdx",
+          "packages/@react-aria/combobox/README.md",
+          "packages/@react-aria/select/README.md",
+          "packages/@react-spectrum/combobox/README.md",
+          "packages/@react-stately/combobox/README.md",
+          "packages/@react-stately/select/README.md"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/tooltip/Tooltip.mdx",
+          "packages/@react-aria/tooltip/README.md",
+          "packages/@react-spectrum/tooltip/README.md",
+          "packages/@react-stately/tooltip/README.md",
+          "packages/@react-types/tooltip/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Tooltip.mdx"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/accordion/Accordion.mdx",
+          "packages/@adobe/react-spectrum/docs/accordion/Disclosure.mdx",
+          "packages/@react-aria/disclosure/README.md",
+          "packages/@react-spectrum/accordion/README.md",
+          "packages/@react-stately/disclosure/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Disclosure.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/textfield/TextArea.mdx",
+          "packages/@adobe/react-spectrum/docs/textfield/TextField.mdx",
+          "packages/@react-aria/textfield/README.md",
+          "packages/@react-spectrum/textfield/README.md",
+          "packages/@react-types/textfield/README.md",
+          "packages/dev/s2-docs/pages/react-aria/TextField.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/table/TableView.mdx",
+          "packages/@react-aria/table/README.md",
+          "packages/@react-spectrum/table/README.md",
+          "packages/@react-stately/table/README.md",
+          "packages/@react-types/table/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Table.mdx"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/toast/Toast.mdx",
+          "packages/@react-aria/toast/README.md",
+          "packages/@react-spectrum/toast/README.md",
+          "packages/@react-stately/toast/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Toast.mdx",
+          "packages/dev/s2-docs/pages/react-aria/Toast/useToast.mdx"
+        ],
+        "guidance": true
+      }
+    },
+    "read": 10,
+    "with_guidance": 10,
+    "unread": [],
+    "pages_in_repo": 118,
+    "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015"
+  },
+  "E4_read": {
+    "level": "documented",
+    "pages": [
+      "packages/@internationalized/date/README.md",
+      "packages/@internationalized/date/docs/Calendar.mdx",
+      "packages/@internationalized/date/docs/CalendarDate.mdx",
+      "packages/@internationalized/date/docs/CalendarDateTime.mdx",
+      "packages/@internationalized/date/docs/ZonedDateTime.mdx",
+      "packages/@internationalized/date/docs/index.mdx"
+    ],
+    "bundles": 68,
+    "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 9.86,
+      "pairs": [
+        {
+          "text": "heading-color",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.58,
+          "apca": 105.2,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "heading-color",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.49,
+          "apca": 101,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "body-color",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.54,
+          "apca": 101.4,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "body-color",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.69,
+          "apca": 97.2,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "neutral-subdued-content-color-default",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.06,
+          "apca": 88,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "neutral-subdued-content-color-default",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.59,
+          "apca": 83.8,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "accent-content-color-default",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.81,
+          "apca": 72.7,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "accent-content-color-default",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.53,
+          "apca": 68.5,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "negative-content-color-default",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.8,
+          "apca": 71.8,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "negative-content-color-default",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.52,
+          "apca": 67.6,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 9.53,
+      "pairs": [
+        {
+          "text": "heading-color",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.86,
+          "apca": -98.8,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "heading-color",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.38,
+          "apca": -97.9,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "body-color",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.63,
+          "apca": -84.3,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "body-color",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.44,
+          "apca": -83.3,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "neutral-subdued-content-color-default",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.6,
+          "apca": -58.5,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "neutral-subdued-content-color-default",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.85,
+          "apca": -57.5,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "accent-content-color-default",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.37,
+          "apca": -38.9,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "accent-content-color-default",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.9,
+          "apca": -37.9,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "negative-content-color-default",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.37,
+          "apca": -40.1,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "negative-content-color-default",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.9,
+          "apca": -39.1,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@react-spectrum/s2/-/s2-1.8.2.tgz",
+    "companion_packages": [
+      {
+        "name": "@adobe/spectrum-tokens",
+        "version": "15.7.0",
+        "published": "2026-11-11T19:59:29.984Z"
+      }
+    ]
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "Accordion",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/accordion/Accordion.mdx",
+          "packages/@adobe/react-spectrum/docs/accordion/Disclosure.mdx",
+          "packages/@react-spectrum/accordion/README.md",
+          "packages/dev/s2-docs/pages/s2/Accordion.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/avatar/Avatar.mdx",
+          "packages/@react-spectrum/avatar/README.md",
+          "packages/@react-types/avatar/README.md",
+          "packages/dev/s2-docs/pages/s2/Avatar.mdx",
+          "specs/api/Avatar.md"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/badge/Badge.mdx",
+          "packages/@react-spectrum/badge/README.md",
+          "packages/@react-types/badge/README.md",
+          "packages/dev/s2-docs/pages/s2/Badge.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/breadcrumbs/Breadcrumbs.mdx",
+          "packages/@react-aria/breadcrumbs/README.md",
+          "packages/@react-spectrum/breadcrumbs/README.md",
+          "packages/@react-types/breadcrumbs/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Breadcrumbs.mdx",
+          "packages/dev/s2-docs/pages/react-aria/Breadcrumbs/useBreadcrumbs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "Button",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/button/ActionButton.mdx",
+          "packages/@adobe/react-spectrum/docs/button/Button.mdx",
+          "packages/@adobe/react-spectrum/docs/button/LogicButton.mdx",
+          "packages/@adobe/react-spectrum/docs/button/ToggleButton.mdx",
+          "packages/@react-aria/button/README.md",
+          "packages/@react-spectrum/button/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/buttongroup/ButtonGroup.mdx",
+          "packages/@react-spectrum/buttongroup/README.md",
+          "packages/@react-types/buttongroup/README.md",
+          "packages/dev/s2-docs/pages/s2/ButtonGroup.mdx",
+          "specs/accessibility/ButtonGroup.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "Card",
+        "docs": [
+          "packages/@react-spectrum/card/README.md",
+          "packages/@react-types/card/README.md",
+          "packages/dev/s2-docs/pages/s2/Card.mdx",
+          "specs/accessibility/Card.mdx",
+          "specs/api/Card.md"
+        ],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/checkbox/Checkbox.mdx",
+          "packages/@adobe/react-spectrum/docs/checkbox/CheckboxGroup.mdx",
+          "packages/@react-aria/checkbox/README.md",
+          "packages/@react-spectrum/checkbox/README.md",
+          "packages/@react-stately/checkbox/README.md",
+          "packages/@react-types/checkbox/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "ComboBox",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/combobox/ComboBox.mdx",
+          "packages/@react-aria/combobox/README.md",
+          "packages/@react-spectrum/combobox/README.md",
+          "packages/@react-stately/combobox/README.md",
+          "packages/@react-types/combobox/README.md",
+          "packages/dev/s2-docs/pages/react-aria/ComboBox.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Datepicker": {
+        "component": "DatePicker",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/datepicker/DateField.mdx",
+          "packages/@adobe/react-spectrum/docs/datepicker/DatePicker.mdx",
+          "packages/@adobe/react-spectrum/docs/datepicker/DateRangePicker.mdx",
+          "packages/@adobe/react-spectrum/docs/datepicker/TimeField.mdx",
+          "packages/@react-aria/datepicker/README.md",
+          "packages/@react-spectrum/datepicker/README.md"
+        ],
+        "lifecycle": null
+      },
+      "File": {
+        "component": "Download",
+        "docs": [],
+        "lifecycle": null
+      },
+      "File upload": {
+        "component": "DropZone",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/dropzone/DropZone.mdx",
+          "packages/@react-spectrum/dropzone/README.md",
+          "packages/dev/s2-docs/pages/react-aria/DropZone.mdx",
+          "packages/dev/s2-docs/pages/s2/DropZone.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Footer": {
+        "component": "Footer",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/view/Footer.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Form": {
+        "component": "Form",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/form/Form.mdx",
+          "packages/@react-aria/form/README.md",
+          "packages/@react-spectrum/form/README.md",
+          "packages/@react-stately/form/README.md",
+          "packages/@react-types/form/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Form.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "Header",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/view/Header.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/text/Heading.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Icon": {
+        "component": "Icon",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/icon/custom-icons.mdx",
+          "packages/@adobe/react-spectrum/docs/icon/workflow-icons.mdx",
+          "packages/@react-spectrum/icon/README.md",
+          "specs/api/Icon.md"
+        ],
+        "lifecycle": null
+      },
+      "Image": {
+        "component": "Image",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/image/Image.mdx",
+          "packages/@react-spectrum/image/README.md",
+          "packages/@react-types/image/README.md",
+          "packages/dev/s2-docs/pages/s2/Image.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "Link",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/link/Link.mdx",
+          "packages/@react-aria/link/README.md",
+          "packages/@react-spectrum/link/README.md",
+          "packages/@react-types/link/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Link.mdx",
+          "packages/dev/s2-docs/pages/react-aria/Link/useLink.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "docs": [
+          "packages/dev/s2-docs/pages/react-aria/Modal.mdx",
+          "packages/dev/s2-docs/pages/react-aria/Modal/testing.mdx",
+          "packages/dev/s2-docs/pages/react-aria/Modal/useModalOverlay.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Navigation": {
+        "component": "Menu",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/menu/ActionMenu.mdx",
+          "packages/@adobe/react-spectrum/docs/menu/Menu.mdx",
+          "packages/@adobe/react-spectrum/docs/menu/MenuTrigger.mdx",
+          "packages/@react-aria/menu/README.md",
+          "packages/@react-spectrum/menu/README.md",
+          "packages/@react-stately/menu/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "docs": [
+          "packages/dev/s2-docs/pages/react-aria/Popover.mdx",
+          "packages/dev/s2-docs/pages/react-aria/Popover/testing.mdx",
+          "packages/dev/s2-docs/pages/react-aria/Popover/usePopover.mdx",
+          "packages/dev/s2-docs/pages/s2/Popover.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/progress/ProgressBar.mdx",
+          "packages/dev/s2-docs/pages/react-aria/ProgressBar.mdx",
+          "packages/dev/s2-docs/pages/react-aria/ProgressBar/useProgressBar.mdx",
+          "packages/dev/s2-docs/pages/s2/ProgressBar.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "Meter",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/meter/Meter.mdx",
+          "packages/@react-aria/meter/README.md",
+          "packages/@react-spectrum/meter/README.md",
+          "packages/@react-types/meter/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Meter.mdx",
+          "packages/dev/s2-docs/pages/react-aria/Meter/useMeter.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "RadioGroup",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/radio/RadioGroup.mdx",
+          "packages/dev/s2-docs/pages/react-aria/RadioGroup.mdx",
+          "packages/dev/s2-docs/pages/react-aria/RadioGroup/testing.mdx",
+          "packages/dev/s2-docs/pages/react-aria/RadioGroup/useRadioGroup.mdx",
+          "packages/dev/s2-docs/pages/s2/RadioGroup.mdx",
+          "packages/dev/s2-docs/pages/s2/RadioGroup/testing.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Search input": {
+        "component": "Search",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "docs": [
+          "packages/dev/s2-docs/pages/s2/SegmentedControl.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/divider/Divider.mdx",
+          "packages/@react-spectrum/divider/README.md",
+          "packages/@react-types/divider/README.md",
+          "packages/dev/s2-docs/pages/s2/Divider.mdx",
+          "specs/api/Divider.md"
+        ],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "docs": [
+          "packages/dev/s2-docs/pages/s2/Skeleton.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Slider": {
+        "component": "Slider",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/slider/RangeSlider.mdx",
+          "packages/@adobe/react-spectrum/docs/slider/Slider.mdx",
+          "packages/@react-aria/slider/README.md",
+          "packages/@react-spectrum/slider/README.md",
+          "packages/@react-stately/slider/README.md",
+          "packages/@react-types/slider/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/tabs/Tabs.mdx",
+          "packages/@react-aria/tabs/README.md",
+          "packages/@react-spectrum/tabs/README.md",
+          "packages/@react-stately/tabs/README.md",
+          "packages/@react-types/tabs/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Tabs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/textfield/TextArea.mdx",
+          "packages/dev/s2-docs/pages/s2/TextArea.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toast": {
+        "component": "Toast",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/toast/Toast.mdx",
+          "packages/@react-aria/toast/README.md",
+          "packages/@react-spectrum/toast/README.md",
+          "packages/@react-stately/toast/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Toast.mdx",
+          "packages/dev/s2-docs/pages/react-aria/Toast/useToast.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Toggle": {
+        "component": "Switch",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/switch/Switch.mdx",
+          "packages/@react-aria/switch/README.md",
+          "packages/@react-spectrum/switch/README.md",
+          "packages/@react-types/switch/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Switch.mdx",
+          "packages/dev/s2-docs/pages/react-aria/Switch/useSwitch.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/tooltip/Tooltip.mdx",
+          "packages/@react-aria/tooltip/README.md",
+          "packages/@react-spectrum/tooltip/README.md",
+          "packages/@react-stately/tooltip/README.md",
+          "packages/@react-types/tooltip/README.md",
+          "packages/dev/s2-docs/pages/react-aria/Tooltip.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tree view": {
+        "component": "TreeView",
+        "docs": [
+          "packages/@adobe/react-spectrum/docs/tree/TreeView.mdx",
+          "packages/dev/s2-docs/pages/s2/TreeView.mdx",
+          "packages/dev/s2-docs/pages/s2/TreeView/testing.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Video": {
+        "component": "Video",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 37,
+    "with_page": 34,
+    "lifecycle": 0,
+    "tree_paths": 10201,
+    "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@react-spectrum/s2/-/s2-1.8.2.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

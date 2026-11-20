@@ -37,14 +37,38 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef"
+    "source": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/alphagov/govuk-frontend/discussions"
+      ],
+      "note": "GitHub Discussions categories: Updates; none is an RFC, proposal or decision category. Documentation site and Issues not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "roadmap",
+      "evidence": [
+        "https://design-system.service.gov.uk/community/roadmap/",
+        "https://design-system.service.gov.uk/community/propose-a-component-or-pattern/"
+      ],
+      "note": "Public roadmap page (last updated 21 Oct 2026) and a documented proposal process via GitHub discussions; no recorded decisions with rationale seen."
+    }
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "tokens: only 41 CSS custom properties in the main package; tokens may be theme objects in JavaScript or live in another package, so B2 to B4 here are a lower bound",
     "E3: no logical property or direction selector found in the main package; the styles may come from another package",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 17 of 19 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 7 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 3 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -257,5 +281,402 @@
     },
     "names_seen": 215,
     "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/button/README.md"
+        ],
+        "guidance": false
+      },
+      "checkbox": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/checkboxes/README.md"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [],
+        "guidance": null
+      },
+      "tabs": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/tabs/README.md"
+        ],
+        "guidance": false
+      },
+      "select": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/select/README.md"
+        ],
+        "guidance": false
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/accordion/README.md"
+        ],
+        "guidance": false
+      },
+      "text-input": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/date-input/README.md",
+          "packages/govuk-frontend/src/govuk/components/input/README.md"
+        ],
+        "guidance": false
+      },
+      "table": {
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/table/README.md"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 7,
+    "with_guidance": 0,
+    "unread": [
+      "modal",
+      "tooltip",
+      "toast"
+    ],
+    "pages_in_repo": 8,
+    "source": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 11.86,
+      "pairs": [
+        {
+          "text": "text",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.58,
+          "apca": 105.8,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "secondary-text",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.03,
+          "apca": 90.8,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "link",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.07,
+          "apca": 79.9,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "link-visited",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.06,
+          "apca": 90.2,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "link-hover",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.06,
+          "apca": 97.3,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "link-active",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.58,
+          "apca": 105.8,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "error",
+          "background": "body-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.15,
+          "apca": 74.2,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "surface-text",
+          "background": "surface-background",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.34,
+          "apca": 101.2,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "inverse-text",
+          "background": "brand",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.16,
+          "apca": -80.5,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        },
+        {
+          "text": "focus-text",
+          "background": "focus",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.54,
+          "apca": 86.6,
+          "text_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          },
+          "background_source": {
+            "file": "dist/govuk/settings/_colours-functional.scss"
+          }
+        }
+      ]
+    },
+    "dark": null,
+    "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz",
+    "read_from": "govuk-frontend"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "accordion",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/accordion/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "feedback",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/feedback/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "tag",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/tag/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/breadcrumbs/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "button",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/button/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Date input": {
+        "component": "date-input",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/date-input/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/fieldset/README.md"
+        ],
+        "lifecycle": null
+      },
+      "File upload": {
+        "component": "file-upload",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/file-upload/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Footer": {
+        "component": "footer",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/footer/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "header",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/header/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "label",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/label/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/pagination/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "select",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/select/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Skip link": {
+        "component": "skip-link",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/skip-link/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "table",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/table/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/tabs/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "docs": [
+          "packages/govuk-frontend/src/govuk/components/textarea/README.md"
+        ],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 19,
+    "with_page": 17,
+    "lifecycle": 0,
+    "tree_paths": 1054,
+    "source": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

@@ -37,14 +37,37 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
+    "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [
+        "https://github.com/cds-snc/gcds-components/discussions"
+      ],
+      "note": "GitHub Discussions not enabled (404); roadmap and decision logs on the documentation site not read yet: unread, not zero."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "roadmap",
+      "evidence": [
+        "https://design-system.canada.ca/en/roadmap/"
+      ],
+      "note": "Public roadmap page with 2026/2027 themes by quarter. No recorded decisions seen."
+    }
   },
   "review": [
     "A2: inferred ci (@axe-core/playwright imported in packages/web/src/components/gcds-alert/test/gcds-alert.e2e.ts, tests run by .github/workflows/run-tests.yml); confirm that file runs in that workflow",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
     "C: only 112 file and folder names in the main package; the components may ship in other packages, so this count is a lower bound",
     "C: only 3 names matched; component names may carry a prefix (for example usa- or bpk-component-) that the name match does not strip",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 0 of 3 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 5 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 5 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files but 30 locale bundle file(s) in the package; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 42 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -217,5 +240,152 @@
     },
     "names_seen": 112,
     "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz"
+  },
+  "D3": {
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://design-system.canada.ca/en/service-level-agreement/",
+        "note": "Service level agreement (also in Terms of use): the 1.x line of @gcds-core/components is designed for API stability, and breaking changes should only occur in major releases. The roadmap also says version 1.0 went live with semantic versioning."
+      }
+    ],
+    "checked": "2026-11-13",
+    "confirmed": false,
+    "source": "documentation site"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/web/src/components/gcds-button/readme.md",
+          "packages/web/src/components/gcds-button/stories/overview.mdx",
+          "packages/web/src/components/gcds-button/stories/properties.mdx"
+        ],
+        "guidance": false
+      },
+      "checkbox": {
+        "docs": [
+          "packages/web/src/components/gcds-checkboxes/readme.md",
+          "packages/web/src/components/gcds-checkboxes/stories/overview.mdx",
+          "packages/web/src/components/gcds-checkboxes/stories/properties.mdx"
+        ],
+        "guidance": false
+      },
+      "modal": {
+        "docs": [],
+        "guidance": null
+      },
+      "tabs": {
+        "docs": [],
+        "guidance": null
+      },
+      "select": {
+        "docs": [
+          "packages/web/src/components/gcds-select/readme.md",
+          "packages/web/src/components/gcds-select/stories/overview.mdx",
+          "packages/web/src/components/gcds-select/stories/properties.mdx"
+        ],
+        "guidance": false
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [
+          "packages/web/src/components/gcds-date-input/readme.md",
+          "packages/web/src/components/gcds-date-input/stories/overview.mdx",
+          "packages/web/src/components/gcds-date-input/stories/properties.mdx",
+          "packages/web/src/components/gcds-input/readme.md",
+          "packages/web/src/components/gcds-input/stories/overview.mdx",
+          "packages/web/src/components/gcds-input/stories/properties.mdx"
+        ],
+        "guidance": false
+      },
+      "table": {
+        "docs": [
+          "packages/web/src/components/gcds-table/readme.md",
+          "packages/web/src/components/gcds-table/stories/overview.mdx",
+          "packages/web/src/components/gcds-table/stories/properties.mdx"
+        ],
+        "guidance": false
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 5,
+    "with_guidance": 0,
+    "unread": [
+      "modal",
+      "tabs",
+      "tooltip",
+      "accordion",
+      "toast"
+    ],
+    "pages_in_repo": 18,
+    "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 30,
+    "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 57,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz",
+    "companion_packages": [
+      {
+        "name": "@gcds-core/tokens",
+        "version": "1.6.0",
+        "published": "2026-08-10T18:52:31.848Z"
+      }
+    ]
+  },
+  "C_docs": {
+    "pages": {
+      "Checkbox": {
+        "component": "checkbox",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "loader",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 3,
+    "with_page": 0,
+    "lifecycle": 0,
+    "tree_paths": 973,
+    "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

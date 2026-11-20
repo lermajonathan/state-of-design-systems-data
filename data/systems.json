@@ -70,12 +70,13 @@
       "maintainer": "Adobe",
       "repository": "https://github.com/adobe/react-spectrum",
       "packages": [
-        "@react-spectrum/s2"
+        "@react-spectrum/s2",
+        "@adobe/spectrum-tokens"
       ],
       "main_package": "@react-spectrum/s2",
       "head_seen": "2c042da 2026-11-12",
       "npm_latest_seen": "1.8.2 2026-10-15",
-      "note": "tokens in adobe/spectrum-design-data"
+      "note": "tokens in adobe/spectrum-design-data; @adobe/spectrum-tokens added for A1 only (decision 62)"
     },
     {
       "id": "atlassian",

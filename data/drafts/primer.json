@@ -75,7 +75,12 @@
   "review": [
     "A2: inferred ci (axe-core imported in e2e/global.d.ts, tests run by .github/workflows/aat-reports.yml); confirm that file runs in that workflow",
     "tokens: the property names do not follow the patterns the layer check knows; read them before scoring B2",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 1 of 33 covered components have a page in the repository files (1 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 2 of 10 sample components have a page in the repository files (2 with accessibility guidance); the other 8 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 105 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "covers_latest",
@@ -364,5 +369,788 @@
     },
     "names_seen": 437,
     "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [],
+        "guidance": null
+      },
+      "checkbox": {
+        "docs": [],
+        "guidance": null
+      },
+      "modal": {
+        "docs": [],
+        "guidance": null
+      },
+      "tabs": {
+        "docs": [
+          "packages/react/src/experimental/Tabs/README.mdx"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [],
+        "guidance": null
+      },
+      "tooltip": {
+        "docs": [],
+        "guidance": null
+      },
+      "accordion": {
+        "docs": [],
+        "guidance": null
+      },
+      "text-input": {
+        "docs": [],
+        "guidance": null
+      },
+      "table": {
+        "docs": [
+          "packages/react/src/DataTable/DataTable.accessibility.md"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 2,
+    "with_guidance": 2,
+    "unread": [
+      "button",
+      "checkbox",
+      "modal",
+      "select",
+      "tooltip",
+      "accordion",
+      "text-input",
+      "toast"
+    ],
+    "pages_in_repo": 2,
+    "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 0,
+    "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
+  },
+  "A1": {
+    "measurable": true,
+    "css_files": 18,
+    "light": {
+      "mean_ratio": 6.53,
+      "pairs": [
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-success-emphasis",
+          "background_role": "bgColor-success-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.51,
+          "apca": -76.4,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 971
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-accent-emphasis",
+          "background_role": "bgColor-accent-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.19,
+          "apca": -80.3,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 997
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-attention-emphasis",
+          "background_role": "bgColor-attention-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.86,
+          "apca": -78.9,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 999
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-danger-emphasis",
+          "background_role": "bgColor-danger-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.35,
+          "apca": -80.2,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1001
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-done-emphasis",
+          "background_role": "bgColor-done-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.04,
+          "apca": -79.7,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1004
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-emphasis",
+          "background_role": "bgColor-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.63,
+          "apca": -104.3,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1006
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-neutral-emphasis",
+          "background_role": "bgColor-neutral-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.11,
+          "apca": -85.7,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1009
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-open-emphasis",
+          "background_role": "bgColor-open-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.51,
+          "apca": -76.4,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1011
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-severe-emphasis",
+          "background_role": "bgColor-severe-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.03,
+          "apca": -79.3,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1012
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-sponsors-emphasis",
+          "background_role": "bgColor-sponsors-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.04,
+          "apca": -79.2,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1014
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-closed-emphasis",
+          "background_role": "bgColor-closed-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.35,
+          "apca": -80.2,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1616
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-draft-emphasis",
+          "background_role": "bgColor-draft-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.11,
+          "apca": -85.7,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1619
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-upsell-emphasis",
+          "background_role": "bgColor-upsell-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.04,
+          "apca": -79.7,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1790
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1623
+          }
+        },
+        {
+          "text": "--fgColor-onInverse",
+          "background": "--bgColor-inverse",
+          "background_role": "bgColor-inverse",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.63,
+          "apca": -104.3,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1791
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/light.css",
+            "line": 1007
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 6.22,
+      "pairs": [
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-success-emphasis",
+          "background_role": "bgColor-success-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.63,
+          "apca": -77.2,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1015
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-accent-emphasis",
+          "background_role": "bgColor-accent-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.63,
+          "apca": -77,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 997
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-attention-emphasis",
+          "background_role": "bgColor-attention-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.64,
+          "apca": -77.5,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 999
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-danger-emphasis",
+          "background_role": "bgColor-danger-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.6,
+          "apca": -76,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1001
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-done-emphasis",
+          "background_role": "bgColor-done-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.6,
+          "apca": -77,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1005
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-emphasis",
+          "background_role": "bgColor-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.84,
+          "apca": -97,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1007
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-neutral-emphasis",
+          "background_role": "bgColor-neutral-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.3,
+          "apca": -81.7,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1009
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-open-emphasis",
+          "background_role": "bgColor-open-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.63,
+          "apca": -77.2,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1630
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-severe-emphasis",
+          "background_role": "bgColor-severe-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.65,
+          "apca": -77.1,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1011
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-sponsors-emphasis",
+          "background_role": "bgColor-sponsors-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.57,
+          "apca": -76.6,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1013
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-closed-emphasis",
+          "background_role": "bgColor-closed-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.6,
+          "apca": -76,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1624
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-draft-emphasis",
+          "background_role": "bgColor-draft-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.3,
+          "apca": -81.7,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1626
+          }
+        },
+        {
+          "text": "--fgColor-onEmphasis",
+          "background": "--bgColor-upsell-emphasis",
+          "background_role": "bgColor-upsell-emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.6,
+          "apca": -77,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1806
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1632
+          }
+        },
+        {
+          "text": "--fgColor-onInverse",
+          "background": "--bgColor-inverse",
+          "background_role": "bgColor-inverse",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 20.53,
+          "apca": 106,
+          "text_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1807
+          },
+          "background_source": {
+            "file": "@primer/primitives@11.10.0/dist/css/functional/themes/dark.css",
+            "line": 1629
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz",
+    "companion_packages": [
+      {
+        "name": "@primer/primitives",
+        "version": "11.10.0",
+        "published": "2026-07-30T21:14:34.004Z"
+      }
+    ]
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "Details",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "Banner",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "Button",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "Card",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "Autocomplete",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Header": {
+        "component": "Header",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "Label",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Link": {
+        "component": "Link",
+        "docs": [],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "List",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "Dialog",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Progress indicator": {
+        "component": "Timeline",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Radio button": {
+        "component": "Radio",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "Select",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "Spinner",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Stack": {
+        "component": "Stack",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "Table",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "docs": [
+          "packages/react/src/experimental/Tabs/README.mdx"
+        ],
+        "lifecycle": "experimental"
+      },
+      "Text input": {
+        "component": "TextInput",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Textarea": {
+        "component": "Textarea",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tree view": {
+        "component": "TreeView",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "docs": [],
+        "lifecycle": null
+      }
+    },
+    "covered": 33,
+    "with_page": 1,
+    "lifecycle": 1,
+    "tree_paths": 9448,
+    "source": "https://github.com/primer/react/tree/29cb99fe85301967df277f33abc03d5e5cdb9b97"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }

@@ -36,13 +36,34 @@
   "D6": {
     "level": "none",
     "files": [],
-    "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd"
+    "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd",
+    "hand_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": "records",
+      "evidence": [
+        "https://github.com/CMSgov/design-system/discussions/categories/rfcs"
+      ],
+      "note": "Discussions category \"RFCs\"; examples #3642, #3453, #3525. Whether each RFC records a decision with rationale is for the reviewer to open."
+    },
+    "site_check": {
+      "confirmed": false,
+      "seen": "2026-11-13",
+      "proposed_level": null,
+      "evidence": [],
+      "note": "Looked at https://design.cms.gov/ (sitemap and navigation) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
+    }
   },
   "review": [
     "A2: tool declared, but CI may run it through a generic test command; read the workflow before scoring",
     "D4: none in the repository files; release notes may live in GitHub releases or the documentation site, check there for 18.2.0",
     "D6: only directory and file names were checked; look for a decision log in the documentation site",
-    "C: matched by name only; check that each component is stable and documented before scoring"
+    "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
+    "C: 14 of 20 covered components have a page in the repository files (0 with a lifecycle word such as labs or deprecated in the path); the others are unread, not undocumented, because their documentation may live in a separate repository or the documentation site",
+    "C: matched by name only; check that each component is stable and documented before scoring",
+    "A3: 9 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
+    "E4: no localisation page in the repository files but 12 locale bundle file(s) in the package; the documentation site may have one, so this is unread, not zero",
+    "A1: no system-level text/page-background token pair in the 2 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
   ],
   "D4": {
     "level": "none",
@@ -300,5 +321,242 @@
     },
     "names_seen": 251,
     "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz"
+  },
+  "A3": {
+    "components": {
+      "button": {
+        "docs": [
+          "packages/docs/content/components/button.mdx"
+        ],
+        "guidance": true
+      },
+      "checkbox": {
+        "docs": [
+          "packages/docs/content/components/checkbox.mdx"
+        ],
+        "guidance": true
+      },
+      "modal": {
+        "docs": [
+          "packages/docs/content/components/modal-dialog.mdx"
+        ],
+        "guidance": true
+      },
+      "tabs": {
+        "docs": [
+          "packages/docs/content/components/tabs.mdx"
+        ],
+        "guidance": true
+      },
+      "select": {
+        "docs": [
+          "packages/docs/content/components/dropdown.mdx"
+        ],
+        "guidance": true
+      },
+      "tooltip": {
+        "docs": [
+          "packages/docs/content/components/tooltip.mdx"
+        ],
+        "guidance": true
+      },
+      "accordion": {
+        "docs": [
+          "packages/docs/content/components/accordion.mdx"
+        ],
+        "guidance": true
+      },
+      "text-input": {
+        "docs": [
+          "packages/docs/content/components/date-field/multi-input-date-field.mdx",
+          "packages/docs/content/components/date-field/single-input-date-field.mdx",
+          "packages/docs/content/components/text-field/label-masked-field.mdx",
+          "packages/docs/content/components/text-field/masked-field.mdx",
+          "packages/docs/content/components/text-field/text-field.mdx"
+        ],
+        "guidance": true
+      },
+      "table": {
+        "docs": [
+          "packages/docs/content/components/table.mdx",
+          "packages/docs/content/patterns/html-table.mdx"
+        ],
+        "guidance": true
+      },
+      "toast": {
+        "docs": [],
+        "guidance": null
+      }
+    },
+    "read": 9,
+    "with_guidance": 9,
+    "unread": [
+      "toast"
+    ],
+    "pages_in_repo": 15,
+    "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd"
+  },
+  "E4_read": {
+    "level": null,
+    "pages": [],
+    "bundles": 12,
+    "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd"
+  },
+  "A1": {
+    "measurable": false,
+    "css_files": 2,
+    "light": null,
+    "dark": null,
+    "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz"
+  },
+  "C_docs": {
+    "pages": {
+      "Accordion": {
+        "component": "Accordion",
+        "docs": [
+          "packages/docs/content/components/accordion.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Alert": {
+        "component": "Alert",
+        "docs": [
+          "packages/docs/content/components/alert.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "docs": [
+          "packages/docs/content/components/badge.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Button": {
+        "component": "Button",
+        "docs": [
+          "packages/docs/content/components/button.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Card": {
+        "component": "Card",
+        "docs": [
+          "packages/docs/content/components/card.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Combobox": {
+        "component": "Autocomplete",
+        "docs": [
+          "packages/docs/content/components/autocomplete.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Date input": {
+        "component": "DateInput",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "docs": [
+          "packages/docs/content/components/drawer.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Dropdown menu": {
+        "component": "DropdownMenu",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Form": {
+        "component": "form",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Label": {
+        "component": "Label",
+        "docs": [
+          "packages/docs/content/components/label.mdx"
+        ],
+        "lifecycle": null
+      },
+      "List": {
+        "component": "List",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Modal": {
+        "component": "Dialog",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "docs": [
+          "packages/docs/content/components/pagination.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Select": {
+        "component": "Dropdown",
+        "docs": [
+          "packages/docs/content/components/dropdown.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Spinner": {
+        "component": "Spinner",
+        "docs": [
+          "packages/docs/content/components/spinner.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Table": {
+        "component": "Table",
+        "docs": [
+          "packages/docs/content/components/table.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "docs": [
+          "packages/docs/content/components/tabs.mdx"
+        ],
+        "lifecycle": null
+      },
+      "Text input": {
+        "component": "TextInput",
+        "docs": [],
+        "lifecycle": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "docs": [
+          "packages/docs/content/components/tooltip.mdx"
+        ],
+        "lifecycle": null
+      }
+    },
+    "covered": 20,
+    "with_page": 14,
+    "lifecycle": 0,
+    "tree_paths": 6370,
+    "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd"
+  },
+  "B3_brands": {
+    "package": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    },
+    "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz",
+    "repo": {
+      "names": [],
+      "count": 0,
+      "candidate": false
+    }
   }
 }
