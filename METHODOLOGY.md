@@ -450,6 +450,22 @@ together, the whole group is re-measured.
   `--warning`, `--danger`) and their `-foreground` tones, which HeroUI names as
   pairs, are not measured. If HeroUI publishes a pair table, it replaces this
   reading (`declared_via: docs`).
+- A1 reads MUI from `@mui/material@9.5.0` (newest stable on the capture day, the
+  main package): `styles/createPalette.js` (default text and background for light
+  and dark, and the six default intents) and `colors/*.js` (the scales those
+  defaults point at). They are compiled JavaScript read as text, never run. MUI
+  publishes no pair table, so the pairs come from this reading of its names, which
+  is ours: `text.primary`, `text.secondary` and the `main` of `primary`,
+  `secondary`, `error`, `info`, `success` and `warning` on `background.default`
+  (page) and `background.paper` (surface), in light and in dark. The translucent
+  text (`rgba(0, 0, 0, 0.87)` and `0.6` in light, `0.7` in dark) is composited on
+  the background before measuring. `text.disabled`, icons, dividers and the
+  `contrastText` of filled intents (computed by `getContrastText` with a threshold
+  of 3, not 4.5) are not measured, so buttons are not covered. In both modes
+  `background.default` and `background.paper` have the same value, so each ratio
+  repeats and weighs twice in the mean. Only the default theme is read; a project
+  that calls `createTheme` with its own palette is not seen. If MUI publishes a
+  pair table, it replaces this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
