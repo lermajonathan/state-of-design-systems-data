@@ -389,11 +389,282 @@
     "source": "https://github.com/primefaces/primereact/tree/5cd9b145ce7d8b498e745002624ba958f307897e"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 0,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz"
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 9.32,
+      "pairs": [
+        {
+          "text": "text.color",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.35,
+          "apca": 94,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.color",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.35,
+          "apca": 94,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverColor",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.62,
+          "apca": 101.4,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverColor",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.62,
+          "apca": 101.4,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.mutedColor",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.75,
+          "apca": 73,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.mutedColor",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.75,
+          "apca": 73,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverMutedColor",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.57,
+          "apca": 86.3,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverMutedColor",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.57,
+          "apca": 86.3,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 14.41,
+      "pairs": [
+        {
+          "text": "text.color",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.89,
+          "apca": -107.8,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.color",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.71,
+          "apca": -106.7,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverColor",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.89,
+          "apca": -107.8,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverColor",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.71,
+          "apca": -106.7,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.mutedColor",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.76,
+          "apca": -51.6,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.mutedColor",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.91,
+          "apca": -50.6,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverMutedColor",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.46,
+          "apca": -80.6,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverMutedColor",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.98,
+          "apca": -79.5,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz",
+    "companion_packages": [
+      {
+        "name": "@primeuix/themes",
+        "version": "3.1.1",
+        "published": "2026-11-11T15:34:02.028Z"
+      }
+    ]
   },
   "C_docs": {
     "pages": {
