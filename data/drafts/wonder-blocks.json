@@ -323,11 +323,242 @@
     "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
   },
   "A1": {
-    "measurable": false,
+    "measurable": true,
     "css_files": 1,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz"
+    "light": {
+      "mean_ratio": 8.64,
+      "pairs": [
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-strong",
+          "background": "--wb-semanticColor-core-background-base-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.51,
+          "apca": 102.5,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 89
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 63
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-strong",
+          "background": "--wb-semanticColor-core-background-base-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.6,
+          "apca": 98.2,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 89
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 62
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-default",
+          "background": "--wb-semanticColor-core-background-base-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.19,
+          "apca": 80.9,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 88
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 63
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-default",
+          "background": "--wb-semanticColor-core-background-base-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.82,
+          "apca": 76.7,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 88
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 62
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-instructive-default",
+          "background": "--wb-semanticColor-core-background-base-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.02,
+          "apca": 73.9,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 85
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 63
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-instructive-default",
+          "background": "--wb-semanticColor-core-background-base-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.72,
+          "apca": 69.6,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 85
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 62
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 9.8,
+      "pairs": [
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-strong",
+          "background": "--wb-semanticColor-core-background-base-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.93,
+          "apca": -93.1,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 662
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 636
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-strong",
+          "background": "--wb-semanticColor-core-background-base-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.45,
+          "apca": -95.2,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 662
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 635
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-default",
+          "background": "--wb-semanticColor-core-background-base-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.34,
+          "apca": -72.1,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 661
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 636
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-default",
+          "background": "--wb-semanticColor-core-background-base-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.16,
+          "apca": -74.2,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 661
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 635
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-instructive-default",
+          "background": "--wb-semanticColor-core-background-base-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.52,
+          "apca": -38,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 658
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 636
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-instructive-default",
+          "background": "--wb-semanticColor-core-background-base-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.4,
+          "apca": -40.2,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 658
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 635
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz",
+    "companion_packages": [
+      {
+        "name": "@khanacademy/wonder-blocks-tokens",
+        "version": "18.1.0",
+        "published": "2026-10-21T23:00:29.456Z"
+      }
+    ]
   },
   "C_docs": {
     "pages": {

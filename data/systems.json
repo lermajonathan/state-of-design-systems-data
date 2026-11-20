@@ -261,12 +261,13 @@
       "maintainer": "Khan Academy",
       "repository": "https://github.com/Khan/wonder-blocks",
       "packages": [
-        "@khanacademy/wonder-blocks-*"
+        "@khanacademy/wonder-blocks-*",
+        "@khanacademy/wonder-blocks-tokens"
       ],
       "main_package": "@khanacademy/wonder-blocks-button",
       "head_seen": "8a9b4c1 2026-11-10",
       "npm_latest_seen": "button 11.7.13 2026-10-21",
-      "note": "one npm package per component"
+      "note": "one npm package per component; the exact name of the tokens package (already covered by the wildcard) was added so A1 can find the colours (decision 84)"
     },
     {
       "id": "pajamas",
