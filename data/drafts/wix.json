@@ -326,11 +326,88 @@
     "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 61,
-    "light": null,
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 13.54,
+      "pairs": [
+        {
+          "text": "--wds-color-text-standard-primary",
+          "background": "--wds-color-fill-surface-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.97,
+          "apca": 105.7,
+          "text_source": {
+            "file": "dist/statics/tokens-default.global.css",
+            "line": 2
+          },
+          "background_source": {
+            "file": "dist/statics/tokens-default.global.css",
+            "line": 2
+          }
+        },
+        {
+          "text": "--wds-color-text-standard-primary",
+          "background": "--wds-color-fill-surface-standard",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.4,
+          "apca": 96.3,
+          "text_source": {
+            "file": "dist/statics/tokens-default.global.css",
+            "line": 2
+          },
+          "background_source": {
+            "file": "dist/statics/tokens-default.global.css",
+            "line": 2
+          }
+        },
+        {
+          "text": "--wds-color-text-standard-secondary",
+          "background": "--wds-color-fill-surface-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.98,
+          "apca": 90.6,
+          "text_source": {
+            "file": "dist/statics/tokens-default.global.css",
+            "line": 2
+          },
+          "background_source": {
+            "file": "dist/statics/tokens-default.global.css",
+            "line": 2
+          }
+        },
+        {
+          "text": "--wds-color-text-standard-secondary",
+          "background": "--wds-color-fill-surface-standard",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.82,
+          "apca": 81.3,
+          "text_source": {
+            "file": "dist/statics/tokens-default.global.css",
+            "line": 2
+          },
+          "background_source": {
+            "file": "dist/statics/tokens-default.global.css",
+            "line": 2
+          }
+        }
+      ]
+    },
     "dark": null,
-    "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
+    "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+    "read_from": "@wix/design-system"
   },
   "B3_brands": {
     "package": {

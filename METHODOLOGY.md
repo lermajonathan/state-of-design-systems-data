@@ -570,6 +570,20 @@ together, the whole group is re-measured.
   is not paired because in dark it is a `color-mix()`, not a plain colour. The 15
   on/fill pairs weigh more in the mean than the 6 page-text pairs. If Web Awesome
   publishes a pair table, it replaces this reading (`declared_via: docs`).
+- A1 reads Wix Design System from `@wix/design-system@1.350.0` (published on the
+  capture day), the main package, file `dist/statics/tokens-default.global.css`:
+  the default public theme, one minified `:root, .wds-tokens{...}` rule of custom
+  properties with `var()` references, parsed as text. The default theme has no
+  dark version (the dark themes, `bm-dark` and `odeditor-dark`, belong to Wix
+  products), so only light is measured and dark stays null, like CMS, Orbit and
+  GCDS. The other themes (`studio`, `wixel`, `bm-*`, `odeditor*`) are not read.
+  Wix publishes no pair table, so the pairs come from this reading, which is
+  ours: `text-standard-primary` and `text-standard-secondary` on
+  `fill-surface-default` (page) and `fill-surface-standard` (surface). The status
+  text tokens (`text-primary`, `destructive`, `success`, `warning`, `urgent`), the
+  `-light` text, disabled text and placeholder text are not paired: Wix uses the
+  status colours for icons and fills, and on white several fall under 4.5. If Wix
+  publishes a pair table, it replaces this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
