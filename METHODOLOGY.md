@@ -426,6 +426,17 @@ together, the whole group is re-measured.
   tone and the neutral, risk and assistance tones (severity and data
   visualization) are not paired. If EUI publishes a pair table, it replaces this
   reading (`declared_via: docs`).
+- A1 reads GC Design System from `@gcds-core/tokens@1.6.0` (newest stable on the
+  capture day, in the package list), file `build/web/css/global/color.css`: plain
+  CSS custom properties on `:root`, parsed as text. It ships one light theme and
+  no dark theme, so dark is not read. GCDS publishes no pair table, so the pairs
+  come from this reading of its names, which is ours: `--gcds-text-primary`,
+  `--gcds-text-secondary`, `--gcds-danger-text`, `--gcds-link-default`,
+  `--gcds-link-hover` and `--gcds-link-visited` on `--gcds-bg-white` (page) and
+  `--gcds-bg-light` (surface). The light-on-dark tones (`text-light`,
+  `link-light`), `disabled-text`, the focus and active tones and the dark and
+  primary backgrounds are not paired. If GCDS publishes a pair table, it replaces
+  this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
