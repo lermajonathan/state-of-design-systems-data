@@ -338,9 +338,229 @@
     "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 57,
-    "light": null,
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 8.25,
+      "pairs": [
+        {
+          "text": "--gcds-text-primary",
+          "background": "--gcds-bg-white",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.63,
+          "apca": 98.7,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 26
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 12
+          }
+        },
+        {
+          "text": "--gcds-text-primary",
+          "background": "--gcds-bg-light",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.28,
+          "apca": 90.9,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 26
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 10
+          }
+        },
+        {
+          "text": "--gcds-text-secondary",
+          "background": "--gcds-bg-white",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7,
+          "apca": 84.3,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 27
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 12
+          }
+        },
+        {
+          "text": "--gcds-text-secondary",
+          "background": "--gcds-bg-light",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.25,
+          "apca": 76.5,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 27
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 10
+          }
+        },
+        {
+          "text": "--gcds-danger-text",
+          "background": "--gcds-bg-white",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.78,
+          "apca": 81.5,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 15
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 12
+          }
+        },
+        {
+          "text": "--gcds-danger-text",
+          "background": "--gcds-bg-light",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.06,
+          "apca": 73.8,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 15
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 10
+          }
+        },
+        {
+          "text": "--gcds-link-default",
+          "background": "--gcds-bg-white",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.16,
+          "apca": 90.8,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 21
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 12
+          }
+        },
+        {
+          "text": "--gcds-link-default",
+          "background": "--gcds-bg-light",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.18,
+          "apca": 83.1,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 21
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 10
+          }
+        },
+        {
+          "text": "--gcds-link-hover",
+          "background": "--gcds-bg-white",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.98,
+          "apca": 78.9,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 22
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 12
+          }
+        },
+        {
+          "text": "--gcds-link-hover",
+          "background": "--gcds-bg-light",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.34,
+          "apca": 71.1,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 22
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 10
+          }
+        },
+        {
+          "text": "--gcds-link-visited",
+          "background": "--gcds-bg-white",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.77,
+          "apca": 94.2,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 24
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 12
+          }
+        },
+        {
+          "text": "--gcds-link-visited",
+          "background": "--gcds-bg-light",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.62,
+          "apca": 86.5,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 24
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 10
+          }
+        }
+      ]
+    },
     "dark": null,
     "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz",
     "companion_packages": [
