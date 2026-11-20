@@ -448,11 +448,278 @@
     "source": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d"
   },
   "A1": {
-    "measurable": false,
+    "measurable": true,
     "css_files": 1,
-    "light": null,
+    "light": {
+      "mean_ratio": 7.37,
+      "pairs": [
+        {
+          "text": "textPrimaryForeground",
+          "background": "paletteWhite",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.44,
+          "apca": 101.2,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textPrimaryForeground",
+          "background": "paletteCloudLight",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.44,
+          "apca": 96.3,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textSecondaryForeground",
+          "background": "paletteWhite",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.62,
+          "apca": 82.7,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textSecondaryForeground",
+          "background": "paletteCloudLight",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.16,
+          "apca": 77.8,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textInfoForeground",
+          "background": "paletteWhite",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.05,
+          "apca": 74.2,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textInfoForeground",
+          "background": "paletteCloudLight",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.71,
+          "apca": 69.3,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textSuccessForeground",
+          "background": "paletteWhite",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.67,
+          "apca": 71.8,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textSuccessForeground",
+          "background": "paletteCloudLight",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.34,
+          "apca": 66.8,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textWarningForeground",
+          "background": "paletteWhite",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.5,
+          "apca": 70.8,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textWarningForeground",
+          "background": "paletteCloudLight",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.19,
+          "apca": 65.8,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textCriticalForeground",
+          "background": "paletteWhite",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.35,
+          "apca": 74.5,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textCriticalForeground",
+          "background": "paletteCloudLight",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.98,
+          "apca": 69.6,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textLinkPrimaryForeground",
+          "background": "paletteWhite",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.01,
+          "apca": 79.5,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textLinkPrimaryForeground",
+          "background": "paletteCloudLight",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.6,
+          "apca": 74.6,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textLinkSecondaryForeground",
+          "background": "paletteWhite",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.44,
+          "apca": 101.2,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        },
+        {
+          "text": "textLinkSecondaryForeground",
+          "background": "paletteCloudLight",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.44,
+          "apca": 96.3,
+          "text_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          },
+          "background_source": {
+            "file": "@kiwicom/orbit-design-tokens@11.0.0/dist/index.js"
+          }
+        }
+      ]
+    },
     "dark": null,
-    "source": "https://registry.npmjs.org/@kiwicom/orbit-components/-/orbit-components-27.7.0.tgz"
+    "source": "https://registry.npmjs.org/@kiwicom/orbit-components/-/orbit-components-27.7.0.tgz",
+    "companion_packages": [
+      {
+        "name": "@kiwicom/orbit-design-tokens",
+        "version": "11.0.0",
+        "published": "2025-08-14T08:59:56.024Z"
+      }
+    ]
   },
   "B5": {
     "level": "generated",

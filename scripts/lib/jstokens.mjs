@@ -10,6 +10,7 @@ import { measureBaseWebThemes } from './baseweb.mjs';
 import { measureBlueprintThemes } from './blueprint.mjs';
 import { measureChakraThemes } from './chakra.mjs';
 import { measureMuiThemes } from './mui.mjs';
+import { measureOrbitTheme } from './orbit.mjs';
 import { measureClarityThemes } from './clarity.mjs';
 import { measureCloudscapeThemes } from './cloudscape.mjs';
 import { measureCmsTheme } from './cms.mjs';
@@ -147,6 +148,7 @@ export const THEME_OBJECTS = {
   cms: { kind: 'cms', package: '@cmsgov/design-system', files: /^dist\/css\/core-theme\.css$/ },
   cloudscape: { kind: 'cloudscape', package: '@cloudscape-design/design-tokens', files: /^index-visual-refresh\.json$/ },
   clarity: { kind: 'clarity', package: '@cds/core', files: /^styles\/(?:module\.tokens|theme\.dark)\.css$/ },
+  orbit: { kind: 'orbit', package: '@kiwicom/orbit-design-tokens', files: /^dist\/index\.js$/ },
   mui: { kind: 'mui', package: '@mui/material', files: /^(?:styles\/createPalette|colors\/(?:common|blue|purple|red|orange|lightBlue|green))\.js$/ },
   chakra: { kind: 'chakra', package: '@chakra-ui/react', files: /^dist\/esm\/theme\/(?:semantic-)?tokens\/colors\.js$/ },
   blueprint: { kind: 'blueprint', package: '@blueprintjs/core', files: /^lib\/css\/blueprint-design-tokens\.css$/ },
@@ -156,5 +158,5 @@ export const THEME_OBJECTS = {
   'fluent-2': { kind: 'fluent', package: '@fluentui/tokens', pin: '1.0.0-alpha.24', files: /^lib\/(?:global\/(?:colors|brandColors)|alias\/(?:light|dark)Color)\.js$/, brand: 'brandWeb' },
 };
 
-const MEASURERS = { fluent: measureFluentThemes, atlassian: measureAtlassianThemes, govuk: measureGovukTheme, spectrum: measureSpectrumThemes, uswds: measureUswdsTheme, utrecht: measureUtrechtThemes, agds: measureAgdsTheme, baseweb: measureBaseWebThemes, blueprint: measureBlueprintThemes, chakra: measureChakraThemes, mui: measureMuiThemes, clarity: measureClarityThemes, cloudscape: measureCloudscapeThemes, cms: measureCmsTheme, gcds: measureGcdsTheme, heroui: measureHerouiThemes, dsfr: measureDsfrThemes, eui: measureEuiThemes, constants: measureThemeObjects };
+const MEASURERS = { fluent: measureFluentThemes, atlassian: measureAtlassianThemes, govuk: measureGovukTheme, spectrum: measureSpectrumThemes, uswds: measureUswdsTheme, utrecht: measureUtrechtThemes, agds: measureAgdsTheme, baseweb: measureBaseWebThemes, blueprint: measureBlueprintThemes, chakra: measureChakraThemes, mui: measureMuiThemes, orbit: measureOrbitTheme, clarity: measureClarityThemes, cloudscape: measureCloudscapeThemes, cms: measureCmsTheme, gcds: measureGcdsTheme, heroui: measureHerouiThemes, dsfr: measureDsfrThemes, eui: measureEuiThemes, constants: measureThemeObjects };
 export const measureThemeFiles = (files, config) => MEASURERS[config.kind](files, config);
