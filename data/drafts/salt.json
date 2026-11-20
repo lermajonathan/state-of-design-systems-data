@@ -416,10 +416,162 @@
     "source": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 7,
-    "light": null,
-    "dark": null,
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 11.07,
+      "pairs": [
+        {
+          "text": "--salt-content-primary-foreground",
+          "background": "--salt-container-primary-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.09,
+          "apca": 104.8,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1896
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1878
+          }
+        },
+        {
+          "text": "--salt-content-primary-foreground",
+          "background": "--salt-container-secondary-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.38,
+          "apca": 93.9,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1896
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1880
+          }
+        },
+        {
+          "text": "--salt-content-secondary-foreground",
+          "background": "--salt-container-primary-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.84,
+          "apca": 79.2,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1898
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1878
+          }
+        },
+        {
+          "text": "--salt-content-secondary-foreground",
+          "background": "--salt-container-secondary-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.96,
+          "apca": 68.3,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1898
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1880
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 10.62,
+      "pairs": [
+        {
+          "text": "--salt-content-primary-foreground",
+          "background": "--salt-container-primary-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.35,
+          "apca": -105,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1896
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1878
+          }
+        },
+        {
+          "text": "--salt-content-primary-foreground",
+          "background": "--salt-container-secondary-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.01,
+          "apca": -102.5,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1896
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1880
+          }
+        },
+        {
+          "text": "--salt-content-secondary-foreground",
+          "background": "--salt-container-primary-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.64,
+          "apca": -60.5,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1898
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1878
+          }
+        },
+        {
+          "text": "--salt-content-secondary-foreground",
+          "background": "--salt-container-secondary-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.48,
+          "apca": -58.1,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1898
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1880
+          }
+        }
+      ]
+    },
     "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz",
     "companion_packages": [
       {

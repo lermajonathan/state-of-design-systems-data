@@ -527,6 +527,20 @@ together, the whole group is re-measured.
   describes the neutral and the default accent, not every theme a site can
   configure. If Radix publishes a pair table, it replaces this reading
   (`declared_via: docs`).
+- A1 reads Salt from `@salt-ds/theme@1.48.0` (newest stable on the capture day),
+  file `css/theme.css`, the default theme (`theme-next.css` is not read). The main
+  package, `@salt-ds/core`, carries no colour values; the theme package is already
+  in Salt's package list, so no exception is needed (the companion-package rule
+  applies). The file is plain CSS parsed as text: primitives are `r, g, b` triples
+  used as `rgb(var(--salt-color-*-rgb))`, palette tokens are set per mode under
+  `.salt-theme[data-mode=light]` and `[data-mode=dark]`, and the system tokens
+  under `.salt-theme` point at them with `var()`. Salt publishes no pair table, so
+  the pairs come from this reading, which is ours: `content-primary-foreground`
+  and `content-secondary-foreground` on `container-primary-background` (page) and
+  `container-secondary-background` (surface). The status text tokens
+  (`status-*-foreground-informative`) are not paired, so Salt's status text is not
+  measured. If Salt publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
