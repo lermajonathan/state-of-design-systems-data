@@ -375,6 +375,19 @@ together, the whole group is re-measured.
   light, black in dark: text on filled backgrounds) and the status tones are not
   paired. If Clarity publishes a pair table, it replaces this reading
   (`declared_via: docs`).
+- A1 reads Cloudscape from `@cloudscape-design/design-tokens@3.0.117` (newest
+  stable on the capture day, a listed companion package), file
+  `index-visual-refresh.json`, parsed as JSON data: each token has a `light` and a
+  `dark` value. Cloudscape publishes no pair table, so the pairs come from this
+  reading of its names, which is ours: `color-text-body-default`, `-body-secondary`,
+  `-heading-default`, `-heading-secondary`, `-link-default` and
+  `-status-error|success|warning|info|inactive` on `color-background-layout-main`.
+  The surface tokens (`color-background-container-content`, `-container-header`,
+  `-input-default`) have exactly the same value as the layout background in both
+  modes, so they are not paired again; the form is page only, not page and
+  surface. Component tokens (buttons, badges, dropdowns...) and the contexts that
+  override tokens inside alerts and flashbars are not paired. If Cloudscape
+  publishes a pair table, it replaces this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the

@@ -445,11 +445,346 @@
     "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 243,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz"
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 8.78,
+      "pairs": [
+        {
+          "text": "color-text-body-default",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.49,
+          "apca": 105.1,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-body-secondary",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.44,
+          "apca": 91.9,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-heading-default",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.49,
+          "apca": 105.1,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-heading-secondary",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.44,
+          "apca": 91.9,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-link-default",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.97,
+          "apca": 73.5,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-error",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.23,
+          "apca": 73,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-success",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.08,
+          "apca": 74.4,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-warning",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.12,
+          "apca": 80.3,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-info",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.97,
+          "apca": 73.5,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-inactive",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.56,
+          "apca": 77.8,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 8.75,
+      "pairs": [
+        {
+          "text": "color-text-body-default",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.98,
+          "apca": -70.8,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-body-secondary",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.98,
+          "apca": -70.8,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-heading-default",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.27,
+          "apca": -93.4,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-heading-secondary",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.86,
+          "apca": -51.7,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-link-default",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.43,
+          "apca": -55.9,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-error",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.71,
+          "apca": -51.4,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-success",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.27,
+          "apca": -48.3,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-warning",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.68,
+          "apca": -80.4,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-info",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.43,
+          "apca": -55.9,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-inactive",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.86,
+          "apca": -51.7,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz",
+    "companion_packages": [
+      {
+        "name": "@cloudscape-design/design-tokens",
+        "version": "3.0.117",
+        "published": "2026-10-28T16:31:38.195Z"
+      }
+    ]
   },
   "C_docs": {
     "pages": {
