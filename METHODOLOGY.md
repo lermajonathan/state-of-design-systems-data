@@ -359,6 +359,22 @@ together, the whole group is re-measured.
   the coloured backgrounds (`bg.error`...). In light, `bg` and `bg.panel` are both
   white, so each ratio repeats and weighs twice in the mean. If Chakra publishes a
   pair table, it replaces this reading (`declared_via: docs`).
+- A1 reads Clarity from `@cds/core@6.17.0` (newest stable on the capture day),
+  files `styles/module.tokens.css` (light, `:root`) and `styles/theme.dark.css`
+  (dark, `[cds-theme~=dark]`), plain CSS custom properties read as text. The main
+  package, `@clr/angular@18.5.0`, ships no CSS: its styles come from `@clr/ui`
+  (a peer dependency that is not in the package list), so A1 reads the listed
+  package that carries the same colour tokens. The companion-package rule
+  (a name with `tokens`, `primitives`, `theme` or `css`) is extended to this one
+  package. `@cds/core` is older (February 2026) than the Angular package
+  (November 2026): the values that were compared match, but not all were. Clarity
+  publishes no pair table, so the pairs come from this reading of its names,
+  which is ours: `alias-typography-color-200`, `-300`, `-400`, `-450`, `-500` and
+  `alias-typography-link-color` on `alias-object-container-background` (surface)
+  and `alias-object-app-background` (page). `alias-typography-color-100` (white in
+  light, black in dark: text on filled backgrounds) and the status tones are not
+  paired. If Clarity publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
