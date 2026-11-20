@@ -541,6 +541,21 @@ together, the whole group is re-measured.
   (`status-*-foreground-informative`) are not paired, so Salt's status text is not
   measured. If Salt publishes a pair table, it replaces this reading
   (`declared_via: docs`).
+- A1 reads shadcn/ui from the repository, not from a package. The main package,
+  `shadcn@4.23.0`, is only the CLI and carries no semantic colour values (just
+  Tailwind's palette), so the file `apps/v4/registry/themes.ts` is read at the
+  pinned commit (`dd41d19`). This is an exception to «the packages listed for each
+  system», of source this time (like HeroUI, EUI and PrimeReact, which were
+  exceptions of package). The file is TypeScript parsed as text, never run, and
+  only the `neutral` theme, the default base colour, is read; `globals.css` in the
+  same repository is the theme of the documentation site and is not used.
+  shadcn names its pairs `X-foreground` on `X`, so the pairs come from the names:
+  `foreground` on `background`, and `card`, `popover`, `primary`, `secondary`,
+  `muted` and `accent` with their `-foreground`. `destructive` has no foreground
+  token and is not paired. Stone, zinc, mauve, olive, mist and taupe are other
+  base colours a user can choose and are not measured, so the result describes the
+  default, not every shadcn project. If shadcn publishes a pair table, it replaces
+  this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the

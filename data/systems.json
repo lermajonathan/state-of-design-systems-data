@@ -509,7 +509,7 @@
       "main_package": "shadcn",
       "head_seen": "dd41d19 2026-11-11",
       "npm_latest_seen": "4.23.0 2026-10-27",
-      "note": "distributed as copied source through a CLI, not as a component package"
+      "note": "distributed as copied source through a CLI, not as a component package; A1 colours read from apps/v4/registry/themes.ts of the pinned commit because the CLI package carries none (decision 81)"
     },
     {
       "id": "mantine",
