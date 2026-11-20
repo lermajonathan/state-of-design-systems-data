@@ -347,6 +347,18 @@ together, the whole group is re-measured.
   `intent-*-foreground` on `intent-*-rest` (text on filled intents), are not
   paired. If Blueprint publishes a pair table, it replaces this reading
   (`declared_via: docs`).
+- A1 reads Chakra from `@chakra-ui/react@3.38.0` (newest stable on the capture
+  day, the main package), files `dist/esm/theme/tokens/colors.js` (colour scale)
+  and `dist/esm/theme/semantic-tokens/colors.js` (semantic `fg.*` and `bg.*` with
+  `_light` and `_dark` values that point at the scale). They are JavaScript object
+  literals, turned into JSON and parsed as data, never run. Chakra publishes no
+  pair table, so the pairs come from this reading of its names, which is ours:
+  `fg`, `fg.muted`, `fg.error`, `fg.warning`, `fg.success` and `fg.info` on `bg`
+  (page) and `bg.panel` (surface), in light and in dark. `fg.subtle`, which Chakra
+  designs as low-emphasis text, and `fg.inverted` are not paired, and neither are
+  the coloured backgrounds (`bg.error`...). In light, `bg` and `bg.panel` are both
+  white, so each ratio repeats and weighs twice in the mean. If Chakra publishes a
+  pair table, it replaces this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
