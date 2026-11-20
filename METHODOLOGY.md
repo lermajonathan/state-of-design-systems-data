@@ -388,6 +388,15 @@ together, the whole group is re-measured.
   surface. Component tokens (buttons, badges, dropdowns...) and the contexts that
   override tokens inside alerts and flashbars are not paired. If Cloudscape
   publishes a pair table, it replaces this reading (`declared_via: docs`).
+- A1 reads CMS from `@cmsgov/design-system@18.2.0` (newest stable on the capture
+  day, the main package), file `dist/css/core-theme.css`, plain CSS custom
+  properties on `:root` read as text. CMS ships one light theme and no dark theme,
+  so there is no dark reading. CMS publishes no pair table, so the pairs come from
+  this reading of its names, which is ours: `--color-base`, `--color-muted` and
+  `--link__color` on `--color-background`. The inverse family (`--color-base-inverse`,
+  `--color-muted-inverse` on `--color-background-inverse`), the status colours
+  (`--color-error`, `--color-success`) and the component tokens are not paired. If
+  CMS publishes a pair table, it replaces this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
