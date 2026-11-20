@@ -482,6 +482,20 @@ together, the whole group is re-measured.
   helper) are not paired. The two success and warning results on
   `paletteCloudLight` depend on that reading of the page. If Orbit publishes a
   pair table, it replaces this reading (`declared_via: docs`).
+- A1 reads Pajamas from `@gitlab/ui@140.0.2` (newest stable on the capture day,
+  the main package; Pajamas has no public repository the audit can reach), files
+  `src/tokens/build/css/tokens.css` (light) and `tokens.dark.css` (dark): plain CSS
+  custom properties with `var()` references, parsed as text, each file resolved on
+  its own. The generic name derivation does not apply because the names put the
+  role before the kind (`--gl-text-color-default`). Pajamas publishes no pair
+  table, so the pairs come from this reading of its names, which is ours: the
+  seven text tokens `--gl-text-color-default`, `-subtle`, `-strong`, `-link`,
+  `-warning`, `-danger` and `-success` on `--gl-background-color-default` (page)
+  and `--gl-background-color-subtle` (surface), in light and in dark. Disabled and
+  heading text, the overlay and section backgrounds are not paired, and neither are
+  the `feedback-*` and `status-*` tokens, which Pajamas does pair by name (text on
+  its own background) but which are state tokens, not page text. If Pajamas
+  publishes a pair table, it replaces this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
