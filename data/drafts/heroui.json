@@ -460,11 +460,170 @@
     "source": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2"
   },
   "A1": {
-    "measurable": false,
+    "measurable": true,
     "css_files": 1,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@heroui/react/-/react-3.2.7.tgz"
+    "light": {
+      "mean_ratio": 10.81,
+      "pairs": [
+        {
+          "text": "--foreground",
+          "background": "--background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.25,
+          "apca": 98.6,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 69
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 68
+          }
+        },
+        {
+          "text": "--foreground",
+          "background": "--surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.71,
+          "apca": 104.5,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 69
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 72
+          }
+        },
+        {
+          "text": "--muted",
+          "background": "--background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.43,
+          "apca": 67.6,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 85
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 68
+          }
+        },
+        {
+          "text": "--muted",
+          "background": "--surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.83,
+          "apca": 73.5,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 85
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 72
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 12.88,
+      "pairs": [
+        {
+          "text": "--foreground",
+          "background": "--background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.79,
+          "apca": -105.9,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 201
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 200
+          }
+        },
+        {
+          "text": "--foreground",
+          "background": "--surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.27,
+          "apca": -104.8,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 201
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 204
+          }
+        },
+        {
+          "text": "--muted",
+          "background": "--background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.72,
+          "apca": -50.6,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 217
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 200
+          }
+        },
+        {
+          "text": "--muted",
+          "background": "--surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.73,
+          "apca": -49.5,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 217
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 204
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@heroui/react/-/react-3.2.7.tgz",
+    "companion_packages": [
+      {
+        "name": "@heroui/styles",
+        "version": "3.2.7",
+        "published": "2026-10-28T19:34:50.875Z"
+      }
+    ]
   },
   "E5_site": {
     "checked": "2026-11-13",

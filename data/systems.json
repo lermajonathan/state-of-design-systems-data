@@ -546,12 +546,13 @@
       "maintainer": "HeroUI Inc.",
       "repository": "https://github.com/heroui-inc/heroui",
       "packages": [
-        "@heroui/react"
+        "@heroui/react",
+        "@heroui/styles"
       ],
       "main_package": "@heroui/react",
       "head_seen": "8037a01 2026-11-09",
       "npm_latest_seen": "3.2.7 2026-10-28",
-      "note": ""
+      "note": "@heroui/styles (exact dependency of the main package) added for A1 only (decision 74)"
     },
     {
       "id": "primereact",
