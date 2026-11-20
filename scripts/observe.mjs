@@ -250,6 +250,23 @@ function companionTokenFiles(capture, system) {
   return found;
 }
 
+// Files of the pinned commit whose path matches `pattern`, fetched without the rest of the tree's blobs.
+function repoFiles(capture, pattern) {
+  const dir = `${root}.cache/${capture.id}-repofiles`;
+  rmSync(dir, { recursive: true, force: true });
+  mkdirSync(dir, { recursive: true });
+  run('git', ['init', '-q'], dir);
+  run('git', ['config', 'gc.auto', '0'], dir);
+  run('git', ['config', 'maintenance.auto', 'false'], dir);
+  run('git', ['remote', 'add', 'origin', capture.repository], dir);
+  run('git', ['fetch', '-q', '--depth=1', '--filter=blob:none', 'origin', capture.commit], dir);
+  const wanted = run('git', ['ls-tree', '-r', '--name-only', 'FETCH_HEAD'], dir).split('\n').filter((p) => p && pattern.test(p));
+  if (wanted.length > 0) run('git', ['checkout', '-q', 'FETCH_HEAD', '--', ...wanted], dir);
+  const files = wanted.filter((p) => existsSync(`${dir}/${p}`)).map((p) => ({ path: p, text: readFileSync(`${dir}/${p}`, 'utf8') }));
+  rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 });
+  return files;
+}
+
 function draftContrast(capture) {
   const system = list.systems ? list.systems.find((x) => x.id === capture.id) : list.find((x) => x.id === capture.id);
   const dir = unpackTarball(capture);
@@ -259,6 +276,12 @@ function draftContrast(capture) {
   const base = { measurable: mainResult.measurable, css_files: own.length, light: trim(mainResult.light), dark: trim(mainResult.dark), source: capture.sources.tarball };
   if (mainResult.measurable) return { A1: base };
   const themes = THEME_OBJECTS[system.id];
+  if (themes?.source === 'repo') {
+    // The package carries no colours (shadcn is only a CLI): the values are in a file of the repository at the pinned commit, read as text (DECISIONES.md n.º 81).
+    const files = repoFiles(capture, themes.files);
+    const result = measureThemeFiles(files, themes);
+    return { A1: { ...base, measurable: result.measurable, css_files: files.length, light: trim(result.light), dark: trim(result.dark), read_from: `${capture.repository}/tree/${capture.commit}` } };
+  }
   if (themes && themes.package === system.main_package) {
     // The values are SCSS settings inside the main package itself (GOV.UK, USWDS): read as text, never compiled.
     const scss = readText(dir, walk(dir)).filter((f) => themes.files.test(f.path));
