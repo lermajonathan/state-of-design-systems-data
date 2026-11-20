@@ -403,11 +403,70 @@
     "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 2,
-    "light": null,
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 9.05,
+      "pairs": [
+        {
+          "text": "--color-base",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.13,
+          "apca": 102,
+          "text_source": {
+            "file": "dist/css/core-theme.css",
+            "line": 48
+          },
+          "background_source": {
+            "file": "dist/css/core-theme.css",
+            "line": 46
+          }
+        },
+        {
+          "text": "--color-muted",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.89,
+          "apca": 83.9,
+          "text_source": {
+            "file": "dist/css/core-theme.css",
+            "line": 69
+          },
+          "background_source": {
+            "file": "dist/css/core-theme.css",
+            "line": 46
+          }
+        },
+        {
+          "text": "--link__color",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.13,
+          "apca": 74.7,
+          "text_source": {
+            "file": "dist/css/core-theme.css",
+            "line": 401
+          },
+          "background_source": {
+            "file": "dist/css/core-theme.css",
+            "line": 46
+          }
+        }
+      ]
+    },
     "dark": null,
-    "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz"
+    "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz",
+    "read_from": "@cmsgov/design-system"
   },
   "C_docs": {
     "pages": {
