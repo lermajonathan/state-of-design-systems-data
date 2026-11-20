@@ -451,11 +451,776 @@
     "source": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 62,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz"
+    "measurable": true,
+    "css_files": 7,
+    "light": {
+      "mean_ratio": 7.73,
+      "pairs": [
+        {
+          "text": "--wa-color-text-normal",
+          "background": "--wa-color-surface-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.79,
+          "apca": 103.7,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 21
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 17
+          }
+        },
+        {
+          "text": "--wa-color-text-normal",
+          "background": "--wa-color-surface-raised",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.79,
+          "apca": 103.7,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 21
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 16
+          }
+        },
+        {
+          "text": "--wa-color-text-quiet",
+          "background": "--wa-color-surface-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.06,
+          "apca": 84.5,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 22
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 17
+          }
+        },
+        {
+          "text": "--wa-color-text-quiet",
+          "background": "--wa-color-surface-raised",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.06,
+          "apca": 84.5,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 22
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 16
+          }
+        },
+        {
+          "text": "--wa-color-text-link",
+          "background": "--wa-color-surface-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7,
+          "apca": 83.4,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 23
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 17
+          }
+        },
+        {
+          "text": "--wa-color-text-link",
+          "background": "--wa-color-surface-raised",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7,
+          "apca": 83.4,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 23
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 16
+          }
+        },
+        {
+          "text": "--wa-color-brand-on-quiet",
+          "background": "--wa-color-brand-fill-quiet",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.23,
+          "apca": 75.4,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 45
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--wa-color-brand-on-normal",
+          "background": "--wa-color-brand-fill-normal",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.62,
+          "apca": 76.1,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 46
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 40
+          }
+        },
+        {
+          "text": "--wa-color-brand-on-loud",
+          "background": "--wa-color-brand-fill-loud",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.59,
+          "apca": -76.5,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 47
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 41
+          }
+        },
+        {
+          "text": "--wa-color-success-on-quiet",
+          "background": "--wa-color-success-fill-quiet",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.33,
+          "apca": 76.7,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 55
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 49
+          }
+        },
+        {
+          "text": "--wa-color-success-on-normal",
+          "background": "--wa-color-success-fill-normal",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.65,
+          "apca": 76.9,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 56
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 50
+          }
+        },
+        {
+          "text": "--wa-color-success-on-loud",
+          "background": "--wa-color-success-fill-loud",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.57,
+          "apca": -76.6,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 57
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 51
+          }
+        },
+        {
+          "text": "--wa-color-warning-on-quiet",
+          "background": "--wa-color-warning-fill-quiet",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.32,
+          "apca": 76.6,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 65
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 59
+          }
+        },
+        {
+          "text": "--wa-color-warning-on-normal",
+          "background": "--wa-color-warning-fill-normal",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.61,
+          "apca": 76.7,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 66
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 60
+          }
+        },
+        {
+          "text": "--wa-color-warning-on-loud",
+          "background": "--wa-color-warning-fill-loud",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.58,
+          "apca": -76.8,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 67
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 61
+          }
+        },
+        {
+          "text": "--wa-color-danger-on-quiet",
+          "background": "--wa-color-danger-fill-quiet",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.35,
+          "apca": 74.9,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 75
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 69
+          }
+        },
+        {
+          "text": "--wa-color-danger-on-normal",
+          "background": "--wa-color-danger-fill-normal",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.57,
+          "apca": 75.3,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 76
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 70
+          }
+        },
+        {
+          "text": "--wa-color-danger-on-loud",
+          "background": "--wa-color-danger-fill-loud",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.59,
+          "apca": -75.8,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 77
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 71
+          }
+        },
+        {
+          "text": "--wa-color-neutral-on-quiet",
+          "background": "--wa-color-neutral-fill-quiet",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.3,
+          "apca": 76.7,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 85
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 79
+          }
+        },
+        {
+          "text": "--wa-color-neutral-on-normal",
+          "background": "--wa-color-neutral-fill-normal",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.54,
+          "apca": 76.7,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 86
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 80
+          }
+        },
+        {
+          "text": "--wa-color-neutral-on-loud",
+          "background": "--wa-color-neutral-fill-loud",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.73,
+          "apca": -102.2,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 87
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 81
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 7.12,
+      "pairs": [
+        {
+          "text": "--wa-color-text-normal",
+          "background": "--wa-color-surface-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.68,
+          "apca": -98.7,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 105
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 101
+          }
+        },
+        {
+          "text": "--wa-color-text-normal",
+          "background": "--wa-color-surface-raised",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.98,
+          "apca": -97.5,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 105
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 100
+          }
+        },
+        {
+          "text": "--wa-color-text-quiet",
+          "background": "--wa-color-surface-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.2,
+          "apca": -44.3,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 106
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 101
+          }
+        },
+        {
+          "text": "--wa-color-text-quiet",
+          "background": "--wa-color-surface-raised",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.56,
+          "apca": -43.1,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 106
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 100
+          }
+        },
+        {
+          "text": "--wa-color-text-link",
+          "background": "--wa-color-surface-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.51,
+          "apca": -58.5,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 107
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 101
+          }
+        },
+        {
+          "text": "--wa-color-text-link",
+          "background": "--wa-color-surface-raised",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.64,
+          "apca": -57.3,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 107
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 100
+          }
+        },
+        {
+          "text": "--wa-color-brand-on-quiet",
+          "background": "--wa-color-brand-fill-quiet",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.57,
+          "apca": -43.4,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 129
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 123
+          }
+        },
+        {
+          "text": "--wa-color-brand-on-normal",
+          "background": "--wa-color-brand-fill-normal",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.82,
+          "apca": -52.8,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 130
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 124
+          }
+        },
+        {
+          "text": "--wa-color-brand-on-loud",
+          "background": "--wa-color-brand-fill-loud",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.59,
+          "apca": -76.5,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 131
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 125
+          }
+        },
+        {
+          "text": "--wa-color-success-on-quiet",
+          "background": "--wa-color-success-fill-quiet",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.57,
+          "apca": -43.9,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 139
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 133
+          }
+        },
+        {
+          "text": "--wa-color-success-on-normal",
+          "background": "--wa-color-success-fill-normal",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.8,
+          "apca": -53.1,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 140
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 134
+          }
+        },
+        {
+          "text": "--wa-color-success-on-loud",
+          "background": "--wa-color-success-fill-loud",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.57,
+          "apca": -76.6,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 141
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 135
+          }
+        },
+        {
+          "text": "--wa-color-warning-on-quiet",
+          "background": "--wa-color-warning-fill-quiet",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.54,
+          "apca": -43.4,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 149
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 143
+          }
+        },
+        {
+          "text": "--wa-color-warning-on-normal",
+          "background": "--wa-color-warning-fill-normal",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.77,
+          "apca": -52.9,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 150
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 144
+          }
+        },
+        {
+          "text": "--wa-color-warning-on-loud",
+          "background": "--wa-color-warning-fill-loud",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.58,
+          "apca": -76.8,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 151
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 145
+          }
+        },
+        {
+          "text": "--wa-color-danger-on-quiet",
+          "background": "--wa-color-danger-fill-quiet",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.55,
+          "apca": -43.3,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 159
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 153
+          }
+        },
+        {
+          "text": "--wa-color-danger-on-normal",
+          "background": "--wa-color-danger-fill-normal",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.76,
+          "apca": -52.4,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 160
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 154
+          }
+        },
+        {
+          "text": "--wa-color-danger-on-loud",
+          "background": "--wa-color-danger-fill-loud",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.59,
+          "apca": -75.8,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 161
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 155
+          }
+        },
+        {
+          "text": "--wa-color-neutral-on-quiet",
+          "background": "--wa-color-neutral-fill-quiet",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.56,
+          "apca": -43.1,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 169
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 163
+          }
+        },
+        {
+          "text": "--wa-color-neutral-on-normal",
+          "background": "--wa-color-neutral-fill-normal",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": -52.8,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 170
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 164
+          }
+        },
+        {
+          "text": "--wa-color-neutral-on-loud",
+          "background": "--wa-color-neutral-fill-loud",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.86,
+          "apca": 89.9,
+          "text_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 171
+          },
+          "background_source": {
+            "file": "dist/styles/themes/default.css",
+            "line": 165
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+    "read_from": "@awesome.me/webawesome"
   },
   "E5_site": {
     "checked": "2026-11-13",

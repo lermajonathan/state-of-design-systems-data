@@ -556,6 +556,20 @@ together, the whole group is re-measured.
   base colours a user can choose and are not measured, so the result describes the
   default, not every shadcn project. If shadcn publishes a pair table, it replaces
   this reading (`declared_via: docs`).
+- A1 reads Web Awesome from `@awesome.me/webawesome@3.14.0` (newest stable on the
+  capture day), the main package: `dist/styles/themes/default.css` (a light and a
+  dark block, told apart by their `color-scheme`), `dist/styles/color/palettes/default.css`
+  and `dist/styles/color/variants/` for brand, neutral, success, warning and danger
+  (only the default `:where(:root)` selector). They are plain CSS custom properties
+  parsed as text, with `var()` chains and the `white` literal resolved and comments
+  dropped. The `awesome` and `shoelace` themes and the other palettes and variants
+  are not read, so a site that switches variant or palette gets other values.
+  The pairs come from the names: `text-normal`, `text-quiet` and `text-link` on
+  `surface-default` (page) and `surface-raised` (surface), and `X-on-K` on `X-fill-K`
+  for the five variants and the three emphases (quiet, normal, loud). `surface-lowered`
+  is not paired because in dark it is a `color-mix()`, not a plain colour. The 15
+  on/fill pairs weigh more in the mean than the 6 page-text pairs. If Web Awesome
+  publishes a pair table, it replaces this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
