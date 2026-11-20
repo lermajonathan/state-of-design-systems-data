@@ -9,6 +9,7 @@ import { measureAgdsTheme } from './agds.mjs';
 import { measureBaseWebThemes } from './baseweb.mjs';
 import { measureBlueprintThemes } from './blueprint.mjs';
 import { measureChakraThemes } from './chakra.mjs';
+import { measureClarityThemes } from './clarity.mjs';
 
 /** `export const name = 'value'` lines as name to value. Comments, imports and non-string exports are ignored. */
 export function parseExportedColors(text) {
@@ -132,6 +133,7 @@ export const THEME_OBJECTS = {
   spectrum: { kind: 'spectrum', package: '@adobe/spectrum-tokens', files: /^dist\/json\/variables\.json$/ },
   govuk: { kind: 'govuk', package: 'govuk-frontend', files: /^dist\/govuk\/settings\/_colours-(?:palette--internal|functional)\.scss$/ },
   uswds: { kind: 'uswds', package: '@uswds/uswds', files: /^packages\/uswds-core\/src\/styles\/(?:settings\/_settings-color|tokens\/color\/_[\w-]+)\.scss$/ },
+  clarity: { kind: 'clarity', package: '@cds/core', files: /^styles\/(?:module\.tokens|theme\.dark)\.css$/ },
   chakra: { kind: 'chakra', package: '@chakra-ui/react', files: /^dist\/esm\/theme\/(?:semantic-)?tokens\/colors\.js$/ },
   blueprint: { kind: 'blueprint', package: '@blueprintjs/core', files: /^lib\/css\/blueprint-design-tokens\.css$/ },
   'base-web': { kind: 'baseweb', package: 'baseui', files: /^(?:tokens\/color-primitive-tokens|themes\/(?:light|dark)-theme\/color-(?:foundation|semantic)-tokens)\.js$/ },
@@ -140,5 +142,5 @@ export const THEME_OBJECTS = {
   'fluent-2': { kind: 'fluent', package: '@fluentui/tokens', pin: '1.0.0-alpha.24', files: /^lib\/(?:global\/(?:colors|brandColors)|alias\/(?:light|dark)Color)\.js$/, brand: 'brandWeb' },
 };
 
-const MEASURERS = { fluent: measureFluentThemes, atlassian: measureAtlassianThemes, govuk: measureGovukTheme, spectrum: measureSpectrumThemes, uswds: measureUswdsTheme, utrecht: measureUtrechtThemes, agds: measureAgdsTheme, baseweb: measureBaseWebThemes, blueprint: measureBlueprintThemes, chakra: measureChakraThemes, constants: measureThemeObjects };
+const MEASURERS = { fluent: measureFluentThemes, atlassian: measureAtlassianThemes, govuk: measureGovukTheme, spectrum: measureSpectrumThemes, uswds: measureUswdsTheme, utrecht: measureUtrechtThemes, agds: measureAgdsTheme, baseweb: measureBaseWebThemes, blueprint: measureBlueprintThemes, chakra: measureChakraThemes, clarity: measureClarityThemes, constants: measureThemeObjects };
 export const measureThemeFiles = (files, config) => MEASURERS[config.kind](files, config);

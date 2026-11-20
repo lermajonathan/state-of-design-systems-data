@@ -229,7 +229,7 @@ function draftTokenSource(capture, draft) {
 // Companion token packages are pinned to the newest stable version published on or before the capture day (DECISIONES.md n.º 52).
 function companionTokenFiles(capture, system) {
   const found = [];
-  for (const name of system.packages.filter((n) => n !== system.main_package && isTokenPackage(n))) {
+  for (const name of system.packages.filter((n) => n !== system.main_package && (isTokenPackage(n) || THEME_OBJECTS[system.id]?.package === n))) {
     try {
       const doc = JSON.parse(run('curl', ['-sS', '--fail', `https://registry.npmjs.org/${name.replace('/', '%2f')}`]));
       const exception = THEME_OBJECTS[system.id]?.package === name ? THEME_OBJECTS[system.id].pin : null;
