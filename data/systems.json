@@ -217,12 +217,13 @@
       "maintainer": "Elastic",
       "repository": "https://github.com/elastic/eui",
       "packages": [
-        "@elastic/eui"
+        "@elastic/eui",
+        "@elastic/eui-theme-borealis"
       ],
       "main_package": "@elastic/eui",
       "head_seen": "08ad013 2026-11-12",
       "npm_latest_seen": "123.4.0 2026-11-09",
-      "note": ""
+      "note": "@elastic/eui-theme-borealis (exact dependency of the main package) added for A1 only (decision 72)"
     },
     {
       "id": "patternfly",

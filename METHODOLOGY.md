@@ -411,6 +411,21 @@ together, the whole group is re-measured.
   `background-contrast-grey` are not paired. `title-grey` and `label-grey` have the
   same value, so that ratio repeats. If DSFR publishes a pair table, it replaces
   this reading (`declared_via: docs`).
+- A1 reads EUI from `@elastic/eui-theme-borealis@8.2.0` (newest stable on the
+  capture day), files `lib/eui_theme_borealis_light.json` and
+  `lib/eui_theme_borealis_dark.json`, one flat JSON object of theme variables each,
+  parsed as data. The main package, `@elastic/eui@123.4.0`, carries no colour
+  values and declares Borealis, the default theme, as an exact dependency
+  (`8.2.0`); it was not in the package list and was added for A1 only, which is an
+  exception to «the packages listed for each system» (like Spectrum and Fluent 2,
+  both in Limits). EUI publishes no pair table, so the pairs come from this
+  reading of its names, which is ours: `euiColorTextParagraph`, `-Heading`,
+  `-Subdued`, `-Primary`, `-Accent`, `-Success`, `-Warning`, `-Danger` and
+  `euiLinkColor` on `euiPageBackgroundColor` (page) and
+  `euiColorBackgroundBasePlain` (surface), in light and in dark. The disabled
+  tone and the neutral, risk and assistance tones (severity and data
+  visualization) are not paired. If EUI publishes a pair table, it replaces this
+  reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
