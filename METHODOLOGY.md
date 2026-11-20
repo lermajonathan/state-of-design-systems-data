@@ -230,6 +230,19 @@ together, the whole group is re-measured.
   Disabled and placeholder text are left out. `textOnColor` on `supportError`
   is not used: in the dark theme that colour is meant for text and not as a fill.
   If Carbon publishes a pair table, it replaces this reading (`declared_via: docs`).
+- A1 reads Fluent 2 from `@fluentui/tokens`, the package that holds the values
+  of `webLightTheme` and `webDarkTheme`. It has no stable release, so it is
+  pinned to `1.0.0-alpha.24`, the exact version the stable
+  `@fluentui/react-theme@9.2.2` depends on. This is the only package in A1 that
+  is not the newest stable version on the capture day. The files are read as
+  text, not run. Pairs come from Fluent's token names, our reading and not a
+  Fluent table, on base tokens only (no Hover, Pressed, Selected or Disabled):
+  `colorNeutralForeground1`, `2`, `3` and `colorBrandForegroundLink` on
+  `colorNeutralBackground1` and `2`; `colorNeutralForegroundOnBrand` on
+  `colorBrandBackground`; `colorNeutralForegroundInverted` on
+  `colorNeutralBackgroundInverted`. Teams and high-contrast themes are other
+  themes. If Fluent publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the

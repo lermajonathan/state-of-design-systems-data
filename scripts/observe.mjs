@@ -16,7 +16,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { measureContrastFiles, isDefaultThemeFile } from './lib/tokens.mjs';
-import { measureThemeObjects, THEME_OBJECTS } from './lib/jstokens.mjs';
+import { measureThemeFiles, THEME_OBJECTS } from './lib/jstokens.mjs';
 import { isTokenPackage, stableVersionOnOrBefore } from './lib/registry.mjs';
 import { A3_COMPONENTS, detectComponentDocs, detectBrands, CHANGELOG_FILE, detectA11yCi, detectA11yDocs, detectLocalisation, detectChangelog, detectContributing, detectDecisionRecords, detectLogicalProperties, detectMediaFeatures, detectTokenFacts, detectTokenSource, TOKEN_FILE, TOKEN_BUILD_FILE } from './lib/detect.mjs';
 import { candidateMapping, coverage, normalise } from './lib/coverage.mjs';
@@ -232,7 +232,8 @@ function companionTokenFiles(capture, system) {
   for (const name of system.packages.filter((n) => n !== system.main_package && isTokenPackage(n))) {
     try {
       const doc = JSON.parse(run('curl', ['-sS', '--fail', `https://registry.npmjs.org/${name.replace('/', '%2f')}`]));
-      const pin = stableVersionOnOrBefore(doc.time, capture.captured);
+      const exception = THEME_OBJECTS[system.id]?.package === name ? THEME_OBJECTS[system.id].pin : null;
+      const pin = exception ? { version: exception, published: doc.time[exception] } : stableVersionOnOrBefore(doc.time, capture.captured);
       if (!pin) continue;
       const dir = `${root}.cache/${capture.id}/companion-${name.replace(/\W+/g, '_')}`;
       mkdirSync(`${dir}/package`, { recursive: true });
@@ -261,7 +262,7 @@ function draftContrast(capture) {
   const files = companions.flatMap((c) => c.files);
   if (files.length === 0) return { A1: base };
   const themes = THEME_OBJECTS[system.id];
-  const result = themes ? measureThemeObjects(files, themes) : measureContrastFiles(files);
+  const result = themes ? measureThemeFiles(files, themes) : measureContrastFiles(files);
   return { A1: { ...base, measurable: result.measurable, css_files: files.length, light: trim(result.light), dark: trim(result.dark),
     companion_packages: companions.map((c) => ({ name: c.name, version: c.version, published: c.published })) } };
 }
