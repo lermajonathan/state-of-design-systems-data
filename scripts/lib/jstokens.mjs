@@ -1,6 +1,7 @@
 // A1: contrast of colour pairs read from theme files that export plain constants (Carbon: `export const textPrimary = '#161616'`).
 // The pair rule is read from Carbon's own token names and is documented in METHODOLOGY (Limits). Nothing here scores.
 import { measureMode } from './tokens.mjs';
+import { measureAtlassianThemes } from './atlassian.mjs';
 
 /** `export const name = 'value'` lines as name to value. Comments, imports and non-string exports are ignored. */
 export function parseExportedColors(text) {
@@ -120,7 +121,9 @@ export function measureFluentThemes(files, { brand }) {
  */
 export const THEME_OBJECTS = {
   carbon: { kind: 'constants', package: '@carbon/themes', files: /^js\/generated\/themes\/(?:white|g10|g90|g100)\.js$/, light: 'white', dark: 'g100' },
+  atlassian: { kind: 'atlassian', package: '@atlaskit/tokens', files: /^dist\/esm\/artifacts\/tokens-raw\/atlassian-(?:light|dark)\.js$/, light: 'atlassian-light', dark: 'atlassian-dark' },
   'fluent-2': { kind: 'fluent', package: '@fluentui/tokens', pin: '1.0.0-alpha.24', files: /^lib\/(?:global\/(?:colors|brandColors)|alias\/(?:light|dark)Color)\.js$/, brand: 'brandWeb' },
 };
 
-export const measureThemeFiles = (files, config) => (config.kind === 'fluent' ? measureFluentThemes(files, config) : measureThemeObjects(files, config));
+const MEASURERS = { fluent: measureFluentThemes, atlassian: measureAtlassianThemes, constants: measureThemeObjects };
+export const measureThemeFiles = (files, config) => MEASURERS[config.kind](files, config);

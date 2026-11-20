@@ -243,6 +243,20 @@ together, the whole group is re-measured.
   `colorNeutralBackgroundInverted`. Teams and high-contrast themes are other
   themes. If Fluent publishes a pair table, it replaces this reading
   (`declared_via: docs`).
+- A1 reads Atlassian from `@atlaskit/tokens` (newest stable version on the
+  capture day), in `dist/esm/artifacts/tokens-raw/atlassian-light.js` and
+  `atlassian-dark.js`. Each file is a JSON array of resolved tokens; it is parsed
+  as data, not run. Increased-contrast, legacy, future and brand-refresh themes
+  are other themes. Atlassian does not publish a pair table (its
+  `*-token-value-for-contrast-check.js` files list seven tokens for custom
+  themes and are not used), so the pairs come from this reading of its token
+  names, which is ours: `color.text`, `color.text.subtle`, `color.text.subtlest`,
+  `color.text.danger` and `color.link` on `elevation.surface` and
+  `elevation.surface.raised`; `color.text.inverse` on `color.background.brand.bold`.
+  Disabled text and the sunken and overlay surfaces are left out. In the light
+  theme the page and raised surfaces are both white, so those pairs repeat the
+  same ratio. If Atlassian publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
