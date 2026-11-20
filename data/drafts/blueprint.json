@@ -456,11 +456,236 @@
     "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 4,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz"
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 6.52,
+      "pairs": [
+        {
+          "text": "--bp-typography-color-default-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.2,
+          "apca": 103.2,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 181
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 142
+          }
+        },
+        {
+          "text": "--bp-typography-color-muted",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.41,
+          "apca": 77,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 180
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 142
+          }
+        },
+        {
+          "text": "--bp-typography-color-primary-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.72,
+          "apca": 72.3,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 185
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 142
+          }
+        },
+        {
+          "text": "--bp-typography-color-success-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.62,
+          "apca": 71.7,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 189
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 142
+          }
+        },
+        {
+          "text": "--bp-typography-color-warning-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.46,
+          "apca": 61.8,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 193
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 142
+          }
+        },
+        {
+          "text": "--bp-typography-color-danger-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.7,
+          "apca": 71.6,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 197
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 142
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 4.75,
+      "pairs": [
+        {
+          "text": "--bp-typography-color-default-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.91,
+          "apca": -55.3,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 243
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 239
+          }
+        },
+        {
+          "text": "--bp-typography-color-muted",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.41,
+          "apca": -24,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 180
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 239
+          }
+        },
+        {
+          "text": "--bp-typography-color-primary-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.91,
+          "apca": -28.6,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 185
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 239
+          }
+        },
+        {
+          "text": "--bp-typography-color-success-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.99,
+          "apca": -29.2,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 189
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 239
+          }
+        },
+        {
+          "text": "--bp-typography-color-warning-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.33,
+          "apca": -39.2,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 193
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 239
+          }
+        },
+        {
+          "text": "--bp-typography-color-danger-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.92,
+          "apca": -29.4,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 197
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 239
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz",
+    "read_from": "@blueprintjs/core"
   },
   "E5_site": {
     "checked": "2026-11-13",

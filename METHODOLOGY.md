@@ -331,6 +331,22 @@ together, the whole group is re-measured.
   brand pairs (`brandContentOn*` on `brandBackground*`) and the inverse pairs are
   not paired. If Base Web publishes a pair table, it replaces this reading
   (`declared_via: docs`).
+- A1 reads Blueprint from `@blueprintjs/core@6.22.0` (newest stable on the
+  capture day, the main package), file `lib/css/blueprint-design-tokens.css`,
+  plain CSS custom properties read as text. Light is `:root`; dark is
+  `[data-bp-color-scheme=dark], .bp6-dark`, which redefines only the default
+  surface and the default text tone, so the other tones keep their light value in
+  dark. The `@supports (color: oklch(from ...))` blocks recompute some colours
+  with relative colour syntax, which this reading does not evaluate: those
+  declarations are not plain colours and are left out, so the plain value stands
+  (a browser with that support may show slightly different colours). Blueprint
+  publishes no pair table, so the pairs come from this reading of its names,
+  which is ours: `typography-color-default-rest`, `-muted`, `-primary-rest`,
+  `-success-rest`, `-warning-rest` and `-danger-rest` on
+  `surface-background-color-default-rest`. Hover, active and disabled tones, and
+  `intent-*-foreground` on `intent-*-rest` (text on filled intents), are not
+  paired. If Blueprint publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
