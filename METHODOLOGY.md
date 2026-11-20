@@ -437,6 +437,19 @@ together, the whole group is re-measured.
   `link-light`), `disabled-text`, the focus and active tones and the dark and
   primary backgrounds are not paired. If GCDS publishes a pair table, it replaces
   this reading (`declared_via: docs`).
+- A1 reads HeroUI from `@heroui/styles@3.2.7` (newest stable on the capture day),
+  file `dist/themes/default/variables.css`: CSS custom properties in oklch, light
+  on `:root`/`.light` and dark on `.dark`, parsed as text; `color-mix()` tokens
+  (the `-soft` and `-hover` families) are not evaluated. The main package,
+  `@heroui/react@3.2.7`, carries no colour values and declares `@heroui/styles` as
+  an exact dependency; it was not in the package list and was added for A1 only,
+  an exception to «the packages listed for each system» (like EUI, Spectrum and
+  Fluent 2). HeroUI publishes no pair table, so the pairs come from this reading
+  of its names, which is ours: `--foreground` and `--muted` on `--background`
+  (page) and `--surface` (surface). The status fills (`--accent`, `--success`,
+  `--warning`, `--danger`) and their `-foreground` tones, which HeroUI names as
+  pairs, are not measured. If HeroUI publishes a pair table, it replaces this
+  reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
