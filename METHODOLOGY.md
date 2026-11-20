@@ -584,6 +584,21 @@ together, the whole group is re-measured.
   `-light` text, disabled text and placeholder text are not paired: Wix uses the
   status colours for icons and fills, and on white several fall under 4.5. If Wix
   publishes a pair table, it replaces this reading (`declared_via: docs`).
+- A1 reads Wonder Blocks from `@khanacademy/wonder-blocks-tokens@18.1.0` (newest
+  stable on the capture day), file `dist/css/vars.css`. The listed main package,
+  the button, carries no colours. This is not an exception of package: the list
+  already covered the tokens package with the wildcard `@khanacademy/wonder-blocks-*`,
+  and its exact name was added to `data/systems.json` only so the companion-package
+  rule finds it. The file has one block per theme with plain custom properties,
+  parsed as text: `default` is the light theme and `syl-dark` the dark one; the
+  `thunderblocks` theme is not read. Wonder Blocks publishes no pair table, so the
+  pairs come from this reading, which is ours: `core-foreground-neutral-strong`,
+  `-neutral-default` and `-instructive-default` on `core-background-base-default`
+  (page) and `-base-subtle` (surface). The `foreground-knockout` text on the filled
+  backgrounds, and the critical, success, warning and disabled text, are not
+  paired, so Wonder Blocks' text on filled buttons and banners is not measured.
+  If Wonder Blocks publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
