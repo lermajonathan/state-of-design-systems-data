@@ -397,6 +397,20 @@ together, the whole group is re-measured.
   `--color-muted-inverse` on `--color-background-inverse`), the status colours
   (`--color-error`, `--color-success`) and the component tokens are not paired. If
   CMS publishes a pair table, it replaces this reading (`declared_via: docs`).
+- A1 reads DSFR from `@gouvfr/dsfr@1.15.4` (newest stable on the capture day, the
+  main package), files `dist/core/core.css` (light, `:root`) and
+  `dist/scheme/scheme.css` (dark, `:root[data-fr-theme=dark]`), plain CSS custom
+  properties read as text. The semantic names (`--text-default-grey`,
+  `--background-default-grey`) are aliases of colour tokens (`--grey-1000-50`), and
+  the dark file redefines the colour tokens, not the aliases, so dark is read when
+  a pair token resolves to another value there. DSFR publishes no pair table, so
+  the pairs come from this reading of its names, which is ours: `text-default-grey`,
+  `-title-grey`, `-label-grey`, `-mention-grey`, `-action-high-blue-france` and
+  `text-default-error|success|info|warning` on `background-default-grey` (page)
+  and `background-alt-grey` (surface). Disabled text (`text-disabled-grey`) and
+  `background-contrast-grey` are not paired. `title-grey` and `label-grey` have the
+  same value, so that ratio repeats. If DSFR publishes a pair table, it replaces
+  this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
