@@ -281,6 +281,20 @@ together, the whole group is re-measured.
   the background `usa-dark-background` puts them on. It has one light theme, so
   there is no dark reading. If USWDS publishes a pair table, it replaces this
   reading (`declared_via: docs`).
+- A1 reads Spectrum from `@adobe/spectrum-tokens@15.7.0` (newest stable on the
+  capture day), file `dist/json/variables.json`, read as JSON data. Spectrum 2
+  (`@react-spectrum/s2`, the main package) imports its colours from that package
+  at build time but does not declare it as a dependency, and it was not in the
+  original package list: it was added for A1 only, which is an exception to
+  «the packages listed for each system». A token has a value per colour theme;
+  light and dark are read, the wireframe theme is not. Spectrum publishes no pair
+  table, so the pairs come from this reading of its token names, which is ours:
+  `heading-color`, `body-color`, `neutral-subdued-content-color-default`,
+  `accent-content-color-default` and `negative-content-color-default` on
+  `background-base-color` and `background-layer-1-color`. Content on filled
+  backgrounds (`white` on `accent-background-color-default`) is not paired,
+  because no token name states it. If Spectrum publishes a pair table, it
+  replaces this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the

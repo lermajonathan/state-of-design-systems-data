@@ -3,6 +3,7 @@
 import { measureMode } from './tokens.mjs';
 import { measureAtlassianThemes } from './atlassian.mjs';
 import { measureGovukTheme, measureUswdsTheme } from './scssthemes.mjs';
+import { measureSpectrumThemes } from './spectrum.mjs';
 
 /** `export const name = 'value'` lines as name to value. Comments, imports and non-string exports are ignored. */
 export function parseExportedColors(text) {
@@ -123,10 +124,11 @@ export function measureFluentThemes(files, { brand }) {
 export const THEME_OBJECTS = {
   carbon: { kind: 'constants', package: '@carbon/themes', files: /^js\/generated\/themes\/(?:white|g10|g90|g100)\.js$/, light: 'white', dark: 'g100' },
   atlassian: { kind: 'atlassian', package: '@atlaskit/tokens', files: /^dist\/esm\/artifacts\/tokens-raw\/atlassian-(?:light|dark)\.js$/, light: 'atlassian-light', dark: 'atlassian-dark' },
+  spectrum: { kind: 'spectrum', package: '@adobe/spectrum-tokens', files: /^dist\/json\/variables\.json$/ },
   govuk: { kind: 'govuk', package: 'govuk-frontend', files: /^dist\/govuk\/settings\/_colours-(?:palette--internal|functional)\.scss$/ },
   uswds: { kind: 'uswds', package: '@uswds/uswds', files: /^packages\/uswds-core\/src\/styles\/(?:settings\/_settings-color|tokens\/color\/_[\w-]+)\.scss$/ },
   'fluent-2': { kind: 'fluent', package: '@fluentui/tokens', pin: '1.0.0-alpha.24', files: /^lib\/(?:global\/(?:colors|brandColors)|alias\/(?:light|dark)Color)\.js$/, brand: 'brandWeb' },
 };
 
-const MEASURERS = { fluent: measureFluentThemes, atlassian: measureAtlassianThemes, govuk: measureGovukTheme, uswds: measureUswdsTheme, constants: measureThemeObjects };
+const MEASURERS = { fluent: measureFluentThemes, atlassian: measureAtlassianThemes, govuk: measureGovukTheme, spectrum: measureSpectrumThemes, uswds: measureUswdsTheme, constants: measureThemeObjects };
 export const measureThemeFiles = (files, config) => MEASURERS[config.kind](files, config);

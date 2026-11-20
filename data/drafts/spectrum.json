@@ -529,11 +529,346 @@
     "source": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 95,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@react-spectrum/s2/-/s2-1.8.2.tgz"
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 9.86,
+      "pairs": [
+        {
+          "text": "heading-color",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.58,
+          "apca": 105.2,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "heading-color",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.49,
+          "apca": 101,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "body-color",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.54,
+          "apca": 101.4,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "body-color",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.69,
+          "apca": 97.2,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "neutral-subdued-content-color-default",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.06,
+          "apca": 88,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "neutral-subdued-content-color-default",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.59,
+          "apca": 83.8,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "accent-content-color-default",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.81,
+          "apca": 72.7,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "accent-content-color-default",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.53,
+          "apca": 68.5,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "negative-content-color-default",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.8,
+          "apca": 71.8,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "negative-content-color-default",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.52,
+          "apca": 67.6,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 9.53,
+      "pairs": [
+        {
+          "text": "heading-color",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.86,
+          "apca": -98.8,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "heading-color",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.38,
+          "apca": -97.9,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "body-color",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.63,
+          "apca": -84.3,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "body-color",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.44,
+          "apca": -83.3,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "neutral-subdued-content-color-default",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.6,
+          "apca": -58.5,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "neutral-subdued-content-color-default",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.85,
+          "apca": -57.5,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "accent-content-color-default",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.37,
+          "apca": -38.9,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "accent-content-color-default",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.9,
+          "apca": -37.9,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "negative-content-color-default",
+          "background": "background-base-color",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.37,
+          "apca": -40.1,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        },
+        {
+          "text": "negative-content-color-default",
+          "background": "background-layer-1-color",
+          "background_role": "layer",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.9,
+          "apca": -39.1,
+          "text_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          },
+          "background_source": {
+            "file": "@adobe/spectrum-tokens@15.7.0/dist/json/variables.json"
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@react-spectrum/s2/-/s2-1.8.2.tgz",
+    "companion_packages": [
+      {
+        "name": "@adobe/spectrum-tokens",
+        "version": "15.7.0",
+        "published": "2026-11-11T19:59:29.984Z"
+      }
+    ]
   },
   "C_docs": {
     "pages": {
