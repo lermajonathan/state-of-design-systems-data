@@ -514,6 +514,19 @@ together, the whole group is re-measured.
   In light both backgrounds are white, so each ratio repeats and weighs twice in
   the mean. If PrimeReact publishes a pair table, it replaces this reading
   (`declared_via: docs`).
+- A1 reads Radix Themes from `@radix-ui/themes@3.3.0` (newest stable on the capture
+  day), the main package, files `tokens/colors/gray.css`, `tokens/colors/indigo.css`
+  and `tokens/base.css`. They are plain CSS custom properties parsed as text; only
+  the sRGB hex values are read, not the Display P3 copies or the alpha steps.
+  Radix publishes no pair table, so the pairs come from this reading, which is
+  ours: steps 11 and 12 of `gray` and of `indigo` (the default accent) on
+  `--color-background` (page) and `--color-panel-solid` (surface), which are
+  `gray-1` and `gray-2` in dark and both white in light. In light both backgrounds
+  are white, so each ratio repeats and weighs twice in the mean. Only gray and
+  indigo are read: the other 24 accent scales are not measured, so the result
+  describes the neutral and the default accent, not every theme a site can
+  configure. If Radix publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
