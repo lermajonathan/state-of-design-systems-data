@@ -304,8 +304,19 @@ together, the whole group is re-measured.
   `focus`, `active`, `visited`) on `document-background-color`. Component tokens
   (`heading-*`, `blockquote-content`, `code-block`, `mark`, `link-social`,
   buttons, alerts) are not paired, so NLDS is not read on its components. NLDS
-  publishes no pair table, so the token list is our reading of its names; if it
-  publishes one, it replaces this reading (`declared_via: docs`).
+  does publish a pair table, on its basis-tokens page (e.g. `color-default` on
+  `bg-default` at 4.5:1, `border-default` on `bg-default` at 3:1), but for the
+  `basis.color.<goal>.*` tokens, which `@utrecht/design-tokens@8.1.0` does not
+  contain (it defines `--utrecht-*` only). The table is therefore not applied: the
+  token list stays our reading of the Utrecht names (`declared_via: name`), and
+  mapping the table onto Utrecht names would be ours, not NLDS's.
+- A1 `declared_via: docs` is empty on 20 Nov 2026. A survey of the pages of 14
+  systems (Carbon, Paste, USWDS, GOV.UK, Gestalt, Primer, Atlassian, Spectrum,
+  Material 3, Salt, PatternFly, Lightning, DSFR and NLDS) found no table of
+  token pairs for the packages we measure: they give rules (USWDS grade gap,
+  DSFR index gap of 500), prose (Paste) or ratios per component and state
+  (DSFR), and NLDS's table covers tokens outside the measured package. The other
+  27 systems were not surveyed.
 - A1 reads AgDS from `@ag.ds-next/react@1.36.0` (newest stable on the capture
   day, the main package), file `src/core/goldTheme.ts`, its default theme (GOLD),
   read as text and never run. The `ag-branding` and `daff-branding` themes are
