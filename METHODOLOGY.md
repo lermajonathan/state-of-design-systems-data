@@ -306,6 +306,17 @@ together, the whole group is re-measured.
   buttons, alerts) are not paired, so NLDS is not read on its components. NLDS
   publishes no pair table, so the token list is our reading of its names; if it
   publishes one, it replaces this reading (`declared_via: docs`).
+- A1 reads AgDS from `@ag.ds-next/react@1.36.0` (newest stable on the capture
+  day, the main package), file `src/core/goldTheme.ts`, its default theme (GOLD),
+  read as text and never run. The `ag-branding` and `daff-branding` themes are
+  other brands and are not read here. The theme has `light*` and `dark*` colours
+  with semantic names. AgDS publishes no pair table, so the pairs come from this
+  reading of its names, which is ours: `ForegroundText`, `ForegroundMuted` and
+  `ForegroundAction` on `BackgroundBody` (page) and `BackgroundShade` (default
+  surface), in light and in dark. `BackgroundBodyAlt` and `BackgroundShadeAlt`
+  (alternative box backgrounds) and `ForegroundFocus` (a focus colour, not text)
+  are not paired. If AgDS publishes a pair table, it replaces this reading
+  (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the

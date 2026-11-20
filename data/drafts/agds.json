@@ -434,11 +434,236 @@
     "source": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 0,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz"
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 8.06,
+      "pairs": [
+        {
+          "text": "lightForegroundText",
+          "background": "lightBackgroundBody",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13,
+          "apca": 99.3,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 5
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 9
+          }
+        },
+        {
+          "text": "lightForegroundText",
+          "background": "lightBackgroundShade",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.93,
+          "apca": 93.3,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 5
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 10
+          }
+        },
+        {
+          "text": "lightForegroundMuted",
+          "background": "lightBackgroundBody",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.09,
+          "apca": 80.5,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 8
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 9
+          }
+        },
+        {
+          "text": "lightForegroundMuted",
+          "background": "lightBackgroundShade",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.59,
+          "apca": 74.5,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 8
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 10
+          }
+        },
+        {
+          "text": "lightForegroundAction",
+          "background": "lightBackgroundBody",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.14,
+          "apca": 80.1,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 6
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 9
+          }
+        },
+        {
+          "text": "lightForegroundAction",
+          "background": "lightBackgroundShade",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.63,
+          "apca": 74.1,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 6
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 10
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 6.17,
+      "pairs": [
+        {
+          "text": "darkForegroundText",
+          "background": "darkBackgroundBody",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.33,
+          "apca": -90,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 28
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 32
+          }
+        },
+        {
+          "text": "darkForegroundText",
+          "background": "darkBackgroundShade",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.1,
+          "apca": -95,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 28
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 33
+          }
+        },
+        {
+          "text": "darkForegroundMuted",
+          "background": "darkBackgroundBody",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.66,
+          "apca": -59.1,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 31
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 32
+          }
+        },
+        {
+          "text": "darkForegroundMuted",
+          "background": "darkBackgroundShade",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.79,
+          "apca": -64.1,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 31
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 33
+          }
+        },
+        {
+          "text": "darkForegroundAction",
+          "background": "darkBackgroundBody",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.53,
+          "apca": -57.7,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 29
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 32
+          }
+        },
+        {
+          "text": "darkForegroundAction",
+          "background": "darkBackgroundShade",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.62,
+          "apca": -62.7,
+          "text_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 29
+          },
+          "background_source": {
+            "file": "src/core/goldTheme.ts",
+            "line": 33
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz",
+    "read_from": "@ag.ds-next/react"
   },
   "C_docs": {
     "pages": {
