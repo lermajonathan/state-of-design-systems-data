@@ -479,11 +479,404 @@
     "source": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 0,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz"
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 7.23,
+      "pairs": [
+        {
+          "text": "fg",
+          "background": "bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.89,
+          "apca": 105.9,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg",
+          "background": "bg.panel",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.89,
+          "apca": 105.9,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.muted",
+          "background": "bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.72,
+          "apca": 86.9,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.muted",
+          "background": "bg.panel",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.72,
+          "apca": 86.9,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.error",
+          "background": "bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.76,
+          "apca": 63.8,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.error",
+          "background": "bg.panel",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.76,
+          "apca": 63.8,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.warning",
+          "background": "bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.55,
+          "apca": 62.1,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.warning",
+          "background": "bg.panel",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.55,
+          "apca": 62.1,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.success",
+          "background": "bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.29,
+          "apca": 59.7,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.success",
+          "background": "bg.panel",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.29,
+          "apca": 59.7,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.info",
+          "background": "bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.16,
+          "apca": 74.9,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.info",
+          "background": "bg.panel",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.16,
+          "apca": 74.9,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 11.73,
+      "pairs": [
+        {
+          "text": "fg",
+          "background": "bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.06,
+          "apca": -104.5,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg",
+          "background": "bg.panel",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.09,
+          "apca": -104.1,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.muted",
+          "background": "bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.76,
+          "apca": -51.6,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.muted",
+          "background": "bg.panel",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.36,
+          "apca": -51.2,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.error",
+          "background": "bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.19,
+          "apca": -49,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.error",
+          "background": "bg.panel",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.82,
+          "apca": -48.6,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.warning",
+          "background": "bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.79,
+          "apca": -72.9,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.warning",
+          "background": "bg.panel",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.19,
+          "apca": -72.5,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.success",
+          "background": "bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.16,
+          "apca": -84,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.success",
+          "background": "bg.panel",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.44,
+          "apca": -83.6,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.info",
+          "background": "bg",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.24,
+          "apca": -75,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        },
+        {
+          "text": "fg.info",
+          "background": "bg.panel",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.62,
+          "apca": -74.6,
+          "text_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          },
+          "background_source": {
+            "file": "dist/esm/theme/semantic-tokens/colors.js"
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz",
+    "read_from": "@chakra-ui/react"
   },
   "E5_site": {
     "checked": "2026-11-13",
