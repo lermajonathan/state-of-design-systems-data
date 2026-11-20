@@ -466,6 +466,22 @@ together, the whole group is re-measured.
   repeats and weighs twice in the mean. Only the default theme is read; a project
   that calls `createTheme` with its own palette is not seen. If MUI publishes a
   pair table, it replaces this reading (`declared_via: docs`).
+- A1 reads Orbit from `@kiwicom/orbit-design-tokens@11.0.0` (newest stable on the
+  capture day; already in Orbit's package list, so no exception), file
+  `dist/index.js`: palette literals and tokens written as
+  `foundation2.palette.<scale>.<tone>`, compiled JavaScript read as text, never
+  run. The main package, `@kiwicom/orbit-components@27.7.0`, carries no colour
+  values. Orbit ships one light theme and no dark theme, and publishes no token for
+  the page background. The pairs come from this reading, which is ours:
+  `textPrimaryForeground`, `textSecondaryForeground`, `textInfoForeground`,
+  `textSuccessForeground`, `textWarningForeground`, `textCriticalForeground` and
+  the link tokens `textLinkPrimaryForeground` and `textLinkSecondaryForeground` on
+  `paletteWhite` (surface) and `paletteCloudLight` (#F5F7F9, which we take as the
+  page: Orbit does not say so). Link hover and active tones, `textWhite*`, the
+  alert tokens and the tinted `*Background` tokens (built with a transparency
+  helper) are not paired. The two success and warning results on
+  `paletteCloudLight` depend on that reading of the page. If Orbit publishes a
+  pair table, it replaces this reading (`declared_via: docs`).
 - A1 derived pairs use system-level tokens only. A token counts when, after the
   package's most common name prefix and an optional `color-`, it starts with a
   role: text (`text`, `fg`, `foreground`, `content`, `body-color`) against the
