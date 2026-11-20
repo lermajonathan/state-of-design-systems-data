@@ -430,11 +430,668 @@
     "source": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 258,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz"
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 9.75,
+      "pairs": [
+        {
+          "text": "--text-default-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.37,
+          "apca": 96.3,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 358
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.52,
+          "apca": 90.9,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 358
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-title-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.09,
+          "apca": 104.8,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 383
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-title-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.74,
+          "apca": 99.4,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 383
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-label-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.09,
+          "apca": 104.8,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 386
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-label-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.74,
+          "apca": 99.4,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 386
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-mention-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.74,
+          "apca": 78.8,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 409
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-mention-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.31,
+          "apca": 73.4,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 409
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-action-high-blue-france",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.9,
+          "apca": 99.4,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 364
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-action-high-blue-france",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.79,
+          "apca": 94,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 364
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-error",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": 76.1,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 362
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-error",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.32,
+          "apca": 70.7,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 362
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-success",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": 78.4,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 360
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-success",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.32,
+          "apca": 73,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 360
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-info",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": 78,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 359
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-info",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.32,
+          "apca": 72.6,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 359
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-warning",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": 77.8,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 361
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-warning",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.32,
+          "apca": 72.4,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 361
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 8.79,
+      "pairs": [
+        {
+          "text": "--text-default-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.49,
+          "apca": -76,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 358
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.59,
+          "apca": -75,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 358
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-title-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.09,
+          "apca": -107,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 383
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-title-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.67,
+          "apca": -106,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 383
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-label-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.09,
+          "apca": -107,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 386
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-label-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.67,
+          "apca": -106,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 386
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-mention-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.81,
+          "apca": -42.7,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 409
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-mention-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.35,
+          "apca": -41.8,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 409
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-action-high-blue-france",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": -42.5,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 364
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-action-high-blue-france",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.3,
+          "apca": -41.6,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 364
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-error",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.78,
+          "apca": -43.6,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 362
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-error",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.33,
+          "apca": -42.7,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 362
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-success",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": -42.8,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 360
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-success",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.3,
+          "apca": -41.9,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 360
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-info",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.79,
+          "apca": -42.9,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 359
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-info",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.33,
+          "apca": -42,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 359
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-warning",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.77,
+          "apca": -43.6,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 361
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-warning",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.32,
+          "apca": -42.7,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 361
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz",
+    "read_from": "@gouvfr/dsfr"
   },
   "C_docs": {
     "pages": {
