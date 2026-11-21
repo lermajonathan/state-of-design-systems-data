@@ -841,5 +841,71 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://www.radix-ui.com/themes/docs/components/",
+    "shipped": 8,
+    "with_guidance": 0,
+    "without_guidance": 8,
+    "undecided": 0,
+    "not_shipped": 2,
+    "components": {
+      "button": {
+        "page": "button",
+        "guidance": false
+      },
+      "checkbox": {
+        "page": "checkbox",
+        "guidance": false
+      },
+      "modal": {
+        "page": "dialog",
+        "guidance": false,
+        "note": "Only prop descriptions mention accessible title/description and aria-describedby; no accessibility section"
+      },
+      "tabs": {
+        "page": "tabs",
+        "guidance": false
+      },
+      "select": {
+        "page": "select",
+        "guidance": false
+      },
+      "tooltip": {
+        "page": "tooltip",
+        "guidance": false
+      },
+      "accordion": {
+        "page": null,
+        "shipped": false,
+        "note": "404; not in the Themes component list"
+      },
+      "text-input": {
+        "page": "text-field",
+        "guidance": false
+      },
+      "table": {
+        "page": "table",
+        "guidance": false
+      },
+      "toast": {
+        "page": null,
+        "shipped": false,
+        "note": "404; not in the Themes component list"
+      }
+    },
+    "evidence": [
+      "button",
+      "checkbox",
+      "dialog",
+      "tabs",
+      "select",
+      "tooltip",
+      "text-field",
+      "table"
+    ],
+    "note": "Themes pages have no Accessibility or Keyboard section (no 'keyboard' or 'screen reader' text). The Radix Primitives docs, a separate package, have them; not counted here."
   }
 }

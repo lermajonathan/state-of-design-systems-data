@@ -581,5 +581,92 @@
       "evidence": [],
       "note": "Looked at https://atlassian.design/ (navigation only; no sitemap) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://atlassian.design",
+    "shipped": 9,
+    "with_guidance": 9,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 1,
+    "components": {
+      "button": {
+        "page": "https://atlassian.design/components/button/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://atlassian.design/components/checkbox/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://atlassian.design/components/modal-dialog/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://atlassian.design/components/tabs/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "select": {
+        "page": "https://atlassian.design/components/select/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://atlassian.design/components/tooltip/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://atlassian.design/components/accordion/usage",
+        "guidance": null,
+        "shipped": false,
+        "via": "/components/accordion devuelve 404",
+        "note": "No encontrado en el sitio; confirmar contra el indice de componentes"
+      },
+      "text-input": {
+        "page": "https://atlassian.design/components/textfield/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "table": {
+        "page": "https://atlassian.design/components/dynamic-table/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://atlassian.design/components/flag/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true,
+        "note": "Equivalente: Flag; ARIA/tecnologia asistiva, sin teclado"
+      }
+    },
+    "evidence": [
+      "https://atlassian.design/components/button/usage",
+      "https://atlassian.design/components/checkbox/usage",
+      "https://atlassian.design/components/modal-dialog/usage",
+      "https://atlassian.design/components/tabs/usage",
+      "https://atlassian.design/components/select/usage",
+      "https://atlassian.design/components/tooltip/usage",
+      "https://atlassian.design/components/accordion/usage",
+      "https://atlassian.design/components/textfield/usage",
+      "https://atlassian.design/components/dynamic-table/usage",
+      "https://atlassian.design/components/flag/usage"
+    ],
+    "note": "No hay pestaña Accessibility propia; la guia esta en la seccion Accessibility de Usage."
   }
 }

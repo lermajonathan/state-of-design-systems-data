@@ -770,5 +770,75 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://garden.zendesk.com/components/",
+    "shipped": 10,
+    "with_guidance": 1,
+    "without_guidance": 8,
+    "undecided": 1,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "button",
+        "guidance": false
+      },
+      "checkbox": {
+        "page": "checkbox",
+        "guidance": false,
+        "note": "Only says Field provides accessibility attributes (prop description)"
+      },
+      "modal": {
+        "page": "modal",
+        "guidance": false,
+        "note": "Only the focusOnMount prop description"
+      },
+      "tabs": {
+        "page": "tabs",
+        "guidance": false
+      },
+      "select": {
+        "page": "select",
+        "guidance": false,
+        "note": "Only says Field provides accessibility attributes"
+      },
+      "tooltip": {
+        "page": "tooltip",
+        "guidance": false
+      },
+      "accordion": {
+        "page": "accordion",
+        "guidance": null,
+        "note": "Borderline: one sentence says it follows the W3C Accordion pattern and provides state and accessibility attributes; no keyboard or screen-reader notes"
+      },
+      "text-input": {
+        "page": "input",
+        "guidance": false
+      },
+      "table": {
+        "page": "table",
+        "guidance": true,
+        "note": "Implementation notes point to the W3C Grid accessibility pattern and MDN table accessibility practices for screen readers; example includes keyboard logic for row selection"
+      },
+      "toast": {
+        "page": "notifications",
+        "guidance": false
+      }
+    },
+    "evidence": [
+      "button",
+      "checkbox",
+      "modal",
+      "tabs",
+      "select",
+      "tooltip",
+      "accordion",
+      "input",
+      "table",
+      "notifications"
+    ],
+    "note": "No component page has an Accessibility section; mentions are incidental (prop descriptions, one-line notes)."
   }
 }

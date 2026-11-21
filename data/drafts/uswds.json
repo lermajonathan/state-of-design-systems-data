@@ -498,5 +498,78 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://designsystem.digital.gov/components/",
+    "shipped": 8,
+    "with_guidance": 8,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 2,
+    "components": {
+      "button": {
+        "page": "button/",
+        "guidance": true,
+        "chars": 979
+      },
+      "checkbox": {
+        "page": "checkbox/",
+        "guidance": true,
+        "chars": 921
+      },
+      "modal": {
+        "page": "modal/",
+        "guidance": true,
+        "chars": 1140
+      },
+      "tabs": {
+        "page": null,
+        "shipped": false,
+        "note": "404; USWDS has no tabs component"
+      },
+      "select": {
+        "page": "select/",
+        "guidance": true,
+        "chars": 792
+      },
+      "tooltip": {
+        "page": "tooltip/",
+        "guidance": true,
+        "chars": 440
+      },
+      "accordion": {
+        "page": "accordion/",
+        "guidance": true,
+        "chars": 1433
+      },
+      "text-input": {
+        "page": "text-input/",
+        "guidance": true,
+        "chars": 1469
+      },
+      "table": {
+        "page": "table/",
+        "guidance": true,
+        "chars": 1788
+      },
+      "toast": {
+        "page": null,
+        "shipped": false,
+        "note": "404; USWDS has no toast (it has alert)"
+      }
+    },
+    "evidence": [
+      "button/",
+      "checkbox/",
+      "modal/",
+      "select/",
+      "tooltip/",
+      "accordion/",
+      "text-input/",
+      "table/"
+    ],
+    "note": "Each page has an 'Accessibility guidance' section with component-specific notes (read in full for checkbox and tooltip)."
   }
 }

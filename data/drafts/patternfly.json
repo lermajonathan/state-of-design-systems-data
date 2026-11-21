@@ -2042,5 +2042,97 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://www.patternfly.org",
+    "shipped": 10,
+    "with_guidance": 6,
+    "without_guidance": 3,
+    "undecided": 1,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://www.patternfly.org/components/button/accessibility",
+        "guidance": true,
+        "via": "Pestaña Accessibility",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://www.patternfly.org/components/forms/checkbox/accessibility",
+        "guidance": true,
+        "via": "Pestaña Accessibility",
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://www.patternfly.org/components/modal/accessibility",
+        "guidance": true,
+        "via": "Pestaña Accessibility",
+        "shipped": true,
+        "note": "aria-label y boton de cierre; sin teclado"
+      },
+      "tabs": {
+        "page": "https://www.patternfly.org/components/tabs/accessibility",
+        "guidance": null,
+        "via": "Pestaña Accessibility",
+        "shipped": true,
+        "note": "Solo 'texto unico en cada pestaña'; ni teclado ni ARIA: borderline, decide el revisor"
+      },
+      "select": {
+        "page": "https://www.patternfly.org/components/menus/select",
+        "guidance": false,
+        "via": "Sin pestaña Accessibility",
+        "shipped": true,
+        "note": "Sin pestaña Accessibility (solo ejemplos, design-guidelines, css-variables)"
+      },
+      "tooltip": {
+        "page": "https://www.patternfly.org/components/tooltip/accessibility",
+        "guidance": true,
+        "via": "Pestaña Accessibility",
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://www.patternfly.org/components/accordion/accessibility",
+        "guidance": true,
+        "via": "Pestaña Accessibility",
+        "shipped": true,
+        "note": "aria-expanded / etiqueta; sin teclado"
+      },
+      "text-input": {
+        "page": "https://www.patternfly.org/components/forms/text-input",
+        "guidance": false,
+        "via": "Sin pestaña Accessibility",
+        "shipped": true,
+        "note": "Sin pestaña Accessibility"
+      },
+      "table": {
+        "page": "https://www.patternfly.org/components/table",
+        "guidance": false,
+        "via": "Sin pestaña Accessibility",
+        "shipped": true,
+        "note": "Sin pestaña Accessibility; menciones de teclado solo en props/demos"
+      },
+      "toast": {
+        "page": "https://www.patternfly.org/components/alert/accessibility",
+        "guidance": true,
+        "via": "Pestaña Accessibility",
+        "shipped": true,
+        "note": "Alert y Alert group; ARIA live"
+      }
+    },
+    "evidence": [
+      "https://www.patternfly.org/components/button/accessibility",
+      "https://www.patternfly.org/components/forms/checkbox/accessibility",
+      "https://www.patternfly.org/components/modal/accessibility",
+      "https://www.patternfly.org/components/tabs/accessibility",
+      "https://www.patternfly.org/components/menus/select",
+      "https://www.patternfly.org/components/tooltip/accessibility",
+      "https://www.patternfly.org/components/accordion/accessibility",
+      "https://www.patternfly.org/components/forms/text-input",
+      "https://www.patternfly.org/components/table",
+      "https://www.patternfly.org/components/alert/accessibility"
+    ],
+    "note": "Rutas /components/<x>/accessibility; select, table y text-input no la tienen."
   }
 }
