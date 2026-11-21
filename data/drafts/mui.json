@@ -1199,5 +1199,90 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://mui.com",
+    "shipped": 10,
+    "with_guidance": 9,
+    "without_guidance": 1,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://mui.com/material-ui/react-button/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin sección; solo una nota sobre el prop component"
+      },
+      "checkbox": {
+        "page": "https://mui.com/material-ui/react-checkbox/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "modal": {
+        "page": "https://mui.com/material-ui/react-modal/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "tabs": {
+        "page": "https://mui.com/material-ui/react-tabs/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Accessibility y Keyboard navigation"
+      },
+      "select": {
+        "page": "https://mui.com/material-ui/react-select/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "tooltip": {
+        "page": "https://mui.com/material-ui/react-tooltip/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "accordion": {
+        "page": "https://mui.com/material-ui/react-accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "text-input": {
+        "page": "https://mui.com/material-ui/react-text-field/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "table": {
+        "page": "https://mui.com/material-ui/react-table/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "toast": {
+        "page": "https://mui.com/material-ui/react-snackbar/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility",
+        "note": "Snackbar"
+      }
+    },
+    "evidence": [
+      "https://mui.com/material-ui/react-button/",
+      "https://mui.com/material-ui/react-checkbox/",
+      "https://mui.com/material-ui/react-modal/",
+      "https://mui.com/material-ui/react-tabs/",
+      "https://mui.com/material-ui/react-select/",
+      "https://mui.com/material-ui/react-tooltip/",
+      "https://mui.com/material-ui/react-accordion/",
+      "https://mui.com/material-ui/react-text-field/",
+      "https://mui.com/material-ui/react-table/",
+      "https://mui.com/material-ui/react-snackbar/"
+    ]
   }
 }

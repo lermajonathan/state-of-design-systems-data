@@ -813,5 +813,91 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://fluent2.microsoft.design",
+    "shipped": 9,
+    "with_guidance": 9,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 1,
+    "components": {
+      "button": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/button/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (ARIA, tooltips)"
+      },
+      "checkbox": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/checkbox/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "modal": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/dialog/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (foco de teclado)",
+        "note": "Dialog"
+      },
+      "tabs": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/tablist/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (lectores de pantalla)",
+        "note": "Tablist"
+      },
+      "select": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/dropdown/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (lectores de pantalla)",
+        "note": "Dropdown"
+      },
+      "tooltip": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/tooltip/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (aria-describedby)"
+      },
+      "accordion": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/accordion/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (aria-expanded)"
+      },
+      "text-input": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/input/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (aria-label)"
+      },
+      "table": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/",
+        "shipped": false,
+        "note": "La documentación web/react/core de Fluent 2 no tiene página de tabla (table, datagrid y data-grid devuelven 'no se pudo cargar')"
+      },
+      "toast": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/toast/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (aria-live, teclado)"
+      }
+    },
+    "evidence": [
+      "https://fluent2.microsoft.design/components/web/react/core/button/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/checkbox/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/dialog/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/tablist/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/dropdown/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/tooltip/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/accordion/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/input/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/",
+      "https://fluent2.microsoft.design/components/web/react/core/toast/usage"
+    ]
   }
 }

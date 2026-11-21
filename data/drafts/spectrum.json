@@ -1261,5 +1261,86 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://react-spectrum.adobe.com",
+    "shipped": 10,
+    "with_guidance": 3,
+    "without_guidance": 5,
+    "undecided": 2,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://react-spectrum.adobe.com/Button.md",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo props de API; la guía de diseño en spectrum.adobe.com no se leyó"
+      },
+      "checkbox": {
+        "page": "https://react-spectrum.adobe.com/Checkbox.md",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://react-spectrum.adobe.com/Dialog.md",
+        "guidance": null,
+        "shipped": true,
+        "note": "Solo notas dentro de la API (rol, cursor de lectores); sin sección de guía"
+      },
+      "tabs": {
+        "page": "https://react-spectrum.adobe.com/Tabs.md",
+        "guidance": false,
+        "shipped": true
+      },
+      "select": {
+        "page": "https://react-spectrum.adobe.com/Picker.md",
+        "guidance": null,
+        "shipped": true,
+        "note": "Notas de aria-label y teclado dentro de la API; sin sección de guía"
+      },
+      "tooltip": {
+        "page": "https://react-spectrum.adobe.com/Tooltip.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Non-interactive elements (accesible a teclado y lectores)"
+      },
+      "accordion": {
+        "page": "https://react-spectrum.adobe.com/Accordion.md",
+        "guidance": false,
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://react-spectrum.adobe.com/TextField.md",
+        "guidance": false,
+        "shipped": true
+      },
+      "table": {
+        "page": "https://react-spectrum.adobe.com/TableView.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Keyboard navigation",
+        "note": "TableView"
+      },
+      "toast": {
+        "page": "https://react-spectrum.adobe.com/Toast.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de accesibilidad (tiempo mínimo, región)"
+      }
+    },
+    "evidence": [
+      "https://react-spectrum.adobe.com/Button.md",
+      "https://react-spectrum.adobe.com/Checkbox.md",
+      "https://react-spectrum.adobe.com/Dialog.md",
+      "https://react-spectrum.adobe.com/Tabs.md",
+      "https://react-spectrum.adobe.com/Picker.md",
+      "https://react-spectrum.adobe.com/Tooltip.md",
+      "https://react-spectrum.adobe.com/Accordion.md",
+      "https://react-spectrum.adobe.com/TextField.md",
+      "https://react-spectrum.adobe.com/TableView.md",
+      "https://react-spectrum.adobe.com/Toast.md"
+    ]
   }
 }

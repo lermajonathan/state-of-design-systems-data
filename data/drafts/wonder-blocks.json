@@ -586,5 +586,92 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://khan.github.io",
+    "shipped": 9,
+    "with_guidance": 9,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 1,
+    "components": {
+      "button": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-button-guides-accessibility--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Guía Accessibility (etiquetas, aria-label)"
+      },
+      "checkbox": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-form-checkbox-accessibility--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Guía Accessibility (ARIA, teclado)"
+      },
+      "modal": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-modal-overview--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Overview: foco de teclado y accesibilidad",
+        "note": "No hay página Accessibility aparte"
+      },
+      "tabs": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-tabs-responsivetabs-subcomponents-tabs-accessibility--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Guía Accessibility (teclado, aria-label)"
+      },
+      "select": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-dropdown-singleselect-accessibility--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Guía Accessibility",
+        "note": "SingleSelect"
+      },
+      "tooltip": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-tooltip-tooltip--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de foco de teclado y accesibilidad"
+      },
+      "accordion": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-accordion-accessibility--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Guía Accessibility"
+      },
+      "text-input": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-labeledfield-accessibility--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Guía Accessibility",
+        "note": "LabeledField"
+      },
+      "table": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/",
+        "shipped": false,
+        "note": "Wonder Blocks no tiene tabla"
+      },
+      "toast": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-banner--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota Accessibility",
+        "note": "Banner: equivalente elegido, no es un toast efímero"
+      }
+    },
+    "evidence": [
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-button-guides-accessibility--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-form-checkbox-accessibility--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-modal-overview--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-tabs-responsivetabs-subcomponents-tabs-accessibility--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-dropdown-singleselect-accessibility--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-tooltip-tooltip--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-accordion-accessibility--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-labeledfield-accessibility--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-banner--docs"
+    ]
   }
 }

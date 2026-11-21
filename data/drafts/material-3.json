@@ -955,5 +955,90 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://m3.material.io",
+    "shipped": 8,
+    "with_guidance": 8,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 2,
+    "components": {
+      "button": {
+        "page": "https://m3.material.io/components/buttons/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, etiquetas)"
+      },
+      "checkbox": {
+        "page": "https://m3.material.io/components/checkbox/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "modal": {
+        "page": "https://m3.material.io/components/dialogs/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Dialogs"
+      },
+      "tabs": {
+        "page": "https://m3.material.io/components/tabs/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "select": {
+        "page": "https://m3.material.io/components/menus/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Menus (selector; M3 no tiene un componente Select aparte)"
+      },
+      "tooltip": {
+        "page": "https://m3.material.io/components/tooltips/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "accordion": {
+        "page": "https://m3.material.io/components/",
+        "shipped": false,
+        "note": "M3 no tiene acordeón"
+      },
+      "text-input": {
+        "page": "https://m3.material.io/components/text-fields/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Text fields"
+      },
+      "table": {
+        "page": "https://m3.material.io/components/",
+        "shipped": false,
+        "note": "M3 no tiene tabla de datos"
+      },
+      "toast": {
+        "page": "https://m3.material.io/components/snackbar/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Snackbar"
+      }
+    },
+    "evidence": [
+      "https://m3.material.io/components/buttons/accessibility",
+      "https://m3.material.io/components/checkbox/accessibility",
+      "https://m3.material.io/components/dialogs/accessibility",
+      "https://m3.material.io/components/tabs/accessibility",
+      "https://m3.material.io/components/menus/accessibility",
+      "https://m3.material.io/components/tooltips/accessibility",
+      "https://m3.material.io/components/",
+      "https://m3.material.io/components/text-fields/accessibility",
+      "https://m3.material.io/components/snackbar/accessibility"
+    ]
   }
 }

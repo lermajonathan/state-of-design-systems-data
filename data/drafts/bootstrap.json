@@ -593,5 +593,89 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://getbootstrap.com",
+    "shipped": 10,
+    "with_guidance": 9,
+    "without_guidance": 1,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://getbootstrap.com/docs/5.3/components/buttons/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de accesibilidad (role=button, lectores de pantalla)"
+      },
+      "checkbox": {
+        "page": "https://getbootstrap.com/docs/5.3/forms/checks-radios/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de ARIA y nombre accesible"
+      },
+      "modal": {
+        "page": "https://getbootstrap.com/docs/5.3/components/modal/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "tabs": {
+        "page": "https://getbootstrap.com/docs/5.3/components/navs-tabs/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Regarding accessibility"
+      },
+      "select": {
+        "page": "https://getbootstrap.com/docs/5.3/forms/select/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin texto de accesibilidad en la página"
+      },
+      "tooltip": {
+        "page": "https://getbootstrap.com/docs/5.3/components/tooltips/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Teclado y tecnologías de asistencia en el texto"
+      },
+      "accordion": {
+        "page": "https://getbootstrap.com/docs/5.3/components/accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "text-input": {
+        "page": "https://getbootstrap.com/docs/5.3/forms/form-control/",
+        "guidance": true,
+        "shipped": true,
+        "via": "aria-describedby y lectores de pantalla"
+      },
+      "table": {
+        "page": "https://getbootstrap.com/docs/5.3/content/tables/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de lectores de pantalla (caption)"
+      },
+      "toast": {
+        "page": "https://getbootstrap.com/docs/5.3/components/toasts/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      }
+    },
+    "evidence": [
+      "https://getbootstrap.com/docs/5.3/components/buttons/",
+      "https://getbootstrap.com/docs/5.3/forms/checks-radios/",
+      "https://getbootstrap.com/docs/5.3/components/modal/",
+      "https://getbootstrap.com/docs/5.3/components/navs-tabs/",
+      "https://getbootstrap.com/docs/5.3/forms/select/",
+      "https://getbootstrap.com/docs/5.3/components/tooltips/",
+      "https://getbootstrap.com/docs/5.3/components/accordion/",
+      "https://getbootstrap.com/docs/5.3/forms/form-control/",
+      "https://getbootstrap.com/docs/5.3/content/tables/",
+      "https://getbootstrap.com/docs/5.3/components/toasts/"
+    ]
   }
 }

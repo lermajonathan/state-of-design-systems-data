@@ -986,5 +986,85 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://baseweb.design",
+    "shipped": 10,
+    "with_guidance": 5,
+    "without_guidance": 4,
+    "undecided": 1,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://baseweb.design/components/button/",
+        "guidance": false,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://baseweb.design/components/checkbox/",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://baseweb.design/components/modal/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (aria-modal, role)"
+      },
+      "tabs": {
+        "page": "https://baseweb.design/components/tabs/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Teclado y atributos aria"
+      },
+      "select": {
+        "page": "https://baseweb.design/components/select/",
+        "guidance": false,
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://baseweb.design/components/tooltip/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de orden de tabulación y ACCESSIBILITY_TYPE"
+      },
+      "accordion": {
+        "page": "https://baseweb.design/components/accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Teclado (Tab, Shift+Tab)"
+      },
+      "text-input": {
+        "page": "https://baseweb.design/components/input/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota sobre problemas de accesibilidad y lectores de pantalla"
+      },
+      "table": {
+        "page": "https://baseweb.design/components/table/",
+        "guidance": false,
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://baseweb.design/components/toast/",
+        "guidance": null,
+        "shipped": true,
+        "note": "La página no cargó contenido el 2026-11-20"
+      }
+    },
+    "evidence": [
+      "https://baseweb.design/components/button/",
+      "https://baseweb.design/components/checkbox/",
+      "https://baseweb.design/components/modal/",
+      "https://baseweb.design/components/tabs/",
+      "https://baseweb.design/components/select/",
+      "https://baseweb.design/components/tooltip/",
+      "https://baseweb.design/components/accordion/",
+      "https://baseweb.design/components/input/",
+      "https://baseweb.design/components/table/",
+      "https://baseweb.design/components/toast/"
+    ]
   }
 }

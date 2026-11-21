@@ -729,5 +729,83 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://pance-ds.jonathanlerma.com",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "Contrato de teclado, ARIA y nombre accesible en la referencia"
+      },
+      "checkbox": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "aria-checked mixto y nombre accesible"
+      },
+      "modal": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "role=dialog, aria-modal, Escape y retorno del foco"
+      },
+      "tabs": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "aria-controls y nombre de la lista"
+      },
+      "select": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nombre accesible y aria-busy"
+      },
+      "tooltip": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "role=tooltip, aria-describedby, foco de teclado"
+      },
+      "accordion": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "aria-expanded y aria-controls"
+      },
+      "text-input": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "aria-describedby, aria-invalid, Field",
+        "note": "Input"
+      },
+      "table": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "aria-sort, encabezados y checkboxes con nombre",
+        "note": "DataTable"
+      },
+      "toast": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "Región con nombre para lectores de pantalla"
+      }
+    },
+    "evidence": [
+      "https://pance-ds.jonathanlerma.com/llms-full.txt"
+    ],
+    "note": "Pance se mide aparte. Fuente: llms-full.txt del sitio (referencia de cada componente con su contrato de teclado/ARIA); no se abrió una página por componente. Es la propia documentación de Jonathan: el revisor debe confirmarlo."
   }
 }

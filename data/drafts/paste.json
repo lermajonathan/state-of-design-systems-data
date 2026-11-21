@@ -1144,5 +1144,80 @@
       "count": 3,
       "candidate": true
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://paste.twilio.design",
+    "shipped": 10,
+    "with_guidance": 0,
+    "without_guidance": 0,
+    "undecided": 10,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://paste.twilio.design/components/button",
+        "guidance": null,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://paste.twilio.design/components/checkbox",
+        "guidance": null,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://paste.twilio.design/components/modal",
+        "guidance": null,
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://paste.twilio.design/components/tabs",
+        "guidance": null,
+        "shipped": true
+      },
+      "select": {
+        "page": "https://paste.twilio.design/components/select",
+        "guidance": null,
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://paste.twilio.design/components/tooltip",
+        "guidance": null,
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://paste.twilio.design/components/disclosure",
+        "guidance": null,
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://paste.twilio.design/components/input",
+        "guidance": null,
+        "shipped": true
+      },
+      "table": {
+        "page": "https://paste.twilio.design/components/data-grid",
+        "guidance": null,
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://paste.twilio.design/components/toast",
+        "guidance": null,
+        "shipped": true
+      }
+    },
+    "evidence": [
+      "https://paste.twilio.design/components/button",
+      "https://paste.twilio.design/components/checkbox",
+      "https://paste.twilio.design/components/modal",
+      "https://paste.twilio.design/components/tabs",
+      "https://paste.twilio.design/components/select",
+      "https://paste.twilio.design/components/tooltip",
+      "https://paste.twilio.design/components/disclosure",
+      "https://paste.twilio.design/components/input",
+      "https://paste.twilio.design/components/data-grid",
+      "https://paste.twilio.design/components/toast"
+    ],
+    "note": "El sitio de documentación (paste.twilio.design) redirige al repositorio de GitHub el 2026-11-20; no se pudo leer ninguna página de componente. Todo queda sin leer."
   }
 }

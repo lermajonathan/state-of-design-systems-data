@@ -1394,5 +1394,80 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://www.systeme-de-design.gouv.fr",
+    "shipped": 10,
+    "with_guidance": 0,
+    "without_guidance": 0,
+    "undecided": 10,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/bouton",
+        "guidance": null,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/case-a-cocher",
+        "guidance": null,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/modale",
+        "guidance": null,
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/onglet",
+        "guidance": null,
+        "shipped": true
+      },
+      "select": {
+        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/liste-deroulante",
+        "guidance": null,
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/infobulle",
+        "guidance": null,
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/accordeon",
+        "guidance": null,
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/champ-de-saisie",
+        "guidance": null,
+        "shipped": true
+      },
+      "table": {
+        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/tableau",
+        "guidance": null,
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/alerte",
+        "guidance": null,
+        "shipped": true
+      }
+    },
+    "evidence": [
+      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/bouton",
+      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/case-a-cocher",
+      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/modale",
+      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/onglet",
+      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/liste-deroulante",
+      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/infobulle",
+      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/accordeon",
+      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/champ-de-saisie",
+      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/tableau",
+      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/alerte"
+    ],
+    "note": "El sitio responde con una verificación anti-bots (Cloudflare, 403) en el navegador integrado el 2026-11-20; no se evade. Todo queda sin leer; las rutas son supuestas. Pendiente de lectura a mano de Jonathan (ya estaba en el plan: DSFR a mano)."
   }
 }

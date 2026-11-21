@@ -920,5 +920,86 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://blueprintjs.com",
+    "shipped": 10,
+    "with_guidance": 0,
+    "without_guidance": 8,
+    "undecided": 2,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://blueprintjs.com/docs/#core/components/buttons",
+        "guidance": false,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://blueprintjs.com/docs/#core/components/checkbox",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://blueprintjs.com/docs/#core/components/dialog",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo props aria-* en la API"
+      },
+      "tabs": {
+        "page": "https://blueprintjs.com/docs/#core/components/tabs",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo mención de atributos ARIA generados"
+      },
+      "select": {
+        "page": "https://blueprintjs.com/docs/#select/select-component",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo props de teclado en la API"
+      },
+      "tooltip": {
+        "page": "https://blueprintjs.com/docs/#core/components/tooltip",
+        "guidance": null,
+        "shipped": true,
+        "note": "Una sola nota: el target recibe tabindex=0 para ser enfocable con teclado; sin sección de guía"
+      },
+      "accordion": {
+        "page": "https://blueprintjs.com/docs/#core/components/collapse",
+        "guidance": false,
+        "shipped": true,
+        "note": "Collapse"
+      },
+      "text-input": {
+        "page": "https://blueprintjs.com/docs/#core/components/input-group",
+        "guidance": false,
+        "shipped": true,
+        "note": "Input group"
+      },
+      "table": {
+        "page": "https://blueprintjs.com/docs/#core/components/html-table",
+        "guidance": null,
+        "shipped": true,
+        "note": "HTML table (estilos); el paquete Table de Blueprint no se leyó"
+      },
+      "toast": {
+        "page": "https://blueprintjs.com/docs/#core/components/toast",
+        "guidance": false,
+        "shipped": true
+      }
+    },
+    "evidence": [
+      "https://blueprintjs.com/docs/#core/components/buttons",
+      "https://blueprintjs.com/docs/#core/components/checkbox",
+      "https://blueprintjs.com/docs/#core/components/dialog",
+      "https://blueprintjs.com/docs/#core/components/tabs",
+      "https://blueprintjs.com/docs/#select/select-component",
+      "https://blueprintjs.com/docs/#core/components/tooltip",
+      "https://blueprintjs.com/docs/#core/components/collapse",
+      "https://blueprintjs.com/docs/#core/components/input-group",
+      "https://blueprintjs.com/docs/#core/components/html-table",
+      "https://blueprintjs.com/docs/#core/components/toast"
+    ]
   }
 }

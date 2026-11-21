@@ -783,5 +783,89 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://www.skyscanner.design",
+    "shipped": 10,
+    "with_guidance": 5,
+    "without_guidance": 5,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://www.skyscanner.design/latest/components/button/accessibility-A6FBXJ3V",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (pruebas con teclado y lectores de pantalla)"
+      },
+      "checkbox": {
+        "page": "https://www.skyscanner.design/latest/components/checkbox/accessibility-YXTO7x4E",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (pruebas con teclado y lectores de pantalla)"
+      },
+      "modal": {
+        "page": "https://www.skyscanner.design/latest/components/modal/web-T4Oa73RC",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin pestaña Accessibility"
+      },
+      "tabs": {
+        "page": "https://www.skyscanner.design/latest/components/navigation-tab-group/web-4wIhe9UI",
+        "guidance": false,
+        "shipped": true,
+        "note": "Navigation Tab Group: equivalente elegido; sin pestaña Accessibility"
+      },
+      "select": {
+        "page": "https://www.skyscanner.design/latest/components/select/accessibility-rP3SxlU0",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (pruebas con teclado y lectores de pantalla)"
+      },
+      "tooltip": {
+        "page": "https://www.skyscanner.design/latest/components/tooltip/accessibility-XKCjDrBc",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (pruebas con teclado y lectores de pantalla)"
+      },
+      "accordion": {
+        "page": "https://www.skyscanner.design/latest/components/accordion/accessibility-JrnL6fg6",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (pruebas con teclado y lectores de pantalla)"
+      },
+      "text-input": {
+        "page": "https://www.skyscanner.design/latest/components/text-input/web-nRg9O75F",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin pestaña Accessibility"
+      },
+      "table": {
+        "page": "https://www.skyscanner.design/latest/components/table/web-0i0MzMkj",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin pestaña Accessibility"
+      },
+      "toast": {
+        "page": "https://www.skyscanner.design/latest/components/floating-notification/web-geJh3KtV",
+        "guidance": false,
+        "shipped": true,
+        "note": "Floating notification: equivalente elegido; sin pestaña Accessibility"
+      }
+    },
+    "evidence": [
+      "https://www.skyscanner.design/latest/components/button/accessibility-A6FBXJ3V",
+      "https://www.skyscanner.design/latest/components/checkbox/accessibility-YXTO7x4E",
+      "https://www.skyscanner.design/latest/components/modal/web-T4Oa73RC",
+      "https://www.skyscanner.design/latest/components/navigation-tab-group/web-4wIhe9UI",
+      "https://www.skyscanner.design/latest/components/select/accessibility-rP3SxlU0",
+      "https://www.skyscanner.design/latest/components/tooltip/accessibility-XKCjDrBc",
+      "https://www.skyscanner.design/latest/components/accordion/accessibility-JrnL6fg6",
+      "https://www.skyscanner.design/latest/components/text-input/web-nRg9O75F",
+      "https://www.skyscanner.design/latest/components/table/web-0i0MzMkj",
+      "https://www.skyscanner.design/latest/components/floating-notification/web-geJh3KtV"
+    ]
   }
 }

@@ -617,5 +617,91 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://design.cms.gov",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://design.cms.gov/components/button/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "checkbox": {
+        "page": "https://design.cms.gov/components/checkbox/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "modal": {
+        "page": "https://design.cms.gov/components/modal-dialog/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (teclado y foco)"
+      },
+      "tabs": {
+        "page": "https://design.cms.gov/components/tabs/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (teclado, lectores)"
+      },
+      "select": {
+        "page": "https://design.cms.gov/components/dropdown/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility",
+        "note": "Dropdown"
+      },
+      "tooltip": {
+        "page": "https://design.cms.gov/components/tooltip/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "accordion": {
+        "page": "https://design.cms.gov/components/accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "text-input": {
+        "page": "https://design.cms.gov/components/text-field/text-field/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "table": {
+        "page": "https://design.cms.gov/components/table/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "toast": {
+        "page": "https://design.cms.gov/components/alert/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility",
+        "note": "Alert"
+      }
+    },
+    "evidence": [
+      "https://design.cms.gov/components/button/",
+      "https://design.cms.gov/components/checkbox/",
+      "https://design.cms.gov/components/modal-dialog/",
+      "https://design.cms.gov/components/tabs/",
+      "https://design.cms.gov/components/dropdown/",
+      "https://design.cms.gov/components/tooltip/",
+      "https://design.cms.gov/components/accordion/",
+      "https://design.cms.gov/components/text-field/text-field/",
+      "https://design.cms.gov/components/table/",
+      "https://design.cms.gov/components/alert/"
+    ]
   }
 }

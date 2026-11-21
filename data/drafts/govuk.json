@@ -678,5 +678,87 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://design-system.service.gov.uk",
+    "shipped": 8,
+    "with_guidance": 7,
+    "without_guidance": 1,
+    "undecided": 0,
+    "not_shipped": 2,
+    "components": {
+      "button": {
+        "page": "https://design-system.service.gov.uk/components/button/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin notas de teclado/ARIA/lectores en la página"
+      },
+      "checkbox": {
+        "page": "https://design-system.service.gov.uk/components/checkboxes/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de lectores de pantalla"
+      },
+      "modal": {
+        "page": "https://design-system.service.gov.uk/components/",
+        "shipped": false,
+        "note": "GOV.UK no tiene modal (/components/dialog da 404)"
+      },
+      "tabs": {
+        "page": "https://design-system.service.gov.uk/components/tabs/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de lectores de pantalla y teclado"
+      },
+      "select": {
+        "page": "https://design-system.service.gov.uk/components/select/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de tecnología de asistencia"
+      },
+      "tooltip": {
+        "page": "https://design-system.service.gov.uk/components/",
+        "shipped": false,
+        "note": "GOV.UK no tiene tooltip"
+      },
+      "accordion": {
+        "page": "https://design-system.service.gov.uk/components/accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de lectores de pantalla"
+      },
+      "text-input": {
+        "page": "https://design-system.service.gov.uk/components/text-input/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de lectores de pantalla"
+      },
+      "table": {
+        "page": "https://design-system.service.gov.uk/components/table/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de tecnología de asistencia (scope)"
+      },
+      "toast": {
+        "page": "https://design-system.service.gov.uk/components/notification-banner/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas para lectores de pantalla",
+        "note": "Notification banner: equivalente elegido, no es un toast efímero"
+      }
+    },
+    "evidence": [
+      "https://design-system.service.gov.uk/components/button/",
+      "https://design-system.service.gov.uk/components/checkboxes/",
+      "https://design-system.service.gov.uk/components/",
+      "https://design-system.service.gov.uk/components/tabs/",
+      "https://design-system.service.gov.uk/components/select/",
+      "https://design-system.service.gov.uk/components/accordion/",
+      "https://design-system.service.gov.uk/components/text-input/",
+      "https://design-system.service.gov.uk/components/table/",
+      "https://design-system.service.gov.uk/components/notification-banner/"
+    ]
   }
 }

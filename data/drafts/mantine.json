@@ -856,5 +856,90 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://mantine.dev",
+    "shipped": 10,
+    "with_guidance": 8,
+    "without_guidance": 2,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://mantine.dev/core/button/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin sección de accesibilidad"
+      },
+      "checkbox": {
+        "page": "https://mantine.dev/core/checkbox/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "modal": {
+        "page": "https://mantine.dev/core/modal/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "tabs": {
+        "page": "https://mantine.dev/core/tabs/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Accessibility y Keyboard interactions"
+      },
+      "select": {
+        "page": "https://mantine.dev/core/select/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "tooltip": {
+        "page": "https://mantine.dev/core/tooltip/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (patrón WAI-ARIA)"
+      },
+      "accordion": {
+        "page": "https://mantine.dev/core/accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Accessibility y Keyboard interactions"
+      },
+      "text-input": {
+        "page": "https://mantine.dev/core/text-input/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "table": {
+        "page": "https://mantine.dev/core/table/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo un aria-label en un demo; sin sección"
+      },
+      "toast": {
+        "page": "https://mantine.dev/core/notification/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility",
+        "note": "Notification"
+      }
+    },
+    "evidence": [
+      "https://mantine.dev/core/button/",
+      "https://mantine.dev/core/checkbox/",
+      "https://mantine.dev/core/modal/",
+      "https://mantine.dev/core/tabs/",
+      "https://mantine.dev/core/select/",
+      "https://mantine.dev/core/tooltip/",
+      "https://mantine.dev/core/accordion/",
+      "https://mantine.dev/core/text-input/",
+      "https://mantine.dev/core/table/",
+      "https://mantine.dev/core/notification/"
+    ]
   }
 }

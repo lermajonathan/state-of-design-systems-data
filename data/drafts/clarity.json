@@ -821,5 +821,85 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://clarity.design",
+    "shipped": 10,
+    "with_guidance": 3,
+    "without_guidance": 6,
+    "undecided": 1,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://clarity.design/documentation/button",
+        "guidance": false,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://clarity.design/documentation/checkbox",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://clarity.design/documentation/modal",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility and managing focus"
+      },
+      "tabs": {
+        "page": "https://clarity.design/documentation/tabs",
+        "guidance": false,
+        "shipped": true
+      },
+      "select": {
+        "page": "https://clarity.design/documentation/select",
+        "guidance": false,
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://clarity.design/documentation/tooltip",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de accesibilidad y roles ARIA"
+      },
+      "accordion": {
+        "page": "https://clarity.design/documentation/accordion",
+        "guidance": false,
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://clarity.design/documentation/input",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo mención genérica de teclado"
+      },
+      "table": {
+        "page": "https://clarity.design/documentation/datagrid",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (teclado y lectores)",
+        "note": "Datagrid"
+      },
+      "toast": {
+        "page": "https://clarity.design/documentation/alert",
+        "guidance": null,
+        "shipped": true,
+        "note": "Clarity no tiene toast; Alert es en línea y su página no tiene sección clara de accesibilidad"
+      }
+    },
+    "evidence": [
+      "https://clarity.design/documentation/button",
+      "https://clarity.design/documentation/checkbox",
+      "https://clarity.design/documentation/modal",
+      "https://clarity.design/documentation/tabs",
+      "https://clarity.design/documentation/select",
+      "https://clarity.design/documentation/tooltip",
+      "https://clarity.design/documentation/accordion",
+      "https://clarity.design/documentation/input",
+      "https://clarity.design/documentation/datagrid",
+      "https://clarity.design/documentation/alert"
+    ]
   }
 }
