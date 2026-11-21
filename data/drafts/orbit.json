@@ -1072,5 +1072,80 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://orbit.kiwi",
+    "shipped": 10,
+    "with_guidance": 0,
+    "without_guidance": 0,
+    "undecided": 10,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://orbit.kiwi/components/button",
+        "guidance": null,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://orbit.kiwi/components/checkbox",
+        "guidance": null,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://orbit.kiwi/components/modal",
+        "guidance": null,
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://orbit.kiwi/components/tabs",
+        "guidance": null,
+        "shipped": true
+      },
+      "select": {
+        "page": "https://orbit.kiwi/components/select",
+        "guidance": null,
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://orbit.kiwi/components/tooltip",
+        "guidance": null,
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://orbit.kiwi/components/accordion",
+        "guidance": null,
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://orbit.kiwi/components/inputfield",
+        "guidance": null,
+        "shipped": true
+      },
+      "table": {
+        "page": "https://orbit.kiwi/components/table",
+        "guidance": null,
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://orbit.kiwi/components/toast",
+        "guidance": null,
+        "shipped": true
+      }
+    },
+    "evidence": [
+      "https://orbit.kiwi/components/button",
+      "https://orbit.kiwi/components/checkbox",
+      "https://orbit.kiwi/components/modal",
+      "https://orbit.kiwi/components/tabs",
+      "https://orbit.kiwi/components/select",
+      "https://orbit.kiwi/components/tooltip",
+      "https://orbit.kiwi/components/accordion",
+      "https://orbit.kiwi/components/inputfield",
+      "https://orbit.kiwi/components/table",
+      "https://orbit.kiwi/components/toast"
+    ],
+    "note": "El navegador integrado no pudo abrir orbit.kiwi el 2026-11-20 (navegación fallida dos veces, dominio aprobado). Todo queda sin leer; las rutas son supuestas."
   }
 }

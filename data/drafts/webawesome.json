@@ -1468,5 +1468,89 @@
       "count": 2,
       "candidate": true
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://webawesome.com",
+    "shipped": 8,
+    "with_guidance": 6,
+    "without_guidance": 2,
+    "undecided": 0,
+    "not_shipped": 2,
+    "components": {
+      "button": {
+        "page": "https://webawesome.com/docs/components/button",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de nombre accesible para botones de solo icono"
+      },
+      "checkbox": {
+        "page": "https://webawesome.com/docs/components/checkbox",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://webawesome.com/docs/components/dialog",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de nombre accesible y accesibilidad",
+        "note": "Dialog"
+      },
+      "tabs": {
+        "page": "https://webawesome.com/docs/components/tab-group",
+        "guidance": true,
+        "shipped": true,
+        "via": "Teclado (izquierda/derecha) y lectores de pantalla",
+        "note": "Tab group"
+      },
+      "select": {
+        "page": "https://webawesome.com/docs/components/select",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de etiqueta accesible",
+        "note": "Solo etiqueta accesible, sin teclado"
+      },
+      "tooltip": {
+        "page": "https://webawesome.com/docs/components/tooltip",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de foco y teclado"
+      },
+      "accordion": {
+        "page": "https://webawesome.com/docs/components/details",
+        "guidance": false,
+        "shipped": true,
+        "note": "Details"
+      },
+      "text-input": {
+        "page": "https://webawesome.com/docs/components/input",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de etiqueta accesible",
+        "note": "Solo etiqueta accesible"
+      },
+      "table": {
+        "page": "https://webawesome.com/docs/components/",
+        "shipped": false,
+        "note": "Web Awesome no tiene tabla"
+      },
+      "toast": {
+        "page": "https://webawesome.com/docs/components/",
+        "shipped": false,
+        "note": "Web Awesome no tiene toast"
+      }
+    },
+    "evidence": [
+      "https://webawesome.com/docs/components/button",
+      "https://webawesome.com/docs/components/checkbox",
+      "https://webawesome.com/docs/components/dialog",
+      "https://webawesome.com/docs/components/tab-group",
+      "https://webawesome.com/docs/components/select",
+      "https://webawesome.com/docs/components/tooltip",
+      "https://webawesome.com/docs/components/details",
+      "https://webawesome.com/docs/components/input",
+      "https://webawesome.com/docs/components/"
+    ]
   }
 }

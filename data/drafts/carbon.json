@@ -1186,5 +1186,91 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://www.carbondesignsystem.com",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/button/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, etiquetas)"
+      },
+      "checkbox": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/checkbox/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "modal": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/modal/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (foco)"
+      },
+      "tabs": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/tabs/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "select": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/select/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "tooltip": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/tooltip/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "accordion": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/accordion/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "text-input": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/text-input/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "table": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Data table"
+      },
+      "toast": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/notification/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Notification"
+      }
+    },
+    "evidence": [
+      "https://www.carbondesignsystem.com/building-blocks/core/components/button/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/checkbox/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/modal/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/tabs/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/select/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/tooltip/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/accordion/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/text-input/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/notification/accessibility"
+    ]
   }
 }

@@ -1037,5 +1037,85 @@
       "count": 1,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://ant.design",
+    "shipped": 10,
+    "with_guidance": 1,
+    "without_guidance": 8,
+    "undecided": 1,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://ant.design/components/button/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin guía de accesibilidad"
+      },
+      "checkbox": {
+        "page": "https://ant.design/components/checkbox/",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://ant.design/components/modal/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo la prop keyboard (Esc) en la API; no es guía"
+      },
+      "tabs": {
+        "page": "https://ant.design/components/tabs/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo mención de navegación por teclado en la API"
+      },
+      "select": {
+        "page": "https://ant.design/components/select/",
+        "guidance": null,
+        "shipped": true,
+        "note": "Solo una pregunta de FAQ sobre props aria- en reportes a11y; no es guía"
+      },
+      "tooltip": {
+        "page": "https://ant.design/components/tooltip/",
+        "guidance": true,
+        "shipped": true,
+        "via": "FAQ How to support keyboard accessibility?"
+      },
+      "accordion": {
+        "page": "https://ant.design/components/collapse/",
+        "guidance": false,
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://ant.design/components/input/",
+        "guidance": false,
+        "shipped": true
+      },
+      "table": {
+        "page": "https://ant.design/components/table/",
+        "guidance": false,
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://ant.design/components/message/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Message; solo nota sobre contexto accesible"
+      }
+    },
+    "evidence": [
+      "https://ant.design/components/button/",
+      "https://ant.design/components/checkbox/",
+      "https://ant.design/components/modal/",
+      "https://ant.design/components/tabs/",
+      "https://ant.design/components/select/",
+      "https://ant.design/components/tooltip/",
+      "https://ant.design/components/collapse/",
+      "https://ant.design/components/input/",
+      "https://ant.design/components/table/",
+      "https://ant.design/components/message/"
+    ]
   }
 }

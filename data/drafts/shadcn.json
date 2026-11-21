@@ -655,5 +655,82 @@
       "count": 5,
       "candidate": true
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://ui.shadcn.com",
+    "shipped": 10,
+    "with_guidance": 0,
+    "without_guidance": 9,
+    "undecided": 1,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://ui.shadcn.com/docs/components/base/button",
+        "guidance": false,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://ui.shadcn.com/docs/components/base/checkbox",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://ui.shadcn.com/docs/components/base/dialog",
+        "guidance": false,
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://ui.shadcn.com/docs/components/base/tabs",
+        "guidance": false,
+        "shipped": true
+      },
+      "select": {
+        "page": "https://ui.shadcn.com/docs/components/base/select",
+        "guidance": false,
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://ui.shadcn.com/docs/components/base/tooltip",
+        "guidance": null,
+        "shipped": true,
+        "note": "Solo la descripción del componente menciona el foco de teclado; sin sección de guía"
+      },
+      "accordion": {
+        "page": "https://ui.shadcn.com/docs/components/base/accordion",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo un texto de demo (¿Es accesible?)"
+      },
+      "text-input": {
+        "page": "https://ui.shadcn.com/docs/components/base/input",
+        "guidance": false,
+        "shipped": true
+      },
+      "table": {
+        "page": "https://ui.shadcn.com/docs/components/base/table",
+        "guidance": false,
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://ui.shadcn.com/docs/components/base/sonner",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sonner"
+      }
+    },
+    "evidence": [
+      "https://ui.shadcn.com/docs/components/base/button",
+      "https://ui.shadcn.com/docs/components/base/checkbox",
+      "https://ui.shadcn.com/docs/components/base/dialog",
+      "https://ui.shadcn.com/docs/components/base/tabs",
+      "https://ui.shadcn.com/docs/components/base/select",
+      "https://ui.shadcn.com/docs/components/base/tooltip",
+      "https://ui.shadcn.com/docs/components/base/accordion",
+      "https://ui.shadcn.com/docs/components/base/input",
+      "https://ui.shadcn.com/docs/components/base/table",
+      "https://ui.shadcn.com/docs/components/base/sonner"
+    ]
   }
 }

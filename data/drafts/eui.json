@@ -1431,5 +1431,90 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://eui.elastic.co",
+    "shipped": 10,
+    "with_guidance": 8,
+    "without_guidance": 0,
+    "undecided": 2,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://eui.elastic.co/docs/components/navigation/buttons/button/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota: aria-label obligatorio para accesibilidad"
+      },
+      "checkbox": {
+        "page": "https://eui.elastic.co/docs/components/forms/selection/checkbox-and-checkbox-group/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota sobre lectores de pantalla y etiqueta"
+      },
+      "modal": {
+        "page": "https://eui.elastic.co/docs/containers/modal/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Accessibility requirement (aria-labelledby, foco)"
+      },
+      "tabs": {
+        "page": "https://eui.elastic.co/docs/components/containers/tabs/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de accesibilidad (asociar pestaña y panel)"
+      },
+      "select": {
+        "page": "https://eui.elastic.co/docs/components/forms/selection/basic-select/",
+        "guidance": null,
+        "shipped": true,
+        "note": "Solo una nota de asociar etiqueta/ayuda/error con EuiFormRow"
+      },
+      "tooltip": {
+        "page": "https://eui.elastic.co/docs/components/display/tooltip/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Accessibility requirements y Screen reader output"
+      },
+      "accordion": {
+        "page": "https://eui.elastic.co/docs/components/containers/accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Accessibility recommendation"
+      },
+      "text-input": {
+        "page": "https://eui.elastic.co/docs/components/forms/text/",
+        "guidance": null,
+        "shipped": true,
+        "note": "Solo una nota de asociar etiqueta/ayuda/error con EuiFormRow"
+      },
+      "table": {
+        "page": "https://eui.elastic.co/docs/components/tables/basic/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota Accessibility action",
+        "note": "Basic table"
+      },
+      "toast": {
+        "page": "https://eui.elastic.co/docs/components/display/toast/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota sobre lectores de pantalla y alertas"
+      }
+    },
+    "evidence": [
+      "https://eui.elastic.co/docs/components/navigation/buttons/button/",
+      "https://eui.elastic.co/docs/components/forms/selection/checkbox-and-checkbox-group/",
+      "https://eui.elastic.co/docs/containers/modal/",
+      "https://eui.elastic.co/docs/components/containers/tabs/",
+      "https://eui.elastic.co/docs/components/forms/selection/basic-select/",
+      "https://eui.elastic.co/docs/components/display/tooltip/",
+      "https://eui.elastic.co/docs/components/containers/accordion/",
+      "https://eui.elastic.co/docs/components/forms/text/",
+      "https://eui.elastic.co/docs/components/tables/basic/",
+      "https://eui.elastic.co/docs/components/display/toast/"
+    ]
   }
 }

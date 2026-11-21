@@ -861,5 +861,89 @@
       "count": 1,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://www.lightningdesignsystem.com",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/7733f8-button/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "checkbox": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/980561-checkbox/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "modal": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/01c12a-modals/b/464754",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "tabs": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/1152cf-tabs/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "select": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/60fa86-select/b/62ec79",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "tooltip": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/532fc5-tooltip/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "accordion": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/8488c4-accordion/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "text-input": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/8268ee-input/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "table": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/86f13a-data-table/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "toast": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/216f79-toast/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      }
+    },
+    "evidence": [
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/7733f8-button/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/980561-checkbox/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/01c12a-modals/b/464754",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/1152cf-tabs/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/60fa86-select/b/62ec79",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/532fc5-tooltip/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/8488c4-accordion/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/8268ee-input/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/86f13a-data-table/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/216f79-toast/b/74d5d4"
+    ]
   }
 }

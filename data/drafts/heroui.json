@@ -990,5 +990,84 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://heroui.com",
+    "shipped": 10,
+    "with_guidance": 3,
+    "without_guidance": 7,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://heroui.com/en/docs/react/components/button",
+        "guidance": false,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://heroui.com/en/docs/react/components/checkbox",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://heroui.com/en/docs/react/components/modal",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "tabs": {
+        "page": "https://heroui.com/en/docs/react/components/tabs",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo prop aria-label en la API"
+      },
+      "select": {
+        "page": "https://heroui.com/en/docs/react/components/select",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "tooltip": {
+        "page": "https://heroui.com/en/docs/react/components/tooltip",
+        "guidance": false,
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://heroui.com/en/docs/react/components/accordion",
+        "guidance": false,
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://heroui.com/en/docs/react/components/input",
+        "guidance": false,
+        "shipped": true
+      },
+      "table": {
+        "page": "https://heroui.com/en/docs/react/components/table",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo prop aria-label en la API"
+      },
+      "toast": {
+        "page": "https://heroui.com/en/docs/react/components/toast",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (WAI-ARIA)"
+      }
+    },
+    "evidence": [
+      "https://heroui.com/en/docs/react/components/button",
+      "https://heroui.com/en/docs/react/components/checkbox",
+      "https://heroui.com/en/docs/react/components/modal",
+      "https://heroui.com/en/docs/react/components/tabs",
+      "https://heroui.com/en/docs/react/components/select",
+      "https://heroui.com/en/docs/react/components/tooltip",
+      "https://heroui.com/en/docs/react/components/accordion",
+      "https://heroui.com/en/docs/react/components/input",
+      "https://heroui.com/en/docs/react/components/table",
+      "https://heroui.com/en/docs/react/components/toast"
+    ]
   }
 }

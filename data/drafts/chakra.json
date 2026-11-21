@@ -1216,5 +1216,82 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://chakra-ui.com",
+    "shipped": 10,
+    "with_guidance": 0,
+    "without_guidance": 10,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://chakra-ui.com/docs/components/button",
+        "guidance": false,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://chakra-ui.com/docs/components/checkbox",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://chakra-ui.com/docs/components/dialog",
+        "guidance": false,
+        "shipped": true,
+        "note": "Dialog; solo props de API y una nota sobre diálogos no modales"
+      },
+      "tabs": {
+        "page": "https://chakra-ui.com/docs/components/tabs",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo props de API (teclado/orientación)"
+      },
+      "select": {
+        "page": "https://chakra-ui.com/docs/components/select",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo props de API"
+      },
+      "tooltip": {
+        "page": "https://chakra-ui.com/docs/components/tooltip",
+        "guidance": false,
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://chakra-ui.com/docs/components/accordion",
+        "guidance": false,
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://chakra-ui.com/docs/components/input",
+        "guidance": false,
+        "shipped": true
+      },
+      "table": {
+        "page": "https://chakra-ui.com/docs/components/table",
+        "guidance": false,
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://chakra-ui.com/docs/components/toast",
+        "guidance": false,
+        "shipped": true
+      }
+    },
+    "evidence": [
+      "https://chakra-ui.com/docs/components/button",
+      "https://chakra-ui.com/docs/components/checkbox",
+      "https://chakra-ui.com/docs/components/dialog",
+      "https://chakra-ui.com/docs/components/tabs",
+      "https://chakra-ui.com/docs/components/select",
+      "https://chakra-ui.com/docs/components/tooltip",
+      "https://chakra-ui.com/docs/components/accordion",
+      "https://chakra-ui.com/docs/components/input",
+      "https://chakra-ui.com/docs/components/table",
+      "https://chakra-ui.com/docs/components/toast"
+    ]
   }
 }

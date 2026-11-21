@@ -1011,5 +1011,86 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://design-system.agriculture.gov.au",
+    "shipped": 8,
+    "with_guidance": 4,
+    "without_guidance": 1,
+    "undecided": 3,
+    "not_shipped": 2,
+    "components": {
+      "button": {
+        "page": "https://design-system.agriculture.gov.au/components/button/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (aria-label, aria-expanded)"
+      },
+      "checkbox": {
+        "page": "https://design-system.agriculture.gov.au/components/checkbox/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (aria-checked, aria-required)"
+      },
+      "modal": {
+        "page": "https://design-system.agriculture.gov.au/components/modal",
+        "guidance": false,
+        "shipped": true,
+        "note": "Página corta sin notas de teclado/ARIA; sin pestaña Accessibility"
+      },
+      "tabs": {
+        "page": "https://design-system.agriculture.gov.au/components/tabs/accessibility",
+        "guidance": null,
+        "shipped": true,
+        "note": "Solo dice que implementa las prácticas de accesibilidad de APG"
+      },
+      "select": {
+        "page": "https://design-system.agriculture.gov.au/components/select/accessibility",
+        "guidance": null,
+        "shipped": true,
+        "note": "Pestaña Accessibility con requisitos WCAG de etiquetas y errores; sin teclado/ARIA explícito"
+      },
+      "tooltip": {
+        "page": "https://design-system.agriculture.gov.au/components/",
+        "shipped": false,
+        "note": "/components/tooltip da 404"
+      },
+      "accordion": {
+        "page": "https://design-system.agriculture.gov.au/components/accordion/accessibility",
+        "guidance": null,
+        "shipped": true,
+        "note": "Pestaña Accessibility con requisitos WCAG de títulos; sin teclado/ARIA explícito"
+      },
+      "text-input": {
+        "page": "https://design-system.agriculture.gov.au/components/text-input/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (aria-invalid, aria-required)"
+      },
+      "table": {
+        "page": "https://design-system.agriculture.gov.au/components/table/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (aria-label, aria-rowcount)"
+      },
+      "toast": {
+        "page": "https://design-system.agriculture.gov.au/components/",
+        "shipped": false,
+        "note": "/components/toast da 404"
+      }
+    },
+    "evidence": [
+      "https://design-system.agriculture.gov.au/components/button/accessibility",
+      "https://design-system.agriculture.gov.au/components/checkbox/accessibility",
+      "https://design-system.agriculture.gov.au/components/modal",
+      "https://design-system.agriculture.gov.au/components/tabs/accessibility",
+      "https://design-system.agriculture.gov.au/components/select/accessibility",
+      "https://design-system.agriculture.gov.au/components/",
+      "https://design-system.agriculture.gov.au/components/accordion/accessibility",
+      "https://design-system.agriculture.gov.au/components/text-input/accessibility",
+      "https://design-system.agriculture.gov.au/components/table/accessibility"
+    ]
   }
 }

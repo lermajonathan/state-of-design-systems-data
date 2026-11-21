@@ -904,5 +904,91 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://www.saltdesignsystem.com",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://www.saltdesignsystem.com/salt/components/button/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "checkbox": {
+        "page": "https://www.saltdesignsystem.com/salt/components/checkbox/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "modal": {
+        "page": "https://www.saltdesignsystem.com/salt/components/dialog/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Dialog"
+      },
+      "tabs": {
+        "page": "https://www.saltdesignsystem.com/salt/components/tabs/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado y ARIA)"
+      },
+      "select": {
+        "page": "https://www.saltdesignsystem.com/salt/components/dropdown/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado)",
+        "note": "Dropdown"
+      },
+      "tooltip": {
+        "page": "https://www.saltdesignsystem.com/salt/components/tooltip/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "accordion": {
+        "page": "https://www.saltdesignsystem.com/salt/components/accordion/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "text-input": {
+        "page": "https://www.saltdesignsystem.com/salt/components/input/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "table": {
+        "page": "https://www.saltdesignsystem.com/salt/components/table/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (caption, aria-label)"
+      },
+      "toast": {
+        "page": "https://www.saltdesignsystem.com/salt/components/toast/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado)"
+      }
+    },
+    "evidence": [
+      "https://www.saltdesignsystem.com/salt/components/button/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/checkbox/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/dialog/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/tabs/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/dropdown/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/tooltip/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/accordion/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/input/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/table/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/toast/accessibility"
+    ]
   }
 }

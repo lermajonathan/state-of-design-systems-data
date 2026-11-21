@@ -660,5 +660,88 @@
       "count": 3,
       "candidate": true
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://nldesignsystem.nl",
+    "shipped": 9,
+    "with_guidance": 4,
+    "without_guidance": 5,
+    "undecided": 0,
+    "not_shipped": 1,
+    "components": {
+      "button": {
+        "page": "https://nldesignsystem.nl/button/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Checklist voor toegankelijkheid"
+      },
+      "checkbox": {
+        "page": "https://nldesignsystem.nl/checkbox/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Página corta sin notas de accesibilidad"
+      },
+      "modal": {
+        "page": "https://nldesignsystem.nl/modal-dialog/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Página corta sin notas de accesibilidad"
+      },
+      "tabs": {
+        "page": "https://nldesignsystem.nl/tabs/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Página corta sin notas de accesibilidad"
+      },
+      "select": {
+        "page": "https://nldesignsystem.nl/select/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Página corta sin notas de accesibilidad"
+      },
+      "tooltip": {
+        "page": "https://nldesignsystem.nl/tooltip/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin términos de teclado/ARIA/lectores en la página"
+      },
+      "accordion": {
+        "page": "https://nldesignsystem.nl/accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Secciones Toegankelijkheid toetsenbord y screenreader"
+      },
+      "text-input": {
+        "page": "https://nldesignsystem.nl/text-input/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Checklist voor toegankelijkheid"
+      },
+      "table": {
+        "page": "https://nldesignsystem.nl/table/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de lectores de pantalla (aria-sort, scope)"
+      },
+      "toast": {
+        "page": "https://nldesignsystem.nl/",
+        "shipped": false,
+        "note": "/toast da 404"
+      }
+    },
+    "evidence": [
+      "https://nldesignsystem.nl/button/",
+      "https://nldesignsystem.nl/checkbox/",
+      "https://nldesignsystem.nl/modal-dialog/",
+      "https://nldesignsystem.nl/tabs/",
+      "https://nldesignsystem.nl/select/",
+      "https://nldesignsystem.nl/tooltip/",
+      "https://nldesignsystem.nl/accordion/",
+      "https://nldesignsystem.nl/text-input/",
+      "https://nldesignsystem.nl/table/",
+      "https://nldesignsystem.nl/"
+    ]
   }
 }
