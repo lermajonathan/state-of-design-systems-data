@@ -607,5 +607,88 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://design-system.canada.ca",
+    "shipped": 6,
+    "with_guidance": 6,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 4,
+    "components": {
+      "button": {
+        "page": "https://design-system.canada.ca/en/components/button/design/",
+        "guidance": true,
+        "via": "Seccion 'Design and accessibility' y 'Coding and accessibility' (pestañas Design y Code)",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://design-system.canada.ca/en/components/checkboxes/design/",
+        "guidance": true,
+        "via": "Seccion 'Design and accessibility' y 'Coding and accessibility' (pestañas Design y Code)",
+        "shipped": true
+      },
+      "modal": {
+        "page": null,
+        "guidance": null,
+        "shipped": false,
+        "via": "Sin componente en el catalogo"
+      },
+      "tabs": {
+        "page": null,
+        "guidance": null,
+        "shipped": false,
+        "via": "Sin componente en el catalogo"
+      },
+      "select": {
+        "page": "https://design-system.canada.ca/en/components/select/design/",
+        "guidance": true,
+        "via": "Seccion 'Design and accessibility' y 'Coding and accessibility' (pestañas Design y Code)",
+        "shipped": true
+      },
+      "tooltip": {
+        "page": null,
+        "guidance": null,
+        "shipped": false,
+        "via": "Sin componente en el catalogo"
+      },
+      "accordion": {
+        "page": "https://design-system.canada.ca/en/components/details/design/",
+        "guidance": true,
+        "via": "Seccion 'Design and accessibility' y 'Coding and accessibility' (pestañas Design y Code)",
+        "shipped": true,
+        "note": "Details es el equivalente de acordeon; solo menciona tecnologia asistiva, sin ARIA ni teclado: borderline"
+      },
+      "text-input": {
+        "page": "https://design-system.canada.ca/en/components/input/design/",
+        "guidance": true,
+        "via": "Seccion 'Design and accessibility' y 'Coding and accessibility' (pestañas Design y Code)",
+        "shipped": true
+      },
+      "table": {
+        "page": "https://design-system.canada.ca/en/components/table/design/",
+        "guidance": true,
+        "via": "Seccion 'Design and accessibility' y 'Coding and accessibility' (pestañas Design y Code)",
+        "shipped": true
+      },
+      "toast": {
+        "page": null,
+        "guidance": null,
+        "shipped": false,
+        "via": "Sin componente en el catalogo",
+        "note": "Alert y Notice son avisos en linea, no toasts"
+      }
+    },
+    "evidence": [
+      "https://design-system.canada.ca/en/components/button/design/",
+      "https://design-system.canada.ca/en/components/checkboxes/design/",
+      "https://design-system.canada.ca/en/components/select/design/",
+      "https://design-system.canada.ca/en/components/details/design/",
+      "https://design-system.canada.ca/en/components/input/design/",
+      "https://design-system.canada.ca/en/components/table/design/"
+    ],
+    "note": "Secciones 'Design and accessibility' y 'Coding and accessibility' mezclan uso y accesibilidad; el revisor decide si cuentan como guia de teclado/ARIA/lector de pantalla"
   }
 }

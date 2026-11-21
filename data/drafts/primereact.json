@@ -920,5 +920,91 @@
       "count": 50,
       "candidate": true
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://primereact.dev/docs/styled/components/",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "button",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 419
+      },
+      "checkbox": {
+        "page": "checkbox",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 372
+      },
+      "modal": {
+        "page": "dialog",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 432
+      },
+      "tabs": {
+        "page": "tabs",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 395
+      },
+      "select": {
+        "page": "select",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 520
+      },
+      "tooltip": {
+        "page": "tooltip",
+        "guidance": true,
+        "via": "direct",
+        "chars": 472,
+        "note": "States that tooltip content is not reachable with the keyboard; points to Popover"
+      },
+      "accordion": {
+        "page": "accordion",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 392
+      },
+      "text-input": {
+        "page": "inputtext",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 360
+      },
+      "table": {
+        "page": "datatable",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 733
+      },
+      "toast": {
+        "page": "toast",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 444
+      }
+    },
+    "evidence": [
+      "button",
+      "checkbox",
+      "dialog",
+      "tabs",
+      "select",
+      "tooltip",
+      "accordion",
+      "inputtext",
+      "datatable",
+      "toast"
+    ],
+    "note": "Accessibility section on each styled page only points to the Primitive page ('See X Primitive for WAI-ARIA compliance details and keyboard support'); the Primitive pages (/docs/primitive/components/*) hold keyboard tables and ARIA notes (checked: button, dialog, accordion). Reviewer decides whether a pointer counts."
   }
 }

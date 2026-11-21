@@ -602,5 +602,91 @@
       ],
       "note": "Page documents how the backlog is created and prioritized (Product Manager decides); it is a process page, not a public roadmap or decision records: no level proposed."
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://nordhealth.design",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://nordhealth.design/components/button/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://nordhealth.design/components/checkbox/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://nordhealth.design/components/modal/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://nordhealth.design/components/tab-group/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "select": {
+        "page": "https://nordhealth.design/components/select/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://nordhealth.design/components/tooltip/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://nordhealth.design/components/accordion/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true,
+        "note": "Etiquetado 'New · Beta' en el sitio"
+      },
+      "text-input": {
+        "page": "https://nordhealth.design/components/input/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "table": {
+        "page": "https://nordhealth.design/components/table/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://nordhealth.design/components/toast/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      }
+    },
+    "evidence": [
+      "https://nordhealth.design/components/button/",
+      "https://nordhealth.design/components/checkbox/",
+      "https://nordhealth.design/components/modal/",
+      "https://nordhealth.design/components/tab-group/",
+      "https://nordhealth.design/components/select/",
+      "https://nordhealth.design/components/tooltip/",
+      "https://nordhealth.design/components/accordion/",
+      "https://nordhealth.design/components/input/",
+      "https://nordhealth.design/components/table/",
+      "https://nordhealth.design/components/toast/"
+    ],
+    "note": "Todas las paginas leidas con fetch; texto de la seccion revisado."
   }
 }

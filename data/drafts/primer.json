@@ -1152,5 +1152,92 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://primer.style",
+    "shipped": 9,
+    "with_guidance": 9,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 1,
+    "components": {
+      "button": {
+        "page": "https://primer.style/product/components/button/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://primer.style/product/components/checkbox/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://primer.style/product/components/dialog/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://primer.style/product/components/underline-panels/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true,
+        "note": "Equivalente: UnderlinePanels (tambien UnderlineNav)"
+      },
+      "select": {
+        "page": "https://primer.style/product/components/select/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://primer.style/product/components/tooltip/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://primer.style/product/components/details/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true,
+        "note": "Sin Accordion; el equivalente mas cercano es Details. Decide el revisor"
+      },
+      "text-input": {
+        "page": "https://primer.style/product/components/text-input/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "table": {
+        "page": "https://primer.style/product/components/data-table/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "toast": {
+        "page": null,
+        "guidance": null,
+        "shipped": false,
+        "via": "Sin Toast en el indice de componentes",
+        "note": "Banner es un aviso en linea, no un toast"
+      }
+    },
+    "evidence": [
+      "https://primer.style/product/components/button/accessibility/",
+      "https://primer.style/product/components/checkbox/accessibility/",
+      "https://primer.style/product/components/dialog/accessibility/",
+      "https://primer.style/product/components/underline-panels/accessibility/",
+      "https://primer.style/product/components/select/accessibility/",
+      "https://primer.style/product/components/tooltip/accessibility/",
+      "https://primer.style/product/components/details/accessibility/",
+      "https://primer.style/product/components/text-input/accessibility/",
+      "https://primer.style/product/components/data-table/accessibility/"
+    ],
+    "note": "Rutas /product/components/<x>/accessibility/; las paginas inexistentes devuelven una pagina generica con titulo 'Primer'."
   }
 }

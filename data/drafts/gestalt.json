@@ -731,5 +731,81 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://gestalt.pinterest.systems/v1/web/",
+    "shipped": 10,
+    "with_guidance": 8,
+    "without_guidance": 2,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "button",
+        "guidance": true,
+        "chars": 3105
+      },
+      "checkbox": {
+        "page": "checkbox",
+        "guidance": true,
+        "chars": 3275
+      },
+      "modal": {
+        "page": "modal",
+        "guidance": true,
+        "chars": 5116
+      },
+      "tabs": {
+        "page": "tabs",
+        "guidance": true,
+        "chars": 585
+      },
+      "select": {
+        "page": "selectlist",
+        "guidance": true,
+        "chars": 1859
+      },
+      "tooltip": {
+        "page": "tooltip",
+        "guidance": true,
+        "chars": 1813
+      },
+      "accordion": {
+        "page": "accordion",
+        "guidance": false,
+        "chars": 14,
+        "note": "Accessibility heading is empty; next section is Localization"
+      },
+      "text-input": {
+        "page": "textfield",
+        "guidance": true,
+        "chars": 1902
+      },
+      "table": {
+        "page": "table",
+        "guidance": true,
+        "chars": 5931
+      },
+      "toast": {
+        "page": "toast",
+        "guidance": false,
+        "chars": 773,
+        "note": "Accessibility section covers only duration (cognitive); no keyboard, ARIA or screen-reader notes"
+      }
+    },
+    "evidence": [
+      "button",
+      "checkbox",
+      "modal",
+      "tabs",
+      "selectlist",
+      "tooltip",
+      "accordion",
+      "textfield",
+      "table",
+      "toast"
+    ]
   }
 }

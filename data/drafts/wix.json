@@ -429,5 +429,95 @@
       "evidence": [],
       "note": "Looked at https://www.wix.com/wix-design-system (404) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://dev.wix.com/docs/wix-design-system",
+    "shipped": 8,
+    "with_guidance": 1,
+    "without_guidance": 6,
+    "undecided": 1,
+    "not_shipped": 2,
+    "components": {
+      "button": {
+        "page": "https://dev.wix.com/docs/wix-design-system/components/actions/button-component.md",
+        "guidance": false,
+        "via": "Pagina del componente (.md); sin seccion de accesibilidad",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://dev.wix.com/docs/wix-design-system/components/form/checkbox-component.md",
+        "guidance": false,
+        "via": "Pagina del componente (.md); sin seccion de accesibilidad",
+        "shipped": true,
+        "note": "Unica mencion de lector de pantalla esta en el changelog"
+      },
+      "modal": {
+        "page": null,
+        "guidance": null,
+        "via": "Pagina del componente (.md); sin seccion de accesibilidad",
+        "shipped": false,
+        "note": "Sin Modal/Dialog en el indice de 117 componentes (hay Drawer, Side panel)"
+      },
+      "tabs": {
+        "page": "https://dev.wix.com/docs/wix-design-system/components/navigation/tabs-component.md",
+        "guidance": false,
+        "via": "Pagina del componente (.md); sin seccion de accesibilidad",
+        "shipped": true
+      },
+      "select": {
+        "page": "https://dev.wix.com/docs/wix-design-system/components/form/dropdown-component.md",
+        "guidance": false,
+        "via": "Pagina del componente (.md); sin seccion de accesibilidad",
+        "shipped": true,
+        "note": "Equivalente: Dropdown (no hay Select)"
+      },
+      "tooltip": {
+        "page": "https://dev.wix.com/docs/wix-design-system/components/overlays/tooltip-component.md",
+        "guidance": true,
+        "via": "Do/Don't con teclado y lector de pantalla",
+        "shipped": true,
+        "note": "Do/Don't mencionan foco de teclado y lector de pantalla; no hay seccion de accesibilidad: borderline"
+      },
+      "accordion": {
+        "page": "https://dev.wix.com/docs/wix-design-system/components/lists/accordion-component.md",
+        "guidance": false,
+        "via": "Pagina del componente (.md); sin seccion de accesibilidad",
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://dev.wix.com/docs/wix-design-system/components/form/input-component.md",
+        "guidance": null,
+        "via": "Pagina del componente (.md); sin seccion de accesibilidad",
+        "shipped": true,
+        "note": "Solo 'mensaje en linea accesible' via FormField; borderline"
+      },
+      "table": {
+        "page": null,
+        "guidance": null,
+        "via": "Pagina del componente (.md); sin seccion de accesibilidad",
+        "shipped": false,
+        "note": "Sin Table en el indice"
+      },
+      "toast": {
+        "page": "https://dev.wix.com/docs/wix-design-system/components/feedback/status-toast-component.md",
+        "guidance": false,
+        "via": "Pagina del componente (.md); sin seccion de accesibilidad",
+        "shipped": true,
+        "note": "Equivalente: StatusToast; 3 menciones de aria son props"
+      }
+    },
+    "evidence": [
+      "https://dev.wix.com/docs/wix-design-system/components/actions/button-component.md",
+      "https://dev.wix.com/docs/wix-design-system/components/form/checkbox-component.md",
+      "https://dev.wix.com/docs/wix-design-system/components/navigation/tabs-component.md",
+      "https://dev.wix.com/docs/wix-design-system/components/form/dropdown-component.md",
+      "https://dev.wix.com/docs/wix-design-system/components/overlays/tooltip-component.md",
+      "https://dev.wix.com/docs/wix-design-system/components/lists/accordion-component.md",
+      "https://dev.wix.com/docs/wix-design-system/components/form/input-component.md",
+      "https://dev.wix.com/docs/wix-design-system/components/feedback/status-toast-component.md"
+    ],
+    "note": "Indice de 117 componentes (/docs/wix-design-system.md); ninguna pagina tiene seccion Accessibility."
   }
 }

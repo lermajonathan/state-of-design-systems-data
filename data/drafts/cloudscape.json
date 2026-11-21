@@ -1004,5 +1004,92 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://cloudscape.design",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://cloudscape.design/components/button/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://cloudscape.design/components/checkbox/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://cloudscape.design/components/modal/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://cloudscape.design/components/tabs/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "select": {
+        "page": "https://cloudscape.design/components/select/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://cloudscape.design/components/tooltip/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://cloudscape.design/components/expandable-section/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true,
+        "note": "Expandable section: solo texto alternativo/roles (ARIA), sin teclado propio; borderline"
+      },
+      "text-input": {
+        "page": "https://cloudscape.design/components/input/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "table": {
+        "page": "https://cloudscape.design/components/table/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://cloudscape.design/components/flashbar/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true,
+        "note": "Flashbar: regiones ARIA live; sin teclado específico"
+      }
+    },
+    "evidence": [
+      "https://cloudscape.design/components/button/?tabId=usage",
+      "https://cloudscape.design/components/checkbox/?tabId=usage",
+      "https://cloudscape.design/components/modal/?tabId=usage",
+      "https://cloudscape.design/components/tabs/?tabId=usage",
+      "https://cloudscape.design/components/select/?tabId=usage",
+      "https://cloudscape.design/components/tooltip/?tabId=usage",
+      "https://cloudscape.design/components/expandable-section/?tabId=usage",
+      "https://cloudscape.design/components/input/?tabId=usage",
+      "https://cloudscape.design/components/table/?tabId=usage",
+      "https://cloudscape.design/components/flashbar/?tabId=usage"
+    ],
+    "note": "Pagina renderizada en cliente; leida en DOM vivo. Parte general menciona teclado en todas las paginas, se miro lo especifico en los casos dudosos."
   }
 }

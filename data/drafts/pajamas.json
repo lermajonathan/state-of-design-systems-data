@@ -818,5 +818,93 @@
       "evidence": [],
       "note": "Looked at https://design.gitlab.com/ (navigation only; sitemap not reachable) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://design.gitlab.com",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://design.gitlab.com/components/button/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://design.gitlab.com/components/checkbox/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://design.gitlab.com/components/modal/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://design.gitlab.com/components/tabs/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true,
+        "note": "Cita WAI-ARIA Authoring Practices 1.1; lector de pantalla en contadores"
+      },
+      "select": {
+        "page": "https://design.gitlab.com/components/select/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true,
+        "note": "Solo nombre accesible via GlFormGroup (label-for); ARIA/nombre, sin teclado"
+      },
+      "tooltip": {
+        "page": "https://design.gitlab.com/components/tooltip/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://design.gitlab.com/components/accordion/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://design.gitlab.com/components/text-input/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true,
+        "note": "Igual que Select: nombre accesible via GlFormGroup"
+      },
+      "table": {
+        "page": "https://design.gitlab.com/components/table/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://design.gitlab.com/components/toast/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      }
+    },
+    "evidence": [
+      "https://design.gitlab.com/components/button/",
+      "https://design.gitlab.com/components/checkbox/",
+      "https://design.gitlab.com/components/modal/",
+      "https://design.gitlab.com/components/tabs/",
+      "https://design.gitlab.com/components/select/",
+      "https://design.gitlab.com/components/tooltip/",
+      "https://design.gitlab.com/components/accordion/",
+      "https://design.gitlab.com/components/text-input/",
+      "https://design.gitlab.com/components/table/",
+      "https://design.gitlab.com/components/toast/"
+    ],
+    "note": "Pagina de cada componente tiene 'Accessibility'."
   }
 }
