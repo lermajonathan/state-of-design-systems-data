@@ -840,5 +840,13 @@
       "notifications"
     ],
     "note": "No component page has an Accessibility section; mentions are incidental (prop descriptions, one-line notes)."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://garden.zendesk.com",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el menú ni en el sitemap (79 URLs). Sin leer, no cero."
   }
 }

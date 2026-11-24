@@ -1069,5 +1069,13 @@
       "https://heroui.com/en/docs/react/components/table",
       "https://heroui.com/en/docs/react/components/toast"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://heroui.com",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el sitemap ni en llms.txt (545 URLs). Sin leer, no cero."
   }
 }

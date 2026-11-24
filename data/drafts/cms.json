@@ -703,5 +703,13 @@
       "https://design.cms.gov/components/table/",
       "https://design.cms.gov/components/alert/"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://design.cms.gov",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el menú (148 enlaces). Solo llms.txt menciona el logo en inglés o español. Sin leer, no cero."
   }
 }

@@ -807,5 +807,18 @@
       "table",
       "toast"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://gestalt.pinterest.systems",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/v1/web/utilities/defaultlabelprovider",
+        "note": "DefaultLabelProvider: proveedor de contexto con los textos por defecto de las etiquetas de los componentes, pensado para i18n"
+      }
+    ],
+    "note": "El proveedor exige dar todas las etiquetas compatibles juntas."
   }
 }

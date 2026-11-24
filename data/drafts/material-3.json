@@ -1040,5 +1040,13 @@
       "https://m3.material.io/components/text-fields/accessibility",
       "https://m3.material.io/components/snackbar/accessibility"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://m3.material.io",
+    "level": null,
+    "evidence": [],
+    "note": "Solo guía de escritura global y de bidireccionalidad (RTL); sin página sobre traducir texto de componentes. La biblioteca Material Web no se revisó en su sitio. Sin leer, no cero."
   }
 }

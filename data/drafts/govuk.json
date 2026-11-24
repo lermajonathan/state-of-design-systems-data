@@ -760,5 +760,18 @@
       "https://design-system.service.gov.uk/components/table/",
       "https://design-system.service.gov.uk/components/notification-banner/"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://frontend.design-system.service.gov.uk",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://frontend.design-system.service.gov.uk/localise-govuk-frontend/",
+        "note": "Localise GOV.UK Frontend: cambiar el texto pasado al componente, el del HTML y el del JavaScript (opciones i18n, data-i18n, locale)"
+      }
+    ],
+    "note": "Ambiguo: la vía es una opción por componente, no un proveedor central ni paquetes de mensajes. El revisor decide entre documented y props. La página está en el sitio frontend.design-system.service.gov.uk, no en el sitio de componentes."
   }
 }

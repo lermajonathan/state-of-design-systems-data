@@ -941,5 +941,13 @@
       "https://mantine.dev/core/table/",
       "https://mantine.dev/core/notification/"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://mantine.dev",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página general sobre traducir el texto de los componentes en llms.txt. Solo hay localización de fechas y RTL. Sin leer, no cero."
   }
 }

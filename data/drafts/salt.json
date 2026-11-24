@@ -990,5 +990,18 @@
       "https://www.saltdesignsystem.com/salt/components/table/accessibility",
       "https://www.saltdesignsystem.com/salt/components/toast/accessibility"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://saltdesignsystem.com",
+    "level": null,
+    "evidence": [
+      {
+        "url": "https://www.saltdesignsystem.com/salt/patterns/international-address-form",
+        "note": "Patrón de formulario de dirección internacional (no traduce textos de componentes)"
+      }
+    ],
+    "note": "Sin página de localización en inicio, getting-started, fundamentos, componentes ni patrones. Solo hay patrones de dirección y teléfono internacionales. Sin leer, no cero."
   }
 }

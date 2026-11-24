@@ -677,5 +677,13 @@
       "https://getbootstrap.com/docs/5.3/content/tables/",
       "https://getbootstrap.com/docs/5.3/components/toasts/"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://getbootstrap.com",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el sitemap (224 URLs). No se verificó si los componentes traen texto propio: queda sin leer, no cero."
   }
 }

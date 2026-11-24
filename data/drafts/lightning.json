@@ -945,5 +945,18 @@
       "https://www.lightningdesignsystem.com/2e1ef8501/p/86f13a-data-table/b/74d5d4",
       "https://www.lightningdesignsystem.com/2e1ef8501/p/216f79-toast/b/74d5d4"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://www.lightningdesignsystem.com",
+    "level": null,
+    "evidence": [
+      {
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/962e74-localization",
+        "note": "Página Localization: guía de expansión de texto y alineación en layouts"
+      }
+    ],
+    "note": "La página es guía de maquetación para texto traducido, no un mecanismo para traducir texto de componentes. SLDS es sobre todo CSS y marcado: el revisor puede considerarlo not_applicable. Sin leer, no cero."
   }
 }

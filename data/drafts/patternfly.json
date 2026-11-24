@@ -2134,5 +2134,18 @@
       "https://www.patternfly.org/components/alert/accessibility"
     ],
     "note": "Rutas /components/<x>/accessibility; select, table y text-input no la tienen."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://www.patternfly.org",
+    "level": null,
+    "evidence": [
+      {
+        "url": "https://www.patternfly.org/content-design/accessibility-and-localization/",
+        "note": "Accessibility and localization: guía de escritura para contenido"
+      }
+    ],
+    "note": "Es guía de contenido, no un mecanismo para traducir el texto de los componentes (686 URLs del sitemap revisadas por nombre). Sin leer, no cero."
   }
 }

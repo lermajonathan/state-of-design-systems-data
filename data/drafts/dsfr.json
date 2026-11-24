@@ -1469,5 +1469,13 @@
       "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/alerte"
     ],
     "note": "El sitio responde con una verificación anti-bots (Cloudflare, 403) en el navegador integrado el 2026-11-20; no se evade. Todo queda sin leer; las rutas son supuestas. Pendiente de lectura a mano de Jonathan (ya estaba en el plan: DSFR a mano)."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://www.systeme-de-design.gouv.fr",
+    "level": null,
+    "evidence": [],
+    "note": "Cloudflare bloquea la lectura automática (403) y no se rodeó. Queda para lectura a mano. Sin leer, no cero."
   }
 }

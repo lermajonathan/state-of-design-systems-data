@@ -1272,5 +1272,13 @@
       "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/accessibility",
       "https://www.carbondesignsystem.com/building-blocks/core/components/notification/accessibility"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://www.carbondesignsystem.com",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el menú (164 enlaces) ni en el sitemap (7 URLs). Sin leer, no cero."
   }
 }

@@ -1552,5 +1552,18 @@
       "https://webawesome.com/docs/components/input",
       "https://webawesome.com/docs/components/"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://webawesome.com",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://webawesome.com/docs/localization/",
+        "note": "Página Localization: archivos de traducción por idioma, atributo lang y dir en html, traducciones propias"
+      }
+    ],
+    "note": "Páginas con traducciones incluidas, cambio por lang en html y creación de traducciones propias."
   }
 }

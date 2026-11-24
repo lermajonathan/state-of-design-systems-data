@@ -1001,5 +1001,18 @@
       "https://blueprintjs.com/docs/#core/components/html-table",
       "https://blueprintjs.com/docs/#core/components/toast"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://blueprintjs.com",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://blueprintjs.com/docs/#core/typography.internationalization",
+        "note": "Sección Internationalization: los componentes exponen props para personalizar cualquier texto, y se usa la biblioteca que el equipo elija"
+      }
+    ],
+    "note": "Los selectores de fecha tienen sección de localización con locale, pero eso es formato de fechas, no el texto de los componentes."
   }
 }

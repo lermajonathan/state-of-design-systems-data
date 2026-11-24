@@ -1006,5 +1006,17 @@
       "toast"
     ],
     "note": "Accessibility section on each styled page only points to the Primitive page ('See X Primitive for WAI-ARIA compliance details and keyboard support'); the Primitive pages (/docs/primitive/components/*) hold keyboard tables and ARIA notes (checked: button, dialog, accordion). Reviewer decides whether a pointer counts."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://primereact.dev",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://primereact.dev/docs/styled/guides/misc/internationalization",
+        "note": "Internationalization and Localization: registro de mensajes (locale) compartido, paquete @primeuix/locale, inglés por defecto"
+      }
+    ]
   }
 }

@@ -668,5 +668,13 @@
       "https://atlassian.design/components/flag/usage"
     ],
     "note": "No hay pestaña Accessibility propia; la guia esta en la seccion Accessibility de Usage."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://atlassian.design",
+    "level": null,
+    "evidence": [],
+    "note": "Solo guía de contenido y de accesibilidad (probar con contenido traducido) y la prop locale para fechas. No hay página sobre traducir el texto de los componentes (revisados llms.txt y 7 archivos llms-*). Sin leer, no cero."
   }
 }

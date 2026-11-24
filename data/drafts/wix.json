@@ -519,5 +519,18 @@
       "https://dev.wix.com/docs/wix-design-system/components/feedback/status-toast-component.md"
     ],
     "note": "Indice de 117 componentes (/docs/wix-design-system.md); ninguna pagina tiene seccion Accessibility."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://dev.wix.com/docs/wix-design-system",
+    "level": null,
+    "evidence": [
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/guidelines/localization",
+        "note": "Guidelines / Localization: diseño y contenido amigable a la localización"
+      }
+    ],
+    "note": "Es guía de diseño y de contenido, no un mecanismo para traducir el texto de los componentes. Sin leer, no cero."
   }
 }
