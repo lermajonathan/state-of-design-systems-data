@@ -899,5 +899,13 @@
       "https://fluent2.microsoft.design/components/web/react/core/",
       "https://fluent2.microsoft.design/components/web/react/core/toast/usage"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://fluent2.microsoft.design",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el menú del sitio (110 enlaces). No se revisó la documentación de React de Fluent fuera de fluent2.microsoft.design. Sin leer, no cero."
   }
 }

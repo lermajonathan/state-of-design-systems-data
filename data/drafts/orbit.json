@@ -1147,5 +1147,13 @@
       "https://orbit.kiwi/components/toast"
     ],
     "note": "El navegador integrado no pudo abrir orbit.kiwi el 2026-11-20 (navegación fallida dos veces, dominio aprobado). Todo queda sin leer; las rutas son supuestas."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://orbit.kiwi",
+    "level": null,
+    "evidence": [],
+    "note": "orbit.kiwi no abrió ni con el dominio aprobado (dos intentos). Sin leer, no cero."
   }
 }

@@ -1219,5 +1219,13 @@
       "https://paste.twilio.design/components/toast"
     ],
     "note": "El sitio de documentación (paste.twilio.design) redirige al repositorio de GitHub el 2026-11-20; no se pudo leer ninguna página de componente. Todo queda sin leer."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://paste.twilio.design",
+    "level": null,
+    "evidence": [],
+    "note": "El sitio redirige a GitHub; sin documentación propia que leer. Sin leer, no cero."
   }
 }

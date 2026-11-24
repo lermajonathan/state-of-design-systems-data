@@ -1092,5 +1092,13 @@
       "https://design-system.agriculture.gov.au/components/text-input/accessibility",
       "https://design-system.agriculture.gov.au/components/table/accessibility"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://design-system.agriculture.gov.au",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en los enlaces de inicio, componentes, fundamentos ni guías (sitemap no publicado). Sin leer, no cero."
   }
 }

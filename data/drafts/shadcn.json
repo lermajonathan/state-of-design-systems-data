@@ -732,5 +732,18 @@
       "https://ui.shadcn.com/docs/components/base/table",
       "https://ui.shadcn.com/docs/components/base/sonner"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://ui.shadcn.com",
+    "level": null,
+    "evidence": [
+      {
+        "url": "https://ui.shadcn.com/docs/rtl",
+        "note": "Página RTL (no es traducción de texto)"
+      }
+    ],
+    "note": "Solo hay páginas de RTL en el sitemap (517 URLs). Los componentes se copian al proyecto, así que el texto queda en el código de quien los usa. El revisor puede considerarlo not_applicable. Sin leer, no cero."
   }
 }

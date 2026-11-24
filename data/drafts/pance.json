@@ -807,5 +807,18 @@
       "https://pance-ds.jonathanlerma.com/llms-full.txt"
     ],
     "note": "Pance se mide aparte. Fuente: llms-full.txt del sitio (referencia de cada componente con su contrato de teclado/ARIA); no se abrió una página por componente. Es la propia documentación de Jonathan: el revisor debe confirmarlo."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://pance-ds.jonathanlerma.com",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "note": "Textos propios por props y por las etiquetas de PanceProvider (labels.locale para meses y días), decisión DDR-DS-010"
+      }
+    ],
+    "note": "Es la documentación del propio autor de la auditoría: el revisor debe confirmarlo. Los textos integrados se traducen por props o por labels de PanceProvider. No hay página dedicada de localización: la evidencia está repartida en el llms-full.txt."
   }
 }

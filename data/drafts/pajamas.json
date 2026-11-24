@@ -906,5 +906,17 @@
       "https://design.gitlab.com/components/toast/"
     ],
     "note": "Pagina de cada componente tiene 'Accessibility'."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://design.gitlab.com",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://design.gitlab.com/contribute/internationalization/",
+        "note": "Internationalization: mapa de traducciones por clave con setConfigs, para todas las etiquetas internas de @gitlab/ui, más sobreescritura en contexto"
+      }
+    ]
   }
 }

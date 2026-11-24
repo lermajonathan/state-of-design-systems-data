@@ -907,5 +907,13 @@
       "table"
     ],
     "note": "Themes pages have no Accessibility or Keyboard section (no 'keyboard' or 'screen reader' text). The Radix Primitives docs, a separate package, have them; not counted here."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://www.radix-ui.com",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el menú (112 enlaces). El sitemap solo trae 4 URLs. Sin leer, no cero."
   }
 }

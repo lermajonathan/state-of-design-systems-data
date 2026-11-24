@@ -1091,5 +1091,17 @@
       "https://cloudscape.design/components/flashbar/?tabId=usage"
     ],
     "note": "Pagina renderizada en cliente; leida en DOM vivo. Parte general menciona teclado en todas las paginas, se miro lo especifico en los casos dudosos."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://cloudscape.design",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://cloudscape.design/get-started/for-developers/internationalization/",
+        "note": "I18nProvider y biblioteca de mensajes incluida, 13 idiomas"
+      }
+    ]
   }
 }

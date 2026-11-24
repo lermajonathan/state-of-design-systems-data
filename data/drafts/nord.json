@@ -688,5 +688,17 @@
       "https://nordhealth.design/components/toast/"
     ],
     "note": "Todas las paginas leidas con fetch; texto de la seccion revisado."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://nordhealth.design",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/docs/developer/localization",
+        "note": "Localization: mecanismo para traducir el texto fijo de los componentes (lee el atributo lang), con traducciones en-US incluidas"
+      }
+    ]
   }
 }

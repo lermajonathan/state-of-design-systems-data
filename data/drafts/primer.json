@@ -1239,5 +1239,13 @@
       "https://primer.style/product/components/data-table/accessibility/"
     ],
     "note": "Rutas /product/components/<x>/accessibility/; las paginas inexistentes devuelven una pagina generica con titulo 'Primer'."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://primer.style",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el sitemap ni en llms.txt (354 URLs). Sin leer, no cero."
   }
 }

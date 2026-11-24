@@ -867,5 +867,18 @@
       "https://www.skyscanner.design/latest/components/table/web-0i0MzMkj",
       "https://www.skyscanner.design/latest/components/floating-notification/web-geJh3KtV"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://www.skyscanner.design",
+    "level": null,
+    "evidence": [
+      {
+        "url": "https://www.skyscanner.design/latest/localisation/localisation/for-engineers-ek6nPdIb",
+        "note": "Sección Localisation: guía de marcadores y contenido para traductores"
+      }
+    ],
+    "note": "La sección Localisation es guía de contenido y de proceso de Skyscanner. No explica cómo traducir el texto que traen los componentes. Sin leer, no cero."
   }
 }

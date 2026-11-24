@@ -690,5 +690,13 @@
       "https://design-system.canada.ca/en/components/table/design/"
     ],
     "note": "Secciones 'Design and accessibility' y 'Coding and accessibility' mezclan uso y accesibilidad; el revisor decide si cuentan como guia de teclado/ARIA/lector de pantalla"
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://design-system.canada.ca",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página sobre cómo traducir el texto de los componentes. El sitio dice que la biblioteca existe en inglés y francés, y hay un componente Language toggle; el repositorio trae 30 archivos de idioma. Sin leer, no cero."
   }
 }

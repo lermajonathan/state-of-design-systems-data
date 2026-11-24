@@ -673,5 +673,13 @@
       "https://khan.github.io/wonder-blocks/?path=/docs/",
       "https://khan.github.io/wonder-blocks/?path=/docs/packages-banner--docs"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://khan.github.io",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el índice del Storybook. Solo hay espejado RTL de iconos y una regla de lint. Sin leer, no cero."
   }
 }

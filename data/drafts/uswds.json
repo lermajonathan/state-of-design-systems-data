@@ -571,5 +571,18 @@
       "table/"
     ],
     "note": "Each page has an 'Accessibility guidance' section with component-specific notes (read in full for checkbox and tooltip)."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://designsystem.digital.gov",
+    "level": null,
+    "evidence": [
+      {
+        "url": "https://designsystem.digital.gov/patterns/select-a-language/",
+        "note": "Patrón Select a language (selector de idioma de un sitio)"
+      }
+    ],
+    "note": "Solo hay un componente y un patrón de selector de idioma del sitio (257 URLs del sitemap revisadas por nombre), no un mecanismo para traducir el texto de los componentes. Sin leer, no cero."
   }
 }

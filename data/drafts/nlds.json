@@ -743,5 +743,13 @@
       "https://nldesignsystem.nl/table/",
       "https://nldesignsystem.nl/"
     ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://nldesignsystem.nl",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el menú de un componente (224 enlaces). Solo el componente Language Navigation. No tiene sitemap. Sin leer, no cero."
   }
 }
