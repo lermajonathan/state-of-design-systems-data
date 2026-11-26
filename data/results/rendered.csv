@@ -1,0 +1,6 @@
+system,component,text_ratio,text_threshold,text_passes,focus_visible,focus_via,focus_where,focus_ratio,focus_passes,url
+base-web,button,21,4.5,true,true,box-shadow,element,4.58,true,https://baseweb.design/components/button/
+base-web,checkbox,21,4.5,true,true,border,previous,20.87,true,https://baseweb.design/components/checkbox/
+base-web,link,21,4.5,true,true,outline,element,4.58,true,https://baseweb.design/components/link/
+base-web,tabs,21,4.5,true,true,outline,element,4.58,true,https://baseweb.design/components/tabs-motion/
+base-web,text-input,18.93,4.5,true,true,border,grandparent,20.03,true,https://baseweb.design/components/input/

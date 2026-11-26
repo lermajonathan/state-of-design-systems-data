@@ -25,7 +25,7 @@
 | 2b-xiv. C documentado desde los repos | `node scripts/observe.mjs --part cdocs` (107 pruebas): `C_docs` por sistema con la página de cada componente cubierto y palabras de ciclo de vida en la ruta. 37 sistemas con repo; 7 hallazgos de ciclo de vida. Sin página = sin leer. Decisión 46. | hecho (borrador) |
 | 2b-xv. B3 marcas desde nombres | `node scripts/observe.mjs --part brands` (114 pruebas): candidatos en 6 sistemas; el resto sin leer. Decisión 47. | hecho (borrador) |
 | 2b. Observaciones que exigen leer webs y repos (A1, A3, B1 a B5, C, D3, D4, E3 a E5) y revisión de los borradores | Pendiente |
-| 3. Mediciones renderizadas (muestra de 9) | Pendiente |
+| 3. Mediciones renderizadas (muestra de 9) | En curso: Base Web hecho; faltan Pajamas, Spectrum, Zendesk Garden, USWDS, DSFR, Ant Design, HeroUI y Radix Themes (decisión 93) |
 | 4. Verificación cruzada (10 sistemas) | Pendiente |
 | 5. Consolidar datos, `SOURCES.md` y comando único | Pendiente |
 | 6. Ensayo en Garden | Pendiente |
@@ -83,3 +83,4 @@ Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las ob
 - 2026-11-25: C «estable», lectura del paquete npm (`C_stable_pkg`) en los 41 borradores: 3 componentes marcados (Material 3 Badge y Card, Primer Tabs); 292 pruebas. Falta la página de estado de cada sitio (`C_stable_site`). Decisión n.º 90.
 - 2026-11-25: C «estable» en sitios (`C_stable_site`): 28 de 37 sistemas leídos, 8 componentes con etiqueta en 5 sistemas, 9 sin leer; 300 pruebas. Decisión n.º 91.
 - 2026-11-25: DSFR leído desde las fuentes del sitio en el repo: A3_site (9 con guía, toast no existe), E4_site (`props`, dudoso) y C_stable_site (Combobox beta); sin confirmar; 300 pruebas. Decisión n.º 92.
+- 2026-11-25: mediciones renderizadas, método y Base Web (5 de 5 componentes); 316 pruebas. Decisión n.º 93.
