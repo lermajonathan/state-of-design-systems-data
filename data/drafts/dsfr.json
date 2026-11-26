@@ -1645,5 +1645,14 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://www.systeme-de-design.gouv.fr",
+    "page": null,
+    "components": null,
+    "labelled": 0,
+    "note": "Cloudflare 403, no se rodeo. Sin leer, a mano"
   }
 }

@@ -1053,5 +1053,41 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://www.radix-ui.com",
+    "page": "/themes/docs/components/",
+    "components": {
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Button": null,
+      "Card": null,
+      "Checkbox": null,
+      "Dropdown menu": null,
+      "Heading": null,
+      "Link": null,
+      "Modal": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Quote": null,
+      "Radio button": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Slider": null,
+      "Spinner": null,
+      "Table": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Visually hidden": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida"
   }
 }

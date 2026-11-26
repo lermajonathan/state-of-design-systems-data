@@ -1136,5 +1136,31 @@
     "marked": 2,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://m3.material.io",
+    "page": "/components",
+    "components": {
+      "Badge": null,
+      "Button": null,
+      "Card": null,
+      "Checkbox": null,
+      "Icon": null,
+      "Label": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Progress bar": null,
+      "Radio button": null,
+      "Select": null,
+      "Separator": null,
+      "Slider": null,
+      "Tabs": null,
+      "Toggle": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida. Badge y Card ya salen en labs por el paquete (C_stable_pkg)"
   }
 }

@@ -1106,5 +1106,43 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://www.lightningdesignsystem.com",
+    "page": "/components/overview/",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Carousel": null,
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": null,
+      "Datepicker": null,
+      "File upload": null,
+      "Header": null,
+      "Image": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Radio button": null,
+      "Rich text editor": null,
+      "Select": null,
+      "Slider": null,
+      "Stepper": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Toast": null
+    },
+    "labelled": 0,
+    "note": "Redirige a la pagina de componentes de Lightning Design System 2. Sin etiquetas de ciclo de vida"
   }
 }

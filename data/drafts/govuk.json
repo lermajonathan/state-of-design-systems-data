@@ -876,5 +876,34 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://design-system.service.gov.uk",
+    "page": "/components/",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Date input": null,
+      "Fieldset": null,
+      "File upload": null,
+      "Footer": null,
+      "Header": null,
+      "Label": null,
+      "Pagination": null,
+      "Select": null,
+      "Skip link": null,
+      "Table": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Visually hidden": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida"
   }
 }

@@ -694,5 +694,14 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://khan.github.io",
+    "page": null,
+    "components": null,
+    "labelled": 0,
+    "note": "Documentacion en Storybook, sin indice con estado. Sin leer"
   }
 }

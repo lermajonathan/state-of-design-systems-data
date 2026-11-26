@@ -1744,5 +1744,14 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://eui.elastic.co",
+    "page": null,
+    "components": null,
+    "labelled": 0,
+    "note": "La pagina de componentes no lista los componentes (la navegacion se despliega por categoria) y no hay pagina de estado. Sin leer"
   }
 }

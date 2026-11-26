@@ -768,5 +768,30 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://getbootstrap.com",
+    "page": "/docs/5.3/components/accordion/ (barra lateral de componentes)",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Badge": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Carousel": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Select": null,
+      "Toast": null,
+      "Tooltip": null
+    },
+    "labelled": 0,
+    "note": "Sin pagina indice. Barra lateral de componentes sin etiquetas de ciclo de vida"
   }
 }

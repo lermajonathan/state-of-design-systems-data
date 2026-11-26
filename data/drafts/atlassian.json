@@ -709,5 +709,20 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@atlaskit/button/-/button-25.8.1.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://atlassian.design",
+    "page": "/components",
+    "components": {
+      "Button": null,
+      "Button group": null,
+      "Icon": "beta",
+      "Link": null,
+      "Separator": null
+    },
+    "labelled": 1,
+    "note": "Indice con etiquetas Beta y Deprecated bajo el nombre. De los 5 cubiertos solo Icon lleva Beta"
   }
 }
