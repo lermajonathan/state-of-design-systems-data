@@ -819,5 +819,35 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://design.cms.gov",
+    "page": "/components/overview/",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Badge": null,
+      "Button": null,
+      "Card": null,
+      "Combobox": null,
+      "Date input": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Form": null,
+      "Label": null,
+      "List": null,
+      "Modal": null,
+      "Pagination": null,
+      "Select": null,
+      "Spinner": null,
+      "Table": null,
+      "Tabs": null,
+      "Text input": null,
+      "Tooltip": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida"
   }
 }

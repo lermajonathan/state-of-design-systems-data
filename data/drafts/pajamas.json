@@ -1071,5 +1071,14 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://design.gitlab.com",
+    "page": null,
+    "components": null,
+    "labelled": 0,
+    "note": "/components/status redirige a un desafio de Cloudflare en gitlab.com, no se rodeo. Sin leer"
   }
 }

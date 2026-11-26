@@ -1333,5 +1333,14 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@kiwicom/orbit-components/-/orbit-components-27.7.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://orbit.kiwi",
+    "page": null,
+    "components": null,
+    "labelled": 0,
+    "note": "El sitio no abre (igual que en A3 y E4). Sin leer"
   }
 }

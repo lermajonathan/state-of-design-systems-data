@@ -1162,5 +1162,43 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://blueprintjs.com",
+    "page": "/docs/",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Checkbox": null,
+      "Drawer": null,
+      "File upload": null,
+      "Icon": null,
+      "Label": null,
+      "Link": null,
+      "Modal": null,
+      "Navigation": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Radio button": null,
+      "Segmented control": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Slider": null,
+      "Spinner": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas en componentes de core. LABS es un paquete aparte (@blueprintjs/labs) y C_names se leyo de core"
   }
 }

@@ -1420,5 +1420,14 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://paste.twilio.design",
+    "page": null,
+    "components": null,
+    "labelled": 0,
+    "note": "El sitio redirige a GitHub (igual que en A3 y E4). Sin leer"
   }
 }

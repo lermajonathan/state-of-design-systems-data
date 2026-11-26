@@ -914,5 +914,14 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@clr/angular/-/angular-18.5.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://clarity.design",
+    "page": null,
+    "components": null,
+    "labelled": 0,
+    "note": "La documentacion redirige a una introduccion sin lista de componentes. Sin leer"
   }
 }

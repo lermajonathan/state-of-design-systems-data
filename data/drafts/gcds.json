@@ -721,5 +721,18 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://design-system.canada.ca",
+    "page": "/en/components/",
+    "components": {
+      "Checkbox": null,
+      "Radio button": null,
+      "Spinner": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida"
   }
 }

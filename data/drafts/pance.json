@@ -858,5 +858,21 @@
     "marked": 0,
     "confirmed": false,
     "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://pance-ds.jonathanlerma.com",
+    "page": "/en",
+    "components": {
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Button": null,
+      "Navigation": null,
+      "Table": null
+    },
+    "labelled": 0,
+    "note": "Pagina de inicio sin etiquetas de ciclo de vida. Documentacion propia, la confirma el revisor"
   }
 }
