@@ -820,5 +820,43 @@
       }
     ],
     "note": "Es la documentación del propio autor de la auditoría: el revisor debe confirmarlo. Los textos integrados se traducen por props o por labels de PanceProvider. No hay página dedicada de localización: la evidencia está repartida en el llms-full.txt."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Alert": {
+        "component": "feedback",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 6,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
   }
 }

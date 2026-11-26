@@ -10,6 +10,7 @@
 //   node scripts/observe.mjs --part strings [--only id]  E4, localisation pages in the pinned commit and locale bundles in the package
 //   node scripts/observe.mjs --part tokensrc [--only id]  B1 and B5, token files and token build tools in the pinned commit (only evidence is stored)
 //   node scripts/observe.mjs --part cdocs  [--only id]   C, doc pages of the components C_names found, from the file tree of the pinned commit
+//   node scripts/observe.mjs --part cstable [--only id]  C, lifecycle signals (path word, prefixed export, @deprecated) for the components C_names found, from the pinned npm tarball
 //   node scripts/observe.mjs --part brands [--only id]   B3, candidate brand or theme folders in the pinned commit and the package (names only)
 //   node scripts/observe.mjs --part flags                 marks drafts a reviewer must not take at face value
 import { execFileSync } from 'node:child_process';
@@ -19,6 +20,7 @@ import { measureContrastFiles, isDefaultThemeFile } from './lib/tokens.mjs';
 import { measureThemeFiles, THEME_OBJECTS } from './lib/jstokens.mjs';
 import { isTokenPackage, stableVersionOnOrBefore } from './lib/registry.mjs';
 import { A3_COMPONENTS, detectComponentDocs, detectBrands, CHANGELOG_FILE, detectA11yCi, detectA11yDocs, detectLocalisation, detectChangelog, detectContributing, detectDecisionRecords, detectLogicalProperties, detectMediaFeatures, detectTokenFacts, detectTokenSource, TOKEN_FILE, TOKEN_BUILD_FILE } from './lib/detect.mjs';
+import { detectPackageLifecycle } from './lib/cstable.mjs';
 import { candidateMapping, coverage, normalise } from './lib/coverage.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -26,7 +28,7 @@ const args = process.argv.slice(2);
 const arg = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
 const part = arg('--part');
 const only = arg('--only');
-if (!['tarball', 'styles', 'components', 'repo', 'docs', 'strings', 'contrast', 'tokensrc', 'cdocs', 'brands', 'flags'].includes(part)) throw new Error('Use --part tarball, styles, components, repo, docs, strings, contrast, tokensrc, cdocs, brands or flags');
+if (!['tarball', 'styles', 'components', 'repo', 'docs', 'strings', 'contrast', 'tokensrc', 'cdocs', 'cstable', 'brands', 'flags'].includes(part)) throw new Error('Use --part tarball, styles, components, repo, docs, strings, contrast, tokensrc, cdocs, cstable, brands or flags');
 
 const run = (cmd, argv, cwd) =>
   execFileSync(cmd, argv, { cwd, encoding: 'utf8', maxBuffer: 512 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe'] });
@@ -154,6 +156,16 @@ function draftCDocs(capture, draft) {
   const pages = detectComponentDocs({ mapping: draft.C_names.mapping, paths });
   const entries = Object.values(pages);
   return { C_docs: { pages, covered: entries.length, with_page: entries.filter((e) => e.docs.length).length, lifecycle: entries.filter((e) => e.lifecycle).length, tree_paths: paths.length, source: `${capture.repository}/tree/${capture.commit}` } };
+}
+
+// C, stable: lifecycle signals in the pinned npm package. Null is "not marked by the package", not "stable".
+function draftCStable(capture, draft) {
+  if (!draft.C_names) throw new Error('run --part components first');
+  const dir = unpackTarball(capture);
+  const files = readText(dir, walk(dir).filter((p) => /\.(d\.ts|d\.mts|js|mjs|cjs)$/.test(p)));
+  const components = detectPackageLifecycle({ mapping: draft.C_names.mapping, files });
+  const entries = Object.values(components);
+  return { C_stable_pkg: { components, covered: entries.length, marked: entries.filter((e) => e.lifecycle).length, confirmed: false, source: capture.sources.tarball } };
 }
 
 // B3, brands: folder and file names only, from the pinned commit's tree and the published package.
@@ -330,7 +342,7 @@ for (const system of [...list.systems, list.reference]) {
   const draft = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { id: system.id };
   try {
     if (part === 'flags') draft.review = reviewFlags(draft);
-    else Object.assign(draft, { tarball: draftTarball, styles: draftStyles, components: draftComponents, repo: draftRepo, docs: draftDocs, strings: draftStrings, contrast: draftContrast, tokensrc: draftTokenSource, cdocs: draftCDocs, brands: draftBrands }[part](capture, draft));
+    else Object.assign(draft, { tarball: draftTarball, styles: draftStyles, components: draftComponents, repo: draftRepo, docs: draftDocs, strings: draftStrings, contrast: draftContrast, tokensrc: draftTokenSource, cdocs: draftCDocs, cstable: draftCStable, brands: draftBrands }[part](capture, draft));
     writeFileSync(file, `${JSON.stringify(draft, null, 2)}\n`);
     console.log(`drafted ${part} ${system.id}`);
   } catch (error) {

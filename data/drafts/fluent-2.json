@@ -907,5 +907,12 @@
     "level": null,
     "evidence": [],
     "note": "Sin página de localización en el menú del sitio (110 enlaces). No se revisó la documentación de React de Fluent fuera de fluent2.microsoft.design. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {},
+    "covered": 0,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@fluentui/react-components/-/react-components-9.75.2.tgz"
   }
 }

@@ -901,5 +901,18 @@
       "https://clarity.design/documentation/datagrid",
       "https://clarity.design/documentation/alert"
     ]
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 1,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@clr/angular/-/angular-18.5.0.tgz"
   }
 }

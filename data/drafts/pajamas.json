@@ -918,5 +918,158 @@
         "note": "Internationalization: mapa de traducciones por clave con setConfigs, para todas las etiquetas internas de @gitlab/ui, más sobreescritura en contexto"
       }
     ]
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button_group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "datepicker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Empty state": {
+        "component": "empty_state",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Hero": {
+        "component": "banner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "nav",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress_bar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "segmented_control",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "dropdown",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton_loader",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "toggle",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 29,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
   }
 }

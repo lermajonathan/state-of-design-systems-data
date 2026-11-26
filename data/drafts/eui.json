@@ -1516,5 +1516,233 @@
       "https://eui.elastic.co/docs/components/tables/basic/",
       "https://eui.elastic.co/docs/components/display/toast/"
     ]
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "banner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button_group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Color picker": {
+        "component": "color_picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "combo_box",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "date_picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "flyout",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File": {
+        "component": "download",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Footer": {
+        "component": "footer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "image",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "form_label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "steps",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Quote": {
+        "component": "quote",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "horizontal_rule",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skip link": {
+        "component": "skip_link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "range_input",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "loading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "text_area",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tool_tip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tree view": {
+        "component": "tree_view",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Video": {
+        "component": "video_player",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "screen_reader_only",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 44,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz"
   }
 }

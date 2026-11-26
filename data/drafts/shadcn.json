@@ -745,5 +745,12 @@
       }
     ],
     "note": "Solo hay páginas de RTL en el sitemap (517 URLs). Los componentes se copian al proyecto, así que el texto queda en el código de quien los usa. El revisor puede considerarlo not_applicable. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {},
+    "covered": 0,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz"
   }
 }

@@ -880,5 +880,73 @@
       }
     ],
     "note": "La sección Localisation es guía de contenido y de proceso de Skyscanner. No explica cómo traducir el texto que traen los componentes. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "collapse",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "calendar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File": {
+        "component": "download",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Footer": {
+        "component": "Footer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "Header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "picture",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Search input": {
+        "component": "search",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stepper": {
+        "component": "Nudger",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 12,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz"
   }
 }

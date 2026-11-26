@@ -751,5 +751,12 @@
     "level": null,
     "evidence": [],
     "note": "Sin página de localización en el menú de un componente (224 enlaces). Solo el componente Language Navigation. No tiene sitemap. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {},
+    "covered": 0,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz"
   }
 }

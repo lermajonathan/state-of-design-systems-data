@@ -584,5 +584,12 @@
       }
     ],
     "note": "Solo hay un componente y un patrón de selector de idioma del sitio (257 URLs del sitemap revisadas por nombre), no un mecanismo para traducir el texto de los componentes. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {},
+    "covered": 0,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@uswds/uswds/-/uswds-3.14.0.tgz"
   }
 }

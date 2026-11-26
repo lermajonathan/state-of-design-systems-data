@@ -639,3 +639,11 @@ together, the whole group is re-measured.
 - Presence checks (A2, A4, D5, D6, E3 to E5) report what was found. "None
   found" is not proof of absence.
 - Coverage counts names. It does not measure the quality of a component.
+- "Stable" in C is read in two places. In the pinned npm package
+  (`C_stable_pkg`): a lifecycle word in the component's path (labs, beta,
+  experimental, unstable, alpha, preview, deprecated, legacy), an export from an
+  entry file only under a lifecycle prefix (for example `unstable_Popover`), or
+  a `@deprecated` tag on the component's own declaration. Then on one component
+  status or index page per documentation site (`C_stable_site`). A component no
+  source marks is counted as stable; this is a lower bound for "not stable",
+  because a label shown only on a component's own page is not read.
