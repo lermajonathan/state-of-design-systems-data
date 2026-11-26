@@ -681,5 +681,18 @@
     "level": null,
     "evidence": [],
     "note": "Sin página de localización en el índice del Storybook. Solo hay espejado RTL de iconos y una regla de lint. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 1,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz"
   }
 }

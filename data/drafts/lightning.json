@@ -958,5 +958,153 @@
       }
     ],
     "note": "La página es guía de maquetación para texto traducido, no un mecanismo para traducir texto de componentes. SLDS es sobre todo CSS y marcado: el revisor puede considerarlo not_applicable. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "toolbar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "combobox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "datetime-picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "drop-zone",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "image",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "progress-indicator",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Rich text editor": {
+        "component": "rich-text-editor",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stepper": {
+        "component": "counter",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 28,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
   }
 }

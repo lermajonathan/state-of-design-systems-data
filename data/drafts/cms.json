@@ -711,5 +711,113 @@
     "level": null,
     "evidence": [],
     "note": "Sin página de localización en el menú (148 enlaces). Solo llms.txt menciona el logo en inglés o español. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "Accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "Alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "Button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "Card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "Autocomplete",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Date input": {
+        "component": "DateInput",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Dropdown menu": {
+        "component": "DropdownMenu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "Label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "List",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "Dialog",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "Dropdown",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "Spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "Table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Text input": {
+        "component": "TextInput",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 20,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz"
   }
 }

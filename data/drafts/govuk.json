@@ -773,5 +773,108 @@
       }
     ],
     "note": "Ambiguo: la vía es una opción por componente, no un proveedor central ni paquetes de mensajes. El revisor decide entre documented y props. La página está en el sitio frontend.design-system.service.gov.uk, no en el sitio de componentes."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "feedback",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "tag",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Date input": {
+        "component": "date-input",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "file-upload",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Footer": {
+        "component": "footer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skip link": {
+        "component": "skip-link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 19,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz"
   }
 }

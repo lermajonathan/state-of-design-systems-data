@@ -1155,5 +1155,183 @@
     "level": null,
     "evidence": [],
     "note": "orbit.kiwi no abrió ni con el dominio aprobado (dos intentos). Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "Accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "Alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "Button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "Card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "Header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "Icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "Image",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "FormLabel",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "List",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "Timeline",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "Radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "Select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "Separator",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skip link": {
+        "component": "SkipLink",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "Slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "Loading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stack": {
+        "component": "Stack",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stepper": {
+        "component": "Stepper",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "Table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "Textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "Toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "Switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 34,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@kiwicom/orbit-components/-/orbit-components-27.7.0.tgz"
   }
 }

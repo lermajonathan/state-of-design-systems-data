@@ -1227,5 +1227,198 @@
     "level": null,
     "evidence": [],
     "note": "El sitio redirige a GitHub; sin documentación propia que leer. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "disclosure",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "combobox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "file-uploader",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Heading": {
+        "component": "heading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "anchor",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "meter",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Quote": {
+        "component": "blockquote",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "separator",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton-loader",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stack": {
+        "component": "stack",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "screen-reader-only",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 37,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz"
   }
 }

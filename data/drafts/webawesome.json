@@ -1565,5 +1565,163 @@
       }
     ],
     "note": "Páginas con traducciones incluidas, cambio por lang en html y creación de traducciones propias."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "callout",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Rating": {
+        "component": "rating",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stepper": {
+        "component": "stepper",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 30,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz"
   }
 }

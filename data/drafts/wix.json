@@ -532,5 +532,228 @@
       }
     ],
     "note": "Es guía de diseño y de contenido, no un mecanismo para traducir el texto de los componentes. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "Accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "Notification",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "Button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "Toolbar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "Card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Carousel": {
+        "component": "Carousel",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Color picker": {
+        "component": "ColorPicker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "AutoComplete",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Date input": {
+        "component": "DateInput",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "DatePicker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Empty state": {
+        "component": "EmptyState",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Fieldset": {
+        "component": "FieldSet",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "FileUpload",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Footer": {
+        "component": "Footer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "Form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "Header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "Image",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "Label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "Timeline",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "Radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Search input": {
+        "component": "Search",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "Dropdown",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "Slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "Loader",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stepper": {
+        "component": "Stepper",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "Table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "Toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "Toggle",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 43,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz"
   }
 }

@@ -1280,5 +1280,198 @@
     "level": null,
     "evidence": [],
     "note": "Sin página de localización en el menú (164 enlaces) ni en el sitemap (7 URLs). Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "Accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "Notification",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "Tag",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "Button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "Card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "ComboBox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "DatePicker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "FileUploader",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "Form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "Header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "Icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "FormLabel",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "Link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "ProgressIndicator",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "RadioButton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Search input": {
+        "component": "Search",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "Select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "Slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "Loading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stack": {
+        "component": "Stack",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "Table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Text input": {
+        "component": "TextInput",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "Toggle",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tree view": {
+        "component": "TreeView",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 37,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@carbon/react/-/react-1.120.0.tgz"
   }
 }

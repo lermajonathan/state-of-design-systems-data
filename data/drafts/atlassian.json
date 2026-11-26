@@ -676,5 +676,38 @@
     "level": null,
     "evidence": [],
     "note": "Solo guía de contenido y de accesibilidad (probar con contenido traducido) y la prop locale para fechas. No hay página sobre traducir el texto de los componentes (revisados llms.txt y 7 archivos llms-*). Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "divider",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 5,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@atlaskit/button/-/button-25.8.1.tgz"
   }
 }

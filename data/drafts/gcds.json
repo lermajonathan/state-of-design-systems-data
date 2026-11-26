@@ -698,5 +698,28 @@
     "level": null,
     "evidence": [],
     "note": "Sin página sobre cómo traducir el texto de los componentes. El sitio dice que la biblioteca existe en inglés y francés, y hay un componente Language toggle; el repositorio trae 30 archivos de idioma. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "loader",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 3,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz"
   }
 }
