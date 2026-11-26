@@ -23,7 +23,7 @@
     "B3 brands: theme or brand folders with several names (odeditor, studio, wixel); open them to confirm they are separate brands and not modes or demos",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 61 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero",
+    "A1: 4 derived pair(s) in light, dark not detected; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice",
     "repo checks missing: no public repository at the capture date"
   ],
   "tokens": {
