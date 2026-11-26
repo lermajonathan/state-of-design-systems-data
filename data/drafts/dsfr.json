@@ -1397,86 +1397,100 @@
   },
   "A3_site": {
     "confirmed": false,
-    "seen": "2026-11-20",
+    "seen": "2026-11-25",
     "base": "https://www.systeme-de-design.gouv.fr",
-    "shipped": 10,
-    "with_guidance": 0,
+    "shipped": 9,
+    "with_guidance": 9,
     "without_guidance": 0,
-    "undecided": 10,
-    "not_shipped": 0,
+    "undecided": 0,
+    "not_shipped": 1,
     "components": {
       "button": {
-        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/bouton",
-        "guidance": null,
-        "shipped": true
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/button/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
       },
       "checkbox": {
-        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/case-a-cocher",
-        "guidance": null,
-        "shipped": true
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/checkbox/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
       },
       "modal": {
-        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/modale",
-        "guidance": null,
-        "shipped": true
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/modal/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
       },
       "tabs": {
-        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/onglet",
-        "guidance": null,
-        "shipped": true
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/tab/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
       },
       "select": {
-        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/liste-deroulante",
-        "guidance": null,
-        "shipped": true
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/select/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
       },
       "tooltip": {
-        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/infobulle",
-        "guidance": null,
-        "shipped": true
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/tooltip/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
       },
       "accordion": {
-        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/accordeon",
-        "guidance": null,
-        "shipped": true
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/accordion/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
       },
       "text-input": {
-        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/champ-de-saisie",
-        "guidance": null,
-        "shipped": true
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/input/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
       },
       "table": {
-        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/tableau",
-        "guidance": null,
-        "shipped": true
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/table/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
       },
       "toast": {
-        "page": "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/alerte",
-        "guidance": null,
-        "shipped": true
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/",
+        "shipped": false,
+        "note": "DSFR no tiene toast. Alerte es un aviso estatico, no un toast"
       }
     },
     "evidence": [
-      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/bouton",
-      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/case-a-cocher",
-      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/modale",
-      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/onglet",
-      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/liste-deroulante",
-      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/infobulle",
-      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/accordeon",
-      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/champ-de-saisie",
-      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/tableau",
-      "https://www.systeme-de-design.gouv.fr/composants-et-modeles/composants/alerte"
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/button/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/checkbox/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/modal/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/tab/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/select/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/tooltip/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/accordion/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/input/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/table/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/"
     ],
-    "note": "El sitio responde con una verificación anti-bots (Cloudflare, 403) en el navegador integrado el 2026-11-20; no se evade. Todo queda sin leer; las rutas son supuestas. Pendiente de lectura a mano de Jonathan (ya estaba en el plan: DSFR a mano)."
+    "note": "Leido desde las fuentes Markdown del sitio en el repositorio, en el commit fijado (src/dsfr/component/*/_part/doc), porque el sitio responde con Cloudflare 403 y no se rodeo. Es el mismo contenido que publica el sitio"
   },
   "E4_site": {
     "confirmed": false,
-    "seen": "2026-11-24",
+    "seen": "2026-11-25",
     "base": "https://www.systeme-de-design.gouv.fr",
-    "level": null,
-    "evidence": [],
-    "note": "Cloudflare bloquea la lectura automática (403) y no se rodeó. Queda para lectura a mano. Sin leer, no cero."
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/toggle/_part/doc/code/index.md",
+        "note": "Interruptor: atributos data-fr-checked-label y data-fr-unchecked-label en el label para que esos textos puedan traducirse"
+      }
+    ],
+    "note": "Leido desde las fuentes Markdown del sitio en el repositorio, en el commit fijado (src/dsfr/component/*/_part/doc), porque el sitio responde con Cloudflare 403 y no se rodeo. Es el mismo contenido que publica el sitio. Sin pagina de localizacion. Dudoso: casi todo el texto se escribe en el HTML, asi que podria ser not_applicable"
   },
   "C_stable_pkg": {
     "components": {
@@ -1650,9 +1664,42 @@
     "confirmed": false,
     "seen": "2026-11-25",
     "base": "https://www.systeme-de-design.gouv.fr",
-    "page": null,
-    "components": null,
-    "labelled": 0,
-    "note": "Cloudflare 403, no se rodeo. Sin leer, a mano"
+    "page": "src/dsfr/component/_part/doc/index.md y paginas de cada componente (fuentes del sitio en el repo)",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Badge": null,
+      "Button": null,
+      "Card": null,
+      "Checkbox": null,
+      "Combobox": "beta",
+      "Fieldset": null,
+      "File": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Quote": null,
+      "Radio button": null,
+      "Search input": null,
+      "Select": null,
+      "Skip link": null,
+      "Slider": null,
+      "Stepper": null,
+      "Table": null,
+      "Toggle": null,
+      "Tooltip": null
+    },
+    "labelled": 1,
+    "note": "Leido desde las fuentes Markdown del sitio en el repositorio, en el commit fijado (src/dsfr/component/*/_part/doc), porque el sitio responde con Cloudflare 403 y no se rodeo. Es el mismo contenido que publica el sitio. Combobox (liste deroulante riche) dice estar en version beta. Dropdown, Tabnav y User tambien, pero no estan cubiertos"
   }
 }

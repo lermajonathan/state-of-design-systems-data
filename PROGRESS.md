@@ -82,3 +82,4 @@ Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las ob
 - 2026-11-24: E4 en sitios de documentación de los 34 sistemas sin E4 por repositorio leído con el navegador integrado y guardado como `E4_site` (sin confirmar, sin puntuar); 283 pruebas. 9 con nivel (8 documented, 1 props), 25 sin leer.
 - 2026-11-25: C «estable», lectura del paquete npm (`C_stable_pkg`) en los 41 borradores: 3 componentes marcados (Material 3 Badge y Card, Primer Tabs); 292 pruebas. Falta la página de estado de cada sitio (`C_stable_site`). Decisión n.º 90.
 - 2026-11-25: C «estable» en sitios (`C_stable_site`): 28 de 37 sistemas leídos, 8 componentes con etiqueta en 5 sistemas, 9 sin leer; 300 pruebas. Decisión n.º 91.
+- 2026-11-25: DSFR leído desde las fuentes del sitio en el repo: A3_site (9 con guía, toast no existe), E4_site (`props`, dudoso) y C_stable_site (Combobox beta); sin confirmar; 300 pruebas. Decisión n.º 92.
