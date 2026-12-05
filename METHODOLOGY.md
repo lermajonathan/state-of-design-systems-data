@@ -178,6 +178,9 @@ Token arithmetic cannot show what a browser paints. For a sample of 9 systems
 the fixed seed `sods-2026`), the documentation examples of Button, Text input,
 Link, Checkbox and Tabs are opened in a browser to record the computed text
 contrast and whether a focus indicator is visible and meets 3:1.
+When several things change on focus on the same node (outline, shadow,
+border), the first one in that order that reaches 3:1 is recorded; if none does,
+the first one painted.
 These results are reported next to the token results. They are not part of any
 score.
 
