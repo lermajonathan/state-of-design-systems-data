@@ -24,9 +24,9 @@ export function evaluateText({ color, backgrounds, fontSize, fontWeight }) {
   return { ratio, threshold, passes: ratio >= threshold };
 }
 
-const firstColour = (shadow) => (shadow.match(/(rgba?\([^)]*\)|#[0-9a-f]{3,8})/i) || [])[1];
+const painted = (colour) => parseColor(colour).a > 0;
 const strongestShadowColour = (shadow, bg) => {
-  const colours = shadow.match(/rgba?\([^)]*\)|#[0-9a-f]{3,8}/gi) || [];
+  const colours = (shadow.match(/rgba?\([^)]*\)|#[0-9a-f]{3,8}/gi) || []).filter(painted);
   return colours.reduce((best, c) => (!best || wcagRatio(c, bg) > wcagRatio(best, bg) ? c : best), null);
 };
 
@@ -34,12 +34,13 @@ function indicator(before, after, bg) {
   const outline = after.outlineStyle !== 'none' && parseFloat(after.outlineWidth) > 0;
   const outlineChanged = outline && (before.outlineStyle === 'none' || parseFloat(before.outlineWidth) === 0
     || before.outlineColor !== after.outlineColor || before.outlineWidth !== after.outlineWidth);
-  if (outlineChanged) return { via: 'outline', colour: after.outlineColor };
-  if (after.boxShadow !== before.boxShadow && after.boxShadow !== 'none' && firstColour(after.boxShadow)) {
-    return { via: 'box-shadow', colour: strongestShadowColour(after.boxShadow, bg) };
+  if (outlineChanged && painted(after.outlineColor)) return { via: 'outline', colour: after.outlineColor };
+  if (after.boxShadow !== before.boxShadow && after.boxShadow !== 'none') {
+    const colour = strongestShadowColour(after.boxShadow, bg);
+    if (colour) return { via: 'box-shadow', colour };
   }
   const bordered = after.borderStyle !== 'none' && parseFloat(after.borderWidth ?? '1') > 0;
-  if (bordered && after.borderColor !== before.borderColor) return { via: 'border', colour: after.borderColor };
+  if (bordered && after.borderColor !== before.borderColor && painted(after.borderColor)) return { via: 'border', colour: after.borderColor };
   return null;
 }
 
