@@ -91,3 +91,4 @@ Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las ob
 - 2026-12-04: mediciones renderizadas de HeroUI (5 de 5 componentes); el cálculo lee lab() y oklab(); 327 pruebas. Decisión n.º 98.
 - 2026-12-04: mediciones renderizadas de Radix Themes (5 de 5 componentes); color() en display-p3, anillo en el primer hijo y etiqueta de role=checkbox; 331 pruebas. Decisión n.º 99.
 - 2026-12-04: mediciones renderizadas de Pajamas (5 de 5 componentes); 331 pruebas. Decisión n.º 100.
+- 2026-12-04: mediciones renderizadas de DSFR (5 de 5 componentes) desde los ejemplos del paquete; los 9 sistemas de la muestra quedan medidos; 334 pruebas. Decisión n.º 101.

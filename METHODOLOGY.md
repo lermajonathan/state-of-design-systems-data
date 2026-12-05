@@ -184,6 +184,12 @@ the first one painted.
 These results are reported next to the token results. They are not part of any
 score.
 
+Exception: DSFR's documentation site asks for a human verification, which was
+not completed or bypassed. Its readings come from the example pages shipped in
+`@gouvfr/dsfr@1.15.4`, served locally and rendered in headless Chromium with the
+same collector and real key presses (`scripts/rendered-package.mjs`). They are
+not the pages of the public documentation site.
+
 ## 6. Cross-verification
 
 A second, independent pass re-measures 10 systems drawn with the seed
