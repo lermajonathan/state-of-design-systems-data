@@ -148,3 +148,13 @@ test('a faint shadow does not hide a border that does reach 3:1', () => {
   });
   assert.deepEqual(r, { visible: true, via: 'border', ratio: 4.1, passes: true });
 });
+
+test('a ring painted with lab() colours in a box-shadow is read', () => {
+  const base = { outlineStyle: 'none', outlineWidth: '0px', outlineColor: 'rgb(0, 0, 0)', borderStyle: 'solid', borderWidth: '0px', borderColor: 'rgb(0, 0, 0)' };
+  const r = evaluateFocus({
+    before: { ...base, boxShadow: 'none' },
+    after: { ...base, boxShadow: 'lab(100 0 0) 0px 0px 0px 2px, lab(54.2905 80.8049 69.891) 0px 0px 0px 4px' },
+    outer: ['lab(100 0 0)'],
+  });
+  assert.deepEqual(r, { visible: true, via: 'box-shadow', ratio: 4, passes: true });
+});

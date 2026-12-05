@@ -9,6 +9,11 @@ base-web,checkbox,21,4.5,true,true,border,previous,20.87,true,https://baseweb.de
 base-web,link,21,4.5,true,true,outline,element,4.58,true,https://baseweb.design/components/link/
 base-web,tabs,21,4.5,true,true,outline,element,4.58,true,https://baseweb.design/components/tabs-motion/
 base-web,text-input,18.93,4.5,true,true,border,grandparent,20.03,true,https://baseweb.design/components/input/
+heroui,button,3.59,4.5,false,true,box-shadow,element,3.38,true,https://heroui.com/en/docs/react/components/button
+heroui,checkbox,16.25,4.5,true,true,box-shadow,parent-next,3.38,true,https://heroui.com/en/docs/react/components/checkbox
+heroui,link,16.25,4.5,true,true,box-shadow,element,3.38,true,https://heroui.com/en/docs/react/components/link
+heroui,tabs,14.87,4.5,true,true,box-shadow,element,3.09,true,https://heroui.com/en/docs/react/components/tabs
+heroui,text-input,17.72,4.5,true,true,box-shadow,element,3.38,true,https://heroui.com/en/docs/react/components/input
 spectrum,button,14.55,4.5,true,true,outline,element,3.74,true,https://react-spectrum.adobe.com/Button
 spectrum,checkbox,13.7,4.5,true,true,outline,parent-next-child,3.74,true,https://react-spectrum.adobe.com/Checkbox
 spectrum,link,4.53,4.5,true,true,outline,element,3.74,true,https://react-spectrum.adobe.com/Link
