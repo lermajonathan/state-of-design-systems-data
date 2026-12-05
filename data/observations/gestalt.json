@@ -1,0 +1,438 @@
+{
+  "id": "gestalt",
+  "reviewed": "2026-12-04",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "derived",
+    "light": [
+      {
+        "fg": "--color-text-link",
+        "bg": "--color-background-default",
+        "kind": "text",
+        "ratio": 8.14,
+        "apca": 87.3
+      },
+      {
+        "fg": "--color-text-warning",
+        "bg": "--color-background-default",
+        "kind": "text",
+        "ratio": 4.5,
+        "apca": 70.6
+      },
+      {
+        "fg": "--color-text-error",
+        "bg": "--color-background-default",
+        "kind": "text",
+        "ratio": 5.88,
+        "apca": 76.5
+      },
+      {
+        "fg": "--color-text-success",
+        "bg": "--color-background-default",
+        "kind": "text",
+        "ratio": 7.75,
+        "apca": 86.4
+      },
+      {
+        "fg": "--color-text-subtle",
+        "bg": "--color-background-default",
+        "kind": "text",
+        "ratio": 4.54,
+        "apca": 71.6
+      },
+      {
+        "fg": "--color-text-default",
+        "bg": "--color-background-default",
+        "kind": "text",
+        "ratio": 18.88,
+        "apca": 105.4
+      }
+    ],
+    "dark": null,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/gestalt/-/gestalt-177.0.12.tgz",
+        "note": "dist/gestalt.css"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "@axe-core/playwright",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/.github/workflows/playwright.yml",
+        "note": "runs playwright/accessibility"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/button"
+      },
+      "checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/checkbox"
+      },
+      "modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/modal"
+      },
+      "tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/tabs"
+      },
+      "select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/selectlist"
+      },
+      "tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/tooltip"
+      },
+      "accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://gestalt.pinterest.systems/v1/web/accordion"
+      },
+      "text-input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/textfield"
+      },
+      "table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/table"
+      },
+      "toast": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://gestalt.pinterest.systems/v1/web/toast"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/v1/web/",
+        "note": "component pages of the documentation site"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec",
+        "note": "shipped source at the pinned commit"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens",
+        "note": "JSON token source"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens",
+        "note": "JSON token source"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens",
+        "note": "JSON token source"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": false,
+      "breakpoints": false
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens",
+        "note": "JSON token source"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens",
+        "note": "Style Dictionary build"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "ActivationCard",
+      "Avatar",
+      "AvatarGroup",
+      "AvatarGroupCluster",
+      "Badge",
+      "BannerCallout",
+      "BannerOverlay",
+      "BannerSlim",
+      "BannerUpsell",
+      "Box",
+      "Button",
+      "ButtonLink",
+      "ButtonGroup",
+      "ButtonSocial",
+      "ButtonToggle",
+      "ChartGraph",
+      "Checkbox",
+      "Collage",
+      "Column",
+      "ComboBox",
+      "Container",
+      "Datapoint",
+      "DateField",
+      "DatePicker",
+      "DateRange",
+      "Divider",
+      "Dropdown",
+      "Fieldset",
+      "Flex",
+      "Heading",
+      "HelpButton",
+      "Icon",
+      "IconButton",
+      "IconButtonLink",
+      "IconButtonFloating",
+      "IconCompact",
+      "Image",
+      "Indicator",
+      "Label",
+      "Layer",
+      "Letterbox",
+      "Link",
+      "List",
+      "Mask",
+      "Masonry",
+      "Modal",
+      "ModalAlert",
+      "NumberField",
+      "OverlayPanel",
+      "PageHeader",
+      "Pog",
+      "Popover",
+      "PopoverMessage",
+      "Pulsar",
+      "RadioGroup",
+      "SearchField",
+      "SearchGuide",
+      "SearchGuideLink",
+      "SegmentedControl",
+      "SelectList",
+      "SheetMobile",
+      "SideNavigation",
+      "Spinner",
+      "Status",
+      "Sticky",
+      "Switch",
+      "Table",
+      "TableOfContents",
+      "Tabs",
+      "Tag",
+      "TagData",
+      "TapArea",
+      "TapAreaLink",
+      "Text",
+      "TextCompact",
+      "TextUI",
+      "TextArea",
+      "TextField",
+      "TileData",
+      "Toast",
+      "Tooltip",
+      "Video",
+      "WashAnimated"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": null,
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": null,
+      "Button": "Button",
+      "Button group": "ButtonGroup",
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "ComboBox",
+      "Date input": "DateField",
+      "Datepicker": "DatePicker",
+      "Drawer": null,
+      "Dropdown menu": "Dropdown",
+      "Empty state": null,
+      "Fieldset": "Fieldset",
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": "Heading",
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": "Image",
+      "Label": "Label",
+      "Link": "Link",
+      "List": "List",
+      "Modal": "Modal",
+      "Navigation": "SideNavigation",
+      "Pagination": null,
+      "Popover": "Popover",
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": "RadioGroup",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": "SearchField",
+      "Segmented control": "SegmentedControl",
+      "Select": "SelectList",
+      "Separator": "Divider",
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "TextField",
+      "Textarea": "TextArea",
+      "Toast": "Toast",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": "Video",
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/v1/web/overview",
+        "note": "component list of the documentation"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/v1/get_started/developers/releases"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/CHANGELOG.md"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec/docs/markdown/get_started/developers/contributing"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec/rfcs"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/v1/foundations/international_design/about_international_design"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/v1/web/utilities/defaultlabelprovider"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/llms.txt",
+        "note": "redirects to an internal sign-in page"
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec",
+        "note": "no server or agent files"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

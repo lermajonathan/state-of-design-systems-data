@@ -1,0 +1,534 @@
+{
+  "id": "clarity",
+  "reviewed": "2026-12-04",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--cds-alias-typography-color-200",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 6.47,
+        "apca": 82.1
+      },
+      {
+        "fg": "--cds-alias-typography-color-200",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 6.34,
+        "apca": 80.7
+      },
+      {
+        "fg": "--cds-alias-typography-color-300",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 10.82,
+        "apca": 95.1
+      },
+      {
+        "fg": "--cds-alias-typography-color-300",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 10.59,
+        "apca": 93.6
+      },
+      {
+        "fg": "--cds-alias-typography-color-400",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 13.11,
+        "apca": 99.4
+      },
+      {
+        "fg": "--cds-alias-typography-color-400",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 12.84,
+        "apca": 97.9
+      },
+      {
+        "fg": "--cds-alias-typography-color-450",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 14.63,
+        "apca": 101.4
+      },
+      {
+        "fg": "--cds-alias-typography-color-450",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 14.33,
+        "apca": 100
+      },
+      {
+        "fg": "--cds-alias-typography-color-500",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 21,
+        "apca": 106
+      },
+      {
+        "fg": "--cds-alias-typography-color-500",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 20.56,
+        "apca": 104.6
+      },
+      {
+        "fg": "--cds-alias-typography-link-color",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 4.81,
+        "apca": 72.8
+      },
+      {
+        "fg": "--cds-alias-typography-link-color",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 4.71,
+        "apca": 71.3
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--cds-alias-typography-color-200",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 6.47,
+        "apca": -57.7
+      },
+      {
+        "fg": "--cds-alias-typography-color-200",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 7.23,
+        "apca": -59.4
+      },
+      {
+        "fg": "--cds-alias-typography-color-300",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 8.67,
+        "apca": -74.1
+      },
+      {
+        "fg": "--cds-alias-typography-color-300",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 9.68,
+        "apca": -75.7
+      },
+      {
+        "fg": "--cds-alias-typography-color-400",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 10.77,
+        "apca": -88.1
+      },
+      {
+        "fg": "--cds-alias-typography-color-400",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 12.02,
+        "apca": -89.8
+      },
+      {
+        "fg": "--cds-alias-typography-color-450",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 12.06,
+        "apca": -96.2
+      },
+      {
+        "fg": "--cds-alias-typography-color-450",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 13.46,
+        "apca": -97.9
+      },
+      {
+        "fg": "--cds-alias-typography-color-500",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 13.11,
+        "apca": -102.6
+      },
+      {
+        "fg": "--cds-alias-typography-color-500",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 14.63,
+        "apca": -104.3
+      },
+      {
+        "fg": "--cds-alias-typography-link-color",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 6.32,
+        "apca": -57
+      },
+      {
+        "fg": "--cds-alias-typography-link-color",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 7.05,
+        "apca": -58.7
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@clr/angular/-/angular-18.5.0.tgz",
+        "note": "@cds/core@6.17.0/styles/module.tokens.css, @cds/core@6.17.0/styles/theme.dark.css"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "present",
+    "tool": "@storybook/addon-a11y",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/.github/workflows/pr-build.yml",
+        "note": "Playwright runs visual snapshots; no accessibility check"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://clarity.design/documentation/button"
+      },
+      "checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://clarity.design/documentation/checkbox"
+      },
+      "modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://clarity.design/documentation/modal"
+      },
+      "tabs": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://clarity.design/documentation/tabs"
+      },
+      "select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://clarity.design/documentation/select"
+      },
+      "tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://clarity.design/documentation/tooltip"
+      },
+      "accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://clarity.design/documentation/accordion"
+      },
+      "text-input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://clarity.design/documentation/input"
+      },
+      "table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://clarity.design/documentation/datagrid"
+      },
+      "toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://clarity.design",
+        "note": "component pages of the documentation site"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f",
+        "note": "shipped source at the pinned commit"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "css",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/angular/styles",
+        "note": "Sass sources of the custom properties"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/angular/styles",
+        "note": "Sass sources of the custom properties"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": true,
+    "density": true,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/angular/styles",
+        "note": "Sass sources of the custom properties"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/angular/styles",
+        "note": "Sass sources of the custom properties"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/angular/styles",
+        "note": "Sass sources of the custom properties"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Alert",
+      "Badge",
+      "Breadcrumbs",
+      "Button",
+      "Button group",
+      "Card",
+      "Checkbox",
+      "Combobox",
+      "Datagrid",
+      "Datalist",
+      "Datepicker",
+      "Date range picker",
+      "Dropdown",
+      "File picker",
+      "Header",
+      "Icon",
+      "Input",
+      "Label",
+      "List",
+      "Login",
+      "Modal",
+      "Password",
+      "Popover",
+      "Progress",
+      "Radio",
+      "Range",
+      "Select",
+      "Side panel",
+      "Signpost",
+      "Spinner",
+      "Stack view",
+      "Stepper",
+      "Table",
+      "Tabs",
+      "Textarea",
+      "Toggle switch",
+      "Tooltip",
+      "Timeline",
+      "Tree view",
+      "Vertical nav",
+      "Wizard"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": null,
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": "Button group",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Combobox",
+      "Date input": null,
+      "Datepicker": "Datepicker",
+      "Drawer": "Side panel",
+      "Dropdown menu": "Dropdown",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": "File picker",
+      "Footer": null,
+      "Form": null,
+      "Header": "Header",
+      "Heading": null,
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": null,
+      "Label": "Label",
+      "Link": null,
+      "List": "List",
+      "Modal": "Modal",
+      "Navigation": "Vertical nav",
+      "Pagination": null,
+      "Popover": "Popover",
+      "Progress bar": "Progress",
+      "Progress indicator": "Timeline",
+      "Quote": null,
+      "Radio button": "Radio",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": "Range",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": "Textarea",
+      "Toast": null,
+      "Toggle": "Toggle switch",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree view",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://clarity.design/documentation",
+        "note": "component list of the documentation"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/content/pages/support-policies.md"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/releases",
+        "note": "release v18.5.0"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/docs/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "none",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/discussions",
+        "note": "no proposal or decision category"
+      },
+      {
+        "url": "https://clarity.design",
+        "note": "no roadmap or records in the navigation"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f",
+        "note": "shipped source at the pinned commit"
+      },
+      {
+        "url": "https://clarity.design",
+        "note": "no right-to-left page in the navigation"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://clarity.design/documentation/internationalization",
+        "note": "ClrCommonStringsService"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": false,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://clarity.design/llms.txt"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/angular/ai/SKILL.md"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

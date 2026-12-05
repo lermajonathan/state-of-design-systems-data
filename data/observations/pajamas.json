@@ -1,0 +1,533 @@
+{
+  "id": "pajamas",
+  "reviewed": "2026-12-04",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--gl-text-color-default",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 11.58,
+        "apca": 96.7
+      },
+      {
+        "fg": "--gl-text-color-default",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 10.79,
+        "apca": 91.8
+      },
+      {
+        "fg": "--gl-text-color-subtle",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 6.11,
+        "apca": 80.6
+      },
+      {
+        "fg": "--gl-text-color-subtle",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 5.7,
+        "apca": 75.7
+      },
+      {
+        "fg": "--gl-text-color-strong",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 17.8,
+        "apca": 104.6
+      },
+      {
+        "fg": "--gl-text-color-strong",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 16.6,
+        "apca": 99.7
+      },
+      {
+        "fg": "--gl-text-color-link",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 6.96,
+        "apca": 83.8
+      },
+      {
+        "fg": "--gl-text-color-link",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 6.49,
+        "apca": 78.9
+      },
+      {
+        "fg": "--gl-text-color-warning",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 5.73,
+        "apca": 77.7
+      },
+      {
+        "fg": "--gl-text-color-warning",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 5.34,
+        "apca": 72.9
+      },
+      {
+        "fg": "--gl-text-color-danger",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 5.73,
+        "apca": 76.9
+      },
+      {
+        "fg": "--gl-text-color-danger",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 5.35,
+        "apca": 72
+      },
+      {
+        "fg": "--gl-text-color-success",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 5.81,
+        "apca": 78.6
+      },
+      {
+        "fg": "--gl-text-color-success",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 5.42,
+        "apca": 73.8
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--gl-text-color-default",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 14.95,
+        "apca": -93.8
+      },
+      {
+        "fg": "--gl-text-color-default",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 12.43,
+        "apca": -91.5
+      },
+      {
+        "fg": "--gl-text-color-subtle",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 9.72,
+        "apca": -67.2
+      },
+      {
+        "fg": "--gl-text-color-subtle",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 8.08,
+        "apca": -64.9
+      },
+      {
+        "fg": "--gl-text-color-strong",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 17.8,
+        "apca": -106.8
+      },
+      {
+        "fg": "--gl-text-color-strong",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 14.8,
+        "apca": -104.5
+      },
+      {
+        "fg": "--gl-text-color-link",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 10.15,
+        "apca": -69.6
+      },
+      {
+        "fg": "--gl-text-color-link",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 8.44,
+        "apca": -67.3
+      },
+      {
+        "fg": "--gl-text-color-warning",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 6.95,
+        "apca": -51.4
+      },
+      {
+        "fg": "--gl-text-color-warning",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 5.78,
+        "apca": -49.1
+      },
+      {
+        "fg": "--gl-text-color-danger",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 6.97,
+        "apca": -51.4
+      },
+      {
+        "fg": "--gl-text-color-danger",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 5.8,
+        "apca": -49.1
+      },
+      {
+        "fg": "--gl-text-color-success",
+        "bg": "--gl-background-color-default",
+        "kind": "text",
+        "ratio": 6.96,
+        "apca": -51.2
+      },
+      {
+        "fg": "--gl-text-color-success",
+        "bg": "--gl-background-color-subtle",
+        "kind": "text",
+        "ratio": 5.78,
+        "apca": -48.8
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
+        "note": "src/tokens/build/css/tokens.css, src/tokens/build/css/tokens.dark.css"
+      }
+    ]
+  },
+  "A2": {
+    "status": "not_measurable",
+    "reason": "the repository and its CI configuration are read from npm and documentation only"
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.gitlab.com/components/button/"
+      },
+      "checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.gitlab.com/components/checkbox/"
+      },
+      "modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.gitlab.com/components/modal/"
+      },
+      "tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.gitlab.com/components/tabs/"
+      },
+      "select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.gitlab.com/components/select/"
+      },
+      "tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.gitlab.com/components/tooltip/"
+      },
+      "accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.gitlab.com/components/accordion/"
+      },
+      "text-input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.gitlab.com/components/text-input/"
+      },
+      "table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.gitlab.com/components/table/"
+      },
+      "toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.gitlab.com/components/toast/"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://design.gitlab.com",
+        "note": "component pages of the documentation site"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
+        "note": "shipped source in the package"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "dtcg",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
+        "note": "src/tokens in the package"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
+        "note": "src/tokens in the package"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
+        "note": "src/tokens in the package"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
+        "note": "src/tokens in the package"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
+        "note": "src/tokens in the package"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Alert",
+      "Attribute list",
+      "Avatar",
+      "Avatar group",
+      "Badge",
+      "Banner",
+      "Breadcrumb",
+      "Broadcast message",
+      "Button",
+      "Button group",
+      "Sorting",
+      "Card",
+      "Collapse",
+      "Dashboard panel",
+      "Drawer",
+      "Disclosure",
+      "Combobox",
+      "Menu",
+      "Character count",
+      "Checkbox",
+      "Date picker",
+      "Filter",
+      "Form combobox",
+      "Form fields",
+      "Form group",
+      "Form input group",
+      "Password input",
+      "Radio button",
+      "Search",
+      "Select",
+      "Textarea",
+      "Text input",
+      "Token",
+      "Infinite scroll",
+      "Label",
+      "Link",
+      "Modal",
+      "Nav item",
+      "Pagination",
+      "Path",
+      "Popover",
+      "Progress bar",
+      "Skeleton loader",
+      "Socks",
+      "Spinner",
+      "Table",
+      "Tabs",
+      "Toast",
+      "Toggle",
+      "Tooltip",
+      "Tree"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": "Button group",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Combobox",
+      "Date input": null,
+      "Datepicker": "Date picker",
+      "Drawer": "Drawer",
+      "Dropdown menu": "Menu",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": "Link",
+      "List": null,
+      "Modal": "Modal",
+      "Navigation": null,
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress bar",
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": "Radio button",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": "Search",
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": null,
+      "Skeleton": "Skeleton loader",
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Text input",
+      "Textarea": "Textarea",
+      "Toast": "Toast",
+      "Toggle": "Toggle",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://design.gitlab.com/components",
+        "note": "component list of the documentation"
+      }
+    ]
+  },
+  "D3": {
+    "status": "not_measurable",
+    "reason": "no versioning policy in the package or the documentation site; the repository is behind a human verification and was not opened"
+  },
+  "D4": {
+    "status": "not_measurable",
+    "reason": "the package has no changelog; the releases are behind a human verification and were not opened"
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://design.gitlab.com/contribute/contributing"
+      }
+    ]
+  },
+  "D6": {
+    "status": "not_measurable",
+    "reason": "no roadmap or records on the documentation site; the repository is behind a human verification and was not opened"
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
+        "note": "shipped source in the package"
+      },
+      {
+        "url": "https://design.gitlab.com",
+        "note": "no right-to-left page in the navigation"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://design.gitlab.com/contribute/internationalization",
+        "note": "setConfigs translation map"
+      }
+    ]
+  },
+  "E5": {
+    "status": "not_measurable",
+    "reason": "unknown paths of the documentation site, including llms.txt, redirect to a page behind a human verification"
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}
