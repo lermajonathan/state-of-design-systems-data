@@ -9,6 +9,11 @@ base-web,checkbox,21,4.5,true,true,border,previous,20.87,true,https://baseweb.de
 base-web,link,21,4.5,true,true,outline,element,4.58,true,https://baseweb.design/components/link/
 base-web,tabs,21,4.5,true,true,outline,element,4.58,true,https://baseweb.design/components/tabs-motion/
 base-web,text-input,18.93,4.5,true,true,border,grandparent,20.03,true,https://baseweb.design/components/input/
+dsfr,button,13.75,4.5,true,true,outline,element,4.26,true,npm:@gouvfr/dsfr@1.15.4/example/component/button/index.html
+dsfr,checkbox,18.1,4.5,true,true,outline,next::before,4.26,true,npm:@gouvfr/dsfr@1.15.4/example/component/checkbox/index.html
+dsfr,link,14.91,4.5,true,true,outline,element,4.26,true,npm:@gouvfr/dsfr@1.15.4/example/component/link/index.html
+dsfr,tabs,14.91,4.5,true,true,outline,element,4.26,true,npm:@gouvfr/dsfr@1.15.4/example/component/tab/index.html
+dsfr,text-input,9.8,4.5,true,true,outline,element,4.26,true,npm:@gouvfr/dsfr@1.15.4/example/component/input/index.html
 heroui,button,3.59,4.5,false,true,box-shadow,element,3.38,true,https://heroui.com/en/docs/react/components/button
 heroui,checkbox,16.25,4.5,true,true,box-shadow,parent-next,3.38,true,https://heroui.com/en/docs/react/components/checkbox
 heroui,link,16.25,4.5,true,true,box-shadow,element,3.38,true,https://heroui.com/en/docs/react/components/link
