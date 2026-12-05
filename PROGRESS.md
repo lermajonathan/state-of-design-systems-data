@@ -90,3 +90,4 @@ Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las ob
 - 2026-12-04: mediciones renderizadas de Ant Design (5 de 5 componentes); un indicador débil no tapa otro del mismo nodo que sí llega a 3:1; 324 pruebas. Decisión n.º 97.
 - 2026-12-04: mediciones renderizadas de HeroUI (5 de 5 componentes); el cálculo lee lab() y oklab(); 327 pruebas. Decisión n.º 98.
 - 2026-12-04: mediciones renderizadas de Radix Themes (5 de 5 componentes); color() en display-p3, anillo en el primer hijo y etiqueta de role=checkbox; 331 pruebas. Decisión n.º 99.
+- 2026-12-04: mediciones renderizadas de Pajamas (5 de 5 componentes); 331 pruebas. Decisión n.º 100.
