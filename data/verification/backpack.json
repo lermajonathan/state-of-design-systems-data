@@ -1,0 +1,563 @@
+{
+  "id": "backpack",
+  "reviewed": "2026-12-05",
+  "pass": "verification",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "derived",
+    "light": [
+      {
+        "fg": "--bpk-text-primary",
+        "bg": "--bpk-canvas-default",
+        "kind": "text",
+        "ratio": 18.09,
+        "apca": 104.8
+      },
+      {
+        "fg": "--bpk-text-primary",
+        "bg": "--bpk-surface-default",
+        "kind": "text",
+        "ratio": 18.09,
+        "apca": 104.8
+      },
+      {
+        "fg": "--bpk-text-secondary",
+        "bg": "--bpk-canvas-default",
+        "kind": "text",
+        "ratio": 5.55,
+        "apca": 77.8
+      },
+      {
+        "fg": "--bpk-text-secondary",
+        "bg": "--bpk-surface-default",
+        "kind": "text",
+        "ratio": 5.55,
+        "apca": 77.8
+      },
+      {
+        "fg": "--bpk-text-error",
+        "bg": "--bpk-canvas-default",
+        "kind": "text",
+        "ratio": 4.54,
+        "apca": 69
+      },
+      {
+        "fg": "--bpk-text-error",
+        "bg": "--bpk-surface-default",
+        "kind": "text",
+        "ratio": 4.54,
+        "apca": 69
+      },
+      {
+        "fg": "--bpk-text-success",
+        "bg": "--bpk-canvas-default",
+        "kind": "text",
+        "ratio": 4.53,
+        "apca": 71
+      },
+      {
+        "fg": "--bpk-text-success",
+        "bg": "--bpk-surface-default",
+        "kind": "text",
+        "ratio": 4.53,
+        "apca": 71
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--bpk-text-primary",
+        "bg": "--bpk-canvas-default",
+        "kind": "text",
+        "ratio": 20,
+        "apca": -107.8
+      },
+      {
+        "fg": "--bpk-text-primary",
+        "bg": "--bpk-surface-default",
+        "kind": "text",
+        "ratio": 16.95,
+        "apca": -106.2
+      },
+      {
+        "fg": "--bpk-text-secondary",
+        "bg": "--bpk-canvas-default",
+        "kind": "text",
+        "ratio": 11.35,
+        "apca": -70.3
+      },
+      {
+        "fg": "--bpk-text-secondary",
+        "bg": "--bpk-surface-default",
+        "kind": "text",
+        "ratio": 9.62,
+        "apca": -68.7
+      },
+      {
+        "fg": "--bpk-text-error",
+        "bg": "--bpk-canvas-default",
+        "kind": "text",
+        "ratio": 7.19,
+        "apca": -49
+      },
+      {
+        "fg": "--bpk-text-error",
+        "bg": "--bpk-surface-default",
+        "kind": "text",
+        "ratio": 6.1,
+        "apca": -47.4
+      },
+      {
+        "fg": "--bpk-text-success",
+        "bg": "--bpk-canvas-default",
+        "kind": "text",
+        "ratio": 14.2,
+        "apca": -83.9
+      },
+      {
+        "fg": "--bpk-text-success",
+        "bg": "--bpk-surface-default",
+        "kind": "text",
+        "ratio": 12.04,
+        "apca": -82.4
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://unpkg.com/@skyscanner/backpack-web@43.19.0/bpk-stylesheets/theme-backpack-light.css",
+        "note": ":root custom properties (auto-generated)"
+      },
+      {
+        "url": "https://unpkg.com/@skyscanner/backpack-web@43.19.0/bpk-stylesheets/theme-backpack-dark.css",
+        "note": ":root[data-theme=\"dark\"]; all paired tokens change"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "jest-axe",
+    "evidence": [
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/.github/workflows/_build.yml",
+        "note": "called by pr.yml and main.yml; runs nx affected -t test and TZ=Etc/UTC pnpm run jest"
+      },
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/package.json",
+        "note": "jest testRegex (packages|token-sync)/.*-test.[jt]sx? includes accessibility-test files; jest-axe in devDependencies"
+      },
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/packages/backpack-web/src/bpk-component-card/src/accessibility-test.js",
+        "note": "jest-axe test (118 files use jest-axe)"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.skyscanner.design/latest/components/button/accessibility-A6FBXJ3V"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.skyscanner.design/latest/components/checkbox/accessibility-YXTO7x4E"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://www.skyscanner.design/latest/components/modal/web-T4Oa73RC"
+      },
+      "Tabs": {
+        "shipped": false
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.skyscanner.design/latest/components/select/accessibility-rP3SxlU0"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.skyscanner.design/latest/components/tooltip/accessibility-XKCjDrBc"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.skyscanner.design/latest/components/accordion/accessibility-JrnL6fg6"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://www.skyscanner.design/latest/components/text-input/web-nRg9O75F"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://www.skyscanner.design/latest/components/table/web-0i0MzMkj"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://www.skyscanner.design/latest/components/floating-notification/web-geJh3KtV"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://www.skyscanner.design/latest/components/button/accessibility-A6FBXJ3V",
+        "note": "Accessibility tabs with keyboard and screen-reader testing for Button, Checkbox, Select, Tooltip and Accordion; the Modal, Text input, Table and Floating notification pages have none (Dialog has one); no in-page tabs component (Navigation Tab Group and Horizontal navigation are navigation)"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://unpkg.com/@skyscanner/backpack-web@43.19.0/bpk-component-chat-bubble/src/BpkChatBubble.module.css",
+        "note": "prefers-reduced-motion (9 shipped files)"
+      },
+      {
+        "url": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a/packages/backpack-web/src",
+        "note": "no color-scheme, prefers-color-scheme, forced-colors or -ms-high-contrast in shipped source; dark theme is a data attribute"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "dtcg",
+    "evidence": [
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/token-sync/tokens/backpack.light.json",
+        "note": "DTCG $value tokens (primitives, light, dark)"
+      },
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/token-sync/README.md",
+        "note": "Figma variables to DTCG JSON to CSS custom properties with Style Dictionary"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://unpkg.com/@skyscanner/backpack-web@43.19.0/bpk-stylesheets/primitives.css",
+        "note": "primitives"
+      },
+      {
+        "url": "https://unpkg.com/@skyscanner/backpack-web@43.19.0/bpk-stylesheets/theme-backpack-light.css",
+        "note": "semantic (text-primary, surface-default, canvas-default) and published per-component properties (--bpk-private-autosuggest-*, --bpk-private-badge-*...)"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://unpkg.com/@skyscanner/backpack-web@43.19.0/bpk-stylesheets/",
+        "note": "theme-backpack-light and theme-backpack-dark only"
+      },
+      {
+        "url": "https://unpkg.com/@skyscanner/backpack-web@43.19.0/bpk-theming/",
+        "note": "a way to author custom themes, not a shipped brand"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://unpkg.com/@skyscanner/bpk-foundations-web@24.6.0/tokens/base.default.scss",
+        "note": "Sass tokens for colour, font, spacing, icon-size and heights, border-radius, border-size, box-shadow, duration, zindex, breakpoint (dependency of the main package)"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/token-sync/README.md",
+        "note": "one source (the Figma variables file) to DTCG JSON to generated CSS; the shipped theme files say 'Do not edit directly'"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "AI Blurb",
+      "Autosuggest",
+      "Badge",
+      "Blockquote",
+      "Bottom sheet",
+      "Breadcrumb",
+      "Button",
+      "Bubble",
+      "Calendar",
+      "Card",
+      "Card button",
+      "Card list",
+      "Carousel",
+      "Comparison Table",
+      "Comparison Tray",
+      "Context Menu",
+      "Chat Thought bubble",
+      "Chat Notification",
+      "Chat Bubble",
+      "Chat Composer",
+      "Checkbox",
+      "Checkbox Card",
+      "Chip",
+      "Chip group",
+      "Collapsible",
+      "Data Table",
+      "Datepicker",
+      "Description list",
+      "Dialog",
+      "Divider",
+      "Drawer",
+      "Field Set",
+      "Flare",
+      "Floating notification",
+      "Form label",
+      "Form validation",
+      "Graphic promotion",
+      "Horizontal navigation",
+      "Image",
+      "Infinite scroll",
+      "Info Banner",
+      "Inset Banner",
+      "Journey Arrow",
+      "Link",
+      "List",
+      "Map",
+      "Mobile scroll container",
+      "Modal",
+      "Navigation bar",
+      "Navigation Tab Group",
+      "Nudger",
+      "Overlay",
+      "Page indicator",
+      "Pagination",
+      "Panel",
+      "Phone input",
+      "Popover",
+      "Price",
+      "Price Range",
+      "Progress bar",
+      "Radio button",
+      "Rating",
+      "Scrollable calendar",
+      "Section header",
+      "Section list",
+      "Segmented Control",
+      "Select",
+      "Skeleton",
+      "Slider",
+      "Snippet",
+      "Spinner",
+      "Split input",
+      "Star rating",
+      "Swap Button",
+      "Switch",
+      "Table",
+      "Text",
+      "Text input",
+      "Thumb Button",
+      "Tooltip",
+      "Aria live",
+      "Code",
+      "Skip link",
+      "Visually Hidden",
+      "Box",
+      "Flex",
+      "Grid",
+      "Stack"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": null,
+      "Avatar": null,
+      "Badge": "Badge",
+      "Breadcrumbs": null,
+      "Button": "Button",
+      "Button group": null,
+      "Card": "Card",
+      "Carousel": "Carousel",
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Autosuggest",
+      "Date input": null,
+      "Datepicker": "Datepicker",
+      "Drawer": "Drawer",
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": "Field Set",
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": "Image",
+      "Label": "Form label",
+      "Link": "Link",
+      "List": "List",
+      "Modal": "Modal",
+      "Navigation": null,
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress bar",
+      "Progress indicator": null,
+      "Quote": "Blockquote",
+      "Radio button": "Radio button",
+      "Rating": "Rating",
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": "Segmented Control",
+      "Select": "Select",
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": "Skip link",
+      "Slider": "Slider",
+      "Spinner": "Spinner",
+      "Stack": "Stack",
+      "Stepper": "Nudger",
+      "Table": "Table",
+      "Tabs": null,
+      "Text input": "Text input",
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": "Visually Hidden"
+    },
+    "evidence": [
+      {
+        "url": "https://www.skyscanner.design/sitemap.xml",
+        "note": "components with a Web page; none carries a lifecycle label"
+      },
+      {
+        "url": "https://unpkg.com/@skyscanner/backpack-web@43.19.0/",
+        "note": "component folders of the pinned package; Banner alert and Ticket are @deprecated and have no web page"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/decisions/versioning-rules.md",
+        "note": "semver: what makes a change major, minor or patch"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/Skyscanner/backpack/releases/tag/43.19.0",
+        "note": "43.19.0 release notes"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/CONTRIBUTING.md",
+        "note": "contribution guide"
+      },
+      {
+        "url": "https://www.skyscanner.design/latest/contributing/contributing/for-engineers-7Ygkrwes",
+        "note": "contributing for engineers"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a/decisions",
+        "note": "21 decision records with Decision and Thinking sections (README and TEMPLATE)"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/decisions/rtl-ark-localeprovider.md",
+        "note": "RTL support through BpkProvider and Ark LocaleProvider"
+      },
+      {
+        "url": "https://unpkg.com/@skyscanner/backpack-web@43.19.0/bpk-component-rtl-toggle/",
+        "note": "RTL toggle component; logical properties in 31 source files"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://www.skyscanner.design/latest/localisation/localisation/for-engineers-ek6nPdIb",
+        "note": "guidance on strings and placeholders; no mechanism for the components' built-in strings"
+      },
+      {
+        "url": "https://unpkg.com/@skyscanner/backpack-web@43.19.0/bpk-component-comparison-table/index.d.ts",
+        "note": "built-in strings passed per component (BpkComparisonTableStrings)"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://www.skyscanner.design/llms.txt",
+        "note": "not served on 2026-12-05: redirects to the home page"
+      },
+      {
+        "url": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a/",
+        "note": "migration skills for codebases that use Backpack (v42 migration, CSS variables migration, external component migration) in the repository's assistant folder; no MCP server found in the repository or the site"
+      }
+    ]
+  },
+  "notes": "Second pass (cross-verification). METHODOLOGY Limits has no Backpack reading. No pair is declared by name (text-secondary-on-contrast and line-on-contrast point at 'contrast', which is not a token), so A1 is derived from the main package's own theme CSS: text-primary, text-secondary, text-error and text-success on canvas-default (page) and surface-default (surface); text-hero (brand text), text-deprecated-link, text-on-light/on-dark/inverse and disabled are left out; light page and surface are both white. All 16 pairs pass, two close to the line (text-error 4.54, text-success 4.53 in light). B4 reads @skyscanner/bpk-foundations-web 24.6.0 (the floor of the main package's ^24.6.0 range). Doubtful: A3 Modal counted on the Modal page (no guidance) although Dialog has an Accessibility tab; Tabs counted as not shipped; Toast stands for Floating notification; B2 component rests on published '--bpk-private-*' properties; E3 documented rests on a decision record; E5 skill rests on migration skills kept in a model-vendor-named folder of the repository rather than on the site. C leaves out Bar chart, Breakpoint, Chat UI (overview), Icon Bullet (not in the pinned package), Testing component, Alignment, Pressable and Theming; layout primitives Box, Flex, Grid and Stack count. C keeps unmapped by strict names: Breadcrumb, Context Menu, Bottom sheet (Drawer already maps), Calendar (Datepicker already maps), Dialog (Modal already maps), Star rating (Rating already maps), Data Table, Info Banner, Horizontal navigation, Navigation bar, Floating notification. Under the 'added' aliases of component-patterns.json, Breadcrumbs (Breadcrumb) and Dropdown menu (Context Menu) would map."
+}
