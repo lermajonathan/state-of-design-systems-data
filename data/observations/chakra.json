@@ -1,0 +1,606 @@
+{
+  "id": "chakra",
+  "reviewed": "2026-12-04",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "fg",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 19.89,
+        "apca": 105.9
+      },
+      {
+        "fg": "fg",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 19.89,
+        "apca": 105.9
+      },
+      {
+        "fg": "fg.muted",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 7.72,
+        "apca": 86.9
+      },
+      {
+        "fg": "fg.muted",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 7.72,
+        "apca": 86.9
+      },
+      {
+        "fg": "fg.error",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 3.76,
+        "apca": 63.8
+      },
+      {
+        "fg": "fg.error",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 3.76,
+        "apca": 63.8
+      },
+      {
+        "fg": "fg.warning",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 3.55,
+        "apca": 62.1
+      },
+      {
+        "fg": "fg.warning",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 3.55,
+        "apca": 62.1
+      },
+      {
+        "fg": "fg.success",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 3.29,
+        "apca": 59.7
+      },
+      {
+        "fg": "fg.success",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 3.29,
+        "apca": 59.7
+      },
+      {
+        "fg": "fg.info",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 5.16,
+        "apca": 74.9
+      },
+      {
+        "fg": "fg.info",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 5.16,
+        "apca": 74.9
+      }
+    ],
+    "dark": [
+      {
+        "fg": "fg",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 19.06,
+        "apca": -104.5
+      },
+      {
+        "fg": "fg",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 18.09,
+        "apca": -104.1
+      },
+      {
+        "fg": "fg.muted",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 7.76,
+        "apca": -51.6
+      },
+      {
+        "fg": "fg.muted",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 7.36,
+        "apca": -51.2
+      },
+      {
+        "fg": "fg.error",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 7.19,
+        "apca": -49
+      },
+      {
+        "fg": "fg.error",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 6.82,
+        "apca": -48.6
+      },
+      {
+        "fg": "fg.warning",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 11.79,
+        "apca": -72.9
+      },
+      {
+        "fg": "fg.warning",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 11.19,
+        "apca": -72.5
+      },
+      {
+        "fg": "fg.success",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 14.16,
+        "apca": -84
+      },
+      {
+        "fg": "fg.success",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 13.44,
+        "apca": -83.6
+      },
+      {
+        "fg": "fg.info",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 12.24,
+        "apca": -75
+      },
+      {
+        "fg": "fg.info",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 11.62,
+        "apca": -74.6
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz",
+        "note": "dist/esm/theme/semantic-tokens/colors.js"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "present",
+    "tool": "vitest-axe",
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/__tests__/core/accessibility.ts",
+        "note": "helper exists; no test calls it"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/button"
+      },
+      "checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/checkbox"
+      },
+      "modal": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/dialog"
+      },
+      "tabs": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/tabs"
+      },
+      "select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/select"
+      },
+      "tooltip": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/tooltip"
+      },
+      "accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/accordion"
+      },
+      "text-input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/input"
+      },
+      "table": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/table"
+      },
+      "toast": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/toast"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://chakra-ui.com",
+        "note": "component pages of the documentation site"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93",
+        "note": "shipped source at the pinned commit"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/theme",
+        "note": "typed token objects"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": false,
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/theme",
+        "note": "typed token objects"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/theme",
+        "note": "typed token objects"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/theme",
+        "note": "typed token objects"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/theme",
+        "note": "typed token objects"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "absolute-center",
+      "accordion",
+      "action-bar",
+      "alert",
+      "aspect-ratio",
+      "avatar",
+      "badge",
+      "bleed",
+      "blockquote",
+      "box",
+      "breadcrumb",
+      "button",
+      "calendar",
+      "card",
+      "carousel",
+      "center",
+      "checkbox-card",
+      "checkbox",
+      "checkmark",
+      "client-only",
+      "clipboard",
+      "close-button",
+      "code-block",
+      "code",
+      "collapsible",
+      "color-picker",
+      "color-swatch",
+      "combobox",
+      "container",
+      "data-list",
+      "date-input",
+      "date-picker",
+      "dialog",
+      "download-trigger",
+      "drawer",
+      "editable",
+      "em",
+      "empty-state",
+      "field",
+      "fieldset",
+      "file-upload",
+      "flex",
+      "float",
+      "floating-panel",
+      "format-byte",
+      "format-number",
+      "grid",
+      "group",
+      "heading",
+      "highlight",
+      "hover-card",
+      "icon-button",
+      "icon",
+      "image",
+      "input",
+      "kbd",
+      "link-overlay",
+      "link",
+      "list",
+      "listbox",
+      "mark",
+      "marquee",
+      "menu",
+      "native-select",
+      "number-input",
+      "pagination",
+      "password-input",
+      "pin-input",
+      "popover",
+      "presence",
+      "progress-circle",
+      "progress",
+      "prose",
+      "qr-code",
+      "radio-card",
+      "radio",
+      "radiomark",
+      "rating",
+      "rich-text-editor",
+      "scroll-area",
+      "segmented-control",
+      "select",
+      "separator",
+      "show",
+      "simple-grid",
+      "skeleton",
+      "skip-nav",
+      "slider",
+      "spinner",
+      "splitter",
+      "stack",
+      "stat",
+      "status",
+      "steps",
+      "switch",
+      "table",
+      "tabs",
+      "tag",
+      "tags-input",
+      "text",
+      "textarea",
+      "timeline",
+      "toast",
+      "toggle-tip",
+      "toggle",
+      "tooltip",
+      "tree-view",
+      "visually-hidden",
+      "wrap"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "accordion",
+      "Alert": "alert",
+      "Avatar": "avatar",
+      "Badge": "badge",
+      "Breadcrumbs": "breadcrumb",
+      "Button": "button",
+      "Button group": null,
+      "Card": "card",
+      "Carousel": "carousel",
+      "Checkbox": "checkbox",
+      "Color picker": "color-picker",
+      "Combobox": "combobox",
+      "Date input": "date-input",
+      "Datepicker": "date-picker",
+      "Drawer": "drawer",
+      "Dropdown menu": "menu",
+      "Empty state": "empty-state",
+      "Fieldset": "fieldset",
+      "File": null,
+      "File upload": "file-upload",
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": "heading",
+      "Hero": null,
+      "Icon": "icon",
+      "Image": "image",
+      "Label": null,
+      "Link": "link",
+      "List": "list",
+      "Modal": "dialog",
+      "Navigation": null,
+      "Pagination": "pagination",
+      "Popover": "popover",
+      "Progress bar": "progress",
+      "Progress indicator": "steps",
+      "Quote": "blockquote",
+      "Radio button": "radio",
+      "Rating": "rating",
+      "Rich text editor": "rich-text-editor",
+      "Search input": null,
+      "Segmented control": "segmented-control",
+      "Select": "select",
+      "Separator": "separator",
+      "Skeleton": "skeleton",
+      "Skip link": "skip-nav",
+      "Slider": "slider",
+      "Spinner": "spinner",
+      "Stack": "stack",
+      "Stepper": "number-input",
+      "Table": "table",
+      "Tabs": "tabs",
+      "Text input": "input",
+      "Textarea": "textarea",
+      "Toast": "toast",
+      "Toggle": "switch",
+      "Tooltip": "tooltip",
+      "Tree view": "tree-view",
+      "Video": null,
+      "Visually hidden": "visually-hidden"
+    },
+    "evidence": [
+      {
+        "url": "https://chakra-ui.com/docs/components/concepts/overview",
+        "note": "component list of the documentation"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": false,
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93",
+        "note": "no versioning policy in repository docs"
+      },
+      {
+        "url": "https://chakra-ui.com",
+        "note": "no versioning page"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages",
+        "note": "changelog entries for 3.38.0"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "none",
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/discussions",
+        "note": "no proposal or decision category"
+      },
+      {
+        "url": "https://chakra-ui.com",
+        "note": "no roadmap or records in the navigation"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/apps/www/content/guides/overview-rtl-support.mdx"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/apps/www/content/docs/components/locale-provider.mdx",
+        "note": "the provider sets the locale for formatting; it does not translate component text"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": true,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://www.chakra-ui.com/llms.txt"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93/apps/mcp"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93/skills"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

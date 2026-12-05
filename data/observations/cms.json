@@ -1,0 +1,377 @@
+{
+  "id": "cms",
+  "reviewed": "2026-12-04",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--color-base",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 15.13,
+        "apca": 102
+      },
+      {
+        "fg": "--color-muted",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 6.89,
+        "apca": 83.9
+      },
+      {
+        "fg": "--link__color",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 5.13,
+        "apca": 74.7
+      }
+    ],
+    "dark": null,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz",
+        "note": "dist/css/core-theme.css"
+      }
+    ]
+  },
+  "A2": {
+    "status": "not_measurable",
+    "reason": "the repository has no CI configuration; the pipeline is not public"
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/button/"
+      },
+      "checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/checkbox/"
+      },
+      "modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/modal-dialog/"
+      },
+      "tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/tabs/"
+      },
+      "select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/dropdown/"
+      },
+      "tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/tooltip/"
+      },
+      "accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/accordion/"
+      },
+      "text-input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/text-field/text-field/"
+      },
+      "table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/table/"
+      },
+      "toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/alert/"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://design.cms.gov",
+        "note": "component pages of the documentation site"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd",
+        "note": "shipped source at the pinned commit"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "dtcg",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system-tokens/src/tokens",
+        "note": "token files per theme"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system-tokens/src/tokens",
+        "note": "token files per theme"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": false,
+    "high_contrast": false,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system-tokens/src/tokens",
+        "note": "token files per theme"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": false,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system-tokens/src/tokens",
+        "note": "token files per theme"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system-tokens",
+        "note": "build step from the token files"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Alert",
+      "Autocomplete",
+      "Badge",
+      "Button",
+      "Card",
+      "Checkbox",
+      "Calendar Picker",
+      "Multi Input Date Field",
+      "Single Input Date Field",
+      "Drawer",
+      "Dropdown",
+      "Filter Chip",
+      "Hint",
+      "Icon",
+      "Idle Timeout",
+      "Inline Error",
+      "Inset",
+      "Label",
+      "Modal Dialog",
+      "Month Picker",
+      "Note Box",
+      "Pagination",
+      "Radio Button",
+      "Review",
+      "Skip Nav",
+      "Spinner",
+      "Step List",
+      "Table",
+      "Tabs",
+      "Text Field",
+      "Third Party External Link",
+      "Tooltip",
+      "Usa Banner",
+      "Vertical Navigation"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": null,
+      "Badge": "Badge",
+      "Breadcrumbs": null,
+      "Button": "Button",
+      "Button group": null,
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Autocomplete",
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": "Drawer",
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": null,
+      "Label": "Label",
+      "Link": null,
+      "List": null,
+      "Modal": "Modal Dialog",
+      "Navigation": "Vertical Navigation",
+      "Pagination": "Pagination",
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": "Step List",
+      "Quote": null,
+      "Radio button": "Radio Button",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": "Dropdown",
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": "Skip Nav",
+      "Slider": null,
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Text Field",
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://design.cms.gov/components/overview",
+        "note": "component list of the documentation"
+      }
+    ]
+  },
+  "D1": {
+    "status": "measured",
+    "licence_class": "open",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/LICENSE.md",
+        "note": "public domain with CC0 dedication; parts under open licences"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://design.cms.gov/guidelines/support-policies/",
+        "note": "states what minor updates contain"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/releases",
+        "note": "release for 18.2.0"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/discussions/categories/rfcs"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd",
+        "note": "shipped source at the pinned commit"
+      },
+      {
+        "url": "https://design.cms.gov/llms.txt",
+        "note": "no right-to-left page listed"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/docs/content/getting-started/for-developers.mdx",
+        "note": "setLanguage and bundled languages"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": false,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://design.cms.gov/llms.txt"
+      },
+      {
+        "url": "https://design.cms.gov/using-ai/cmsds-skills/"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}
