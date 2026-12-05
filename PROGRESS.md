@@ -92,3 +92,4 @@ Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las ob
 - 2026-12-04: mediciones renderizadas de Radix Themes (5 de 5 componentes); color() en display-p3, anillo en el primer hijo y etiqueta de role=checkbox; 331 pruebas. Decisión n.º 99.
 - 2026-12-04: mediciones renderizadas de Pajamas (5 de 5 componentes); 331 pruebas. Decisión n.º 100.
 - 2026-12-04: mediciones renderizadas de DSFR (5 de 5 componentes) desde los ejemplos del paquete; los 9 sistemas de la muestra quedan medidos; 334 pruebas. Decisión n.º 101.
+- 2026-12-04: primera pasada de observaciones de los 10 sistemas de la verificación cruzada (`data/observations/`), reglas de lectura en CRITERIA.md y alias nuevos de componentes; 344 pruebas. Falta la segunda pasada independiente. Decisiones n.º 102 a 109.
