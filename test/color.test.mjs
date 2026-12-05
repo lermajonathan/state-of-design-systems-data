@@ -68,3 +68,10 @@ test('parses oklab() with an alpha', () => {
   assert.deepEqual(to255(c), [255, 0, 0]);
   assert.equal(c.a, 0.22);
 });
+
+test('parses color(display-p3) into sRGB, and color(srgb) as it is', () => {
+  assert.deepEqual(to255(parseColor('color(display-p3 1 1 1)')), [255, 255, 255]);
+  assert.deepEqual(to255(parseColor('color(display-p3 0.917488 0.200287 0.138561)')), [255, 0, 0]);
+  const c = parseColor('color(srgb 1 0 0 / 0.5)');
+  assert.deepEqual([...to255(c), c.a], [255, 0, 0, 0.5]);
+});

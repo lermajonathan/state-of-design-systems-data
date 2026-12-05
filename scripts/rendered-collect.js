@@ -41,7 +41,7 @@ window.sodsStart = async function (target, label) {
     return false;
   };
   // Checkboxes and radios: the text is the label's.
-  const textRoot = (el.matches('input[type=checkbox], input[type=radio]') && (el.closest('label') || (el.id && document.querySelector('label[for="' + el.id + '"]')))) || el;
+  const textRoot = (el.matches('input[type=checkbox], input[type=radio], [role=checkbox], [role=radio]') && (el.closest('label') || (el.id && document.querySelector('label[for="' + el.id + '"]')))) || el;
   const textNode = [textRoot, ...textRoot.querySelectorAll('*')].find((n) => [...n.childNodes].some((c) => c.nodeType === 3 && c.textContent.trim())) || textRoot;
   const t = cs(textNode);
   const places = [
@@ -51,6 +51,7 @@ window.sodsStart = async function (target, label) {
     ['next::after', el.nextElementSibling, '::after'], ['previous', el.previousElementSibling],
     ['previous::before', el.previousElementSibling, '::before'], ['previous::after', el.previousElementSibling, '::after'],
     ['parent-next', el.parentElement?.nextElementSibling], ['parent-next-child', el.parentElement?.nextElementSibling?.firstElementChild || el.parentElement?.nextElementSibling?.children?.[0]],
+    ['child', el.firstElementChild],
   ].filter(([, n]) => n);
   window.__sods = {
     el, label, ring, layers, places, hidden,

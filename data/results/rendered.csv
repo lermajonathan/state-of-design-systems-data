@@ -14,6 +14,11 @@ heroui,checkbox,16.25,4.5,true,true,box-shadow,parent-next,3.38,true,https://her
 heroui,link,16.25,4.5,true,true,box-shadow,element,3.38,true,https://heroui.com/en/docs/react/components/link
 heroui,tabs,14.87,4.5,true,true,box-shadow,element,3.09,true,https://heroui.com/en/docs/react/components/tabs
 heroui,text-input,17.72,4.5,true,true,box-shadow,element,3.38,true,https://heroui.com/en/docs/react/components/input
+radix-themes,button,5.21,4.5,true,true,outline,element,2.42,false,https://www.radix-ui.com/themes/docs/components/button
+radix-themes,checkbox,16.38,4.5,true,true,outline,element::before,2.42,false,https://www.radix-ui.com/themes/docs/components/checkbox
+radix-themes,link,5.99,4.5,true,true,outline,element,2.42,false,https://www.radix-ui.com/themes/docs/components/link
+radix-themes,tabs,16.38,4.5,true,true,outline,child,2.42,false,https://www.radix-ui.com/themes/docs/components/tabs
+radix-themes,text-input,16.38,4.5,true,true,outline,parent,2.42,false,https://www.radix-ui.com/themes/docs/components/text-field
 spectrum,button,14.55,4.5,true,true,outline,element,3.74,true,https://react-spectrum.adobe.com/Button
 spectrum,checkbox,13.7,4.5,true,true,outline,parent-next-child,3.74,true,https://react-spectrum.adobe.com/Checkbox
 spectrum,link,4.53,4.5,true,true,outline,element,3.74,true,https://react-spectrum.adobe.com/Link

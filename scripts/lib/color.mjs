@@ -72,6 +72,20 @@ const functionArgs = (body) => body.replace(/[,/]/g, ' ').trim().split(/\s+/);
 const channel = (s) => (s.endsWith('%') ? parseFloat(s) / 100 : parseFloat(s) / 255);
 const unit = (s) => (s.endsWith('%') ? parseFloat(s) / 100 : parseFloat(s));
 
+const toLinear = (c) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
+const P3_TO_XYZ = [
+  [608311 / 1250200, 189793 / 714400, 198249 / 1000160],
+  [35783 / 156275, 247089 / 357200, 198249 / 2500400],
+  [0, 32229 / 714400, 5220557 / 5000800],
+];
+
+/** color(srgb …) and color(display-p3 …), clipped to sRGB. */
+function colorFunction(space, channels) {
+  const [r, g, b] = channels.map(unit);
+  if (space === 'srgb') return { r, g, b };
+  return fromLinear(times(XYZ_TO_LINEAR, times(P3_TO_XYZ, [r, g, b].map(toLinear))));
+}
+
 /** Parses a CSS colour into sRGB channels and alpha, all 0 to 1. */
 export function parseColor(input) {
   const s = String(input).trim().toLowerCase();
@@ -86,6 +100,11 @@ export function parseColor(input) {
     if (fn[1] === 'lab') return { ...labToRgb(parseFloat(x), parseFloat(y), parseFloat(z)), a };
     if (fn[1] === 'oklab') return { ...oklabToRgb(unit(x), parseFloat(y), parseFloat(z)), a };
     return { ...oklchToRgb(unit(x), parseFloat(y), parseFloat(z)), a };
+  }
+  const space = s.match(/^color\((srgb|display-p3)\s+(.+)\)$/);
+  if (space) {
+    const [x, y, z, alpha] = functionArgs(space[2]);
+    return { ...colorFunction(space[1], [x, y, z]), a: parseAlpha(alpha) };
   }
   throw new Error(`Cannot parse colour: ${input}`);
 }

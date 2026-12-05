@@ -158,3 +158,13 @@ test('a ring painted with lab() colours in a box-shadow is read', () => {
   });
   assert.deepEqual(r, { visible: true, via: 'box-shadow', ratio: 4, passes: true });
 });
+
+test('a ring painted with color() in a box-shadow is read', () => {
+  const base = { outlineStyle: 'none', outlineWidth: '0px', outlineColor: 'rgb(0, 0, 0)', borderStyle: 'none', borderWidth: '0px', borderColor: 'rgb(0, 0, 0)' };
+  const r = evaluateFocus({
+    before: { ...base, boxShadow: 'none' },
+    after: { ...base, boxShadow: 'color(display-p3 0 0 0) 0px 0px 0px 2px' },
+    outer: ['rgb(255, 255, 255)'],
+  });
+  assert.deepEqual(r, { visible: true, via: 'box-shadow', ratio: 21, passes: true });
+});
