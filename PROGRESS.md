@@ -84,3 +84,4 @@ Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las ob
 - 2026-11-25: C «estable» en sitios (`C_stable_site`): 28 de 37 sistemas leídos, 8 componentes con etiqueta en 5 sistemas, 9 sin leer; 300 pruebas. Decisión n.º 91.
 - 2026-11-25: DSFR leído desde las fuentes del sitio en el repo: A3_site (9 con guía, toast no existe), E4_site (`props`, dudoso) y C_stable_site (Combobox beta); sin confirmar; 300 pruebas. Decisión n.º 92.
 - 2026-11-25: mediciones renderizadas, método y Base Web (5 de 5 componentes); 316 pruebas. Decisión n.º 93.
+- 2026-12-04: mediciones renderizadas de Spectrum (5 de 5 componentes) y dos correcciones del método de captura; 320 pruebas. Decisión n.º 94.

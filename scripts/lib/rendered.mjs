@@ -38,7 +38,8 @@ function indicator(before, after, bg) {
   if (after.boxShadow !== before.boxShadow && after.boxShadow !== 'none' && firstColour(after.boxShadow)) {
     return { via: 'box-shadow', colour: strongestShadowColour(after.boxShadow, bg) };
   }
-  if (after.borderColor !== before.borderColor) return { via: 'border', colour: after.borderColor };
+  const bordered = after.borderStyle !== 'none' && parseFloat(after.borderWidth ?? '1') > 0;
+  if (bordered && after.borderColor !== before.borderColor) return { via: 'border', colour: after.borderColor };
   return null;
 }
 
@@ -51,10 +52,12 @@ export function evaluateFocus({ before, after, outer }) {
   return { visible: true, via: hit.via, ratio, passes: ratio >= 3 };
 }
 
-/** Candidates are the element, its pseudo-elements and close neighbours, in order. Visually hidden ones are skipped. */
+const unpainted = ({ where, after }) => Boolean(where?.includes('::')) && ['none', 'normal'].includes(after.content);
+
+/** Candidates are the element, its pseudo-elements and close neighbours, in order. Visually hidden and unpainted ones are skipped. */
 export function evaluateFocusCandidates(candidates) {
   for (const c of candidates) {
-    if (c.hidden) continue;
+    if (c.hidden || unpainted(c)) continue;
     const r = evaluateFocus(c);
     if (r.visible) return { ...r, where: c.where };
   }

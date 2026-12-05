@@ -4,3 +4,8 @@ base-web,checkbox,21,4.5,true,true,border,previous,20.87,true,https://baseweb.de
 base-web,link,21,4.5,true,true,outline,element,4.58,true,https://baseweb.design/components/link/
 base-web,tabs,21,4.5,true,true,outline,element,4.58,true,https://baseweb.design/components/tabs-motion/
 base-web,text-input,18.93,4.5,true,true,border,grandparent,20.03,true,https://baseweb.design/components/input/
+spectrum,button,14.55,4.5,true,true,outline,element,3.74,true,https://react-spectrum.adobe.com/Button
+spectrum,checkbox,13.7,4.5,true,true,outline,parent-next-child,3.74,true,https://react-spectrum.adobe.com/Checkbox
+spectrum,link,4.53,4.5,true,true,outline,element,3.74,true,https://react-spectrum.adobe.com/Link
+spectrum,tabs,13.7,4.5,true,true,outline,element,3.74,true,https://react-spectrum.adobe.com/Tabs
+spectrum,text-input,14.55,4.5,true,true,outline,parent,3.74,true,https://react-spectrum.adobe.com/TextField

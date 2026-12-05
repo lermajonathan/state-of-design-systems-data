@@ -26,11 +26,18 @@ window.sodsStart = async function (target, label) {
   };
   const ring = (node, pseudo) => {
     const s = cs(node, pseudo);
-    return { outlineStyle: s.outlineStyle, outlineWidth: s.outlineWidth, outlineColor: s.outlineColor, boxShadow: s.boxShadow, borderColor: s.borderTopColor };
+    return { outlineStyle: s.outlineStyle, outlineWidth: s.outlineWidth, outlineColor: s.outlineColor, boxShadow: s.boxShadow, borderColor: s.borderTopColor, borderStyle: s.borderTopStyle, borderWidth: s.borderTopWidth, ...(pseudo ? { content: s.content } : {}) };
   };
+  // A node is also hidden when one of its wrappers is (visually hidden native inputs).
+  const clipped = (st) => st.opacity === '0' || st.visibility === 'hidden' || /rect\(0/.test(st.clip) || /inset\(50%/.test(st.clipPath);
+  const tiny = (n) => { const r = n.getBoundingClientRect(); return r.width <= 1 || r.height <= 1; };
   const hidden = (n) => {
-    const st = cs(n), r = n.getBoundingClientRect();
-    return st.opacity === '0' || st.visibility === 'hidden' || r.width <= 1 || r.height <= 1 || /rect\(0/.test(st.clip) || /inset\(50%/.test(st.clipPath);
+    if (clipped(cs(n)) || tiny(n)) return true;
+    for (let p = n.parentElement; p && p.nodeType === 1; p = p.parentElement) {
+      const st = cs(p);
+      if (clipped(st) || (st.overflow === 'hidden' && tiny(p))) return true;
+    }
+    return false;
   };
   // Checkboxes and radios: the text is the label's.
   const textRoot = (el.matches('input[type=checkbox], input[type=radio]') && (el.closest('label') || (el.id && document.querySelector('label[for="' + el.id + '"]')))) || el;
@@ -42,6 +49,7 @@ window.sodsStart = async function (target, label) {
     ['great-grandparent', el.parentElement?.parentElement?.parentElement], ['next', el.nextElementSibling], ['next::before', el.nextElementSibling, '::before'],
     ['next::after', el.nextElementSibling, '::after'], ['previous', el.previousElementSibling],
     ['previous::before', el.previousElementSibling, '::before'], ['previous::after', el.previousElementSibling, '::after'],
+    ['parent-next', el.parentElement?.nextElementSibling], ['parent-next-child', el.parentElement?.nextElementSibling?.firstElementChild || el.parentElement?.nextElementSibling?.children?.[0]],
   ].filter(([, n]) => n);
   window.__sods = {
     el, label, ring, layers, places, hidden,

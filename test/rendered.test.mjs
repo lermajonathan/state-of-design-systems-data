@@ -109,3 +109,20 @@ test('an empty input is still measured with the colour its value would take', ()
   const reading = { url: 'u', tag: 'input', focused: true, text: { color: 'rgb(0, 0, 0)', backgrounds: ['rgb(255, 255, 255)'], fontSize: 16, fontWeight: 400, sample: '' }, focus: [] };
   assert.equal(summariseReading('demo', 'text-input', reading).text_ratio, 21);
 });
+
+test('a border with no width is not an indicator, even if its colour changes', () => {
+  const none = { ...plain, borderStyle: 'none', borderWidth: '0px' };
+  const r = evaluateFocus({ before: none, after: { ...none, borderColor: 'rgb(0, 0, 0)' }, outer: ['#fff'] });
+  assert.equal(r.visible, false);
+});
+
+test('a pseudo-element with no content is never painted, so it is skipped', () => {
+  const ghost = { ...plain, content: 'none' };
+  const ring = { ...plain, outlineStyle: 'solid', outlineWidth: '2px', outlineColor: 'rgb(0, 0, 0)' };
+  const r = evaluateFocusCandidates([
+    { where: 'element::before', before: ghost, after: { ...ghost, borderColor: 'rgb(0, 0, 0)' }, outer: ['#fff'] },
+    { where: 'parent', before: plain, after: ring, outer: ['#fff'] },
+  ]);
+  assert.equal(r.where, 'parent');
+  assert.equal(r.via, 'outline');
+});
