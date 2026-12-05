@@ -14,6 +14,11 @@ heroui,checkbox,16.25,4.5,true,true,box-shadow,parent-next,3.38,true,https://her
 heroui,link,16.25,4.5,true,true,box-shadow,element,3.38,true,https://heroui.com/en/docs/react/components/link
 heroui,tabs,14.87,4.5,true,true,box-shadow,element,3.09,true,https://heroui.com/en/docs/react/components/tabs
 heroui,text-input,17.72,4.5,true,true,box-shadow,element,3.38,true,https://heroui.com/en/docs/react/components/input
+pajamas,button,11.58,4.5,true,true,box-shadow,element,4.81,true,https://design.gitlab.com/components/button/
+pajamas,checkbox,11.58,4.5,true,true,box-shadow,next::before,4.81,true,https://design.gitlab.com/components/checkbox/
+pajamas,link,6.96,4.5,true,true,outline,element,4.81,true,https://design.gitlab.com/components/link/
+pajamas,tabs,14.81,4.5,true,true,box-shadow,element,4.81,true,https://design.gitlab.com/components/tabs/
+pajamas,text-input,11.58,4.5,true,true,box-shadow,element,14.81,true,https://design.gitlab.com/components/text-input/
 radix-themes,button,5.21,4.5,true,true,outline,element,2.42,false,https://www.radix-ui.com/themes/docs/components/button
 radix-themes,checkbox,16.38,4.5,true,true,outline,element::before,2.42,false,https://www.radix-ui.com/themes/docs/components/checkbox
 radix-themes,link,5.99,4.5,true,true,outline,element,2.42,false,https://www.radix-ui.com/themes/docs/components/link
