@@ -86,3 +86,4 @@ Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las ob
 - 2026-11-25: mediciones renderizadas, método y Base Web (5 de 5 componentes); 316 pruebas. Decisión n.º 93.
 - 2026-12-04: mediciones renderizadas de Spectrum (5 de 5 componentes) y dos correcciones del método de captura; 320 pruebas. Decisión n.º 94.
 - 2026-12-04: mediciones renderizadas de Zendesk Garden (5 de 5 componentes); un color transparente no cuenta como indicador; 322 pruebas. Decisión n.º 95.
+- 2026-12-04: mediciones renderizadas de USWDS (4 de 5 componentes; no tiene Tabs); un elemento fuera de la página cuenta como oculto; 323 pruebas. Decisión n.º 96.

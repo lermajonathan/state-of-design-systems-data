@@ -31,8 +31,9 @@ window.sodsStart = async function (target, label) {
   // A node is also hidden when one of its wrappers is (visually hidden native inputs).
   const clipped = (st) => st.opacity === '0' || st.visibility === 'hidden' || /rect\(0/.test(st.clip) || /inset\(50%/.test(st.clipPath);
   const tiny = (n) => { const r = n.getBoundingClientRect(); return r.width <= 1 || r.height <= 1; };
+  const offPage = (n) => n.getBoundingClientRect().right <= 0;
   const hidden = (n) => {
-    if (clipped(cs(n)) || tiny(n)) return true;
+    if (clipped(cs(n)) || tiny(n) || offPage(n)) return true;
     for (let p = n.parentElement; p && p.nodeType === 1; p = p.parentElement) {
       const st = cs(p);
       if (clipped(st) || (st.overflow === 'hidden' && tiny(p))) return true;
