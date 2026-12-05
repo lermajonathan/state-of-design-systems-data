@@ -26,7 +26,7 @@ export function evaluateText({ color, backgrounds, fontSize, fontWeight }) {
 
 const painted = (colour) => parseColor(colour).a > 0;
 const strongestShadowColour = (shadow, bg) => {
-  const colours = (shadow.match(/(?:rgba?|hsla?|oklch|oklab|lab)\([^)]*\)|#[0-9a-f]{3,8}/gi) || []).filter(painted);
+  const colours = (shadow.match(/(?:rgba?|hsla?|oklch|oklab|lab|color)\([^)]*\)|#[0-9a-f]{3,8}/gi) || []).filter(painted);
   return colours.reduce((best, c) => (!best || wcagRatio(c, bg) > wcagRatio(best, bg) ? c : best), null);
 };
 

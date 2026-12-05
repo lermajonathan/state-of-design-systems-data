@@ -69,3 +69,23 @@ test('an input moved off the left edge of the page is reported as hidden', async
   const reading = await collect(input);
   assert.equal(reading.focus[0].hidden, true);
 });
+
+test('a ring painted on the first child is a focus candidate', async () => {
+  const inner = node('span', { text: 'Account' });
+  const tab = node('button', { children: [inner] });
+  tab.firstElementChild = inner;
+  tab.focus = () => { inner.style = { ...inner.style, outlineStyle: 'solid', outlineWidth: '2px' }; };
+  const reading = await collect(tab);
+  assert.equal(reading.focus.find((c) => c.where === 'child')?.after.outlineStyle, 'solid');
+});
+
+test('the text of a role=checkbox button is the one of its label', async () => {
+  const box = node('button');
+  box.matches = (sel) => sel.includes('[role=checkbox]');
+  const words = node('div', { text: 'Agree to terms' });
+  const label = node('label', { children: [box, words] });
+  label.querySelectorAll = () => [box, words];
+  box.closest = (sel) => (sel === 'label' ? label : null);
+  const reading = await collect(box);
+  assert.equal(reading.text.sample, 'Agree to terms');
+});
