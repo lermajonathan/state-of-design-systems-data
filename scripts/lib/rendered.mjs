@@ -30,27 +30,30 @@ const strongestShadowColour = (shadow, bg) => {
   return colours.reduce((best, c) => (!best || wcagRatio(c, bg) > wcagRatio(best, bg) ? c : best), null);
 };
 
-function indicator(before, after, bg) {
+/** Everything the node starts painting on focus, in order: outline, shadow, border. */
+function indicators(before, after, bg) {
+  const found = [];
   const outline = after.outlineStyle !== 'none' && parseFloat(after.outlineWidth) > 0;
   const outlineChanged = outline && (before.outlineStyle === 'none' || parseFloat(before.outlineWidth) === 0
     || before.outlineColor !== after.outlineColor || before.outlineWidth !== after.outlineWidth);
-  if (outlineChanged && painted(after.outlineColor)) return { via: 'outline', colour: after.outlineColor };
+  if (outlineChanged && painted(after.outlineColor)) found.push({ via: 'outline', colour: after.outlineColor });
   if (after.boxShadow !== before.boxShadow && after.boxShadow !== 'none') {
     const colour = strongestShadowColour(after.boxShadow, bg);
-    if (colour) return { via: 'box-shadow', colour };
+    if (colour) found.push({ via: 'box-shadow', colour });
   }
   const bordered = after.borderStyle !== 'none' && parseFloat(after.borderWidth ?? '1') > 0;
-  if (bordered && after.borderColor !== before.borderColor && painted(after.borderColor)) return { via: 'border', colour: after.borderColor };
-  return null;
+  if (bordered && after.borderColor !== before.borderColor && painted(after.borderColor)) found.push({ via: 'border', colour: after.borderColor });
+  return found;
 }
 
 /** `outer` are the background layers around the element (from its parent outwards). */
 export function evaluateFocus({ before, after, outer }) {
   const bg = effectiveBackground(outer);
-  const hit = indicator(before, after, bg);
+  const hits = indicators(before, after, bg).map((h) => ({ ...h, ratio: round(wcagRatio(h.colour, bg)) }));
+  // The first one that reaches 3:1; if none does, the first one painted.
+  const hit = hits.find((h) => h.ratio >= 3) ?? hits[0];
   if (!hit) return { visible: false, via: null, ratio: null, passes: false };
-  const ratio = round(wcagRatio(hit.colour, bg));
-  return { visible: true, via: hit.via, ratio, passes: ratio >= 3 };
+  return { visible: true, via: hit.via, ratio: hit.ratio, passes: hit.ratio >= 3 };
 }
 
 const unpainted = ({ where, after }) => Boolean(where?.includes('::')) && ['none', 'normal'].includes(after.content);

@@ -1,4 +1,9 @@
 system,component,text_ratio,text_threshold,text_passes,focus_visible,focus_via,focus_where,focus_ratio,focus_passes,url
+antd,button,4.1,4.5,false,true,outline,element,1.74,false,https://ant.design/components/button
+antd,checkbox,16.56,4.5,true,true,outline,parent,1.74,false,https://ant.design/components/checkbox
+antd,link,4.1,4.5,false,true,outline,element,1.74,false,https://ant.design/components/typography
+antd,tabs,4.1,4.5,false,true,outline,element,1.74,false,https://ant.design/components/tabs
+antd,text-input,16.56,4.5,true,true,border,element,4.1,true,https://ant.design/components/input
 base-web,button,21,4.5,true,true,box-shadow,element,4.58,true,https://baseweb.design/components/button/
 base-web,checkbox,21,4.5,true,true,border,previous,20.87,true,https://baseweb.design/components/checkbox/
 base-web,link,21,4.5,true,true,outline,element,4.58,true,https://baseweb.design/components/link/

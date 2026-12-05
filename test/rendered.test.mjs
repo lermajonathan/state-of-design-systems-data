@@ -138,3 +138,13 @@ test('only transparent colours changing means no visible indicator', () => {
   const after = { ...plain, boxShadow: 'rgba(0, 0, 0, 0) 0px 0px 0px 3px', borderColor: 'rgba(0, 0, 0, 0)' };
   assert.equal(evaluateFocus({ before: plain, after, outer: ['#fff'] }).visible, false);
 });
+
+test('a faint shadow does not hide a border that does reach 3:1', () => {
+  const base = { outlineStyle: 'none', outlineWidth: '0px', outlineColor: 'rgb(0, 0, 0)', borderStyle: 'solid', borderWidth: '1px' };
+  const r = evaluateFocus({
+    before: { ...base, boxShadow: 'none', borderColor: 'rgb(217, 217, 217)' },
+    after: { ...base, boxShadow: 'rgba(5, 145, 255, 0.1) 0px 0px 0px 2px', borderColor: 'rgb(22, 119, 255)' },
+    outer: ['rgb(255, 255, 255)'],
+  });
+  assert.deepEqual(r, { visible: true, via: 'border', ratio: 4.1, passes: true });
+});
