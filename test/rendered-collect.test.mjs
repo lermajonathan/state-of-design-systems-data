@@ -61,3 +61,11 @@ test('the box drawn next to the hidden wrapper is a focus candidate', async () =
   assert.equal(hit.after.outlineStyle, 'solid');
   assert.equal(hit.hidden, false);
 });
+
+test('an input moved off the left edge of the page is reported as hidden', async () => {
+  const input = node('input', { size: [13, 13] });
+  input.getBoundingClientRect = () => ({ width: 13, height: 13, right: -16690 });
+  node('div', { children: [input] });
+  const reading = await collect(input);
+  assert.equal(reading.focus[0].hidden, true);
+});
