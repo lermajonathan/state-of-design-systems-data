@@ -126,3 +126,15 @@ test('a pseudo-element with no content is never painted, so it is skipped', () =
   assert.equal(r.where, 'parent');
   assert.equal(r.via, 'outline');
 });
+
+test('a fully transparent outline gives way to the box-shadow that is actually painted', () => {
+  const after = { ...plain, outlineStyle: 'solid', outlineWidth: '2px', outlineColor: 'rgba(0, 0, 0, 0)', boxShadow: 'rgb(0, 0, 0) 0px 0px 0px 3px' };
+  const r = evaluateFocus({ before: plain, after, outer: ['#fff'] });
+  assert.equal(r.via, 'box-shadow');
+  assert.equal(r.ratio, 21);
+});
+
+test('only transparent colours changing means no visible indicator', () => {
+  const after = { ...plain, boxShadow: 'rgba(0, 0, 0, 0) 0px 0px 0px 3px', borderColor: 'rgba(0, 0, 0, 0)' };
+  assert.equal(evaluateFocus({ before: plain, after, outer: ['#fff'] }).visible, false);
+});
