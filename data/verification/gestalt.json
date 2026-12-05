@@ -1,0 +1,526 @@
+{
+  "id": "gestalt",
+  "reviewed": "2026-12-04",
+  "pass": "verification",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "derived",
+    "light": [
+      {
+        "fg": "color-text-default",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 18.88,
+        "apca": 105.4
+      },
+      {
+        "fg": "color-text-subtle",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 4.54,
+        "apca": 71.6
+      },
+      {
+        "fg": "color-text-link",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 8.14,
+        "apca": 87.3
+      },
+      {
+        "fg": "color-text-success",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 7.75,
+        "apca": 86.4
+      },
+      {
+        "fg": "color-text-error",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 5.88,
+        "apca": 76.5
+      },
+      {
+        "fg": "color-text-warning",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 4.5,
+        "apca": 70.6
+      }
+    ],
+    "dark": [
+      {
+        "fg": "color-text-default",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 18.88,
+        "apca": -107.4
+      },
+      {
+        "fg": "color-text-subtle",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 7.66,
+        "apca": -53
+      },
+      {
+        "fg": "color-text-link",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 7.12,
+        "apca": -50.2
+      },
+      {
+        "fg": "color-text-success",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 9.67,
+        "apca": -64.9
+      },
+      {
+        "fg": "color-text-error",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 6.69,
+        "apca": -47.7
+      },
+      {
+        "fg": "color-text-warning",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 7.2,
+        "apca": -50.7
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://unpkg.com/gestalt-design-tokens@177.0.12/dist/json/classic/variables-light.json",
+        "note": "classic is the default theme (useDesignTokens falls back to classic); no on-X or -foreground names"
+      },
+      {
+        "url": "https://unpkg.com/gestalt-design-tokens@177.0.12/dist/json/classic/variables-dark.json",
+        "note": "dark"
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt/src/contexts/useDesignTokens.tsx",
+        "note": "default theme selection"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "@axe-core/playwright",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/.github/workflows/playwright.yml",
+        "note": "runs yarn playwright:test on PR and master"
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/package.json",
+        "note": "playwright:test runs playwright/accessibility/"
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/playwright/accessibility/expectAccessiblePage.ts",
+        "note": "AxeBuilder check"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/button"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/checkbox"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/modal"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/tabs"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/selectlist"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/tooltip"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://gestalt.pinterest.systems/v1/web/accordion"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/textfield"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://gestalt.pinterest.systems/v1/web/table"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://gestalt.pinterest.systems/v1/web/toast"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/v1/web/",
+        "note": "Accessibility sections read 2026-12-04; Accordion section empty; Toast section covers duration only (no keyboard, ARIA or screen-reader prose); Select = SelectList, Text input = TextField"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://unpkg.com/gestalt@177.0.12/dist/gestalt.css",
+        "note": "prefers-reduced-motion"
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt/src/contexts/ColorSchemeProvider.tsx",
+        "note": "prefers-color-scheme via userPreference"
+      },
+      {
+        "url": "https://gestalt.pinterest.systems/v1/foundations/accessibility",
+        "note": "no forced-colors rule in package or repo src; no documented high-contrast mode"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens/classic/sema-color-light.json",
+        "note": "JSON with value, no $value"
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/package.json",
+        "note": "style-dictionary build"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens/classic/",
+        "note": "base-*, sema-*, comp-web-* files"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://unpkg.com/gestalt-design-tokens@177.0.12/dist/",
+        "note": "classic, vr-theme and vr-theme-web-mapping themes, light and dark each"
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt/src/contexts/useDesignTokens.tsx",
+        "note": "classic, visualrefresh, calico01"
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens/vr-theme/$themes.json",
+        "note": "no contrast or density theme; compact is a typography size"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": false,
+      "radius": true,
+      "border_width": false,
+      "shadow": true,
+      "motion": true,
+      "z_index": false,
+      "breakpoints": false
+    },
+    "evidence": [
+      {
+        "url": "https://unpkg.com/gestalt-design-tokens@177.0.12/dist/json/vr-theme-web-mapping/variables-light.json",
+        "note": "color, font, space, rounding, elevation, base-motion/sema-motion; no size, border-width, z-index or breakpoint tokens (z-index is a class utility)"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/src/build.js",
+        "note": "one source to css, js, json, ios, android"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "ActivationCard",
+      "Avatar",
+      "AvatarGroup",
+      "AvatarGroupCluster",
+      "Badge",
+      "BannerCallout",
+      "BannerOverlay",
+      "BannerSlim",
+      "BannerUpsell",
+      "Box",
+      "Button",
+      "ButtonLink",
+      "ButtonGroup",
+      "ButtonSocial",
+      "ButtonToggle",
+      "Checkbox",
+      "Collage",
+      "Column",
+      "ComboBox",
+      "Container",
+      "Datapoint",
+      "Divider",
+      "Dropdown",
+      "Fieldset",
+      "Flex",
+      "Heading",
+      "HelpButton",
+      "Icon",
+      "IconButton",
+      "IconButtonLink",
+      "IconButtonFloating",
+      "IconCompact",
+      "Image",
+      "Indicator",
+      "Label",
+      "Layer",
+      "Letterbox",
+      "Link",
+      "List",
+      "Mask",
+      "Masonry",
+      "Modal",
+      "ModalAlert",
+      "NumberField",
+      "OverlayPanel",
+      "PageHeader",
+      "Pog",
+      "Popover",
+      "PopoverMessage",
+      "Pulsar",
+      "RadioGroup",
+      "SearchField",
+      "SearchGuide",
+      "SearchGuideLink",
+      "SegmentedControl",
+      "SelectList",
+      "SideNavigation",
+      "Spinner",
+      "Status",
+      "Sticky",
+      "Switch",
+      "Table",
+      "TableOfContents",
+      "Tabs",
+      "Tag",
+      "TapArea",
+      "TapAreaLink",
+      "Text",
+      "TextCompact",
+      "TextUI",
+      "TextArea",
+      "TextField",
+      "Toast",
+      "Tooltip",
+      "Video",
+      "WashAnimated"
+    ],
+    "experimental": [
+      "DateField",
+      "SheetMobile",
+      "TagData",
+      "TileData"
+    ],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": null,
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": null,
+      "Button": "Button",
+      "Button group": "ButtonGroup",
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "ComboBox",
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": "Fieldset",
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": "Heading",
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": "Image",
+      "Label": "Label",
+      "Link": "Link",
+      "List": "List",
+      "Modal": "Modal",
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": "Popover",
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": "RadioGroup",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": "SegmentedControl",
+      "Select": null,
+      "Separator": "Divider",
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": null,
+      "Textarea": "TextArea",
+      "Toast": "Toast",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": "Video",
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/v1/web/overview",
+        "note": "component list"
+      },
+      {
+        "url": "https://gestalt.pinterest.systems/v1/web/component_status",
+        "note": "DateField Experimental; SheetMobile, TagData, TileData Pilot"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/v1/get_started/developers/releases",
+        "note": "versioning guidelines follow semver: patch, minor, major defined"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/CHANGELOG.md",
+        "note": "## 177.0.12 (Dec 9, 2025)"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/docs/markdown/get_started/developers/contributing/development_process.md",
+        "note": "contribution process"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/rfcs/README.md",
+        "note": "RFC process; 3 RFCs in rfcs/rfcs/ with rationale"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/v1/foundations/international_design/about_international_design",
+        "note": "guidelines for right-to-left languages"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/v1/web/utilities/defaultlabelprovider",
+        "note": "provider for default strings of several components"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/llms.txt",
+        "note": "redirects to an internal sign-in page on 2026-12-04; /v1/llms.txt 404"
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/",
+        "note": "no agent instructions, skill or MCP package in the pinned tree"
+      }
+    ]
+  },
+  "notes": "Second pass. Public docs are under /v1 (Gestalt 2.0 is behind sign-in). Doubtful: DatePicker and DateRange live in gestalt-datepicker, not in the listed packages, so they are left out of C; ChartGraph (gestalt-charts) left out; Pilot counted as experimental; C keeps SelectList, TextField, SearchField, Dropdown, BannerCallout unmapped because their names are not pattern names or aliases; B3 brands true on classic plus visual refresh themes; A1 text set (default, subtle, link, success, error, warning) is my reading of the derived rule, with no surface token matching the rule."
+}
