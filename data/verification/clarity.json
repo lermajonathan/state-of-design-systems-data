@@ -433,12 +433,12 @@
       "Combobox": "Combobox",
       "Date input": null,
       "Datepicker": "Date Picker",
-      "Drawer": null,
-      "Dropdown menu": null,
+      "Drawer": "Side Panel",
+      "Dropdown menu": "Dropdown",
       "Empty state": null,
       "Fieldset": null,
       "File": null,
-      "File upload": null,
+      "File upload": "File Picker",
       "Footer": null,
       "Form": null,
       "Header": "Header",
@@ -450,7 +450,7 @@
       "Link": null,
       "List": "List",
       "Modal": "Modal",
-      "Navigation": null,
+      "Navigation": "Vertical Nav",
       "Pagination": null,
       "Popover": "Popover",
       "Progress bar": "Progress Bar",
@@ -471,10 +471,10 @@
       "Stepper": null,
       "Table": "Table",
       "Tabs": "Tabs",
-      "Text input": null,
+      "Text input": "Input",
       "Textarea": "Textarea",
       "Toast": null,
-      "Toggle": null,
+      "Toggle": "Toggle Switch",
       "Tooltip": "Tooltip",
       "Tree view": "Tree View",
       "Video": null,
@@ -587,5 +587,5 @@
       }
     ]
   },
-  "notes": "Second pass (cross-verification). A1 uses the Clarity reading in METHODOLOGY Limits (@cds/core 6.17.0; alias-typography-color-200 to -500 and link-color on container and app backgrounds), light and dark; all 24 pairs pass. Components and styles are read from the repository's library source (projects/angular), because @clr/angular ships no CSS. Doubtful: A3 Checkbox counts the prose that labels and the wrapper are required for accessibility; A4 forced_colors false although a high-contrast theme ships (it is not documented on the site); B3 high_contrast true on that same theme; B5 code although the repository calls the CSS a single source mirrored into Figma; E3 code rests on two logical properties; C counts CSS-only components the site lists as components (Table, Spinner, List). C maps Range Input to Slider (alias Range input) and Timeline to Progress indicator (Stepper is a multi-step form, not a nudger); keeps unmapped by strict names: Input, Toggle Switch, Side Panel, File Picker, Vertical Nav, Datagrid, Dropdown (an actions menu), Label (a tag, not a form label), Stack View (key/value, not a layout stack). Under the 'added' aliases of component-patterns.json, Text input (Input), Toggle (Toggle Switch), Drawer (Side Panel), File upload (File Picker) and Navigation (Vertical Nav) would map, and Dropdown menu (Dropdown)."
+  "notes": "Second pass (cross-verification). A1 uses the Clarity reading in METHODOLOGY Limits (@cds/core 6.17.0; alias-typography-color-200 to -500 and link-color on container and app backgrounds), light and dark; all 24 pairs pass. Components and styles are read from the repository's library source (projects/angular), because @clr/angular ships no CSS. Doubtful: A3 Checkbox counts the prose that labels and the wrapper are required for accessibility; A4 forced_colors false although a high-contrast theme ships (it is not documented on the site); B3 high_contrast true on that same theme; B5 code although the repository calls the CSS a single source mirrored into Figma; E3 code rests on two logical properties; C counts CSS-only components the site lists as components (Table, Spinner, List). C maps Range Input to Slider (alias Range input) and Timeline to Progress indicator (Stepper is a multi-step form, not a nudger); keeps unmapped: Datagrid, Label (a tag, not a form label), Stack View (key/value, not a layout stack). Aliases listed under 'added' in component-patterns.json are applied."
 }

@@ -403,7 +403,7 @@
       "Alert": null,
       "Avatar": null,
       "Badge": "Badge",
-      "Breadcrumbs": null,
+      "Breadcrumbs": "Breadcrumb",
       "Button": "Button",
       "Button group": null,
       "Card": "Card",
@@ -414,7 +414,7 @@
       "Date input": null,
       "Datepicker": "Datepicker",
       "Drawer": "Drawer",
-      "Dropdown menu": null,
+      "Dropdown menu": "Context Menu",
       "Empty state": null,
       "Fieldset": "Field Set",
       "File": null,
@@ -559,5 +559,5 @@
       }
     ]
   },
-  "notes": "Second pass (cross-verification). METHODOLOGY Limits has no Backpack reading. No pair is declared by name (text-secondary-on-contrast and line-on-contrast point at 'contrast', which is not a token), so A1 is derived from the main package's own theme CSS: text-primary, text-secondary, text-error and text-success on canvas-default (page) and surface-default (surface); text-hero (brand text), text-deprecated-link, text-on-light/on-dark/inverse and disabled are left out; light page and surface are both white. All 16 pairs pass, two close to the line (text-error 4.54, text-success 4.53 in light). B4 reads @skyscanner/bpk-foundations-web 24.6.0 (the floor of the main package's ^24.6.0 range). Doubtful: A3 Modal counted on the Modal page (no guidance) although Dialog has an Accessibility tab; Tabs counted as not shipped; Toast stands for Floating notification; B2 component rests on published '--bpk-private-*' properties; E3 documented rests on a decision record; E5 skill rests on migration skills kept in a model-vendor-named folder of the repository rather than on the site. C leaves out Bar chart, Breakpoint, Chat UI (overview), Icon Bullet (not in the pinned package), Testing component, Alignment, Pressable and Theming; layout primitives Box, Flex, Grid and Stack count. C keeps unmapped by strict names: Breadcrumb, Context Menu, Bottom sheet (Drawer already maps), Calendar (Datepicker already maps), Dialog (Modal already maps), Star rating (Rating already maps), Data Table, Info Banner, Horizontal navigation, Navigation bar, Floating notification. Under the 'added' aliases of component-patterns.json, Breadcrumbs (Breadcrumb) and Dropdown menu (Context Menu) would map."
+  "notes": "Second pass (cross-verification). METHODOLOGY Limits has no Backpack reading. No pair is declared by name (text-secondary-on-contrast and line-on-contrast point at 'contrast', which is not a token), so A1 is derived from the main package's own theme CSS: text-primary, text-secondary, text-error and text-success on canvas-default (page) and surface-default (surface); text-hero (brand text), text-deprecated-link, text-on-light/on-dark/inverse and disabled are left out; light page and surface are both white. All 16 pairs pass, two close to the line (text-error 4.54, text-success 4.53 in light). B4 reads @skyscanner/bpk-foundations-web 24.6.0 (the floor of the main package's ^24.6.0 range). Doubtful: A3 Modal counted on the Modal page (no guidance) although Dialog has an Accessibility tab; Tabs counted as not shipped; Toast stands for Floating notification; B2 component rests on published '--bpk-private-*' properties; E3 documented rests on a decision record; E5 skill rests on migration skills kept in a model-vendor-named folder of the repository rather than on the site. C leaves out Bar chart, Breakpoint, Chat UI (overview), Icon Bullet (not in the pinned package), Testing component, Alignment, Pressable and Theming; layout primitives Box, Flex, Grid and Stack count. C keeps unmapped by strict names: Bottom sheet (Drawer already maps), Calendar (Datepicker already maps), Dialog (Modal already maps), Star rating (Rating already maps), Data Table, Info Banner, Horizontal navigation, Navigation bar, Floating notification. Aliases listed under 'added' in component-patterns.json are applied."
 }

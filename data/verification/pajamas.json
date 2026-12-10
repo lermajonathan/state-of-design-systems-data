@@ -438,7 +438,7 @@
       "Alert": "Alert",
       "Avatar": "Avatar",
       "Badge": "Badge",
-      "Breadcrumbs": null,
+      "Breadcrumbs": "Breadcrumb",
       "Button": "Button",
       "Button group": "Button group",
       "Card": "Card",
@@ -590,5 +590,5 @@
       }
     ]
   },
-  "notes": "Second pass (cross-verification). No commit: measured from @gitlab/ui 140.0.2 and design.gitlab.com, because the repository on gitlab.com asks for a human verification that is not completed or bypassed. A1 uses the Pajamas reading in METHODOLOGY Limits (seven text tokens on background default and subtle, light and dark); all 28 pairs pass. The site's fetch API was blocked, so pages were opened one by one in the browser. Doubtful: E5 llms_txt false rests on a redirect to gitlab.com (the docs site does not serve the file itself); D6 roadmap is a lower bound because the repository could not be searched; B3 brands rests on six neutral-palette themes; A4 color_scheme false (dark mode by class only). C leaves out Menu (experimental, not exported), Tree (no code reference, not exported), Infinite scroll (deprecated) and Socks (a joke page with no component); Disclosure and Combobox are the dropdown pages. C keeps unmapped by strict names: Breadcrumb, Collapse (Accordion already maps), Banner (a feature promotion, not an alert or hero; Alert already maps), Label (a tag), Nav item, Path, Form fields, Disclosure. Under the 'added' aliases of component-patterns.json, Breadcrumbs (Breadcrumb) would map."
+  "notes": "Second pass (cross-verification). No commit: measured from @gitlab/ui 140.0.2 and design.gitlab.com, because the repository on gitlab.com asks for a human verification that is not completed or bypassed. A1 uses the Pajamas reading in METHODOLOGY Limits (seven text tokens on background default and subtle, light and dark); all 28 pairs pass. The site's fetch API was blocked, so pages were opened one by one in the browser. Doubtful: E5 llms_txt false rests on a redirect to gitlab.com (the docs site does not serve the file itself); D6 roadmap is a lower bound because the repository could not be searched; B3 brands rests on six neutral-palette themes; A4 color_scheme false (dark mode by class only). C leaves out Menu (experimental, not exported), Tree (no code reference, not exported), Infinite scroll (deprecated) and Socks (a joke page with no component); Disclosure and Combobox are the dropdown pages. C keeps unmapped by strict names: Collapse (Accordion already maps), Banner (a feature promotion, not an alert or hero; Alert already maps), Label (a tag), Nav item, Path, Form fields, Disclosure. Aliases listed under 'added' in component-patterns.json are applied."
 }

@@ -333,10 +333,10 @@
       "Checkbox": "Checkbox",
       "Color picker": "ColorPicker",
       "Combobox": "ComboBox",
-      "Date input": null,
+      "Date input": "DateField",
       "Datepicker": "DatePicker",
       "Drawer": "Drawer",
-      "Dropdown menu": null,
+      "Dropdown menu": "Dropdown",
       "Empty state": null,
       "Fieldset": "Fieldset",
       "File": null,
@@ -361,7 +361,7 @@
       "Radio button": "RadioGroup",
       "Rating": null,
       "Rich text editor": null,
-      "Search input": null,
+      "Search input": "SearchField",
       "Segmented control": "ToggleButtonGroup",
       "Select": "Select",
       "Separator": "Separator",
@@ -370,10 +370,10 @@
       "Slider": "Slider",
       "Spinner": "Spinner",
       "Stack": null,
-      "Stepper": null,
+      "Stepper": "NumberField",
       "Table": "Table",
       "Tabs": "Tabs",
-      "Text input": null,
+      "Text input": "TextField",
       "Textarea": "TextArea",
       "Toast": "Toast",
       "Toggle": "Switch",
@@ -481,5 +481,5 @@
       }
     ]
   },
-  "notes": "Second pass (cross-verification). A1 uses the HeroUI reading in METHODOLOGY Limits (@heroui/styles@3.2.7). Doubtful: D3 rests on the deprecation rule in CONTRIBUTING (no major/minor/patch definitions); E3 documented on the strength of the Locale Setup section that sets dir with isRTL; B4 counts only HeroUI's own variables, so typography, sizing, z-index and breakpoints (Tailwind's theme) are false; D6 roadmap rests on the Feature requests category; C keeps Dropdown (a menu, not a select), DateField, TextField, Input and SearchField unmapped."
+  "notes": "Second pass (cross-verification). A1 uses the HeroUI reading in METHODOLOGY Limits (@heroui/styles@3.2.7). Doubtful: D3 rests on the deprecation rule in CONTRIBUTING (no major/minor/patch definitions); E3 documented on the strength of the Locale Setup section that sets dir with isRTL; B4 counts only HeroUI's own variables, so typography, sizing, z-index and breakpoints (Tailwind's theme) are false; D6 roadmap rests on the Feature requests category; C maps TextField to Text input, so Input stays unmapped (one component per pattern); Dropdown is a menu, not a select. Aliases listed under 'added' in component-patterns.json are applied."
 }

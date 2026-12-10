@@ -488,7 +488,7 @@
       "Alert": "Alert",
       "Avatar": "Avatar",
       "Badge": "Badge",
-      "Breadcrumbs": null,
+      "Breadcrumbs": "Breadcrumb",
       "Button": "Button",
       "Button group": null,
       "Card": "Card",
@@ -499,7 +499,7 @@
       "Date input": "Date Input",
       "Datepicker": "Date Picker",
       "Drawer": "Drawer",
-      "Dropdown menu": null,
+      "Dropdown menu": "Menu",
       "Empty state": "Empty State",
       "Fieldset": "Fieldset",
       "File": null,
@@ -529,14 +529,14 @@
       "Select": "Select",
       "Separator": "Separator",
       "Skeleton": "Skeleton",
-      "Skip link": null,
+      "Skip link": "Skip Nav",
       "Slider": "Slider",
       "Spinner": "Spinner",
       "Stack": "Stack",
-      "Stepper": null,
+      "Stepper": "Number Input",
       "Table": "Table",
       "Tabs": "Tabs",
-      "Text input": null,
+      "Text input": "Input",
       "Textarea": "Textarea",
       "Toast": "Toast",
       "Toggle": "Switch",
@@ -668,5 +668,5 @@
       }
     ]
   },
-  "notes": "Second pass (cross-verification). A1 uses the Chakra reading in METHODOLOGY Limits (fg, fg.muted, fg.error, fg.warning, fg.success, fg.info on bg and bg.panel; light bg and bg.panel are both white). Doubtful: A3 counts Dialog's initial-focus prose as keyboard guidance; A4 forced_colors rests on a highContrast condition defined in the preset, not used by a recipe; D6 roadmap rests on feature requests in the Ideas category; C keeps Breadcrumb unmapped (pattern is Breadcrumbs, no plural rule), and Input, Menu, Skip Nav, Number Input, Group and Download Trigger unmapped because their names are not pattern names or aliases; Steps maps to Progress indicator (Timeline is also an alias, one component per pattern). The repository has assistant instruction files for working on it; the public skills package is separate and counts."
+  "notes": "Second pass (cross-verification). A1 uses the Chakra reading in METHODOLOGY Limits (fg, fg.muted, fg.error, fg.warning, fg.success, fg.info on bg and bg.panel; light bg and bg.panel are both white). Doubtful: A3 counts Dialog's initial-focus prose as keyboard guidance; A4 forced_colors rests on a highContrast condition defined in the preset, not used by a recipe; D6 roadmap rests on feature requests in the Ideas category; C keeps Group and Download Trigger unmapped because their names are not pattern names or aliases; Menu is a dropdown menu, not navigation; Steps maps to Progress indicator (Timeline is also an alias, one component per pattern). The repository has assistant instruction files for working on it; the public skills package is separate and counts. Aliases listed under 'added' in component-patterns.json are applied."
 }
