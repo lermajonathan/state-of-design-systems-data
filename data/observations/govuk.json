@@ -98,57 +98,55 @@
   "A3": {
     "status": "measured",
     "components": {
-      "button": {
+      "Button": {
         "shipped": true,
         "guidance": false,
         "url": "https://design-system.service.gov.uk/components/button/"
       },
-      "checkbox": {
+      "Checkbox": {
         "shipped": true,
         "guidance": true,
         "url": "https://design-system.service.gov.uk/components/checkboxes/"
       },
-      "modal": {
+      "Modal": {
         "shipped": false
       },
-      "tabs": {
+      "Tabs": {
         "shipped": true,
         "guidance": true,
         "url": "https://design-system.service.gov.uk/components/tabs/"
       },
-      "select": {
+      "Select": {
         "shipped": true,
         "guidance": true,
         "url": "https://design-system.service.gov.uk/components/select/"
       },
-      "tooltip": {
+      "Tooltip": {
         "shipped": false
       },
-      "accordion": {
+      "Accordion": {
         "shipped": true,
         "guidance": true,
         "url": "https://design-system.service.gov.uk/components/accordion/"
       },
-      "text-input": {
+      "Text input": {
         "shipped": true,
         "guidance": true,
         "url": "https://design-system.service.gov.uk/components/text-input/"
       },
-      "table": {
+      "Table": {
         "shipped": true,
         "guidance": true,
         "url": "https://design-system.service.gov.uk/components/table/"
       },
-      "toast": {
-        "shipped": true,
-        "guidance": true,
-        "url": "https://design-system.service.gov.uk/components/notification-banner/"
+      "Toast": {
+        "shipped": false
       }
     },
     "evidence": [
       {
-        "url": "https://design-system.service.gov.uk",
-        "note": "component pages of the documentation site"
+        "url": "https://design-system.service.gov.uk/components/",
+        "note": "component pages read on 2026-12-04; Button has notes on disabled contrast and double clicks but no keyboard, ARIA or screen-reader prose"
       }
     ]
   },
@@ -178,11 +176,19 @@
     "status": "measured",
     "primitive": true,
     "semantic": true,
-    "component": false,
+    "component": true,
     "evidence": [
       {
-        "url": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/settings",
-        "note": "Sass variables and maps"
+        "url": "https://unpkg.com/govuk-frontend@6.6.0/dist/govuk/settings/_colours-palette--internal.scss",
+        "note": "palette by hue and tint/shade"
+      },
+      {
+        "url": "https://unpkg.com/govuk-frontend@6.6.0/dist/govuk/settings/_colours-functional.scss",
+        "note": "functional colours (text, link, error, focus...)"
+      },
+      {
+        "url": "https://unpkg.com/govuk-frontend@6.6.0/dist/govuk/components/button/_index.scss",
+        "note": "$govuk-button-background-colour and other !default button settings"
       }
     ]
   },
@@ -396,11 +402,11 @@
   },
   "E4": {
     "status": "measured",
-    "level": "props",
+    "level": "documented",
     "evidence": [
       {
         "url": "https://frontend.design-system.service.gov.uk/localise-govuk-frontend/",
-        "note": "text is set component by component"
+        "note": "translate JavaScript strings through data attributes, component config or one initAll configuration for several components; locale from lang"
       }
     ]
   },
@@ -420,5 +426,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, B2, E4."
 }

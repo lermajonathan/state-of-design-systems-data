@@ -141,52 +141,50 @@
   "A3": {
     "status": "measured",
     "components": {
-      "button": {
+      "Button": {
         "shipped": true,
         "guidance": true,
         "url": "https://www.skyscanner.design/latest/components/button/accessibility-A6FBXJ3V"
       },
-      "checkbox": {
+      "Checkbox": {
         "shipped": true,
         "guidance": true,
         "url": "https://www.skyscanner.design/latest/components/checkbox/accessibility-YXTO7x4E"
       },
-      "modal": {
+      "Modal": {
         "shipped": true,
         "guidance": false,
         "url": "https://www.skyscanner.design/latest/components/modal/web-T4Oa73RC"
       },
-      "tabs": {
-        "shipped": true,
-        "guidance": false,
-        "url": "https://www.skyscanner.design/latest/components/navigation-tab-group/web-4wIhe9UI"
+      "Tabs": {
+        "shipped": false
       },
-      "select": {
+      "Select": {
         "shipped": true,
         "guidance": true,
         "url": "https://www.skyscanner.design/latest/components/select/accessibility-rP3SxlU0"
       },
-      "tooltip": {
+      "Tooltip": {
         "shipped": true,
         "guidance": true,
         "url": "https://www.skyscanner.design/latest/components/tooltip/accessibility-XKCjDrBc"
       },
-      "accordion": {
+      "Accordion": {
         "shipped": true,
         "guidance": true,
         "url": "https://www.skyscanner.design/latest/components/accordion/accessibility-JrnL6fg6"
       },
-      "text-input": {
+      "Text input": {
         "shipped": true,
         "guidance": false,
         "url": "https://www.skyscanner.design/latest/components/text-input/web-nRg9O75F"
       },
-      "table": {
+      "Table": {
         "shipped": true,
         "guidance": false,
         "url": "https://www.skyscanner.design/latest/components/table/web-0i0MzMkj"
       },
-      "toast": {
+      "Toast": {
         "shipped": true,
         "guidance": false,
         "url": "https://www.skyscanner.design/latest/components/floating-notification/web-geJh3KtV"
@@ -194,8 +192,8 @@
     },
     "evidence": [
       {
-        "url": "https://www.skyscanner.design",
-        "note": "component pages of the documentation site"
+        "url": "https://www.skyscanner.design/latest/components/button/accessibility-A6FBXJ3V",
+        "note": "Accessibility tabs with keyboard and screen-reader testing for Button, Checkbox, Select, Tooltip and Accordion; the Modal, Text input, Table and Floating notification pages have none (Dialog has one); no in-page tabs component (Navigation Tab Group and Horizontal navigation are navigation)"
       }
     ]
   },
@@ -374,7 +372,10 @@
       "Text",
       "Text input",
       "Thumb button",
-      "Tooltip"
+      "Tooltip",
+      "Field Set",
+      "Skip link",
+      "Visually Hidden"
     ],
     "experimental": [],
     "mapping": {
@@ -395,7 +396,7 @@
       "Drawer": "Drawer",
       "Dropdown menu": "Context menu",
       "Empty state": null,
-      "Fieldset": null,
+      "Fieldset": "Field Set",
       "File": null,
       "File upload": null,
       "Footer": null,
@@ -423,7 +424,7 @@
       "Select": "Select",
       "Separator": "Divider",
       "Skeleton": "Skeleton",
-      "Skip link": null,
+      "Skip link": "Skip link",
       "Slider": "Slider",
       "Spinner": "Spinner",
       "Stack": null,
@@ -437,7 +438,7 @@
       "Tooltip": "Tooltip",
       "Tree view": null,
       "Video": null,
-      "Visually hidden": null
+      "Visually hidden": "Visually Hidden"
     },
     "evidence": [
       {
@@ -505,17 +506,17 @@
     "status": "measured",
     "llms_txt": false,
     "mcp": false,
-    "skill": false,
+    "skill": true,
     "evidence": [
       {
         "url": "https://www.skyscanner.design/llms.txt",
-        "note": "redirects to the home page"
+        "note": "not served on 2026-12-05: redirects to the home page"
       },
       {
-        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/AGENTS.md",
-        "note": "instructions for work on the repository, not for users"
+        "url": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a/",
+        "note": "migration skills for codebases that use Backpack (v42 migration, CSS variables migration, external component migration) in the repository's assistant folder; no MCP server found in the repository or the site"
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, C, E5."
 }
