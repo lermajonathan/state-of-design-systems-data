@@ -403,18 +403,15 @@
   },
   "D6": {
     "status": "measured",
-    "level": "none",
+    "level": "roadmap",
     "evidence": [
       {
-        "url": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2"
-      },
-      {
         "url": "https://github.com/heroui-inc/heroui/discussions",
-        "note": "no proposal or decision category"
+        "note": "Feature requests and Ideas categories; no RFC or decision category"
       },
       {
-        "url": "https://heroui.com/roadmap",
-        "note": "404"
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/",
+        "note": "no ADR or RFC folder in the pinned tree"
       }
     ]
   },
@@ -455,5 +452,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: D6."
 }

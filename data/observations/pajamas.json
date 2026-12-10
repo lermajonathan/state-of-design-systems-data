@@ -315,11 +315,15 @@
     "light_dark": true,
     "high_contrast": false,
     "density": false,
-    "brands": false,
+    "brands": true,
     "evidence": [
       {
-        "url": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
-        "note": "src/tokens in the package"
+        "url": "https://unpkg.com/@gitlab/ui@140.0.2/src/tokens/build/css/tokens.dark.css",
+        "note": "light and dark"
+      },
+      {
+        "url": "https://unpkg.com/@gitlab/ui@140.0.2/src/scss/themes.scss",
+        "note": "six named themes (ui-neutral, ui-indigo, ui-blue, ui-green, ui-red, ui-gray); no high-contrast or density mode"
       }
     ]
   },
@@ -375,7 +379,6 @@
       "Drawer",
       "Disclosure",
       "Combobox",
-      "Menu",
       "Character count",
       "Checkbox",
       "Date picker",
@@ -384,6 +387,7 @@
       "Form fields",
       "Form group",
       "Form input group",
+      "Multi-step form template",
       "Password input",
       "Radio button",
       "Search",
@@ -391,7 +395,6 @@
       "Textarea",
       "Text input",
       "Token",
-      "Infinite scroll",
       "Label",
       "Link",
       "Modal",
@@ -401,14 +404,12 @@
       "Popover",
       "Progress bar",
       "Skeleton loader",
-      "Socks",
       "Spinner",
       "Table",
       "Tabs",
       "Toast",
       "Toggle",
-      "Tooltip",
-      "Tree"
+      "Tooltip"
     ],
     "experimental": [],
     "mapping": {
@@ -427,7 +428,7 @@
       "Date input": null,
       "Datepicker": "Date picker",
       "Drawer": "Drawer",
-      "Dropdown menu": "Menu",
+      "Dropdown menu": null,
       "Empty state": null,
       "Fieldset": null,
       "File": null,
@@ -469,14 +470,26 @@
       "Toast": "Toast",
       "Toggle": "Toggle",
       "Tooltip": "Tooltip",
-      "Tree view": "Tree",
+      "Tree view": null,
       "Video": null,
       "Visually hidden": null
     },
     "evidence": [
       {
-        "url": "https://design.gitlab.com/components",
-        "note": "component list of the documentation"
+        "url": "https://design.gitlab.com/components/accordion",
+        "note": "site navigation; each page's code reference checked against the package exports"
+      },
+      {
+        "url": "https://unpkg.com/@gitlab/ui@140.0.2/src/components/index.js",
+        "note": "exports of the main package"
+      },
+      {
+        "url": "https://design.gitlab.com/components/dropdown-menu",
+        "note": "Menu is marked Experimental and GlMenuDropdown is not exported: left out"
+      },
+      {
+        "url": "https://design.gitlab.com/components/infinite-scroll",
+        "note": "Component deprecated: left out"
       }
     ]
   },
@@ -498,8 +511,18 @@
     ]
   },
   "D6": {
-    "status": "not_measurable",
-    "reason": "no roadmap or records on the documentation site; the repository is behind a human verification and was not opened"
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://design.gitlab.com/contribute/contributing",
+        "note": "proposal process through issues, merge requests and a proposal template"
+      },
+      {
+        "url": "https://design.gitlab.com/contribute/lifecycle",
+        "note": "contribution lifecycle; no decision log on the site"
+      }
+    ]
   },
   "E3": {
     "status": "measured",
@@ -529,5 +552,5 @@
     "status": "not_measurable",
     "reason": "unknown paths of the documentation site, including llms.txt, redirect to a page behind a human verification"
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: B3, C, D6."
 }

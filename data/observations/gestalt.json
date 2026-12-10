@@ -232,8 +232,6 @@
       "ComboBox",
       "Container",
       "Datapoint",
-      "DateField",
-      "DatePicker",
       "DateRange",
       "Divider",
       "Dropdown",
@@ -308,8 +306,8 @@
       "Checkbox": "Checkbox",
       "Color picker": null,
       "Combobox": "ComboBox",
-      "Date input": "DateField",
-      "Datepicker": "DatePicker",
+      "Date input": null,
+      "Datepicker": null,
       "Drawer": null,
       "Dropdown menu": "Dropdown",
       "Empty state": null,
@@ -434,5 +432,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: C."
 }

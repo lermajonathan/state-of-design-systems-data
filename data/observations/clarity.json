@@ -197,59 +197,59 @@
   "A3": {
     "status": "measured",
     "components": {
-      "button": {
+      "Button": {
         "shipped": true,
-        "guidance": false,
+        "guidance": true,
         "url": "https://clarity.design/documentation/button"
       },
-      "checkbox": {
+      "Checkbox": {
         "shipped": true,
-        "guidance": false,
+        "guidance": true,
         "url": "https://clarity.design/documentation/checkbox"
       },
-      "modal": {
+      "Modal": {
         "shipped": true,
         "guidance": true,
         "url": "https://clarity.design/documentation/modal"
       },
-      "tabs": {
+      "Tabs": {
         "shipped": true,
-        "guidance": false,
+        "guidance": true,
         "url": "https://clarity.design/documentation/tabs"
       },
-      "select": {
+      "Select": {
         "shipped": true,
         "guidance": false,
         "url": "https://clarity.design/documentation/select"
       },
-      "tooltip": {
+      "Tooltip": {
         "shipped": true,
         "guidance": true,
         "url": "https://clarity.design/documentation/tooltip"
       },
-      "accordion": {
+      "Accordion": {
         "shipped": true,
         "guidance": false,
         "url": "https://clarity.design/documentation/accordion"
       },
-      "text-input": {
+      "Text input": {
         "shipped": true,
         "guidance": false,
         "url": "https://clarity.design/documentation/input"
       },
-      "table": {
+      "Table": {
         "shipped": true,
-        "guidance": true,
-        "url": "https://clarity.design/documentation/datagrid"
+        "guidance": false,
+        "url": "https://clarity.design/documentation/table"
       },
-      "toast": {
+      "Toast": {
         "shipped": false
       }
     },
     "evidence": [
       {
-        "url": "https://clarity.design",
-        "note": "component pages of the documentation site"
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos",
+        "note": "page sources read: Button (aria-label for icon buttons), Checkbox (labels required for accessibility), Modal ('Accessibility and managing focus'), Tabs ('Accessibility' section), Tooltip (do not rely on tooltips; ARIA roles); Select, Accordion, Input and Table only API tables or validation notes; no toast component"
       }
     ]
   },
@@ -406,7 +406,7 @@
       "Hero": null,
       "Icon": "Icon",
       "Image": null,
-      "Label": "Label",
+      "Label": null,
       "Link": null,
       "List": "List",
       "Modal": "Modal",
@@ -477,18 +477,15 @@
   },
   "D6": {
     "status": "measured",
-    "level": "none",
+    "level": "roadmap",
     "evidence": [
       {
-        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f"
-      },
-      {
         "url": "https://github.com/vmware-clarity/ng-clarity/discussions",
-        "note": "no proposal or decision category"
+        "note": "categories Announcements, General, Ideas, Polls, Q&A, Show and tell; no RFC or decision category"
       },
       {
-        "url": "https://clarity.design",
-        "note": "no roadmap or records in the navigation"
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/docs",
+        "note": "contribution and build docs; no ADR or RFC folder"
       }
     ]
   },
@@ -530,5 +527,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, C, D6."
 }
