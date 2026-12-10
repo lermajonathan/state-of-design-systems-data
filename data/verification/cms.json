@@ -283,11 +283,11 @@
       "Link": null,
       "List": null,
       "Modal": "Modal Dialog",
-      "Navigation": null,
+      "Navigation": "Vertical Navigation",
       "Pagination": "Pagination",
       "Popover": null,
       "Progress bar": null,
-      "Progress indicator": null,
+      "Progress indicator": "Step List",
       "Quote": null,
       "Radio button": "Radio Button",
       "Rating": null,
@@ -297,14 +297,14 @@
       "Select": "Dropdown",
       "Separator": null,
       "Skeleton": null,
-      "Skip link": null,
+      "Skip link": "Skip Nav",
       "Slider": null,
       "Spinner": "Spinner",
       "Stack": null,
       "Stepper": null,
       "Table": "Table",
       "Tabs": "Tabs",
-      "Text input": null,
+      "Text input": "Text Field",
       "Textarea": null,
       "Toast": null,
       "Toggle": null,
@@ -430,5 +430,5 @@
       }
     ]
   },
-  "notes": "Second pass (cross-verification). A1 uses the CMS reading in METHODOLOGY Limits (base, muted, link on background; no surface token, status colours left out). Doubtful: A2 is not_measurable because the pinned tree has no CI file, although tests mention CI; A3 counts Table's scope/headers/caption notes as screen-reader guidance; D3 rests on one support-policy sentence (minor = non-breaking); C leaves Text Field, Calendar Picker, the date fields, Step List, Skip Nav and Vertical Navigation unmapped because their names are not pattern names or aliases; Dropdown is a select, so it maps to Select, not Dropdown menu; the .github folder has an assistant instructions file for working on the repository, which does not count for E5. Process: after this record was written, scripts/build.mjs --check cms was run by mistake and printed the first-pass dimension scores for CMS; the record was not edited after that."
+  "notes": "Second pass (cross-verification). A1 uses the CMS reading in METHODOLOGY Limits (base, muted, link on background; no surface token, status colours left out). Doubtful: A2 is not_measurable because the pinned tree has no CI file, although tests mention CI; A3 counts Table's scope/headers/caption notes as screen-reader guidance; D3 rests on one support-policy sentence (minor = non-breaking); C leaves Calendar Picker and the date fields unmapped because their names are not pattern names or aliases; Dropdown is a select, so it maps to Select, not Dropdown menu; the .github folder has an assistant instructions file for working on the repository, which does not count for E5. Process: after this record was written, scripts/build.mjs --check cms was run by mistake and printed the first-pass dimension scores for CMS; the record was not edited after that. Aliases listed under 'added' in component-patterns.json are applied."
 }

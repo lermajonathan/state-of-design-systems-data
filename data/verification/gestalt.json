@@ -389,7 +389,7 @@
       "Date input": null,
       "Datepicker": null,
       "Drawer": null,
-      "Dropdown menu": null,
+      "Dropdown menu": "Dropdown",
       "Empty state": null,
       "Fieldset": "Fieldset",
       "File": null,
@@ -405,7 +405,7 @@
       "Link": "Link",
       "List": "List",
       "Modal": "Modal",
-      "Navigation": null,
+      "Navigation": "SideNavigation",
       "Pagination": null,
       "Popover": "Popover",
       "Progress bar": null,
@@ -414,19 +414,19 @@
       "Radio button": "RadioGroup",
       "Rating": null,
       "Rich text editor": null,
-      "Search input": null,
+      "Search input": "SearchField",
       "Segmented control": "SegmentedControl",
-      "Select": null,
+      "Select": "SelectList",
       "Separator": "Divider",
       "Skeleton": null,
       "Skip link": null,
       "Slider": null,
       "Spinner": "Spinner",
       "Stack": null,
-      "Stepper": null,
+      "Stepper": "NumberField",
       "Table": "Table",
       "Tabs": "Tabs",
-      "Text input": null,
+      "Text input": "TextField",
       "Textarea": "TextArea",
       "Toast": "Toast",
       "Toggle": "Switch",
@@ -522,5 +522,5 @@
       }
     ]
   },
-  "notes": "Second pass. Public docs are under /v1 (Gestalt 2.0 is behind sign-in). Doubtful: DatePicker and DateRange live in gestalt-datepicker, not in the listed packages, so they are left out of C; ChartGraph (gestalt-charts) left out; Pilot counted as experimental; C keeps SelectList, TextField, SearchField, Dropdown, BannerCallout unmapped because their names are not pattern names or aliases; B3 brands true on classic plus visual refresh themes; A1 text set (default, subtle, link, success, error, warning) is my reading of the derived rule, with no surface token matching the rule."
+  "notes": "Second pass. Public docs are under /v1 (Gestalt 2.0 is behind sign-in). Doubtful: DatePicker and DateRange live in gestalt-datepicker, not in the listed packages, so they are left out of C; ChartGraph (gestalt-charts) left out; Pilot counted as experimental; C keeps BannerCallout unmapped because its name is not a pattern name or alias; B3 brands true on classic plus visual refresh themes; A1 text set (default, subtle, link, success, error, warning) is my reading of the derived rule, with no surface token matching the rule. Aliases listed under 'added' in component-patterns.json are applied."
 }

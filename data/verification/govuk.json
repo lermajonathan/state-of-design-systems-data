@@ -297,7 +297,7 @@
     "experimental": [],
     "mapping": {
       "Accordion": "Accordion",
-      "Alert": null,
+      "Alert": "Notification banner",
       "Avatar": null,
       "Badge": "Tag",
       "Breadcrumbs": "Breadcrumbs",
@@ -305,7 +305,7 @@
       "Button group": null,
       "Card": null,
       "Carousel": null,
-      "Checkbox": null,
+      "Checkbox": "Checkboxes",
       "Color picker": null,
       "Combobox": null,
       "Date input": "Date input",
@@ -333,7 +333,7 @@
       "Progress bar": null,
       "Progress indicator": null,
       "Quote": null,
-      "Radio button": null,
+      "Radio button": "Radios",
       "Rating": null,
       "Rich text editor": null,
       "Search input": null,
@@ -468,5 +468,5 @@
       }
     ]
   },
-  "notes": "Second pass (cross-verification). A1 uses the GOV.UK reading in METHODOLOGY Limits; one light theme. Doubtful: A3 Button counted false (only disabled-contrast and double-click notes); E3 none although Language navigation has a per-link dir option; E4 documented on the strength of initAll configuration covering several components at once (strings are still given per component); C keeps Checkboxes and Radios unmapped (plural names, no singular export), and GOV.UK footer, GOV.UK header, Service navigation, Notification banner and Details unmapped because their names are not pattern names or aliases (Accordion already takes the Accordion pattern)."
+  "notes": "Second pass (cross-verification). A1 uses the GOV.UK reading in METHODOLOGY Limits; one light theme. Doubtful: A3 Button counted false (only disabled-contrast and double-click notes); E3 none although Language navigation has a per-link dir option; E4 documented on the strength of initAll configuration covering several components at once (strings are still given per component); C keeps GOV.UK footer, GOV.UK header, Service navigation and Details unmapped because their names are not pattern names or aliases (Accordion already takes the Accordion pattern). Aliases listed under 'added' in component-patterns.json are applied."
 }

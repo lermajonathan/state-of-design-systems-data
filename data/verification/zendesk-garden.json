@@ -466,7 +466,7 @@
       "Date input": null,
       "Datepicker": "Date picker",
       "Drawer": "Drawer",
-      "Dropdown menu": null,
+      "Dropdown menu": "Menu",
       "Empty state": null,
       "Fieldset": null,
       "File": null,
@@ -480,7 +480,7 @@
       "Image": null,
       "Label": null,
       "Link": "Anchor",
-      "List": null,
+      "List": "Lists",
       "Modal": "Modal",
       "Navigation": null,
       "Pagination": "Pagination",
@@ -497,13 +497,13 @@
       "Separator": null,
       "Skeleton": "Skeleton",
       "Skip link": null,
-      "Slider": null,
+      "Slider": "Range",
       "Spinner": "Spinner",
       "Stack": null,
       "Stepper": null,
       "Table": "Table",
       "Tabs": "Tabs",
-      "Text input": null,
+      "Text input": "Input",
       "Textarea": "Textarea",
       "Toast": null,
       "Toggle": "Toggle",
@@ -611,5 +611,5 @@
       }
     ]
   },
-  "notes": "Second pass (cross-verification). The pinned commit is the v10-next single-package tree; the pinned package is 9.16.1. Doubtful: A4 forced_colors rests only on an -ms-high-contrast IE hack; A3 counts disabled-state notes as guidance; C leaves Menu, Range, Input, Lists and Tiles unmapped because their names are not pattern names or aliases (Tiles is a radio group, not a card)."
+  "notes": "Second pass (cross-verification). The pinned commit is the v10-next single-package tree; the pinned package is 9.16.1. Doubtful: A4 forced_colors rests only on an -ms-high-contrast IE hack; A3 counts disabled-state notes as guidance; C leaves Tiles unmapped because its name is not a pattern name or alias (it is a radio group, not a card); Stepper shows progress, so it stays on Progress indicator. Aliases listed under 'added' in component-patterns.json are applied."
 }
