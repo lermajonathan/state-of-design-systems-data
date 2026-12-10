@@ -2085,7 +2085,7 @@
       "Empty state",
       "Expandable section",
       "Multiple file upload",
-      "Simple file upload",
+      "File upload",
       "Checkbox",
       "Form",
       "Form control",
@@ -2168,7 +2168,7 @@
       "Empty state": "Empty state",
       "Fieldset": null,
       "File": null,
-      "File upload": "Simple file upload",
+      "File upload": "File upload",
       "Footer": null,
       "Form": "Form",
       "Header": "Masthead",
@@ -2321,5 +2321,5 @@
       }
     ]
   },
-  "notes": "Second pass (cross-verification). METHODOLOGY Limits has no PatternFly reading, so A1 takes the pairs the names declare: every semantic text, icon and border token named on-X paired with X (text 4.5:1, icon and border 3:1), including hover and clicked; status--unread--on-default--<state> is paired with status--unread--<state>; on-disabled is left out; color--status--read--on-primary and on-secondary are colours, not foregrounds, and are left out. 116 pairs per mode, all pass. Values come from react-core's dist/styles/base.css, not react-tokens, whose single value per token is the glass theme's for some backgrounds. Doubtful: A3 counts Table (react-table, outside the package list) on prose in examples, and Toast as the toast alert group on the Alert accessibility page; B3 brands rests on Project Felt and glass mode; C maps Toolbar to Button group (alias Toolbar, groups controls) and layout primitives count as components; C keeps unmapped: Menu (Dropdown takes Dropdown menu, one component per pattern), Form select, Calendar month. Aliases listed under 'added' in component-patterns.json are applied."
+  "notes": "Second pass (cross-verification). METHODOLOGY Limits has no PatternFly reading, so A1 takes the pairs the names declare: every semantic text, icon and border token named on-X paired with X (text 4.5:1, icon and border 3:1), including hover and clicked; status--unread--on-default--<state> is paired with status--unread--<state>; on-disabled is left out; color--status--read--on-primary and on-secondary are colours, not foregrounds, and are left out. 116 pairs per mode, all pass. Values come from react-core's dist/styles/base.css, not react-tokens, whose single value per token is the glass theme's for some backgrounds. Doubtful: A3 counts Table (react-table, outside the package list) on prose in examples, and Toast as the toast alert group on the Alert accessibility page; B3 brands rests on Project Felt and glass mode; C maps Toolbar to Button group (alias Toolbar, groups controls) and layout primitives count as components; C keeps unmapped: Menu (Dropdown takes Dropdown menu, one component per pattern), Form select, Calendar month. Aliases listed under 'added' in component-patterns.json are applied. Corrected during the comparison: the component was recorded under its page title, 'Simple file upload', which is not a registered name; the package exports it as FileUpload."
 }
