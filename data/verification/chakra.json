@@ -1,0 +1,759 @@
+{
+  "id": "chakra",
+  "pass": "verification",
+  "reviewed": "2026-12-15",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "fg",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 19.89,
+        "apca": 105.9,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:39",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:7",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.muted",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 7.72,
+        "apca": 86.9,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:42",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:7",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.error",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 3.76,
+        "apca": 63.8,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:51",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:7",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.warning",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 3.55,
+        "apca": 62.1,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:54",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:7",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.success",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 3.29,
+        "apca": 59.7,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:57",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:7",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.info",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 5.16,
+        "apca": 74.9,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:60",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:7",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 19.89,
+        "apca": 105.9,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:39",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:22",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.muted",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 7.72,
+        "apca": 86.9,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:42",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:22",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.error",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 3.76,
+        "apca": 63.8,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:51",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:22",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.warning",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 3.55,
+        "apca": 62.1,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:54",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:22",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.success",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 3.29,
+        "apca": 59.7,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:57",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:22",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.info",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 5.16,
+        "apca": 74.9,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:60",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:22",
+        "declared_via": "name"
+      }
+    ],
+    "dark": [
+      {
+        "fg": "fg",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 19.06,
+        "apca": -104.5,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:39",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:7",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.muted",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 7.76,
+        "apca": -51.6,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:42",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:7",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.error",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 7.19,
+        "apca": -49,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:51",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:7",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.warning",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 11.79,
+        "apca": -72.9,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:54",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:7",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.success",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 14.16,
+        "apca": -84,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:57",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:7",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.info",
+        "bg": "bg",
+        "kind": "text",
+        "ratio": 12.24,
+        "apca": -75,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:60",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:7",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 18.09,
+        "apca": -104.1,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:39",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:22",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.muted",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 7.36,
+        "apca": -51.2,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:42",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:22",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.error",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 6.82,
+        "apca": -48.6,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:51",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:22",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.warning",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 11.19,
+        "apca": -72.5,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:54",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:22",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.success",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 13.44,
+        "apca": -83.6,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:57",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:22",
+        "declared_via": "name"
+      },
+      {
+        "fg": "fg.info",
+        "bg": "bg.panel",
+        "kind": "text",
+        "ratio": 11.62,
+        "apca": -74.6,
+        "fg_at": "dist/esm/theme/semantic-tokens/colors.js:60",
+        "bg_at": "dist/esm/theme/semantic-tokens/colors.js:22",
+        "declared_via": "name"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz",
+        "note": "dist/esm/theme/semantic-tokens/colors.js (_light and _dark values) resolved against dist/esm/theme/tokens/colors.js; fg, fg.muted, fg.error, fg.warning, fg.success and fg.info on bg and bg.panel, the reading METHODOLOGY gives for Chakra; file and line in fg_at and bg_at"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "present",
+    "tool": "vitest-axe",
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/.github/workflows/quality.yml",
+        "note": "Tests job runs pnpm test (vitest) on push and pull request"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/vitest.setup.ts",
+        "note": "imports vitest-axe matchers"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/__tests__/core/accessibility.ts",
+        "note": "testA11y helper runs axe, but no test file calls it"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/package.json",
+        "note": "vitest-axe and @storybook/addon-a11y declared"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/button"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/checkbox"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://chakra-ui.com/docs/components/dialog"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://chakra-ui.com/docs/components/tabs"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/select"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/tooltip"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/accordion"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/input"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/table"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://chakra-ui.com/docs/components/toast"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/apps/www/content/docs/components/dialog.mdx",
+        "note": "Initial Focus section: where focus moves when the dialog opens"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/apps/www/content/docs/components/tabs.mdx",
+        "note": "Responsive Orientation: keyboard navigation, arrow keys and aria-orientation"
+      },
+      {
+        "url": "https://chakra-ui.com/docs/components/accordion",
+        "note": "live page matches the repository source: usage, examples, guides on state, props; no keyboard, ARIA or screen-reader prose"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/apps/www/content/docs/components",
+        "note": "other sample pages hold only usage, styling and prop content"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/theme/recipes/marquee.ts#L34",
+        "note": "_motionReduce rule in the marquee recipe; condition defined in preset-base.ts line 181"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/components/theme.tsx#L34",
+        "note": "sets the CSS color-scheme property for the Theme component"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/preset-base.ts#L192",
+        "note": "highContrast condition: @media (forced-colors: active), shipped in the default preset"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/theme/tokens/colors.ts",
+        "note": "typed token objects (defineTokens) that the styling engine turns into CSS variables"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz",
+        "note": "dist/esm/theme/tokens/colors.js: gray.50 ... by hue and scale"
+      },
+      {
+        "url": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz",
+        "note": "dist/esm/theme/semantic-tokens/colors.js: fg, bg, border by purpose"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/theme/recipes/tooltip.ts#L9",
+        "note": "public per-component custom property --tooltip-bg, documented on the Tooltip page"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz",
+        "note": "semantic tokens carry _light and _dark values; no high-contrast, density or named brand set"
+      },
+      {
+        "url": "https://chakra-ui.com/docs/theming/overview",
+        "note": "themes are authored by the user"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz",
+        "note": "dist/esm/theme/tokens: colors, fonts, font-sizes, font-weights, line-heights, spacing, sizes, radius, borders (xs 0.5px to xl 8px), durations, easings, animations, z-indices; semantic-tokens/shadows.js; theme/breakpoints.js"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/theme/index.ts",
+        "note": "theme values are run-time objects passed to createSystem; no generation step from a separate source"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Aspect Ratio",
+      "Bleed",
+      "Box",
+      "Center (Absolute)",
+      "Center",
+      "Container",
+      "Flex",
+      "Float",
+      "Grid",
+      "Group",
+      "Scroll Area",
+      "Separator",
+      "SimpleGrid",
+      "Splitter",
+      "Stack",
+      "Wrap",
+      "Blockquote",
+      "Code",
+      "Code Block",
+      "Em",
+      "Heading",
+      "Highlight",
+      "Kbd",
+      "Link",
+      "Link Overlay",
+      "List",
+      "Mark",
+      "Text",
+      "Button",
+      "Close Button",
+      "Icon Button",
+      "Download Trigger",
+      "Date Input",
+      "Date Picker",
+      "Checkbox",
+      "Checkbox Card",
+      "Color Picker",
+      "Color Swatch",
+      "Editable",
+      "Field",
+      "Fieldset",
+      "File Upload",
+      "Input",
+      "Number Input",
+      "Pin Input",
+      "Radio Card",
+      "Radio",
+      "Rating",
+      "Segmented Control",
+      "Native Select",
+      "Switch",
+      "Slider",
+      "Textarea",
+      "Tags Input",
+      "Combobox",
+      "Command",
+      "Listbox",
+      "Select",
+      "Tree View",
+      "Action Bar",
+      "Dialog",
+      "Drawer",
+      "Floating Panel",
+      "Hover Card",
+      "Menu",
+      "Popover",
+      "Tooltip",
+      "Accordion",
+      "Breadcrumb",
+      "Carousel",
+      "Collapsible",
+      "Pagination",
+      "Steps",
+      "Tabs",
+      "Alert",
+      "Empty State",
+      "Progress Circle",
+      "Progress",
+      "Skeleton",
+      "Spinner",
+      "Status",
+      "Toast",
+      "Avatar",
+      "Badge",
+      "Card",
+      "Clipboard",
+      "Image",
+      "Data List",
+      "Icon",
+      "Marquee",
+      "QR Code",
+      "Stat",
+      "Table",
+      "Tag",
+      "Timeline",
+      "Checkmark",
+      "Radiomark",
+      "Skip Nav",
+      "Visually Hidden"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": null,
+      "Card": "Card",
+      "Carousel": "Carousel",
+      "Checkbox": "Checkbox",
+      "Color picker": "Color Picker",
+      "Combobox": "Combobox",
+      "Date input": "Date Input",
+      "Datepicker": "Date Picker",
+      "Drawer": "Drawer",
+      "Dropdown menu": "Menu",
+      "Empty state": "Empty State",
+      "Fieldset": "Fieldset",
+      "File": null,
+      "File upload": "File Upload",
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": "Heading",
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": "Image",
+      "Label": null,
+      "Link": "Link",
+      "List": "List",
+      "Modal": "Dialog",
+      "Navigation": null,
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress",
+      "Progress indicator": "Steps",
+      "Quote": "Blockquote",
+      "Radio button": "Radio",
+      "Rating": "Rating",
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": "Segmented Control",
+      "Select": "Select",
+      "Separator": "Separator",
+      "Skeleton": "Skeleton",
+      "Skip link": "Skip Nav",
+      "Slider": "Slider",
+      "Spinner": "Spinner",
+      "Stack": "Stack",
+      "Stepper": "Number Input",
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": "Textarea",
+      "Toast": "Toast",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree View",
+      "Video": null,
+      "Visually hidden": "Visually Hidden"
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/components",
+        "note": "component folders exported by the main package"
+      },
+      {
+        "url": "https://chakra-ui.com/docs/components/accordion",
+        "note": "site navigation lists the component pages"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/apps/www/content/docs/components/calendar.mdx",
+        "note": "Calendar is the inline variant of DatePicker, not a separate component"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/apps/www/content/docs/components",
+        "note": "Password Input, Toggle Tip, Prose and Rich Text Editor are snippets not exported by the package; Overlay Manager is a hook; providers and render utilities (ClientOnly, For, Show, Presence, Portal, EnvironmentProvider, Theme, LocaleProvider, FormatNumber, FormatByte) left out"
+      },
+      {
+        "url": "https://chakra-ui.com/docs/components/number-input",
+        "note": "increment and decrement controls"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": false,
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/README.md",
+        "note": "no versioning policy"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/CONTRIBUTING.md",
+        "note": "no versioning policy"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93/apps/www/content/docs/get-started",
+        "note": "no releases or versioning page"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/CHANGELOG.md#L3",
+        "note": "## 3.38.0"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/CONTRIBUTING.md",
+        "note": "contribution guide"
+      },
+      {
+        "url": "https://chakra-ui.com/docs/get-started/contributing",
+        "note": "contributing page"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/CONTRIBUTING.md",
+        "note": "feature requests: start a GitHub Discussion on the Chakra UI or Zag.js repository, depending on whether the component has logic"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/.github/DISCUSSION_TEMPLATE/ideas.yml",
+        "note": "ideas discussion template"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/",
+        "note": "no ADR, RFC or decision folder"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://chakra-ui.com/docs/components/scroll-area",
+        "note": "RTL Support section"
+      },
+      {
+        "url": "https://chakra-ui.com/docs/components/marquee",
+        "note": "RTL Support section"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz",
+        "note": "dist/esm/components/button/close-button.js line 8: aria-label Close, replaceable by prop"
+      },
+      {
+        "url": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz",
+        "note": "dist/esm/components/clipboard/clipboard.js line 36: Copy and Copied, replaceable by props"
+      },
+      {
+        "url": "https://chakra-ui.com/docs/components/locale-provider",
+        "note": "LocaleProvider sets locale and direction for formatting; it does not translate component strings"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": true,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://chakra-ui.com/llms.txt",
+        "note": "served"
+      },
+      {
+        "url": "https://chakra-ui.com/docs/get-started/ai/mcp-server",
+        "note": "MCP server published by Chakra UI"
+      },
+      {
+        "url": "https://chakra-ui.com/docs/get-started/ai/skills",
+        "note": "agent skills for people who use Chakra UI"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93/skills",
+        "note": "chakra-ui-builder, chakra-ui-migrate and chakra-ui-refactor"
+      }
+    ]
+  },
+  "notes": "A3: Dialog (focus management) and Tabs (keyboard) carry component-specific guidance; the other samples do not. A4 forced_colors read literally from the highContrast condition in the shipped preset; no component recipe uses it. The instructions file at the repository root guides work on the repository and is not counted for E5."
+}
