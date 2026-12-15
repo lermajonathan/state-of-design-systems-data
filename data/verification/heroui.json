@@ -1,0 +1,585 @@
+{
+  "id": "heroui",
+  "pass": "verification",
+  "reviewed": "2026-12-15",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--foreground",
+        "bg": "--background",
+        "kind": "text",
+        "ratio": 16.25,
+        "apca": 98.6,
+        "fg_at": "dist/themes/default/variables.css:69",
+        "bg_at": "dist/themes/default/variables.css:68",
+        "declared_via": "name"
+      },
+      {
+        "fg": "--muted",
+        "bg": "--background",
+        "kind": "text",
+        "ratio": 4.43,
+        "apca": 67.6,
+        "fg_at": "dist/themes/default/variables.css:85",
+        "bg_at": "dist/themes/default/variables.css:68",
+        "declared_via": "name"
+      },
+      {
+        "fg": "--foreground",
+        "bg": "--surface",
+        "kind": "text",
+        "ratio": 17.71,
+        "apca": 104.5,
+        "fg_at": "dist/themes/default/variables.css:69",
+        "bg_at": "dist/themes/default/variables.css:72",
+        "declared_via": "name"
+      },
+      {
+        "fg": "--muted",
+        "bg": "--surface",
+        "kind": "text",
+        "ratio": 4.83,
+        "apca": 73.5,
+        "fg_at": "dist/themes/default/variables.css:85",
+        "bg_at": "dist/themes/default/variables.css:72",
+        "declared_via": "name"
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--foreground",
+        "bg": "--background",
+        "kind": "text",
+        "ratio": 19.79,
+        "apca": -105.9,
+        "fg_at": "dist/themes/default/variables.css:201",
+        "bg_at": "dist/themes/default/variables.css:200",
+        "declared_via": "name"
+      },
+      {
+        "fg": "--muted",
+        "bg": "--background",
+        "kind": "text",
+        "ratio": 7.72,
+        "apca": -50.6,
+        "fg_at": "dist/themes/default/variables.css:217",
+        "bg_at": "dist/themes/default/variables.css:200",
+        "declared_via": "name"
+      },
+      {
+        "fg": "--foreground",
+        "bg": "--surface",
+        "kind": "text",
+        "ratio": 17.27,
+        "apca": -104.8,
+        "fg_at": "dist/themes/default/variables.css:201",
+        "bg_at": "dist/themes/default/variables.css:204",
+        "declared_via": "name"
+      },
+      {
+        "fg": "--muted",
+        "bg": "--surface",
+        "kind": "text",
+        "ratio": 6.73,
+        "apca": -49.5,
+        "fg_at": "dist/themes/default/variables.css:217",
+        "bg_at": "dist/themes/default/variables.css:204",
+        "declared_via": "name"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@heroui/styles/-/styles-3.2.7.tgz",
+        "note": "dist/themes/default/variables.css: --foreground and --muted on --background and --surface, light on :root/.light and dark on .dark, oklch parsed as text; the reading METHODOLOGY gives for HeroUI; file and line in fg_at and bg_at"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "present",
+    "tool": "@storybook/addon-a11y",
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/storybook/.storybook/main.ts#L33",
+        "note": "addon-a11y registered in the Storybook configuration"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/storybook/package.json#L28",
+        "note": "@storybook/addon-a11y declared"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/.github/workflows/QA.yaml",
+        "note": "CI runs build, lint, typecheck, test:browser and test:coverage (vitest projects of @heroui/react); no Storybook test run and no axe step"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/react/tests",
+        "note": "no accessibility tool imported in the test files"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/en/docs/react/components/button"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/en/docs/react/components/checkbox"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://heroui.com/en/docs/react/components/modal"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/en/docs/react/components/tabs"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://heroui.com/en/docs/react/components/select"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/en/docs/react/components/tooltip"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/en/docs/react/components/accordion"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/en/docs/react/components/input"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/en/docs/react/components/table"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://heroui.com/en/docs/react/components/toast"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/apps/docs/content/docs/en/react/components/(overlays)/modal.mdx#L261",
+        "note": "Accessibility section: focus trap, Escape and Tab behaviour, screen readers, scroll lock"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/apps/docs/content/docs/en/react/components/(pickers)/select.mdx#L290",
+        "note": "Accessibility section on keyboard and screen-reader behaviour of the select"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/apps/docs/content/docs/en/react/components/(overlays)/toast.mdx#L354",
+        "note": "Accessibility section: landmark region, F6 and keyboard navigation"
+      },
+      {
+        "url": "https://heroui.com/en/docs/react/components/tabs",
+        "note": "live page: usage, examples, styling reference, interactive states and props only"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/apps/docs/content/docs/en/react/components",
+        "note": "other sample pages hold usage, styling-reference states and prop tables only"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/components/sheet.css#L204",
+        "note": "@media (prefers-reduced-motion: reduce); motion-reduce variants in other component styles"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/themes/default/variables.css#L63",
+        "note": "color-scheme: light; dark at line 196"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles",
+        "note": "no forced-colors rule in the styles or the react source"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "css",
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/themes/default/variables.css",
+        "note": "CSS custom properties written by hand; no token source file"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/themes/default/variables.css#L12",
+        "note": "--white, --black, --snow, --eclipse raw colours"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/themes/shared/theme.css",
+        "note": "--radius-xs ... --radius-4xl scale; semantic --background, --foreground, --surface, --accent, --danger"
+      },
+      {
+        "url": "https://heroui.com/en/docs/react/components/tooltip",
+        "note": "--tooltip-delay documented as a global setting for Tooltip; --field-* settings documented on the Theming page"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@heroui/styles/-/styles-3.2.7.tgz",
+        "note": "dist/themes holds only the default theme, with light and dark blocks"
+      },
+      {
+        "url": "https://heroui.com/en/docs/react/getting-started/theming",
+        "note": "themes are authored by the user"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": false
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/themes/default/variables.css",
+        "note": "colours, --spacing, --border-width, --radius, --surface-shadow, --overlay-shadow, --field-shadow"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/themes/shared/theme.css",
+        "note": "--radius-* scale, --ease-* curves, --animate-*"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/base/base.css#L41",
+        "note": "--z-index-overlay and --z-index-toast"
+      },
+      {
+        "url": "https://registry.npmjs.org/@heroui/styles/-/styles-3.2.7.tgz",
+        "note": "dist/heroui.min.css root: --font-sans, --text-xs ... --text-4xl, --font-weight-*, --container-xs ... ; no breakpoint variables"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles",
+        "note": "stylesheets written by hand; no generation step from a separate source"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "ButtonGroup",
+      "Button",
+      "CloseButton",
+      "ToggleButtonGroup",
+      "ToggleButton",
+      "Dropdown",
+      "ListBox",
+      "TagGroup",
+      "ColorArea",
+      "ColorField",
+      "ColorPicker",
+      "ColorSlider",
+      "ColorSwatchPicker",
+      "ColorSwatch",
+      "Slider",
+      "Switch",
+      "Badge",
+      "Chip",
+      "Table",
+      "Calendar",
+      "DateField",
+      "DatePicker",
+      "DateRangePicker",
+      "RangeCalendar",
+      "TimeField",
+      "Alert",
+      "Meter",
+      "ProgressBar",
+      "ProgressCircle",
+      "Skeleton",
+      "Spinner",
+      "CheckboxGroup",
+      "Checkbox",
+      "Description",
+      "ErrorMessage",
+      "FieldError",
+      "Fieldset",
+      "Form",
+      "InputGroup",
+      "InputOTP",
+      "Input",
+      "Label",
+      "NumberField",
+      "RadioGroup",
+      "SearchField",
+      "TextArea",
+      "TextField",
+      "Card",
+      "Separator",
+      "Surface",
+      "Toolbar",
+      "AvatarGroup",
+      "Avatar",
+      "Accordion",
+      "Breadcrumbs",
+      "DisclosureGroup",
+      "Disclosure",
+      "Link",
+      "Pagination",
+      "Tabs",
+      "AlertDialog",
+      "Drawer",
+      "Modal",
+      "Popover",
+      "Sheet",
+      "Toast",
+      "Tooltip",
+      "Autocomplete",
+      "ComboBox",
+      "Select",
+      "Kbd",
+      "Typography",
+      "ScrollShadow"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": "ButtonGroup",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": "ColorPicker",
+      "Combobox": "ComboBox",
+      "Date input": "DateField",
+      "Datepicker": "DatePicker",
+      "Drawer": "Drawer",
+      "Dropdown menu": "Dropdown",
+      "Empty state": null,
+      "Fieldset": "Fieldset",
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": "Form",
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": "Label",
+      "Link": "Link",
+      "List": null,
+      "Modal": "Modal",
+      "Navigation": null,
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "ProgressBar",
+      "Progress indicator": "Meter",
+      "Quote": null,
+      "Radio button": "RadioGroup",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": "SearchField",
+      "Segmented control": "ToggleButtonGroup",
+      "Select": "Select",
+      "Separator": "Separator",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": "NumberField",
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": "TextArea",
+      "Toast": "Toast",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/apps/docs/content/docs/en/react/components",
+        "note": "73 component pages"
+      },
+      {
+        "url": "https://registry.npmjs.org/@heroui/react/-/react-3.2.7.tgz",
+        "note": "package.json exports: one entry per component, all documented pages exported"
+      },
+      {
+        "url": "https://heroui.com/en/docs/react/components/tabs",
+        "note": "site navigation lists the pages; badges New and Updated only, no experimental status"
+      },
+      {
+        "url": "https://registry.npmjs.org/@heroui/react/-/react-3.2.7.tgz",
+        "note": "empty-state, header, menu, radio, tag, switch-group and other exports have no page of their own"
+      },
+      {
+        "url": "https://heroui.com/en/docs/react/components/number-field",
+        "note": "increment and decrement buttons"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": false,
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/CONTRIBUTING.md#L252",
+        "note": "Breaking Changes: only when deprecated APIs are removed"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/README.md",
+        "note": "no versioning policy"
+      },
+      {
+        "url": "https://heroui.com/en/docs/react/releases",
+        "note": "release notes, no versioning policy"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://heroui.com/en/docs/react/releases/v3-2-7",
+        "note": "release notes for v3.2.7 on the site"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/apps/docs/content/docs/en/react/releases/v3-2-7.mdx",
+        "note": "source of the page"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/CONTRIBUTING.md",
+        "note": "contribution guide"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://herouiv3.featurebase.app/roadmap",
+        "note": "public roadmap linked from the docs navigation"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/CONTRIBUTING.md#L41",
+        "note": "feature requests: open a Discussions thread with problem, proposed API and alternatives before large pull requests"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/",
+        "note": "no ADR, RFC or decision folder"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/components/input-group.css#L132",
+        "note": "border-inline-end and border-inline-start; ps-/pe- and rtl: utilities elsewhere (calendar.css line 128)"
+      },
+      {
+        "url": "https://heroui.com/en/docs/react/getting-started/frameworks",
+        "note": "Locale Setup sets dir from isRTL; no page or section about right-to-left support"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://heroui.com/en/docs/react/getting-started/frameworks",
+        "note": "I18nProvider exported by @heroui/react sets the locale for the built-in strings and formatting of all components"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/apps/docs/content/docs/en/react/getting-started/(overview)/frameworks.mdx#L97",
+        "note": "source of the section"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": true,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://heroui.com/llms.txt",
+        "note": "served"
+      },
+      {
+        "url": "https://heroui.com/en/docs/react/getting-started/mcp-server",
+        "note": "MCP server published by HeroUI"
+      },
+      {
+        "url": "https://heroui.com/en/docs/react/getting-started/agent-skills",
+        "note": "agent skills for people who use HeroUI"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/skills",
+        "note": "skills folder"
+      }
+    ]
+  },
+  "notes": "Live site shows v3.2.9; A3 read from the docs source at the captured commit and checked live on Tabs. A3 Text input sample is Input (TextField also has a page; neither carries guidance). Mapping: Progress indicator to Meter by its alias; Text input to Input. E3: the Locale Setup section on the Frameworks page and the Slider page mention right-to-left but no page or section is about it, so code. The instructions files at the repository root and in apps/docs guide work on the repository and are not counted for E5."
+}
