@@ -291,11 +291,15 @@
     "status": "measured",
     "reduced_motion": true,
     "color_scheme": true,
-    "forced_colors": false,
+    "forced_colors": true,
     "evidence": [
       {
         "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f",
-        "note": "shipped source at the pinned commit"
+        "note": "shipped source at the pinned commit: prefers-reduced-motion and color-scheme"
+      },
+      {
+        "url": "https://registry.npmjs.org/@clr/ui/-/ui-18.5.0.tgz",
+        "note": "@clr/ui 18.5.0, required peer of @clr/angular built from the same repository and listed for A4 only: @media (forced-colors: active)"
       }
     ]
   },
@@ -577,5 +581,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, C, D6. Revised after the second comparison (round 2): A3, C."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, C, D6. Revised after the second comparison (round 2): A3, C. Revised after listing @clr/ui for A4 (decision 119): A4."
 }

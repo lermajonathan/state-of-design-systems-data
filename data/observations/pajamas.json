@@ -212,8 +212,27 @@
     ]
   },
   "A2": {
-    "status": "not_measurable",
-    "reason": "the repository and its CI configuration are read from npm and documentation only"
+    "status": "measured",
+    "level": "ci",
+    "tool": "axe-playwright",
+    "evidence": [
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/.gitlab-ci.yml",
+        "note": "includes packages/gitlab-ui/.gitlab-ci.yml"
+      },
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/packages/gitlab-ui/.gitlab-ci.yml",
+        "note": "ui:visual jobs run yarn test:visual"
+      },
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/packages/gitlab-ui/package.json",
+        "note": "test:visual runs the Storybook test runner"
+      },
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/packages/gitlab-ui/.storybook/test-runner.ts",
+        "note": "checkA11y from axe-playwright on base, chart and dashboard stories"
+      }
+    ]
   },
   "A3": {
     "status": "measured",
@@ -499,12 +518,24 @@
     ]
   },
   "D3": {
-    "status": "not_measurable",
-    "reason": "no versioning policy in the package or the documentation site; the repository is behind a human verification and was not opened"
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/doc/changesets.md",
+        "note": "semantic versioning: major for breaking changes, minor for new features, patch for fixes"
+      }
+    ]
   },
   "D4": {
-    "status": "not_measurable",
-    "reason": "the package has no changelog; the releases are behind a human verification and were not opened"
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/packages/gitlab-ui/CHANGELOG.md",
+        "note": "entry for 140.0.2"
+      }
+    ]
   },
   "D5": {
     "status": "measured",
@@ -526,6 +557,10 @@
       {
         "url": "https://design.gitlab.com/contribute/lifecycle",
         "note": "contribution lifecycle; no decision log on the site"
+      },
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/tree/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84",
+        "note": "no decision records in the repository folders"
       }
     ]
   },
@@ -554,8 +589,20 @@
     ]
   },
   "E5": {
-    "status": "not_measurable",
-    "reason": "unknown paths of the documentation site, including llms.txt, redirect to a page behind a human verification"
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://design.gitlab.com/llms.txt",
+        "note": "not served on 2026-12-16: redirects to a GitLab sign-in page; the site source has no such file"
+      },
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/tree/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84",
+        "note": "agent skill for UI work that follows the system, in the agent skills folder at the root; the @gitlab/create-ui template copies it into new projects. No server published by the system"
+      }
+    ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: B3, C, D6. Revised after the second comparison (round 2): C."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: B3, C, D6. Revised after the second comparison (round 2): C. Revised after pinning the design.gitlab.com repository (decision 121): A2, D3, D4, D6, E5."
 }
