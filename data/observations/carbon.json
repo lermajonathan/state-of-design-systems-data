@@ -1,0 +1,641 @@
+{
+  "id": "carbon",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "textError",
+        "bg": "background",
+        "kind": "text",
+        "ratio": 5,
+        "apca": 72.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textError",
+        "bg": "layer01",
+        "kind": "text",
+        "ratio": 4.54,
+        "apca": 65.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textHelper",
+        "bg": "background",
+        "kind": "text",
+        "ratio": 5.02,
+        "apca": 74.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textHelper",
+        "bg": "layer01",
+        "kind": "text",
+        "ratio": 4.56,
+        "apca": 68.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textPrimary",
+        "bg": "background",
+        "kind": "text",
+        "ratio": 18.09,
+        "apca": 104.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textPrimary",
+        "bg": "layer01",
+        "kind": "text",
+        "ratio": 16.45,
+        "apca": 98.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textSecondary",
+        "bg": "background",
+        "kind": "text",
+        "ratio": 7.81,
+        "apca": 87.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textSecondary",
+        "bg": "layer01",
+        "kind": "text",
+        "ratio": 7.1,
+        "apca": 80.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textOnColor",
+        "bg": "backgroundBrand",
+        "kind": "text",
+        "ratio": 5,
+        "apca": -79,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textInverse",
+        "bg": "backgroundInverse",
+        "kind": "text",
+        "ratio": 11.54,
+        "apca": -100.3,
+        "declared_via": "name"
+      }
+    ],
+    "dark": [
+      {
+        "fg": "textError",
+        "bg": "background",
+        "kind": "text",
+        "ratio": 7.63,
+        "apca": -54.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textError",
+        "bg": "layer01",
+        "kind": "text",
+        "ratio": 6.38,
+        "apca": -52.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textHelper",
+        "bg": "background",
+        "kind": "text",
+        "ratio": 7.61,
+        "apca": -54.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textHelper",
+        "bg": "layer01",
+        "kind": "text",
+        "ratio": 6.36,
+        "apca": -52.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textPrimary",
+        "bg": "background",
+        "kind": "text",
+        "ratio": 16.45,
+        "apca": -99.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textPrimary",
+        "bg": "layer01",
+        "kind": "text",
+        "ratio": 13.75,
+        "apca": -97.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textSecondary",
+        "bg": "background",
+        "kind": "text",
+        "ratio": 10.59,
+        "apca": -71.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textSecondary",
+        "bg": "layer01",
+        "kind": "text",
+        "ratio": 8.85,
+        "apca": -69,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textOnColor",
+        "bg": "backgroundBrand",
+        "kind": "text",
+        "ratio": 5,
+        "apca": -79,
+        "declared_via": "name"
+      },
+      {
+        "fg": "textInverse",
+        "bg": "backgroundInverse",
+        "kind": "text",
+        "ratio": 16.45,
+        "apca": 98.3,
+        "declared_via": "name"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@carbon/themes/-/themes-11.85.0.tgz",
+        "note": "@carbon/themes@11.85.0 (newest stable on the capture day), js/generated/themes/white.js (light) and g100.js (dark), read as text. Pairs from our reading of Carbon token names (METHODOLOGY, Limits): textPrimary, textSecondary, textHelper and textError on background and layer01; textOnColor on backgroundBrand; textInverse on backgroundInverse. No pair table published."
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "accessibility-checker",
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/.github/workflows/ci.yml#L344",
+        "note": "job avt-runner runs playwright test --grep @avt against the built Storybook"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/playwright.config.js#L81",
+        "note": "toHaveNoACViolations uses accessibility-checker"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/e2e/components/Tabs/Tabs-test.avt.e2e.js",
+        "note": "example @avt test"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/button/accessibility"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/checkbox/accessibility"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/modal/accessibility"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tabs/accessibility"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/select/accessibility"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tooltip/accessibility"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/accordion/accessibility"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/text-input/accessibility"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/accessibility"
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/button/accessibility",
+        "note": "Accessibility tab: Tab, Space and Enter; labels of icon-only buttons on hover and focus; aria-pressed for toggle buttons"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/checkbox/accessibility",
+        "note": "Tab and Space per checkbox, aria-checked mixed, fieldset and legend announced by screen readers"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/modal/accessibility",
+        "note": "focus taken on open and constrained to the dialog, initial focus per dialog type, dialog role and aria-modal"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tabs/accessibility",
+        "note": "arrow keys, automatic and manual activation, tablist, aria-selected, aria-controls"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/select/accessibility",
+        "note": "keyboard opening, navigation, selection and Esc; focus on the selected option"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tooltip/accessibility",
+        "note": "opens on focus, closes on Esc, tooltip role and aria-labelledby on the trigger"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/accordion/accessibility",
+        "note": "Space and Enter, aria-expanded and aria-controls on the header button, aria-level for headings"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/text-input/accessibility",
+        "note": "tab stops, selection on focus, label and helper text exposed through for and aria-describedby"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/accessibility",
+        "note": "Data table page (the Table sample): sortable headers by Tab, Space, Enter; aria-sort; accessible name for the table"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/notification/accessibility",
+        "note": "toast is a variant of Notification (ToastNotification), not a component named Toast: Toast left out of the share (CRITERIA A3)"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/styles/scss/components/dialog/_dialog.scss#L60",
+        "note": "@media (prefers-reduced-motion) in @carbon/styles, a dependency of @carbon/react built from the same repository"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/styles/scss/_theme.scss#L18",
+        "note": "color-scheme set from the theme; Theme component also reads prefers-color-scheme (packages/react/src/components/Theme/index.tsx)"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/styles/scss/_theme.scss#L26",
+        "note": "@media screen and (-ms-high-contrast: active), (forced-colors: active)"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/styles/scss/utilities",
+        "note": "high-contrast-mode mixin used by component styles"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "dtcg",
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/themes/tokens/README.md",
+        "note": "theme tokens in DTCG 2025.10 format ($type, $value), source of truth for the generated Sass and JavaScript"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/colors/tokens/colors.tokens.json",
+        "note": "palette tokens with $value and $type"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/colors/tokens/colors.tokens.json",
+        "note": "palette by hue and grade"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/themes/tokens/themes/white/theme.tokens.json",
+        "note": "purpose-named theme tokens (background, layer, text-primary...)"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/themes/tokens/themes/white",
+        "note": "component token files: button, tag, notification, content-switcher"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/themes/tokens",
+        "note": "four themes: white and g10 (light), g90 and g100 (dark); g10 and g90 are colour variants a user can choose beyond one light and one dark"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/styles/scss",
+        "note": "no high-contrast theme or token set (only a forced-colors rule, counted in A4); no density mode outside the preview Layout export"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": false,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/themes/tokens/themes/white/theme.tokens.json",
+        "note": "colour tokens, including shadow and overlay"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/layout/tokens/layout.tokens.json",
+        "note": "spacing, size, container, icon-size and border-radius tokens; no border width"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/layout/src/index.ts#L103",
+        "note": "breakpoints"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/motion/tokens/motion.tokens.json",
+        "note": "duration and easing"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/type/src",
+        "note": "type scale, families, weights and type styles"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/styles/scss/utilities/_z-index.scss",
+        "note": "$z-indexes Sass map"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/themes/style-dictionary/sd.config.js",
+        "note": "Style Dictionary builds Sass and JavaScript from the DTCG token files"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/colors/style-dictionary/sd.config.js"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "AI label",
+      "Breadcrumb",
+      "Button",
+      "Checkbox",
+      "Code snippet",
+      "Contained list",
+      "Content switcher",
+      "Data table",
+      "Date picker",
+      "Dropdown",
+      "File uploader",
+      "Form",
+      "Inline loading",
+      "Link",
+      "List",
+      "Loading",
+      "Menu",
+      "Menu buttons",
+      "Modal",
+      "Notification",
+      "Number input",
+      "Pagination",
+      "Popover",
+      "Progress bar",
+      "Progress indicator",
+      "Radio button",
+      "Search",
+      "Select",
+      "Slider",
+      "Structured list",
+      "Tabs",
+      "Tag",
+      "Text input",
+      "Tile",
+      "Toggle",
+      "Toggletip",
+      "Tooltip",
+      "Tree view",
+      "Header",
+      "UI shell left panel",
+      "UI shell right panel"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Notification",
+      "Avatar": null,
+      "Badge": "Tag",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": null,
+      "Card": "Tile",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": "Date picker",
+      "Drawer": null,
+      "Dropdown menu": "Menu",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": "File uploader",
+      "Footer": null,
+      "Form": "Form",
+      "Header": "Header",
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": "Link",
+      "List": "List",
+      "Modal": "Modal",
+      "Navigation": null,
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress bar",
+      "Progress indicator": "Progress indicator",
+      "Quote": null,
+      "Radio button": "Radio button",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": "Search",
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "Loading",
+      "Stack": null,
+      "Stepper": "Number input",
+      "Table": "Data table",
+      "Tabs": "Tabs",
+      "Text input": "Text input",
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": "Toggle",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree view",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://www.carbondesignsystem.com/components/overview/components/",
+        "note": "component index and side navigation (42 entries, no status labels); UI shell header page documents the Header export"
+      },
+      {
+        "url": "https://registry.npmjs.org/@carbon/react/-/react-1.120.0.tgz",
+        "note": "es/index.d.ts exports every listed component without an unstable_ or preview_ prefix"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/dropdown/usage",
+        "note": "ComboBox and MultiSelect are variants on the Dropdown page, with no page of their own: Combobox not covered"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/notification/usage",
+        "note": "toast is a variant of Notification: Toast not covered; Notification covers Alert"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/number-input/usage",
+        "note": "increment and decrement buttons"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/docs/guides/versioning.md",
+        "note": "semver for every package, with examples of which changes are major, minor or patch"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/releases/tag/v11.120.0",
+        "note": "GitHub release of 2026-11-04 with a section for @carbon/react@1.120.0"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/.github/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/docs/decisions",
+        "note": "architecture decision records 0001 to 0010 with context and rationale"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/react/docs/g11n.md",
+        "note": "globalization notes: styles use logical properties, right-to-left styling is included without RTLCSS"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/react/src/components/LayoutDirection/docs/overview.mdx",
+        "note": "LayoutDirection (preview) sets direction for a subtree"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/carbon-design-system/carbon/blob/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/packages/react/docs/g11n.md",
+        "note": "translatable strings given through props of each component, some with translateWithId; no provider or bundle"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/components/overview/components/",
+        "note": "no localisation page in the site navigation"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": true,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://www.carbondesignsystem.com/llms.txt",
+        "note": "served"
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/getting-started/carbon-mcp/overview.md",
+        "note": "Carbon MCP, endpoint on mcp.carbondesignsystem.com, tracked in the carbon-design-system organisation"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon/tree/1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba/",
+        "note": "an agent instructions file at the root and in packages/react and packages/styles guides work on the repository itself, so it does not count; no skill for users on the site or in the package"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

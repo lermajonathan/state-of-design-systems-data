@@ -1,0 +1,532 @@
+{
+  "id": "antd",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "derived",
+    "light": [
+      {
+        "fg": "--ant-color-text-base",
+        "bg": "--ant-color-bg-base",
+        "kind": "text",
+        "ratio": 21,
+        "apca": 106
+      },
+      {
+        "fg": "--ant-color-text-base",
+        "bg": "--ant-color-bg-container",
+        "kind": "text",
+        "ratio": 21,
+        "apca": 106
+      },
+      {
+        "fg": "--ant-color-text",
+        "bg": "--ant-color-bg-base",
+        "kind": "text",
+        "ratio": 16.55,
+        "apca": 103.5
+      },
+      {
+        "fg": "--ant-color-text",
+        "bg": "--ant-color-bg-container",
+        "kind": "text",
+        "ratio": 16.55,
+        "apca": 103.5
+      },
+      {
+        "fg": "--ant-color-text-secondary",
+        "bg": "--ant-color-bg-base",
+        "kind": "text",
+        "ratio": 6.97,
+        "apca": 84.2
+      },
+      {
+        "fg": "--ant-color-text-secondary",
+        "bg": "--ant-color-bg-container",
+        "kind": "text",
+        "ratio": 6.97,
+        "apca": 84.2
+      },
+      {
+        "fg": "--ant-color-text-tertiary",
+        "bg": "--ant-color-bg-base",
+        "kind": "text",
+        "ratio": 3.35,
+        "apca": 61
+      },
+      {
+        "fg": "--ant-color-text-tertiary",
+        "bg": "--ant-color-bg-container",
+        "kind": "text",
+        "ratio": 3.35,
+        "apca": 61
+      },
+      {
+        "fg": "--ant-color-text-quaternary",
+        "bg": "--ant-color-bg-base",
+        "kind": "text",
+        "ratio": 1.83,
+        "apca": 34.4
+      },
+      {
+        "fg": "--ant-color-text-quaternary",
+        "bg": "--ant-color-bg-container",
+        "kind": "text",
+        "ratio": 1.83,
+        "apca": 34.4
+      },
+      {
+        "fg": "--ant-color-text-heading",
+        "bg": "--ant-color-bg-base",
+        "kind": "text",
+        "ratio": 16.55,
+        "apca": 103.5
+      },
+      {
+        "fg": "--ant-color-text-heading",
+        "bg": "--ant-color-bg-container",
+        "kind": "text",
+        "ratio": 16.55,
+        "apca": 103.5
+      }
+    ],
+    "dark": null,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz",
+        "note": "dist/antd.css: system-level text roles over the page background and the default container surface, light and dark"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "jest-axe",
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/.github/workflows/test.yml",
+        "note": "runs on push and pull request; the unit test job runs the test script (jest --config .jest.ts) in shards"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/tests/shared/accessibilityTest.tsx",
+        "note": "shared jest-axe check asserting no violations, called from the a11y test of each component"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/button/__tests__/a11y.test.ts",
+        "note": "example per-component a11y test"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/button/index.en-US.md"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/checkbox/index.en-US.md"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/modal/index.en-US.md"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/tabs/index.en-US.md"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/select/index.en-US.md"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/tooltip/index.en-US.md"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/collapse/index.en-US.md"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/input/index.en-US.md"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/table/index.en-US.md"
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/select/index.en-US.md",
+        "note": "FAQ on aria-label and aria-labelledby and on screen readers with virtual scrolling turned off"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/tooltip/shared/sharedFAQ.en-US.md",
+        "note": "Tooltip FAQ on keyboard access: hover trigger by default, add the focus trigger per component or through ConfigProvider; the same FAQ is shown on the Popover and Popconfirm pages"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/modal/index.en-US.md",
+        "note": "Modal: only the keyboard prop in the API table; Tabs: only a demo caption on keyboard navigation in the more menu; Button, Checkbox, Collapse, Input and Table: no prose guidance"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/message/index.en-US.md",
+        "note": "no toast: Message and Notification are global feedback components under other names"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz",
+        "note": "prefers-reduced-motion in es/style/motion; no prefers-color-scheme and no forced-colors query in the package"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee/components/theme/interface",
+        "note": "typed seed, map, alias and per-component token interfaces, turned into styles by CSS-in-JS at run time"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/theme/interface/presetColors.ts",
+        "note": "preset palettes by hue with numbered shades (blue-1 to blue-10)"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/theme/interface/alias.ts",
+        "note": "role tokens such as colorText, colorBgContainer, colorBorder"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/docs/react/customize-theme.en-US.md",
+        "note": "Customize Component Token section; each component page lists its component tokens"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": true,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/docs/react/customize-theme.en-US.md",
+        "note": "preset algorithms: default, dark and compact (whole-interface density)"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee/components/theme/themes",
+        "note": "shipped themes: default, dark and compact; no high-contrast theme and no named brand themes"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/theme/interface/seeds.ts",
+        "note": "seed tokens: colours, fontSize, sizeUnit and sizeStep, borderRadius, lineWidth, controlHeight, zIndexBase and zIndexPopupBase, motion durations and easings"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/theme/interface/alias.ts",
+        "note": "alias tokens: spacing (padding and margin scales), boxShadow, screenXS to screenXXL breakpoints"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee/components/theme",
+        "note": "run-time theme algorithms and tokens, no token generation step"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Affix",
+      "Alert",
+      "Anchor",
+      "AutoComplete",
+      "Avatar",
+      "Badge",
+      "BorderBeam",
+      "Breadcrumb",
+      "Button",
+      "Calendar",
+      "Card",
+      "Carousel",
+      "Cascader",
+      "Checkbox",
+      "Collapse",
+      "ColorPicker",
+      "DatePicker",
+      "Descriptions",
+      "Divider",
+      "Drawer",
+      "Dropdown",
+      "Empty",
+      "Flex",
+      "FloatButton",
+      "Form",
+      "Grid",
+      "Image",
+      "Input",
+      "InputNumber",
+      "Layout",
+      "Listy",
+      "Masonry",
+      "Mentions",
+      "Menu",
+      "Message",
+      "Modal",
+      "Notification",
+      "Pagination",
+      "Popconfirm",
+      "Popover",
+      "Progress",
+      "QRCode",
+      "Radio",
+      "Rate",
+      "Result",
+      "Segmented",
+      "Select",
+      "Skeleton",
+      "Slider",
+      "Space",
+      "Spin",
+      "Splitter",
+      "Statistic",
+      "Steps",
+      "Switch",
+      "Table",
+      "Tabs",
+      "Tag",
+      "TimePicker",
+      "Timeline",
+      "Tooltip",
+      "Tour",
+      "Transfer",
+      "Tree",
+      "TreeSelect",
+      "Typography",
+      "Upload",
+      "Watermark"
+    ],
+    "experimental": [
+      "List"
+    ],
+    "mapping": {
+      "Accordion": "Collapse",
+      "Alert": "Alert",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": null,
+      "Card": "Card",
+      "Carousel": "Carousel",
+      "Checkbox": "Checkbox",
+      "Color picker": "ColorPicker",
+      "Combobox": "AutoComplete",
+      "Date input": null,
+      "Datepicker": "DatePicker",
+      "Drawer": "Drawer",
+      "Dropdown menu": "Dropdown",
+      "Empty state": "Empty",
+      "Fieldset": null,
+      "File": null,
+      "File upload": "Upload",
+      "Footer": null,
+      "Form": "Form",
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": "Image",
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": "Modal",
+      "Navigation": "Menu",
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress",
+      "Progress indicator": "Steps",
+      "Quote": null,
+      "Radio button": "Radio",
+      "Rating": "Rate",
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": "Segmented",
+      "Select": "Select",
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "Spin",
+      "Stack": null,
+      "Stepper": "InputNumber",
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee/components",
+        "note": "one folder per component page; App and ConfigProvider (providers), Util (utilities) and the overview page left out; Icon comes from a separate icons package"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/list/index.en-US.md",
+        "note": "List is deprecated in favour of Listy"
+      },
+      {
+        "url": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz",
+        "note": "es/index.d.ts exports every listed component"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/CHANGELOG.en-US.md",
+        "note": "follows Semantic Versioning 2.0.0: patch for bug fixes, minor for new features, major for breaking changes"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/CHANGELOG.en-US.md",
+        "note": "entry for 6.7.0 dated 2026-11-04"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/.github/CONTRIBUTING.md"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/docs/react/contributing.en-US.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/discussions/categories/rfcs",
+        "note": "RFCs and RFCs - archive Discussions categories, for example the v6 planning RFC (#51919)"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/discussions/54458",
+        "note": "RFC for the Listy component with motivation and API, revised in discussion and shipped in 6.6.0"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/docs/react/compatible-style.en-US.md",
+        "note": "CSS Logical Properties section: logical properties unify LTR and RTL styles, with a fallback for older browsers"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/components/config-provider/demo/direction.md",
+        "note": "direction demo listing the components that support RTL"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/docs/react/i18n.en-US.md",
+        "note": "ConfigProvider locale sets the built-in text of all components"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/tree/94ae623993a0c55570a683e7c78be5a094966dee/components/locale",
+        "note": "locale bundles"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": true,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://ant.design/llms.txt",
+        "note": "served by the documentation site, seen 2026-12-16"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/docs/react/mcp.en-US.md",
+        "note": "official MCP server run by the Ant Design CLI package, published on npm by Ant Design maintainers"
+      },
+      {
+        "url": "https://github.com/ant-design/ant-design/blob/94ae623993a0c55570a683e7c78be5a094966dee/docs/react/for-agents.en-US.md",
+        "note": "For Agents page points users to the antd skill kept in the Ant Design CLI repository; the skill folder in .agents guides work on the repository and is not counted"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

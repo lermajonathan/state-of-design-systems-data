@@ -1,0 +1,574 @@
+{
+  "id": "shadcn",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--foreground",
+        "bg": "--background",
+        "kind": "text",
+        "ratio": 19.79,
+        "apca": 105.8
+      },
+      {
+        "fg": "--card-foreground",
+        "bg": "--card",
+        "kind": "text",
+        "ratio": 19.79,
+        "apca": 105.8
+      },
+      {
+        "fg": "--popover-foreground",
+        "bg": "--popover",
+        "kind": "text",
+        "ratio": 19.79,
+        "apca": 105.8
+      },
+      {
+        "fg": "--primary-foreground",
+        "bg": "--primary",
+        "kind": "text",
+        "ratio": 17.15,
+        "apca": -103.5
+      },
+      {
+        "fg": "--secondary-foreground",
+        "bg": "--secondary",
+        "kind": "text",
+        "ratio": 16.42,
+        "apca": 98.7
+      },
+      {
+        "fg": "--muted-foreground",
+        "bg": "--muted",
+        "kind": "text",
+        "ratio": 4.33,
+        "apca": 66.9
+      },
+      {
+        "fg": "--accent-foreground",
+        "bg": "--accent",
+        "kind": "text",
+        "ratio": 16.42,
+        "apca": 98.7
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--foreground",
+        "bg": "--background",
+        "kind": "text",
+        "ratio": 18.95,
+        "apca": -104.4
+      },
+      {
+        "fg": "--card-foreground",
+        "bg": "--card",
+        "kind": "text",
+        "ratio": 17.15,
+        "apca": -103.5
+      },
+      {
+        "fg": "--popover-foreground",
+        "bg": "--popover",
+        "kind": "text",
+        "ratio": 17.15,
+        "apca": -103.5
+      },
+      {
+        "fg": "--primary-foreground",
+        "bg": "--primary",
+        "kind": "text",
+        "ratio": 14.22,
+        "apca": 89.4
+      },
+      {
+        "fg": "--secondary-foreground",
+        "bg": "--secondary",
+        "kind": "text",
+        "ratio": 14.47,
+        "apca": -101.4
+      },
+      {
+        "fg": "--muted-foreground",
+        "bg": "--muted",
+        "kind": "text",
+        "ratio": 5.82,
+        "apca": -48.1
+      },
+      {
+        "fg": "--accent-foreground",
+        "bg": "--accent",
+        "kind": "text",
+        "ratio": 14.47,
+        "apca": -101.4
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/registry/themes.ts",
+        "note": "neutral theme cssVars, light and dark: each X-foreground declared on X (decision 81)"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "none",
+    "tool": null,
+    "evidence": [
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/.github/workflows/test.yml",
+        "note": "runs the vitest unit tests; no accessibility tool"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/.github/workflows/browser-tests.yml",
+        "note": "browser tests of the CLI package; no accessibility tool"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065/.github/workflows",
+        "note": "other workflows: code check, registry validation, release, templates; none reaches an accessibility test. The only axe-core match is inside a test fixture lock file, not declared by the project"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://ui.shadcn.com/docs/components/base/button"
+      },
+      "checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://ui.shadcn.com/docs/components/base/checkbox"
+      },
+      "modal": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://ui.shadcn.com/docs/components/base/dialog"
+      },
+      "tabs": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://ui.shadcn.com/docs/components/base/tabs"
+      },
+      "select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://ui.shadcn.com/docs/components/base/select"
+      },
+      "tooltip": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://ui.shadcn.com/docs/components/base/tooltip"
+      },
+      "accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://ui.shadcn.com/docs/components/base/accordion"
+      },
+      "text-input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://ui.shadcn.com/docs/components/base/input"
+      },
+      "table": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://ui.shadcn.com/docs/components/base/table"
+      },
+      "toast": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://ui.shadcn.com/docs/components/base/sonner"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://ui.shadcn.com/docs/components/base/dialog",
+        "note": "Button, Checkbox, Dialog, Tabs, Select, Tooltip, Accordion, Input, Table and Toast pages (Base UI docs, the site default): usage, examples and API only"
+      },
+      {
+        "url": "https://ui.shadcn.com/docs/components/base/checkbox",
+        "note": "aria-invalid mentioned only to show the invalid styles, the same note repeated on form pages: not guidance"
+      },
+      {
+        "url": "https://ui.shadcn.com/docs/components/base/accordion",
+        "note": "demo text pointing to the WAI-ARIA pattern only: a bare pointer, not guidance"
+      },
+      {
+        "url": "https://ui.shadcn.com/docs/components/base/tooltip",
+        "note": "keyboard focus only in the one-line description of what a tooltip is: not guidance"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz",
+        "note": "dist/tailwind.css lines 587 and 631: prefers-reduced-motion"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/registry",
+        "note": "no color-scheme, prefers-color-scheme or forced-colors rule in the package or the registry styles; dark mode is a .dark class"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/registry/themes.ts",
+        "note": "typed cssVars objects per theme for light and dark"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/registry/base-colors.ts",
+        "note": "base colours as structured objects"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/scripts/build-registry.mts",
+        "note": "builds the registry JSON the CLI writes out as CSS variables"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": false,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/registry/themes.ts",
+        "note": "purpose names: background, foreground, primary, secondary, muted, accent, destructive, border, input, ring; colour values reference the Tailwind palette, no own scale named by hue or step"
+      },
+      {
+        "url": "https://ui.shadcn.com/docs/components/base/sidebar",
+        "note": "documented per-component tokens: --sidebar-width, --sidebar-width-mobile and the sidebar-* colour tokens"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://ui.shadcn.com/docs/dark-mode",
+        "note": "light and dark"
+      },
+      {
+        "url": "https://ui.shadcn.com/docs/theming",
+        "note": "base colours (neutral, stone, zinc, gray and others) to choose from; no high-contrast or density mode"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/registry/themes.ts",
+        "note": "named themes the user selects"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": false,
+      "sizing": true,
+      "radius": true,
+      "border_width": false,
+      "shadow": false,
+      "motion": false,
+      "z_index": false,
+      "breakpoints": false
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/content/docs/(root)/theming.mdx",
+        "note": "colour variables and --radius with derived --radius-sm and larger"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/registry/fonts.ts",
+        "note": "--font-sans and --font-heading from font registry items"
+      },
+      {
+        "url": "https://ui.shadcn.com/docs/components/base/sidebar",
+        "note": "--sidebar-width documented layout width"
+      },
+      {
+        "url": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz",
+        "note": "spacing, shadow, breakpoints and z-index come from Tailwind defaults, not tokens of the system; --shimmer-duration is a private utility variable"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/scripts/build-registry.mts",
+        "note": "registry and theme CSS variables are generated from the typed objects"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Alert",
+      "Alert Dialog",
+      "Aspect Ratio",
+      "Attachment",
+      "Avatar",
+      "Badge",
+      "Breadcrumb",
+      "Bubble",
+      "Button",
+      "Button Group",
+      "Calendar",
+      "Card",
+      "Carousel",
+      "Checkbox",
+      "Code Block",
+      "Collapsible",
+      "Combobox",
+      "Command",
+      "Context Menu",
+      "Dialog",
+      "Drawer",
+      "Dropdown Menu",
+      "Empty",
+      "Field",
+      "Hover Card",
+      "Input",
+      "Input Group",
+      "Input OTP",
+      "Item",
+      "Kbd",
+      "Label",
+      "Marker",
+      "Menubar",
+      "Message",
+      "Message Scroller",
+      "Native Select",
+      "Navigation Menu",
+      "Pagination",
+      "Popover",
+      "Progress",
+      "Questionnaire",
+      "Radio Group",
+      "Resizable",
+      "Scroll Area",
+      "Select",
+      "Separator",
+      "Sheet",
+      "Sidebar",
+      "Skeleton",
+      "Slider",
+      "Spinner",
+      "Switch",
+      "Table",
+      "Tabs",
+      "Textarea",
+      "Toast",
+      "Toggle",
+      "Toggle Group",
+      "Tooltip",
+      "Trace"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": "Button Group",
+      "Card": "Card",
+      "Carousel": "Carousel",
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Combobox",
+      "Date input": null,
+      "Datepicker": "Calendar",
+      "Drawer": "Drawer",
+      "Dropdown menu": "Dropdown Menu",
+      "Empty state": "Empty",
+      "Fieldset": null,
+      "File": "Attachment",
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": "Label",
+      "Link": null,
+      "List": null,
+      "Modal": "Dialog",
+      "Navigation": "Navigation Menu",
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress",
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": "Radio Group",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": "Toggle Group",
+      "Select": "Select",
+      "Separator": "Separator",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": "Textarea",
+      "Toast": "Toast",
+      "Toggle": "Toggle",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://ui.shadcn.com/docs/components",
+        "note": "component list of the Base UI docs; New labels are not a lifecycle status. Not counted: Chart (chart), Data Table and Form (guides, no registry item), Date Picker (a demo composition, no registry item), Typography (ships no styles), Direction (provider)"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/registry/bases/base/ui",
+        "note": "registry items the CLI copies for each counted component"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": false,
+    "evidence": [
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/RELEASING.md",
+        "note": "changesets release steps only; no statement of what version numbers mean"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/CONTRIBUTING.md",
+        "note": "no versioning policy"
+      },
+      {
+        "url": "https://ui.shadcn.com/docs/changelog",
+        "note": "release notes; no versioning policy"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/packages/shadcn/CHANGELOG.md",
+        "note": "entry for 4.23.0"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/CONTRIBUTING.md#L196",
+        "note": "described way to propose: requests for new components go to a GitHub discussion"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/discussions",
+        "note": "categories Announcements, Blocks Request, General, Ideas, Q&A, Request, Show and tell; no RFC or decision category"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065",
+        "note": "no ADR, RFC or decision folder in the pinned tree"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://ui.shadcn.com/docs/rtl",
+        "note": "right-to-left guide"
+      },
+      {
+        "url": "https://ui.shadcn.com/docs/components/base/direction",
+        "note": "direction provider page"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/content/docs/rtl/index.mdx"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://ui.shadcn.com/docs/components/base/pagination",
+        "note": "built-in English labels (Previous, Next) can be replaced through a text prop; screen-reader strings such as Close and More pages are fixed in copied code; no translation mechanism or page"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065/apps/v4/registry/bases/base/ui"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": true,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://ui.shadcn.com/llms.txt",
+        "note": "served by the documentation site, seen 2026-12-16"
+      },
+      {
+        "url": "https://ui.shadcn.com/docs/mcp",
+        "note": "shadcn mcp command published in the CLI package"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/blob/dd41d19e2f80ff6891951f7ced74c2c9a650b065/packages/shadcn/src/commands/mcp.ts"
+      },
+      {
+        "url": "https://ui.shadcn.com/docs/skills",
+        "note": "skills for users of the system"
+      },
+      {
+        "url": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065/skills",
+        "note": "the agent skills folder: a usage skill and a migration skill"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

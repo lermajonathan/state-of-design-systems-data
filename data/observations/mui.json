@@ -1,0 +1,653 @@
+{
+  "id": "mui",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "text.primary",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 16.07,
+        "apca": 103
+      },
+      {
+        "fg": "text.primary",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 16.07,
+        "apca": 103
+      },
+      {
+        "fg": "text.secondary",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 5.74,
+        "apca": 78.8
+      },
+      {
+        "fg": "text.secondary",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 5.74,
+        "apca": 78.8
+      },
+      {
+        "fg": "primary.main",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 4.6,
+        "apca": 71.4
+      },
+      {
+        "fg": "primary.main",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 4.6,
+        "apca": 71.4
+      },
+      {
+        "fg": "secondary.main",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 6.3,
+        "apca": 80.1
+      },
+      {
+        "fg": "secondary.main",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 6.3,
+        "apca": 80.1
+      },
+      {
+        "fg": "error.main",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 4.97,
+        "apca": 72.8
+      },
+      {
+        "fg": "error.main",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 4.97,
+        "apca": 72.8
+      },
+      {
+        "fg": "info.main",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 3.85,
+        "apca": 65.4
+      },
+      {
+        "fg": "info.main",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 3.85,
+        "apca": 65.4
+      },
+      {
+        "fg": "success.main",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 5.12,
+        "apca": 75
+      },
+      {
+        "fg": "success.main",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 5.12,
+        "apca": 75
+      },
+      {
+        "fg": "warning.main",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 3.11,
+        "apca": 57.3
+      },
+      {
+        "fg": "warning.main",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 3.11,
+        "apca": 57.3
+      }
+    ],
+    "dark": [
+      {
+        "fg": "text.primary",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 18.73,
+        "apca": -107.3
+      },
+      {
+        "fg": "text.primary",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 18.73,
+        "apca": -107.3
+      },
+      {
+        "fg": "text.secondary",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 9.43,
+        "apca": -63.4
+      },
+      {
+        "fg": "text.secondary",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 9.43,
+        "apca": -63.4
+      },
+      {
+        "fg": "primary.main",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 10.7,
+        "apca": -70.3
+      },
+      {
+        "fg": "primary.main",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 10.7,
+        "apca": -70.3
+      },
+      {
+        "fg": "secondary.main",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 7.84,
+        "apca": -54.5
+      },
+      {
+        "fg": "secondary.main",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 7.84,
+        "apca": -54.5
+      },
+      {
+        "fg": "error.main",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 5.08,
+        "apca": -38.1
+      },
+      {
+        "fg": "error.main",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 5.08,
+        "apca": -38.1
+      },
+      {
+        "fg": "info.main",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 8.13,
+        "apca": -56.6
+      },
+      {
+        "fg": "info.main",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 8.13,
+        "apca": -56.6
+      },
+      {
+        "fg": "success.main",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 7.92,
+        "apca": -55.1
+      },
+      {
+        "fg": "success.main",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 7.92,
+        "apca": -55.1
+      },
+      {
+        "fg": "warning.main",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 9.64,
+        "apca": -64.9
+      },
+      {
+        "fg": "warning.main",
+        "bg": "background.paper",
+        "kind": "text",
+        "ratio": 9.64,
+        "apca": -64.9
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@mui/material/-/material-9.5.0.tgz",
+        "note": "styles/createPalette.js and colors/*.js: text.primary, text.secondary and the six intent main colours over background.default and background.paper, light and dark"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "axe-core",
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/.circleci/config.yml",
+        "note": "pipeline workflow runs test_regressions (pnpm test:regressions), then fails if the committed a11y results changed"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/test/regressions/index.test.js",
+        "note": "injects axe-core into each enrolled demo, runs it on WCAG tags and records the results with assertions"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/test/regressions/demoMeta.ts",
+        "note": "A11Y_RULES: demos enrolled for axe assertions"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/buttons/buttons.md"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/checkboxes/checkboxes.md"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/modal/modal.md"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/tabs/tabs.md"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/selects/selects.md"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/tooltips/tooltips.md"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/accordion/accordion.md"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/text-fields/text-fields.md"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/table/table.md"
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/buttons/buttons.md",
+        "note": "Button: section on rendering non-native buttons that stay keyboard accessible (nativeButton); the WCAG conformance report for Button is linked from the accessibility page"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/getting-started/accessibility/accessibility.md",
+        "note": "accessibility conformance report page with per-component reports"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/snackbars/snackbars.md",
+        "note": "Snackbar is the toast (\"also known as toasts\" in the site index); Accessibility section on Escape dismissal"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/text-fields/text-fields.md",
+        "note": "Text input is Text Field"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/snackbars/snackbars.md",
+        "note": "Snackbar does the job of a toast, but CRITERIA A3 takes Toast only under that name (decision 116), so Toast is not shipped"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@mui/material/-/material-9.5.0.tgz",
+        "note": "prefers-reduced-motion in ButtonBase/TouchRipple and transitions/useReducedMotion; prefers-color-scheme in styles/createGetSelector; forced-colors: active in Avatar, Switch and styles/enhanceHighContrast"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce/packages/mui-material/src/styles",
+        "note": "typed theme object (palette, typography, spacing, shape, shadows, transitions, zIndex, breakpoints) turned into styles and CSS variables at run time"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce/packages/mui-material/src/colors",
+        "note": "colour scales by hue and shade (blue[500], grey[100] ...)"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/customization/palette/palette.md",
+        "note": "palette roles by purpose: primary, secondary, error, text.primary, background.paper"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components/text-fields/text-fields.md",
+        "note": "documented per-component theme token palette.Input.autofillWebkitBoxShadow; createThemeWithVars also sets palette.Button, Slider, Tooltip and other component keys"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": true,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/customization/dark-mode/dark-mode.md",
+        "note": "light and dark colour schemes"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/customization/palette/palette.md",
+        "note": "documented Windows High Contrast mode: enhanceHighContrast with a set of high-contrast tokens mapped to system colours"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/customization/density/density.md",
+        "note": "density only through per-component props; no shipped density mode; no named brands"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": false,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce/packages/mui-material/src/styles",
+        "note": "theme modules: createPalette, createTypography, spacing, shape.borderRadius, shadows, createTransitions (durations and easings), zIndex, breakpoints; createMixins names the toolbar height (sizing); no border-width tokens"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce/packages/mui-material/src/styles",
+        "note": "run-time theme object, no token generation step"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Alert",
+      "App Bar",
+      "Autocomplete",
+      "Avatar",
+      "Backdrop",
+      "Badge",
+      "Bottom Navigation",
+      "Box",
+      "Breadcrumbs",
+      "Button",
+      "Button Group",
+      "Card",
+      "Checkbox",
+      "Chip",
+      "Container",
+      "Dialog",
+      "Divider",
+      "Drawer",
+      "Floating Action Button",
+      "Grid",
+      "Icon",
+      "Image List",
+      "Link",
+      "List",
+      "Menu",
+      "Modal",
+      "Pagination",
+      "Paper",
+      "Popover",
+      "Popper",
+      "Progress",
+      "Radio Group",
+      "Rating",
+      "Select",
+      "Skeleton",
+      "Slider",
+      "Snackbar",
+      "Speed Dial",
+      "Stack",
+      "Stepper",
+      "Switch",
+      "Table",
+      "Tabs",
+      "Text Field",
+      "Textarea Autosize",
+      "Toggle Button Group",
+      "Tooltip",
+      "Typography"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": "Button Group",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Autocomplete",
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": "Drawer",
+      "Dropdown menu": "Menu",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": "App Bar",
+      "Heading": null,
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": null,
+      "Label": null,
+      "Link": "Link",
+      "List": "List",
+      "Modal": "Modal",
+      "Navigation": "Bottom Navigation",
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress",
+      "Progress indicator": "Stepper",
+      "Quote": null,
+      "Radio button": "Radio Group",
+      "Rating": "Rating",
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": "Toggle Button Group",
+      "Select": "Select",
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": null,
+      "Stack": "Stack",
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Text Field",
+      "Textarea": "Textarea Autosize",
+      "Toast": "Snackbar",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/pages.ts",
+        "note": "component navigation of the site; lab pages (Masonry, Timeline) and MUI X pages belong to other packages"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/components",
+        "note": "page sources; Number Field, Menubar and Transfer List pages only compose other components (no export); utilities (Click-Away Listener, CSS Baseline, InitColorSchemeScript, No SSR, Portal, Transitions, useMediaQuery) left out"
+      },
+      {
+        "url": "https://registry.npmjs.org/@mui/material/-/material-9.5.0.tgz",
+        "note": "every listed component is exported; none marked deprecated"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/getting-started/versions/versions.md",
+        "note": "Semantic Versioning 2.0.0, what major, minor and patch releases contain, and what does not count as a breaking change"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/releases/tag/v9.5.0",
+        "note": "GitHub release with @mui/material@9.5.0 notes; the pinned master changelog has 10.0.0-alpha.0 and 9.4.0 only, the 9.5.0 entry is on the v9 release tag"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/.github/ISSUE_TEMPLATE/3.rfc.yml",
+        "note": "RFC issue template: problem, requirements, options, proposed solution with reasoning"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/issues/27651",
+        "note": "public RFC with a Decision on the APIs section that gives the reasons for the chosen option; linked from the dark mode page"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/discover-more/roadmap/roadmap.md",
+        "note": "public roadmap"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/customization/right-to-left/right-to-left.md",
+        "note": "Right-to-left support page"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/guides/localization/localization.md",
+        "note": "locale text set globally through the theme (createTheme with a locale such as zhCN)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@mui/material/-/material-9.5.0.tgz",
+        "note": "locale/ ships the message bundles"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": true,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://mui.com/material-ui/llms.txt",
+        "note": "served by the documentation site, seen 2026-12-16"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/blob/eae02e6d007340a01bb7edf6b225d278c08421ce/docs/data/material/getting-started/mcp/mcp.md",
+        "note": "documents the @mui/mcp server, published on npm by MUI"
+      },
+      {
+        "url": "https://github.com/mui/material-ui/tree/eae02e6d007340a01bb7edf6b225d278c08421ce/skills",
+        "note": "skills for people who use Material UI (styling, theming, Next.js, Tailwind); agent files at the root and in .agents guide work on the repository and are not counted"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

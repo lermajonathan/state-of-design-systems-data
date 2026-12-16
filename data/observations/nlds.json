@@ -1,0 +1,580 @@
+{
+  "id": "nlds",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--utrecht-document-color",
+        "bg": "--utrecht-document-background-color",
+        "kind": "text",
+        "ratio": 21,
+        "apca": 106
+      },
+      {
+        "fg": "--utrecht-link-color",
+        "bg": "--utrecht-document-background-color",
+        "kind": "text",
+        "ratio": 7.37,
+        "apca": 85.3
+      },
+      {
+        "fg": "--utrecht-link-hover-color",
+        "bg": "--utrecht-document-background-color",
+        "kind": "text",
+        "ratio": 6.09,
+        "apca": 80.1
+      },
+      {
+        "fg": "--utrecht-link-focus-color",
+        "bg": "--utrecht-document-background-color",
+        "kind": "text",
+        "ratio": 6.09,
+        "apca": 80.1
+      },
+      {
+        "fg": "--utrecht-link-active-color",
+        "bg": "--utrecht-document-background-color",
+        "kind": "text",
+        "ratio": 7.37,
+        "apca": 85.3
+      },
+      {
+        "fg": "--utrecht-link-visited-color",
+        "bg": "--utrecht-document-background-color",
+        "kind": "text",
+        "ratio": 7.37,
+        "apca": 85.3
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--utrecht-document-color",
+        "bg": "--utrecht-document-background-color",
+        "kind": "text",
+        "ratio": 13.5,
+        "apca": -96.4
+      },
+      {
+        "fg": "--utrecht-link-color",
+        "bg": "--utrecht-document-background-color",
+        "kind": "text",
+        "ratio": 4.92,
+        "apca": -41.3
+      },
+      {
+        "fg": "--utrecht-link-hover-color",
+        "bg": "--utrecht-document-background-color",
+        "kind": "text",
+        "ratio": 8.99,
+        "apca": -70.1
+      },
+      {
+        "fg": "--utrecht-link-focus-color",
+        "bg": "--utrecht-document-background-color",
+        "kind": "text",
+        "ratio": 8.99,
+        "apca": -70.1
+      },
+      {
+        "fg": "--utrecht-link-active-color",
+        "bg": "--utrecht-document-background-color",
+        "kind": "text",
+        "ratio": 4.92,
+        "apca": -41.3
+      },
+      {
+        "fg": "--utrecht-link-visited-color",
+        "bg": "--utrecht-document-background-color",
+        "kind": "text",
+        "ratio": 4.92,
+        "apca": -41.3
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz",
+        "note": "@utrecht/design-tokens@8.1.0/dist/index.css, @utrecht/design-tokens@8.1.0/dist/dark/index.css"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "present",
+    "tool": "@storybook/addon-a11y",
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/packages/storybook-react/config/preview.tsx",
+        "note": "addonA11y() runs in the Storybook UI"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/packages/storybook-css/config/main.ts",
+        "note": "@storybook/addon-a11y registered"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f/.github/workflows",
+        "note": "publish.yml runs lint, build and jest; no workflow step runs an accessibility tool"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-button--docs"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-checkbox--docs"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-alert-dialog--docs"
+      },
+      "Tabs": {
+        "shipped": false
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-select--docs"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://nl-design-system.github.io/utrecht/storybook-react/?path=/docs/react-tooltip--docs"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-accordion--docs"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-textbox--docs"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-table--docs"
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f/components",
+        "note": "page sources: each component README.md and docs/*.md, rendered on the Storybook docs pages; Button has keyboard and focus notes, Checkbox keyboard notes, Accordion aria-expanded and keys, Table a screen reader section; Modal read as Alert dialog and Text input as Textbox, whose pages carry no such guidance"
+      },
+      {
+        "url": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz",
+        "note": "no tabs or toast stylesheet in the main package; Tooltip comes from @utrecht/tooltip-css, a dependency, and its page renders that README"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz",
+        "note": "dist/index.css: prefers-reduced-motion, prefers-color-scheme and forced-colors media queries"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "dtcg",
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f/proprietary/design-tokens/src",
+        "note": "*.tokens.json files with $value"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/proprietary/design-tokens/src/brand/utrecht/color.tokens.json",
+        "note": "brand palette by hue and scale (color.red.20 ...)"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f/proprietary/design-tokens/src/common/utrecht",
+        "note": "tokens by purpose: feedback, focus, space, border"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f/proprietary/design-tokens/src/component/utrecht",
+        "note": "tokens per component, also listed as custom properties on the component pages"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f/proprietary/design-tokens/src/dark",
+        "note": "dark token set, built to dist/dark/index.css"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f/proprietary/design-tokens/src",
+        "note": "no high-contrast or density set; folders of other organisations are component tokens merged into the one Utrecht theme"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": false
+    },
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@utrecht/design-tokens/-/design-tokens-8.1.0.tgz",
+        "note": "dist/index.css: colour, font, space, size, border-radius, border-width and box-shadow tokens; --utrecht-backdrop-fade-in-animation-duration (motion); --utrecht-stack-focus-z-index (z-index)"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/proprietary/design-tokens/src/_responsive.scss",
+        "note": "breakpoints are literal widths in media queries, not tokens"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/proprietary/design-tokens/style-dictionary-build.mjs",
+        "note": "Style Dictionary build"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Color sample",
+      "HTML Content",
+      "IBAN data",
+      "Logo image",
+      "Page",
+      "Spotlight section",
+      "Tooltip"
+    ],
+    "experimental": [
+      "Accordion",
+      "Action Group",
+      "Alert",
+      "Alert dialog",
+      "Alternate language navigation",
+      "Article",
+      "Backdrop",
+      "Badge list",
+      "Blockquote",
+      "Body",
+      "Breadcrumb navigation",
+      "Button",
+      "Link that looks like a button",
+      "Checkbox",
+      "Code",
+      "Code block",
+      "Column layout",
+      "Combobox",
+      "Customizable Text Input",
+      "Data Badge",
+      "Data list",
+      "Data placeholder",
+      "DigiD Button",
+      "Document",
+      "Drawer",
+      "Emphasis",
+      "Figure",
+      "Form",
+      "Form Field",
+      "Form field description",
+      "Form field error message",
+      "Form fieldset",
+      "Form label",
+      "Form Toggle",
+      "Grid",
+      "Heading 1",
+      "Heading 2",
+      "Heading 3",
+      "Heading 4",
+      "Heading 5",
+      "Heading 6",
+      "Heading group",
+      "Icon",
+      "Image",
+      "Index character navigation",
+      "Link",
+      "Button that looks like a link",
+      "Link list",
+      "Link to social media",
+      "Social media link list",
+      "Listbox",
+      "Logo",
+      "Logo button",
+      "Map marker",
+      "Mark",
+      "Multiline data",
+      "Navigation bar",
+      "Navigation",
+      "Note",
+      "Number Badge",
+      "Number data",
+      "Ordered list",
+      "Page Body",
+      "Page content",
+      "Page footer",
+      "Page header",
+      "Page Layout",
+      "Pagination",
+      "Paragraph",
+      "Pre-heading",
+      "Preserve data",
+      "Radio Button",
+      "Root",
+      "Select",
+      "Separator",
+      "Skip link",
+      "Status Badge",
+      "Surface",
+      "Table",
+      "Textarea",
+      "Textbox",
+      "Toptask Link",
+      "Toptask navigation",
+      "URL data",
+      "Unordered list",
+      "Rich Text"
+    ],
+    "mapping": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": null,
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": null,
+      "Text input": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/packages/storybook-helpers/src/addon-status.ts",
+        "note": "statuses shown on the docs pages: ALPHA (breaking changes not communicated) and WORK IN PROGRESS (do not use in production, no semantic versioning); components with either status are listed as experimental"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/documentation/website/ontwikkelaars/release-strategy.md",
+        "note": "same meaning of the statuses in the release strategy"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f/packages/storybook-css/src",
+        "note": "CSS component pages and their status; composition pages and sub-stories left out"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f/packages/storybook-react/src",
+        "note": "pages with no status that render the README of a CSS package in the main package dependencies: HTML Content, IBAN data, Logo image, Page, Spotlight section, Tooltip; Calendar documents only the React component and is left out"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/documentation/website/ontwikkelaars/release-strategy.md",
+        "note": "major, minor and patch defined with breaking-change meaning"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/packages/component-library-react/SEMVER.md"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/packages/component-library-css/CHANGELOG.md",
+        "note": "entry for 9.0.16"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/README.md",
+        "note": "Contributing section"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f/documentation/nl-design-system",
+        "note": "contributing guides for CSS, HTML, tokens, a11y and Storybook"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://nldesignsystem.nl/handboek/kernteam/kwaliteitsaanpak/product-backlog/",
+        "note": "public product backlog of the core team as a GitHub Project with priorities and statuses"
+      },
+      {
+        "url": "https://nldesignsystem.nl/sitemap/",
+        "note": "Handboek > Bijdragen describes how components are proposed and promoted (Help Wanted, Community, Candidate, Hall of Fame); no decision records in the sitemap or navigation"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f",
+        "note": "no ADR, RFC or roadmap folder and no issue templates in the pinned tree; GitHub Discussions not enabled"
+      }
+    ]
+  },
+  "E1": {
+    "status": "not_applicable",
+    "reason": "the main package ships only CSS files (dist/index.css, dist/html.css, dist/prince-xml.css); the capture reads has_javascript from \"main\", which points at dist/index.css",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz",
+        "note": "package.json files and main"
+      }
+    ]
+  },
+  "E2": {
+    "status": "not_applicable",
+    "reason": "the main package ships only CSS files, so there are no types to ship; the capture reads has_javascript from \"main\", which points at dist/index.css",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz",
+        "note": "package.json files and main"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/components/breadcrumb-nav/_rtl-separator.md",
+        "note": "section on the Breadcrumb navigation docs page on mirrored separators in right-to-left pages"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/documentation/content-translation.md",
+        "note": "page on keeping text direction right after translation to a right-to-left language"
+      }
+    ]
+  },
+  "E4": {
+    "status": "not_applicable",
+    "reason": "CSS components: the shipped stylesheets carry no text in content strings and every visible string is markup the user writes (CRITERIA E4: strings the user must pass are not text of the component's own)",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz",
+        "note": "dist/index.css content values are empty strings or a space"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://nl-design-system.github.io/utrecht/llms.txt",
+        "note": "404"
+      },
+      {
+        "url": "https://nldesignsystem.nl/llms.txt",
+        "note": "not found page"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/blob/4deae95ff93e0849bbb931dbb22437eed617ce6f/README.md",
+        "note": "the MCP server section describes the Storybook addon that serves MCP only while Storybook runs locally from a clone; no published server"
+      },
+      {
+        "url": "https://github.com/nl-design-system/utrecht/tree/4deae95ff93e0849bbb931dbb22437eed617ce6f",
+        "note": "no skill or instructions files for users in the pinned tree"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

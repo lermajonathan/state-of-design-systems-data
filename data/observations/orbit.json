@@ -1,0 +1,539 @@
+{
+  "id": "orbit",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "textPrimaryForeground",
+        "bg": "paletteWhite",
+        "kind": "text",
+        "ratio": 14.44,
+        "apca": 101.2
+      },
+      {
+        "fg": "textPrimaryForeground",
+        "bg": "paletteCloudLight",
+        "kind": "text",
+        "ratio": 13.44,
+        "apca": 96.3
+      },
+      {
+        "fg": "textSecondaryForeground",
+        "bg": "paletteWhite",
+        "kind": "text",
+        "ratio": 6.62,
+        "apca": 82.7
+      },
+      {
+        "fg": "textSecondaryForeground",
+        "bg": "paletteCloudLight",
+        "kind": "text",
+        "ratio": 6.16,
+        "apca": 77.8
+      },
+      {
+        "fg": "textInfoForeground",
+        "bg": "paletteWhite",
+        "kind": "text",
+        "ratio": 5.05,
+        "apca": 74.2
+      },
+      {
+        "fg": "textInfoForeground",
+        "bg": "paletteCloudLight",
+        "kind": "text",
+        "ratio": 4.71,
+        "apca": 69.3
+      },
+      {
+        "fg": "textSuccessForeground",
+        "bg": "paletteWhite",
+        "kind": "text",
+        "ratio": 4.67,
+        "apca": 71.8
+      },
+      {
+        "fg": "textSuccessForeground",
+        "bg": "paletteCloudLight",
+        "kind": "text",
+        "ratio": 4.34,
+        "apca": 66.8
+      },
+      {
+        "fg": "textWarningForeground",
+        "bg": "paletteWhite",
+        "kind": "text",
+        "ratio": 4.5,
+        "apca": 70.8
+      },
+      {
+        "fg": "textWarningForeground",
+        "bg": "paletteCloudLight",
+        "kind": "text",
+        "ratio": 4.19,
+        "apca": 65.8
+      },
+      {
+        "fg": "textCriticalForeground",
+        "bg": "paletteWhite",
+        "kind": "text",
+        "ratio": 5.35,
+        "apca": 74.5
+      },
+      {
+        "fg": "textCriticalForeground",
+        "bg": "paletteCloudLight",
+        "kind": "text",
+        "ratio": 4.98,
+        "apca": 69.6
+      },
+      {
+        "fg": "textLinkPrimaryForeground",
+        "bg": "paletteWhite",
+        "kind": "text",
+        "ratio": 6.01,
+        "apca": 79.5
+      },
+      {
+        "fg": "textLinkPrimaryForeground",
+        "bg": "paletteCloudLight",
+        "kind": "text",
+        "ratio": 5.6,
+        "apca": 74.6
+      },
+      {
+        "fg": "textLinkSecondaryForeground",
+        "bg": "paletteWhite",
+        "kind": "text",
+        "ratio": 14.44,
+        "apca": 101.2
+      },
+      {
+        "fg": "textLinkSecondaryForeground",
+        "bg": "paletteCloudLight",
+        "kind": "text",
+        "ratio": 13.44,
+        "apca": 96.3
+      }
+    ],
+    "dark": null,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@kiwicom/orbit-design-tokens/-/orbit-design-tokens-11.0.0.tgz",
+        "note": "@kiwicom/orbit-design-tokens@11.0.0 (listed package; the main package carries no colour values), dist/index.js read as text: text foreground tokens (primary, secondary, info, success, warning, critical) and text link primary and secondary on paletteWhite (surface) and paletteCloudLight (page); one light theme, no dark theme; 16 pairs, 2 below 4.5:1"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "present",
+    "tool": "@storybook/addon-a11y",
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-components/.storybook/main.ts#L16",
+        "note": "accessibility addon registered in Storybook"
+      },
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/.github/workflows/test.yml",
+        "note": "jobs run type checks, lint (yarn eslint:ci, which includes jsx-a11y lint rules), Jest unit tests (yarn test-ci) and Playwright component tests (test-ct); no test file uses an accessibility tool (no axe, jest-axe or a11y check in src, playwright or cypress folders); lint is not a test"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/03-components/01-action/button/03-accessibility.mdx"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/03-components/05-input/checkbox/03-accessibility.mdx"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/03-components/04-overlay/modal/03-accessibility.mdx"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/03-components/02-structure/tabs/03-accessibility.mdx"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/03-components/05-input/select/03-accessibility.mdx"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/03-components/04-overlay/tooltip/03-accessibility.mdx"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/03-components/02-structure/accordion/03-accessibility.mdx"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/03-components/05-input/inputfield/03-accessibility.mdx"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/03-components/02-structure/table/03-accessibility.mdx"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/03-components/03-information/toast/03-accessibility.mdx"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/03-components",
+        "note": "page sources of the documentation site at the pinned commit; each sample component has an Accessibility tab (03-accessibility.mdx) with component-specific prose; the documentation site orbit.kiwi could not be reached from the audit environment on 2026-12-16 (connection failed in the browser, refused by the proxy for direct requests)"
+      },
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/03-components/05-input/inputfield/03-accessibility.mdx",
+        "note": "Text input sample is InputField"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-components/src/hooks/useMediaQuery/index.ts#L56",
+        "note": "prefersReducedMotion query (prefers-reduced-motion: reduce) exposed by useMediaQuery"
+      },
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-components/src/Dialog/index.tsx#L116",
+        "note": "motion-safe transitions (Tailwind motion-safe variant, prefers-reduced-motion)"
+      },
+      {
+        "url": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages",
+        "note": "shipped source of orbit-components and orbit-design-tokens searched: no prefers-color-scheme or color-scheme, no forced-colors or -ms-high-contrast rule; no documented high-contrast mode"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-design-tokens/src/dictionary/definitions",
+        "note": "JSON token definitions with value (no $value) in foundation, global and component folders, built into JS, CSS and JSON outputs by build:dictionary"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-design-tokens/src/dictionary/definitions/foundation",
+        "note": "foundation layer: palette by hue and tone (blue, cloud, ink...), space scale (50-1600), size and radius scales"
+      },
+      {
+        "url": "https://registry.npmjs.org/@kiwicom/orbit-design-tokens/-/orbit-design-tokens-11.0.0.tgz",
+        "note": "dist/index.js: purpose-named tokens such as textPrimaryForeground, textCriticalForeground (L493 on) and published component tokens such as buttonPrimaryBackground (L276), modalNormalWidth (L447), formBoxNormalHeight (L325)"
+      },
+      {
+        "url": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-design-tokens/src/dictionary/definitions/component",
+        "note": "component token definitions (button, modal, tab, table, badge, alert and others)"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": false,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-design-tokens/src",
+        "note": "one default theme; createTheme and fromPlainObject let users author their own palette, which is not a shipped brand"
+      },
+      {
+        "url": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-components/src",
+        "note": "no dark, high-contrast, density or named brand theme in the shipped source"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@kiwicom/orbit-design-tokens/-/orbit-design-tokens-11.0.0.tgz",
+        "note": "dist/index.js: palette and text tokens; fontSize, lineHeight, fontWeight (L134 on); space scale; size scale and modal widths, form box heights; borderRadius (L89); elevationFlatBorderSize 1px (L525, the only border-width token); elevation box shadows (L573); durationFast, durationNormal, durationSlow (L519); zIndex tokens (L808); breakpoint tokens (L516)"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-design-tokens/package.json",
+        "note": "build:dictionary runs src/dictionary/build.ts over the JSON definitions, then tsup bundles the generated JS; outputs are built from one source"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Button",
+      "ButtonGroup",
+      "ButtonLink",
+      "ButtonMobileStore",
+      "SocialButton",
+      "TextLink",
+      "Accordion",
+      "Card",
+      "Itinerary",
+      "List",
+      "Separator",
+      "Table",
+      "Tabs",
+      "Tile",
+      "TileGroup",
+      "Alert",
+      "Badge",
+      "BadgeList",
+      "NotificationBadge",
+      "Toast",
+      "Dialog",
+      "Drawer",
+      "Modal",
+      "Popover",
+      "Tooltip",
+      "Checkbox",
+      "ChoiceGroup",
+      "InputField",
+      "InputFile",
+      "InputGroup",
+      "InputSelect",
+      "ListChoice",
+      "Radio",
+      "Select",
+      "Textarea",
+      "SkipLink",
+      "SkipNavigation",
+      "Collapse",
+      "SegmentedSwitch",
+      "Slider",
+      "Stepper",
+      "Switch",
+      "Tag",
+      "AirportIllustration",
+      "CallOutBanner",
+      "CarrierLogo",
+      "CountryFlag",
+      "Coupon",
+      "FeatureIcon",
+      "Icon",
+      "Illustration",
+      "Seat",
+      "ServiceLogo",
+      "StopoverArrow",
+      "Heading",
+      "Text",
+      "Loading",
+      "Skeleton",
+      "Timeline",
+      "Wizard",
+      "Breadcrumbs",
+      "LinkList",
+      "NavigationBar",
+      "Pagination",
+      "Box",
+      "Grid",
+      "HorizontalScroll",
+      "Inline",
+      "Layout",
+      "Stack",
+      "Truncate",
+      "BadgePrimitive",
+      "ButtonPrimitive",
+      "IllustrationPrimitive"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": null,
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": "ButtonGroup",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": "Drawer",
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": "Heading",
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": null,
+      "Label": null,
+      "Link": "TextLink",
+      "List": "List",
+      "Modal": "Modal",
+      "Navigation": null,
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": null,
+      "Progress indicator": "Timeline",
+      "Quote": null,
+      "Radio button": "Radio",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": "Separator",
+      "Skeleton": "Skeleton",
+      "Skip link": "SkipLink",
+      "Slider": "Slider",
+      "Spinner": "Loading",
+      "Stack": "Stack",
+      "Stepper": "Stepper",
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "InputField",
+      "Textarea": "Textarea",
+      "Toast": "Toast",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/03-components",
+        "note": "one folder per component page (title in meta.yml); the documentation site orbit.kiwi could not be reached from the audit environment on 2026-12-16 (connection failed in the browser, refused by the proxy for direct requests)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@kiwicom/orbit-components/-/orbit-components-27.7.0.tgz",
+        "note": "es/index.js export list; EmptyState has a page but is not exported (left out); OrbitProvider (provider), Portal and Hide (utilities) left out; hooks, icons and FormLabel (no page) left out"
+      },
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/data/component-status.yaml",
+        "note": "status table: no exported component marked deprecated, experimental, beta or labs (Breadcrumbs marked Developing for React, kept as stable)"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/.github/CONTRIBUTING.md#versioning",
+        "note": "Versioning: orbit-components is released under Semantic Versioning 2.0, with a link to the specification"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-components/CHANGELOG.md",
+        "note": "entry for 27.7.0 (2025-10-31)"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/.github/CONTRIBUTING.md"
+      },
+      {
+        "url": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d/.github/contribution",
+        "note": "guides on component design, docs, icons, props convention, testing"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/pages/roadmap.tsx",
+        "note": "roadmap page of the documentation site, items from docs/src/data/roadmap.yaml (last items dated 2021)"
+      },
+      {
+        "url": "https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d/",
+        "note": "no ADR, RFC or decision folder in the repository; GitHub Discussions not enabled (404); contributing guide describes no proposal process"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/docs/src/documentation/05-development/02-utilities/02-rtl-languages.mdx",
+        "note": "page Right-to-left languages (content from packages/orbit-components/src/utils/rtl/README.md): rtl theme flag on OrbitProvider and bidirectional text"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-components/src/Modal/README.md",
+        "note": "React tab of the Modal page: labelClose prop; built-in strings such as labelClose (Card, Modal, Popover, Tooltip, Wizard, InputSelect, default Close) and labelHide (Drawer) are replaced component by component"
+      },
+      {
+        "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-components/src/OrbitProvider/types.ts",
+        "note": "OrbitProvider takes only theme and children; no translation provider or message bundle; page sources searched for translation or localisation pages, none"
+      }
+    ]
+  },
+  "E5": {
+    "status": "not_measurable",
+    "reason": "An llms.txt can only be served by the documentation site, and orbit.kiwi could not be reached from the audit environment on 2026-12-16. The repository has no llms.txt source, no MCP server and no skill for users; the only agent instructions file is a rule file for a code editor's assistant, in a hidden folder at the root of the tree at the pinned commit (https://github.com/kiwicom/orbit/tree/126c4060f5897f88dec3c7c96f54675f6bf1af4d), which guides writing the repository's own accessibility docs and does not count."
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. The documentation site orbit.kiwi could not be reached from the audit environment on 2026-12-16, so site readings (A3, C, D6, E3, E4) come from the site's page sources in docs/src at the pinned commit; E5 is not measurable because only the site can serve llms.txt."
+}

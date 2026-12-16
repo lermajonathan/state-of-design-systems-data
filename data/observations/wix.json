@@ -1,0 +1,541 @@
+{
+  "id": "wix",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--wds-color-text-standard-primary",
+        "bg": "--wds-color-fill-surface-default",
+        "kind": "text",
+        "ratio": 19.97,
+        "apca": 105.7
+      },
+      {
+        "fg": "--wds-color-text-standard-primary",
+        "bg": "--wds-color-fill-surface-standard",
+        "kind": "text",
+        "ratio": 17.4,
+        "apca": 96.3
+      },
+      {
+        "fg": "--wds-color-text-standard-secondary",
+        "bg": "--wds-color-fill-surface-default",
+        "kind": "text",
+        "ratio": 8.98,
+        "apca": 90.6
+      },
+      {
+        "fg": "--wds-color-text-standard-secondary",
+        "bg": "--wds-color-fill-surface-standard",
+        "kind": "text",
+        "ratio": 7.82,
+        "apca": 81.3
+      }
+    ],
+    "dark": null,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+        "note": "dist/statics/tokens-default.global.css read as text (default public theme): text standard primary and secondary on fill surface default (page) and fill surface standard (surface); 4 light pairs, rechecked (min 7.82); the default theme ships no dark variant, the dark token files belong to product themes and are not read"
+      }
+    ]
+  },
+  "A2": {
+    "status": "not_measurable",
+    "reason": "no public repository at the capture date (capture repository is null): no workflow, test configuration or test can be read. The published package.json declares axe-core among its development dependencies, but nothing shows whether any CI runs it.",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+        "note": "package.json devDependencies list axe-core and an a11y lint plugin; scripts only; no repository field"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://dev.wix.com/docs/wix-design-system/components/actions/button-component.md"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://dev.wix.com/docs/wix-design-system/components/form/checkbox-component.md"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://dev.wix.com/docs/wix-design-system/components/overlays/modal/modal-component.md"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://dev.wix.com/docs/wix-design-system/components/navigation/tabs-component.md"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://dev.wix.com/docs/wix-design-system/components/form/dropdown-component.md"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://dev.wix.com/docs/wix-design-system/components/overlays/tooltip-component.md"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://dev.wix.com/docs/wix-design-system/components/lists/accordion-component.md"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://dev.wix.com/docs/wix-design-system/components/form/input-component.md"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://dev.wix.com/docs/wix-design-system/components/lists/table/table-component.md"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://dev.wix.com/docs/wix-design-system/components/feedback/status-toast-component.md"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/components/overlays/tooltip-component.md",
+        "note": "read live 2026-12-16: tooltip opens on keyboard focus; aria-describedby connects content to the trigger for assistive technologies; do not explain disabled controls or put interactive content in it because keyboard and screen reader users cannot reach it"
+      },
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/components/lists/table/table-component.md",
+        "note": "column titles should still be announced to assistive technology users when the title bar is visually hidden"
+      },
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/components/feedback/status-toast-component.md",
+        "note": "read live 2026-12-16: StatusToast, the toast of the system; only prop-table mentions of the ARIA role and the dismiss label"
+      },
+      {
+        "url": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+        "note": "dist/docs/components.md and dist/docs/components/*Examples.md carry the same page text; no keyboard, ARIA or screen reader prose for Button, Checkbox, Modal, Tabs, Dropdown, Accordion or StatusToast; Input and Dropdown only repeat one sentence about wrapping the field in FormField for an accessible inline message"
+      },
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system.md",
+        "note": "site index: Dropdown is the select of the system; Modal and Table have their own pages"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+        "note": "dist/statics/styles-default.global.css (same file at the package root): 23 prefers-reduced-motion queries, 6 forced-colors: active queries and 2 -ms-high-contrast queries; no prefers-color-scheme or color-scheme in the CSS of any theme"
+      },
+      {
+        "url": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+        "note": "the only prefers-color-scheme in the package is inside the minified bundles, in the no-script fallback style of a bundled third-party one-time-code input, not in the styles of the system"
+      }
+    ]
+  },
+  "B1": {
+    "status": "not_measurable",
+    "reason": "no public repository at the capture date (capture repository is null): the package ships only built CSS custom properties (version-prefixed names, minified files) and Sass mixins, so the token source format and whether a build step produces them cannot be seen.",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+        "note": "tokens-*.global.css and themes/*.global.css are build outputs"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/foundations/tokens-and-theming-basics.md",
+        "note": "three token levels: foundation (color-blue-100), semantic (fill-standard-primary) and component (dropdown-icon-fill)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+        "note": "tokens-default.global.css: --wds-color-black-100, --wds-space-*; --wds-color-text-standard-primary; --wds-button-*, --wds-card-base-shadow"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+        "note": "token and style files for default, studio, studio2-light, wixel, odeditor and odeditor-dark, bm-light and bm-dark; dark variants ship for the editor and business manager themes; no high-contrast theme (only forced-colors rules, counted in A4) and no density mode"
+      },
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/guidelines/themes.md",
+        "note": "named themes documented: Harmony (the odeditor files), Studio 2.0 and the Business Manager redesign; with Wixel these are two or more named themes beyond light and dark"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": false,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+        "note": "tokens-default.global.css: --wds-color-*, --wds-font-*, --wds-space-*, --wds-border-radius-*, --wds-border-width-*, component shadows such as --wds-card-base-shadow, --wds-motion-duration-* and --wds-motion-easing-*"
+      },
+      {
+        "url": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+        "note": "styles-default.global.css: --wds-breakpoint-small to x-large, variable-input min and row height variables; no z-index variable"
+      }
+    ]
+  },
+  "B5": {
+    "status": "not_measurable",
+    "reason": "no public repository at the capture date (capture repository is null): only built outputs ship, so whether one declared source generates them cannot be seen."
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "AddItem",
+      "Button",
+      "CloseButton",
+      "ComposerButton",
+      "IconButton",
+      "SelectorButton",
+      "SocialButton",
+      "SplitAction",
+      "TextButton",
+      "ToggleButton",
+      "BarChart",
+      "AnalyticsLayout",
+      "AnalyticsSummaryCard",
+      "RadarChart",
+      "Badge",
+      "BadgeSelect",
+      "CircularProgressBar",
+      "CounterBadge",
+      "FloatingNotification",
+      "Loader",
+      "NavigationToast",
+      "SectionHelper",
+      "SkeletonGroup",
+      "StatusToast",
+      "TopBanner",
+      "AddressInput",
+      "AngleInput",
+      "AtlasAddressInput",
+      "AutoComplete",
+      "AutoCompleteWithLabel",
+      "Calendar",
+      "CalendarPanel",
+      "Checkbox",
+      "CheckToggle",
+      "ColorInput",
+      "ColorPicker",
+      "CornerRadiusInput",
+      "DatePicker",
+      "Dropdown",
+      "Dropzone",
+      "FacesRatingBar",
+      "FieldSet",
+      "FilePicker",
+      "FileUpload",
+      "FillPreview",
+      "FormField",
+      "InfoIcon",
+      "Input",
+      "InputArea",
+      "InputShell",
+      "InputWithLabel",
+      "MultiSelect",
+      "MultiSelectCheckbox",
+      "NumberInput",
+      "Palette",
+      "Radio",
+      "RadioGroup",
+      "Range",
+      "RichTextInputArea",
+      "Search",
+      "SegmentedToggle",
+      "Slider",
+      "StarsRatingBar",
+      "Swatches",
+      "Tag",
+      "Thumbnail",
+      "TimeInput",
+      "ToggleSwitch",
+      "VariableInput",
+      "Box",
+      "Card",
+      "CardFolderTabs",
+      "ClickableCard",
+      "Divider",
+      "EmptyState",
+      "FeatureList",
+      "Layout",
+      "MarketingLayout",
+      "MarketingPageLayout",
+      "TestimonialList",
+      "Page",
+      "EditableTitle",
+      "SectionHeader",
+      "Accordion",
+      "CardGalleryItem",
+      "HorizontalTimeline",
+      "NestableList",
+      "SelectableAccordion",
+      "SelectorList",
+      "Table",
+      "TableListItem",
+      "TableToolbar",
+      "TagList",
+      "Timeline",
+      "AudioPlayer",
+      "Avatar",
+      "AvatarGroup",
+      "BrowserPreviewWidget",
+      "GooglePreview",
+      "PreviewWidget",
+      "SocialPostPreview",
+      "SocialPreview",
+      "Carousel",
+      "CodeSnippet",
+      "Image",
+      "ImageViewer",
+      "MediaOverlay",
+      "Breadcrumbs",
+      "ComposerHeader",
+      "ComposerSidebar",
+      "Pagination",
+      "SidebarNext",
+      "Stepper",
+      "Tabs",
+      "VerticalTabs",
+      "Drawer",
+      "FloatingHelper",
+      "FullScreenModalLayout",
+      "Modal",
+      "AnnouncementModalLayout",
+      "CustomModalLayout",
+      "MessageModalLayout",
+      "ModalMobileLayout",
+      "ModalPreviewLayout",
+      "Popover",
+      "PopoverMenu",
+      "SidePanel",
+      "Tooltip",
+      "Heading",
+      "Text"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": null,
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": null,
+      "Card": "Card",
+      "Carousel": "Carousel",
+      "Checkbox": "Checkbox",
+      "Color picker": "ColorPicker",
+      "Combobox": "AutoComplete",
+      "Date input": null,
+      "Datepicker": "DatePicker",
+      "Drawer": "Drawer",
+      "Dropdown menu": null,
+      "Empty state": "EmptyState",
+      "Fieldset": "FieldSet",
+      "File": null,
+      "File upload": "FileUpload",
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": "Heading",
+      "Hero": null,
+      "Icon": null,
+      "Image": "Image",
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": "Modal",
+      "Navigation": null,
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": null,
+      "Progress indicator": "Stepper",
+      "Quote": null,
+      "Radio button": "RadioGroup",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": "Search",
+      "Segmented control": null,
+      "Select": "Dropdown",
+      "Separator": "Divider",
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "Loader",
+      "Stack": null,
+      "Stepper": "NumberInput",
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": "ToggleSwitch",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system.md",
+        "note": "site index read 2026-12-16, with the category menu pages; every page title checked against the exports in dist/types of the package; no page carries a deprecated, experimental, beta or labs label"
+      },
+      {
+        "url": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+        "note": "not exported, so not components: Presets and Typography (pages without an export); Notification, Toast, Label, DateInput, LinearProgressBar, Skeleton and VisuallyHidden are in the package but have no page on the site"
+      },
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/components/mechanisms.md",
+        "note": "left out as providers and utilities: WixDesignSystemDefaultPropsProvider, WixStyleReactEnvironmentProvider, Collapse, CopyClipboard, Highlighter, HorizontalScroll; likewise LiveRegion, DropdownBase and the Bounce, Pulse and Transition animation wrappers"
+      },
+      {
+        "url": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+        "note": "dist/docs/components.md: left out as internal or sub-parts: AddressInputItem, CalendarPanelFooter, ListItemEditable, MarketingPageLayoutContent and StatusIndicator (called internal), the ListItem option builders, BadgeSelectItem, FillButton, VerticalTabsItem, the SidebarNext parts, TableActionCell, TableListHeader, and the dotted Card, Page and FullScreenModalLayout parts"
+      },
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/components/form/number-input-component.md",
+        "note": "NumberInput has stepper arrows that change the value by step: the Stepper pattern; the Wix Stepper component shows the steps of a process: Progress indicator"
+      },
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/components/lists/table/table-toolbar-component.md",
+        "note": "TableToolbar holds filters and bulk actions, not a Button group; SegmentedToggle, StarsRatingBar, RichTextInputArea, InputArea, SkeletonGroup, StatusToast, CircularProgressBar, SidebarNext and PopoverMenu do pattern jobs under names that are not registered aliases"
+      }
+    ]
+  },
+  "D3": {
+    "status": "not_measurable",
+    "reason": "no public repository at the capture date (capture repository is null); the repository root and docs folder cannot be read; the documentation site was searched and has none",
+    "evidence": [
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system.md",
+        "note": "site navigation: no versioning or releases page"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "exists",
+    "evidence": [
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/components/feedback/status-toast-component.md",
+        "note": "read 2026-12-16: each component page ends with a changelog by version; the newest entry is 1.340.0, none for 1.350.0"
+      },
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/components/overlays/tooltip-component.md",
+        "note": "same: newest changelog entry 1.340.0; no site-wide release notes in the navigation; no changelog file in the package"
+      }
+    ]
+  },
+  "D5": {
+    "status": "not_measurable",
+    "reason": "no public repository at the capture date (capture repository is null); a contributing guide in the repository cannot be read; the documentation site was searched and has none; the getting-started pages cover installation only",
+    "evidence": [
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system.md",
+        "note": "site navigation: introduction, guidelines, patterns, foundations and components; no contributing page"
+      }
+    ]
+  },
+  "D6": {
+    "status": "not_measurable",
+    "reason": "no public repository at the capture date (capture repository is null): repository folders, Discussions and a contributing guide cannot be read; the site navigation has no roadmap, RFC, decision or proposal page",
+    "evidence": [
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system.md",
+        "note": "site navigation read 2026-12-16"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@wix/design-system/-/design-system-1.350.0.tgz",
+        "note": "styles-default.global.css: margin-inline, padding-inline and inset-inline properties and [dir=rtl] selectors"
+      },
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/components/form/input-component.md",
+        "note": "only per-component rtl props (Input text direction example, Calendar, Dropdown); the site navigation has no right-to-left page"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/components/mechanisms/wix-style-react-environment-provider-component.md",
+        "note": "the provider locale prop only localises dates, times and numbers (Calendar, DatePicker, DateInput, TimeInput, CounterBadge, TrendIndicator per the package code); it does not translate built-in strings"
+      },
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/components/navigation/pagination-component.md",
+        "note": "strings are replaced component by component: Pagination nextLabel and previousLabel, Search clearButtonAriaLabel, StatusToast dismissLabel"
+      },
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/guidelines/localization.md",
+        "note": "Localization page is design and content guidance, not a mechanism"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": true,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://dev.wix.com/docs/llms.txt",
+        "note": "served by the documentation portal, with a Wix Design System section; no separate file under the design system path (404)"
+      },
+      {
+        "url": "https://dev.wix.com/docs/wix-design-system/introduction/wix-design-system-ai.md",
+        "note": "documents an MCP server for the system, published on npm as @wix/design-system-mcp (1.2.0); the skills it lists live in a private repository and are not public"
+      },
+      {
+        "url": "https://registry.npmjs.org/@wix%2fdesign-system-mcp",
+        "note": "published package, described as a server for the Wix Design System"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

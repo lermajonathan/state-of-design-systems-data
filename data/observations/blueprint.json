@@ -1,0 +1,510 @@
+{
+  "id": "blueprint",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--bp-typography-color-default-rest",
+        "bg": "--bp-surface-background-color-default-rest",
+        "kind": "text",
+        "ratio": 16.2,
+        "apca": 103.2
+      },
+      {
+        "fg": "--bp-typography-color-muted",
+        "bg": "--bp-surface-background-color-default-rest",
+        "kind": "text",
+        "ratio": 5.41,
+        "apca": 77
+      },
+      {
+        "fg": "--bp-typography-color-primary-rest",
+        "bg": "--bp-surface-background-color-default-rest",
+        "kind": "text",
+        "ratio": 4.72,
+        "apca": 72.3
+      },
+      {
+        "fg": "--bp-typography-color-success-rest",
+        "bg": "--bp-surface-background-color-default-rest",
+        "kind": "text",
+        "ratio": 4.62,
+        "apca": 71.7
+      },
+      {
+        "fg": "--bp-typography-color-warning-rest",
+        "bg": "--bp-surface-background-color-default-rest",
+        "kind": "text",
+        "ratio": 3.46,
+        "apca": 61.8
+      },
+      {
+        "fg": "--bp-typography-color-danger-rest",
+        "bg": "--bp-surface-background-color-default-rest",
+        "kind": "text",
+        "ratio": 4.7,
+        "apca": 71.6
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--bp-typography-color-default-rest",
+        "bg": "--bp-surface-background-color-default-rest",
+        "kind": "text",
+        "ratio": 7.91,
+        "apca": -55.3
+      },
+      {
+        "fg": "--bp-typography-color-muted",
+        "bg": "--bp-surface-background-color-default-rest",
+        "kind": "text",
+        "ratio": 3.41,
+        "apca": -24
+      },
+      {
+        "fg": "--bp-typography-color-primary-rest",
+        "bg": "--bp-surface-background-color-default-rest",
+        "kind": "text",
+        "ratio": 3.91,
+        "apca": -28.6
+      },
+      {
+        "fg": "--bp-typography-color-success-rest",
+        "bg": "--bp-surface-background-color-default-rest",
+        "kind": "text",
+        "ratio": 3.99,
+        "apca": -29.2
+      },
+      {
+        "fg": "--bp-typography-color-warning-rest",
+        "bg": "--bp-surface-background-color-default-rest",
+        "kind": "text",
+        "ratio": 5.33,
+        "apca": -39.2
+      },
+      {
+        "fg": "--bp-typography-color-danger-rest",
+        "bg": "--bp-surface-background-color-default-rest",
+        "kind": "text",
+        "ratio": 3.92,
+        "apca": -29.4
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz",
+        "note": "lib/css/blueprint-design-tokens.css read as text: text tokens declared for the default surface by name (typography-color-default-rest, -muted, -primary-rest, -success-rest, -warning-rest, -danger-rest) on surface-background-color-default-rest; light from :root, dark from [data-bp-color-scheme=dark] and .bp6-dark; light 6 pairs, 1 below 4.5:1; dark 6 pairs, 4 below"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "present",
+    "tool": "@storybook/addon-a11y",
+    "evidence": [
+      {
+        "url": "https://github.com/palantir/blueprint/blob/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/.storybook/main.ts#L55",
+        "note": "accessibility addon registered in Storybook"
+      },
+      {
+        "url": "https://github.com/palantir/blueprint/blob/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/.circleci/config.yml",
+        "note": "CI runs compile, lint, Vitest unit tests per package, isomorphic tests and Chromatic visual snapshots; no step runs the accessibility addon or an axe check, and no test file imports an accessibility tool"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://blueprintjs.com/docs/#core/components/buttons"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://blueprintjs.com/docs/#core/components/checkbox"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://blueprintjs.com/docs/#core/components/dialog"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://blueprintjs.com/docs/#core/components/tabs"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://blueprintjs.com/docs/#core/components/html-select"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://blueprintjs.com/docs/#core/components/tooltip"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://blueprintjs.com/docs/#core/components/collapse"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://blueprintjs.com/docs/#core/components/input-group"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://blueprintjs.com/docs/#core/components/html-table"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://blueprintjs.com/docs/#core/components/toast"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://blueprintjs.com/docs/#core/components/toast",
+        "note": "OverlayToaster focus callout (enforceFocus and autoFocus) and focus halting the timeout: focus management, counted"
+      },
+      {
+        "url": "https://blueprintjs.com/docs/#core/components/tooltip",
+        "note": "Combining with Popover: focus return and openOnTargetFocus to stop the tooltip opening on focus: focus management, counted"
+      },
+      {
+        "url": "https://blueprintjs.com/docs/#core/components/tabs",
+        "note": "TabPanel section: ARIA attributes, id and role wired for the panel, specific to Tabs, counted"
+      },
+      {
+        "url": "https://blueprintjs.com/docs/#core/components/html-select",
+        "note": "Select sample is HTML select (the core package ships no other select; Select proper is in @blueprintjs/select, not a listed package); Table sample is HTML table for the same reason; no guidance on either"
+      },
+      {
+        "url": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/packages/core/src/components",
+        "note": "page sources at the pinned commit match the live pages read on 2026-12-16; Buttons, Checkbox, Dialog, Collapse and Input group have no keyboard, ARIA or screen reader prose (only props tables and a disabled-state note)"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": false,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/palantir/blueprint/blob/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/packages/core/src/_dark-theme.scss#L7",
+        "note": "color-scheme: dark in the dark theme"
+      },
+      {
+        "url": "https://github.com/palantir/blueprint/blob/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/packages/core/src/components/button/_button.scss#L215",
+        "note": "@media (forced-colors: active) rules (also in typography colours and other components)"
+      },
+      {
+        "url": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/packages/core/src",
+        "note": "shipped source and lib/css/blueprint.css searched: no prefers-reduced-motion rule (a motion-reduced design token exists but no query sets or reads it)"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "dtcg",
+    "evidence": [
+      {
+        "url": "https://github.com/palantir/blueprint/blob/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/packages/core/src/design-tokens/tokens/base/intent.tokens.json",
+        "note": "DTCG token files with $value and $type (base, themes/dark, next)"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/palantir/blueprint/blob/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/packages/core/src/design-tokens/tokens/base/palette.tokens.json",
+        "note": "palette by hue and step (blue, cerulean, gray...)"
+      },
+      {
+        "url": "https://github.com/palantir/blueprint/blob/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/packages/core/src/design-tokens/tokens/base/typography.tokens.json",
+        "note": "purpose-named tokens (typography-color-default-rest, -muted; surface, intent, emphasis)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz",
+        "note": "lib/scss/variables.scss: public per-component Sass variables ($pt-button-height, $pt-input-height, $pt-navbar-height, $pt-dialog-box-shadow, $pt-toast-box-shadow, $pt-tooltip-box-shadow)"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/packages/core/src/design-tokens/tokens/themes",
+        "note": "dark theme tokens; no high-contrast or density set (high-contrast-mode Sass variables serve the forced-colors rules, counted in A4)"
+      },
+      {
+        "url": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/packages/core/src/design-tokens/tokens/next",
+        "note": "next palette (bp7) is the successive visual language, not a second brand"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": false
+    },
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz",
+        "note": "lib/css/blueprint-design-tokens.css: palette, typography colours and sizes, surface-spacing, surface-border-radius, surface-border-width, surface-shadow-0..4, emphasis-transition-duration and ease, surface-z-index-0..4; lib/scss/variables.scss: $pt-grid-size, $pt-spacing, button, input and navbar heights, icon sizes, $pt-transition-duration, $pt-z-index-*; no breakpoint token or variable"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/palantir/blueprint/blob/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/packages/core/src/design-tokens/sd.config.ts",
+        "note": "Style Dictionary build from the DTCG files (build:tokens in packages/core/package.json, run before compile:css)"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Breadcrumbs",
+      "Button",
+      "Button group",
+      "Callout",
+      "Card",
+      "Card List",
+      "Control card",
+      "Collapse",
+      "Divider",
+      "Editable text",
+      "Entity Title",
+      "HTML table",
+      "Icon",
+      "Link",
+      "Menu",
+      "Navbar",
+      "Non-ideal state",
+      "Overflow list",
+      "Panel stack",
+      "Progress bar",
+      "Section",
+      "Skeleton",
+      "Spinner",
+      "Tabs",
+      "Tag",
+      "Compound Tag",
+      "Text",
+      "Tree",
+      "Form group",
+      "Control group",
+      "Label",
+      "Checkbox",
+      "Radio",
+      "HTML select",
+      "Segmented control",
+      "Slider",
+      "Switch",
+      "Input group",
+      "Text area",
+      "File input",
+      "Numeric input",
+      "Tag input",
+      "Alert",
+      "Context Menu",
+      "Context Menu Popover",
+      "Dialog",
+      "Drawer",
+      "PopoverNext",
+      "Toast",
+      "Tooltip"
+    ],
+    "experimental": [
+      "IconNext"
+    ],
+    "mapping": {
+      "Accordion": "Collapse",
+      "Alert": "Callout",
+      "Avatar": null,
+      "Badge": "Tag",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": "Button group",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": "Drawer",
+      "Dropdown menu": "Menu",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": "File input",
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": null,
+      "Label": "Label",
+      "Link": "Link",
+      "List": null,
+      "Modal": "Dialog",
+      "Navigation": "Navbar",
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": "Progress bar",
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": "Radio",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": "Segmented control",
+      "Select": null,
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": "Tabs",
+      "Text input": null,
+      "Textarea": "Text area",
+      "Toast": "Toast",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://blueprintjs.com/docs/#core/components/toast",
+        "note": "Core navigation of the documentation site, read 2026-12-16: component, form control, form input and overlay pages; Overlay and Popover tagged deprecated (left out), IconNext marked Experimental on its page, Link and PopoverNext tagged new (not a lifecycle status)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz",
+        "note": "lib/esm/components/index.js exports; Skeleton is a CSS class (Classes.SKELETON) offered by the package, kept; HTML elements page (H1-H6, Blockquote, Code and other thin wrappers on one page) left out; Portal, Overlay2, Resize sensor and HotkeysTarget (utilities), providers and hooks left out; datetime, select, table and labs are not listed packages"
+      },
+      {
+        "url": "https://blueprintjs.com/docs/#core/components/callout",
+        "note": "Alert pattern covered by Callout (inline message); Blueprint's Alert is a confirmation dialog"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://blueprintjs.com/docs/#blueprint/principles",
+        "note": "API Contract: strictly adheres to semver in its public APIs, listing what is public (root module JS APIs, component HTML structure, CSS styles); source packages/docs-app/src/principles.mdx at the pinned commit"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/palantir/blueprint/releases/tag/@blueprintjs/core@6.22.0",
+        "note": "GitHub release @blueprintjs/core@6.22.0 (2026-11-02) with notes; CHANGELOG.md points to the wiki"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/palantir/blueprint/blob/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/palantir/blueprint/discussions/8037",
+        "note": "maintainer RFC in GitHub Discussions: summary, motivation, proposal, risks and alternatives considered"
+      },
+      {
+        "url": "https://github.com/palantir/blueprint/discussions",
+        "note": "Ideas category holds this and a second maintainer RFC (8077); no ADR or RFC folder in the repository; no roadmap in the site navigation"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://blueprintjs.com/docs/#core/typography",
+        "note": "section Right-to-left (RTL) support: logical alignment props and the rtl class; source packages/core/src/docs/typography.mdx"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://blueprintjs.com/docs/#core/typography",
+        "note": "section Internationalization: components expose props for any strings; use the i18n library of your choice; no provider or bundle"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://blueprintjs.com/llms.txt",
+        "note": "404 on 2026-12-16 (also /docs/llms.txt); an llms.txt exists only in the repository root, not served"
+      },
+      {
+        "url": "https://github.com/palantir/blueprint/blob/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/AGENTS.md",
+        "note": "development guide for agents working on the repository (build, test, code style), not for users of the system"
+      },
+      {
+        "url": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88/",
+        "note": "no MCP server or skill in the repository or the @blueprintjs packages"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Documentation site read in the browser on 2026-12-16 and checked against page sources at the pinned commit."
+}

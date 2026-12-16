@@ -1,0 +1,437 @@
+{
+  "id": "bootstrap",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "derived",
+    "light": [
+      {
+        "fg": "--bs-body-color",
+        "bg": "--bs-body-bg",
+        "kind": "text",
+        "ratio": 15.42,
+        "apca": 102.4
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--bs-body-color",
+        "bg": "--bs-body-bg",
+        "kind": "text",
+        "ratio": 11.84,
+        "apca": -86
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+        "note": "dist/css/bootstrap.rtl.css: --bs-body-color on --bs-body-bg, light root and data-bs-theme dark blocks (derived pair, decision 43)"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "none",
+    "tool": null,
+    "evidence": [
+      {
+        "url": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2/.github/workflows",
+        "note": "workflows run bundle size, CodeQL, spelling, CSS, docs build, JS unit tests, link checking, lint and publishing; none runs an accessibility tool"
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2/package.json",
+        "note": "unit tests with vitest, CSS tests with jasmine, docs HTML validation; no axe, pa11y or similar declared"
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2/js/tests",
+        "note": "no accessibility assertions in the test folder"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://getbootstrap.com/docs/5.3/components/buttons/"
+      },
+      "checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://getbootstrap.com/docs/5.3/forms/checks-radios/"
+      },
+      "modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://getbootstrap.com/docs/5.3/components/modal/"
+      },
+      "tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://getbootstrap.com/docs/5.3/components/navs-tabs/"
+      },
+      "select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://getbootstrap.com/docs/5.3/forms/select/"
+      },
+      "tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://getbootstrap.com/docs/5.3/components/tooltips/"
+      },
+      "accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://getbootstrap.com/docs/5.3/components/accordion/"
+      },
+      "text-input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://getbootstrap.com/docs/5.3/forms/form-control/"
+      },
+      "table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://getbootstrap.com/docs/5.3/content/tables/"
+      },
+      "toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://getbootstrap.com/docs/5.3/components/toasts/"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://getbootstrap.com/docs/5.3/components/buttons/",
+        "note": "Button (aria-disabled, aria-pressed, focus), Checks and radios (role switch, accessible name), Modal (Accessibility section, aria-labelledby), Navs and tabs (Regarding accessibility, keyboard focus), Tooltip (keyboard and assistive technology users), Form control (aria-describedby for screen readers), Tables (caption for screen readers), Toasts (Accessibility section, aria-live)"
+      },
+      {
+        "url": "https://getbootstrap.com/docs/5.3/components/accordion/",
+        "note": "states the aria-expanded requirement for Accordion headers and points to the Collapse accessibility section"
+      },
+      {
+        "url": "https://getbootstrap.com/docs/5.3/forms/select/",
+        "note": "no keyboard, ARIA or screen-reader prose"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+        "note": "scss/_reboot.scss L34 and scss/mixins/_transition.scss L21: prefers-reduced-motion"
+      },
+      {
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+        "note": "scss/_root.scss L134: color-scheme dark under the dark colour mode"
+      },
+      {
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+        "note": "no forced-colors or -ms-high-contrast rule in scss or dist/css"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "css",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+        "note": "scss/_variables.scss and _variables-dark.scss: Sass variables written by hand, emitted as --bs-* custom properties by scss/_root.scss"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+        "note": "scss/_variables.scss L79 $blue-100 tint scales by hue (also --bs-blue)"
+      },
+      {
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+        "note": "scss/_variables.scss L301 $primary; --bs-body-color, --bs-emphasis-color, --bs-secondary-bg purpose names"
+      },
+      {
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+        "note": "scss/_variables.scss L819 $btn-padding-y and other per-component !default variables"
+      },
+      {
+        "url": "https://getbootstrap.com/docs/5.3/components/buttons/",
+        "note": "documented per-component CSS variables (--bs-btn-padding-x, --bs-btn-bg ...)"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://getbootstrap.com/docs/5.3/customize/color-modes/",
+        "note": "light and dark colour modes through data-bs-theme"
+      },
+      {
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+        "note": "scss/_root.scss: light and dark blocks only; no high-contrast mode, no density setting, no alternative brand themes shipped"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+        "note": "scss/_variables.scss: $spacers L411, $grid-breakpoints L484, $container-max-widths L503, $border-width L533, $border-radius L547, $box-shadow L559, $transition-base L582, $font-size-base L615, $input-height L929, $zindex-dropdown L1133"
+      },
+      {
+        "url": "https://getbootstrap.com/docs/5.3/customize/css-variables/",
+        "note": "root custom properties for colours, fonts, border width and radius"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+        "note": "Sass source compiled to CSS; no token generation step"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Alert",
+      "Badge",
+      "Breadcrumb",
+      "Button",
+      "Button group",
+      "Card",
+      "Carousel",
+      "Close button",
+      "Collapse",
+      "Dropdown",
+      "List group",
+      "Modal",
+      "Navbar",
+      "Nav",
+      "Offcanvas",
+      "Pagination",
+      "Placeholder",
+      "Popover",
+      "Progress",
+      "Scrollspy",
+      "Spinner",
+      "Toast",
+      "Tooltip",
+      "Form control",
+      "Select",
+      "Checks and radios",
+      "Range",
+      "Input group",
+      "Floating labels",
+      "Image",
+      "Table",
+      "Figure"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": null,
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": "Button group",
+      "Card": "Card",
+      "Carousel": "Carousel",
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": "Offcanvas",
+      "Dropdown menu": "Dropdown",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": "Image",
+      "Label": null,
+      "Link": null,
+      "List": "List group",
+      "Modal": "Modal",
+      "Navigation": "Nav",
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress",
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": null,
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": null,
+      "Skeleton": "Placeholder",
+      "Skip link": null,
+      "Slider": "Range",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": null,
+      "Text input": "Form control",
+      "Textarea": null,
+      "Toast": "Toast",
+      "Toggle": null,
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://getbootstrap.com/docs/5.3/components/accordion/",
+        "note": "sidebar of the 5.3 documentation: Components, Forms and Content pages; no lifecycle labels. Left out: overview, layout and validation pages, Reboot, Typography, the Layout section and Helpers and Utilities (Visually hidden, Stacks, Vertical rule are helpers)"
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/349bdb50b8ab6782248c1b296443087cd7222ead/site/data/sidebar.yml",
+        "note": "sidebar data at the commit of tag v5.3.9 (the pinned commit carries the 6.0 alpha docs)"
+      },
+      {
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+        "note": "scss and js/dist ship each counted component"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2/README.md#L156",
+        "note": "Versioning: maintained under the Semantic Versioning guidelines"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/twbs/bootstrap/releases/tag/v5.3.9",
+        "note": "GitHub release v5.3.9, marked latest"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2/.github/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2/.github/CONTRIBUTING.md#L141",
+        "note": "described way to propose: feature requests with a strong case for the idea; ask first before any significant pull request (L155)"
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/discussions",
+        "note": "categories Announcements, General, Ideas, Polls, Q&A, Show and tell, v6 Feedback; no RFC or decision category"
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2",
+        "note": "no ADR, RFC or decision folder in the pinned tree"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://getbootstrap.com/docs/5.3/getting-started/rtl/",
+        "note": "RTL page for 5.3; the package ships dist/css/bootstrap.rtl.css"
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2/site/src/content/docs/customize/rtl.mdx",
+        "note": "RTL page at the pinned commit"
+      }
+    ]
+  },
+  "E4": {
+    "status": "not_applicable",
+    "reason": "components ship no text of their own: every label, title and placeholder is markup the user writes",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+        "note": "dist/js/bootstrap.js adds no text of its own (Tooltip copies the user title into aria-label); CSS content values are empty or punctuation; every label is markup the user writes"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": false,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://getbootstrap.com/llms.txt",
+        "note": "served by the documentation site, seen 2026-12-16; it indexes the 6.0 documentation"
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2/site/src/content/docs/getting-started/ai.mdx#L25",
+        "note": "documents llms.txt and installing the skills for users"
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2/skills",
+        "note": "skills for users (install with Vite, npm, Parcel, webpack; components; colour system; migration from v4 and v5 to v6)"
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/tree/f9a7a8941e7c1c91b0cae8a0c906537c26086ae2",
+        "note": "no MCP server published; an agent instructions file at the root guides work on the repository and is not counted"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

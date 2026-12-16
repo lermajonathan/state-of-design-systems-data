@@ -1,0 +1,557 @@
+{
+  "id": "pance",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--pance-color-intent-primary-on-solid",
+        "bg": "--pance-color-intent-primary-solid",
+        "kind": "text",
+        "ratio": 5.35,
+        "apca": -81.6
+      },
+      {
+        "fg": "--pance-color-intent-secondary-on-solid",
+        "bg": "--pance-color-intent-secondary-solid",
+        "kind": "text",
+        "ratio": 7.57,
+        "apca": -91.1
+      },
+      {
+        "fg": "--pance-color-intent-success-on-solid",
+        "bg": "--pance-color-intent-success-solid",
+        "kind": "text",
+        "ratio": 5.48,
+        "apca": -82.2
+      },
+      {
+        "fg": "--pance-color-intent-info-on-solid",
+        "bg": "--pance-color-intent-info-solid",
+        "kind": "text",
+        "ratio": 5.93,
+        "apca": -84.3
+      },
+      {
+        "fg": "--pance-color-intent-warning-on-solid",
+        "bg": "--pance-color-intent-warning-solid",
+        "kind": "text",
+        "ratio": 5.02,
+        "apca": -79.5
+      },
+      {
+        "fg": "--pance-color-intent-help-on-solid",
+        "bg": "--pance-color-intent-help-solid",
+        "kind": "text",
+        "ratio": 5.69,
+        "apca": -82.8
+      },
+      {
+        "fg": "--pance-color-intent-danger-on-solid",
+        "bg": "--pance-color-intent-danger-solid",
+        "kind": "text",
+        "ratio": 4.69,
+        "apca": -76
+      },
+      {
+        "fg": "--pance-color-intent-contrast-on-solid",
+        "bg": "--pance-color-intent-contrast-solid",
+        "kind": "text",
+        "ratio": 17.85,
+        "apca": -106.8
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--pance-color-intent-primary-on-solid",
+        "bg": "--pance-color-intent-primary-solid",
+        "kind": "text",
+        "ratio": 5.35,
+        "apca": -81.6
+      },
+      {
+        "fg": "--pance-color-intent-secondary-on-solid",
+        "bg": "--pance-color-intent-secondary-solid",
+        "kind": "text",
+        "ratio": 7.57,
+        "apca": -91.1
+      },
+      {
+        "fg": "--pance-color-intent-success-on-solid",
+        "bg": "--pance-color-intent-success-solid",
+        "kind": "text",
+        "ratio": 5.48,
+        "apca": -82.2
+      },
+      {
+        "fg": "--pance-color-intent-info-on-solid",
+        "bg": "--pance-color-intent-info-solid",
+        "kind": "text",
+        "ratio": 5.93,
+        "apca": -84.3
+      },
+      {
+        "fg": "--pance-color-intent-warning-on-solid",
+        "bg": "--pance-color-intent-warning-solid",
+        "kind": "text",
+        "ratio": 5.02,
+        "apca": -79.5
+      },
+      {
+        "fg": "--pance-color-intent-help-on-solid",
+        "bg": "--pance-color-intent-help-solid",
+        "kind": "text",
+        "ratio": 5.69,
+        "apca": -82.8
+      },
+      {
+        "fg": "--pance-color-intent-danger-on-solid",
+        "bg": "--pance-color-intent-danger-solid",
+        "kind": "text",
+        "ratio": 4.69,
+        "apca": -76
+      },
+      {
+        "fg": "--pance-color-intent-contrast-on-solid",
+        "bg": "--pance-color-intent-contrast-solid",
+        "kind": "text",
+        "ratio": 17.06,
+        "apca": 101.4
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz",
+        "note": "dist/tailwind.css"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "axe-core (with Playwright)",
+    "evidence": [
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/.github/workflows/ci.yml#L56",
+        "note": "CI runs pnpm test:axe on the built docs site, in left-to-right and right-to-left, plus pnpm test:keyboard"
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tests/axe.mjs#L14",
+        "note": "loads axe-core and runs it on every page"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/docs/components/button.md"
+      },
+      "checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/docs/components/checkbox.md"
+      },
+      "modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/docs/components/modal.md"
+      },
+      "tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/docs/components/tabs.md"
+      },
+      "select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/docs/components/select.md"
+      },
+      "tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/docs/components/tooltip.md"
+      },
+      "accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/docs/components/accordion.md"
+      },
+      "text-input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/docs/components/input.md"
+      },
+      "table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/docs/components/data-table.md"
+      },
+      "toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/docs/components/toast.md"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://pance-ds.jonathanlerma.com/llms.txt",
+        "note": "the site links one documentation page per component (docs/components/*.md) and llms-full.txt with the same text (decision 88)"
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b/docs/components",
+        "note": "each sample page has an Accessibility section with component-specific keyboard, ARIA and screen-reader notes"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz",
+        "note": "dist/styles.css and dist/index.js: prefers-reduced-motion"
+      },
+      {
+        "url": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz",
+        "note": "dist/index.js: matchMedia (prefers-color-scheme: dark) for the system theme"
+      },
+      {
+        "url": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz",
+        "note": "no forced-colors or -ms-high-contrast rule in dist/styles.css, dist/tailwind.css or dist/index.js, nor in the repository src; no documented high-contrast mode"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "dtcg",
+    "evidence": [
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/primitives.json",
+        "note": "W3C DTCG format ($value, $type), with semantic.json and components.json"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/primitives.json",
+        "note": "raw scales by hue and step (color.aqua, color.slate ...), size, space"
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/semantic.json",
+        "note": "purpose names: color.bg, color.fg, color.intent, color.status, focus.ring"
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/components.json",
+        "note": "per-component tokens (button, input, modal, toast, data-table ...) published as --pance-* custom properties"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/semantic.json#L4",
+        "note": "dark values in $extensions pance.modes.dark; one theme in light and dark"
+      },
+      {
+        "url": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz",
+        "note": "no high-contrast token set, no density mode (sizes are per component), no second named theme"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/primitives.json",
+        "note": "color, fontFamily, fontWeight, fontSize, lineHeight, space, radius, size and container, duration and easing, breakpoint (L767), zIndex (L837)"
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/semantic.json",
+        "note": "shadow (L1191), motion (L1528), radius, typography"
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/tokens/components.json",
+        "note": "border-width (file-dropzone) and stroke-width tokens; only component-level border widths"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/scripts/build-tokens.mjs",
+        "note": "builds the CSS custom properties, the Tailwind theme, the TypeScript object and the flat JSON from tokens/*.json; CI fails when generated files are stale"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Alert",
+      "Avatar",
+      "AvatarGroup",
+      "Badge",
+      "BarChart",
+      "Breadcrumb",
+      "Button",
+      "ButtonGroup",
+      "Calendar",
+      "Card",
+      "Checkbox",
+      "CheckboxGroup",
+      "Combobox",
+      "ConfirmDialog",
+      "CountBadge",
+      "DataTable",
+      "DatePicker",
+      "DateRangePicker",
+      "Delta",
+      "DivergingBarChart",
+      "Divider",
+      "DonutChart",
+      "Drawer",
+      "DropdownMenu",
+      "EmptyState",
+      "Field",
+      "FileDropzone",
+      "Heatmap",
+      "IconButton",
+      "InlineEdit",
+      "Input",
+      "InputGroup",
+      "LineChart",
+      "Link",
+      "Meter",
+      "MetricCard",
+      "Modal",
+      "NavMenu",
+      "NotificationCenter",
+      "Pagination",
+      "Panel",
+      "PinInput",
+      "Popover",
+      "Progress",
+      "RadioCard",
+      "RadioGroup",
+      "RangeCalendar",
+      "RangeSlider",
+      "RankedBarChart",
+      "ScatterChart",
+      "SegmentedControl",
+      "Select",
+      "Skeleton",
+      "Sparkline",
+      "Spinner",
+      "SplitButton",
+      "Steps",
+      "SwitchRow",
+      "Tabs",
+      "TagInput",
+      "Textarea",
+      "ThemeToggle",
+      "Toast",
+      "Toggle",
+      "ToggleButton",
+      "Tooltip"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": "ButtonGroup",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Combobox",
+      "Date input": null,
+      "Datepicker": "DatePicker",
+      "Drawer": "Drawer",
+      "Dropdown menu": "DropdownMenu",
+      "Empty state": "EmptyState",
+      "Fieldset": null,
+      "File": null,
+      "File upload": "FileDropzone",
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": "Link",
+      "List": null,
+      "Modal": "Modal",
+      "Navigation": "NavMenu",
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress",
+      "Progress indicator": "Steps",
+      "Quote": null,
+      "Radio button": "RadioGroup",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": "SegmentedControl",
+      "Select": "Select",
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": "DataTable",
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": "Textarea",
+      "Toast": "Toast",
+      "Toggle": "Toggle",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://pance-ds.jonathanlerma.com/llms.txt",
+        "note": "component list by group with one page each; no lifecycle labels"
+      },
+      {
+        "url": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz",
+        "note": "exports in dist/types/components; no @experimental marker; NumberField and TimeField are Unreleased in CHANGELOG and not in 1.6.0; TabPanel, ToastStack and Radio are sub-parts; ThemeProvider and PanceProvider are providers"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/docs/deprecation.md#L16",
+        "note": "What counts as breaking: table of breaking (major) and not breaking (minor or patch) changes"
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/CONTRIBUTING.md#L70",
+        "note": "follows Semantic Versioning"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/CHANGELOG.md#L11",
+        "note": "entry for 1.6.0, the captured version"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b/docs/decisions",
+        "note": "DDR-DS register: 24 records with status, decision and consequences; six with a Context section"
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/GOVERNANCE.md#L19",
+        "note": "proposal process; approved changes get a decision record"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://pance-ds.jonathanlerma.com/en/rtl",
+        "note": "Right to left page under Foundations; site direction switch"
+      },
+      {
+        "url": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz",
+        "note": "logical properties in dist/styles.css"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/packages/react/README.md#L54",
+        "note": "Translate the built-in strings: PanceProvider labels set the strings of all components at once"
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/blob/300b4b0f7fb73762b198567a143ef1714698980b/docs/components.md#L231",
+        "note": "Built-in strings section; labels.locale for dates"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": true,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://pance-ds.jonathanlerma.com/llms.txt",
+        "note": "served by the site, with llms-full.txt"
+      },
+      {
+        "url": "https://registry.npmjs.org/@pance/mcp/-/mcp-1.6.0.tgz",
+        "note": "read-only MCP server published by the system (@pance/mcp)"
+      },
+      {
+        "url": "https://github.com/lermajonathan/pance-ds/tree/300b4b0f7fb73762b198567a143ef1714698980b/skills/pance",
+        "note": "agent skill for people building with Pance; also shipped in @pance/mcp dist/skills"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

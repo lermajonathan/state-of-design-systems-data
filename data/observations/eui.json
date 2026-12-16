@@ -1,0 +1,763 @@
+{
+  "id": "eui",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "euiColorTextParagraph",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 8.16,
+        "apca": 82.7
+      },
+      {
+        "fg": "euiColorTextParagraph",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 9.26,
+        "apca": 91.3
+      },
+      {
+        "fg": "euiColorTextHeading",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 15.09,
+        "apca": 95.4
+      },
+      {
+        "fg": "euiColorTextHeading",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 17.12,
+        "apca": 104
+      },
+      {
+        "fg": "euiColorTextSubdued",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 5.36,
+        "apca": 71.8
+      },
+      {
+        "fg": "euiColorTextSubdued",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 6.08,
+        "apca": 80.4
+      },
+      {
+        "fg": "euiColorTextPrimary",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 6.4,
+        "apca": 75.9
+      },
+      {
+        "fg": "euiColorTextPrimary",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 7.25,
+        "apca": 84.5
+      },
+      {
+        "fg": "euiColorTextAccent",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 6.66,
+        "apca": 75.9
+      },
+      {
+        "fg": "euiColorTextAccent",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 7.55,
+        "apca": 84.5
+      },
+      {
+        "fg": "euiColorTextSuccess",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 5.25,
+        "apca": 70.7
+      },
+      {
+        "fg": "euiColorTextSuccess",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 5.95,
+        "apca": 79.3
+      },
+      {
+        "fg": "euiColorTextWarning",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 7.2,
+        "apca": 79.5
+      },
+      {
+        "fg": "euiColorTextWarning",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 8.17,
+        "apca": 88.1
+      },
+      {
+        "fg": "euiColorTextDanger",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 6.64,
+        "apca": 75.7
+      },
+      {
+        "fg": "euiColorTextDanger",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 7.53,
+        "apca": 84.3
+      },
+      {
+        "fg": "euiLinkColor",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 4.77,
+        "apca": 67.5
+      },
+      {
+        "fg": "euiLinkColor",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 5.41,
+        "apca": 76.1
+      }
+    ],
+    "dark": [
+      {
+        "fg": "euiColorTextParagraph",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 10.45,
+        "apca": -68.1
+      },
+      {
+        "fg": "euiColorTextParagraph",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 9.4,
+        "apca": -67
+      },
+      {
+        "fg": "euiColorTextHeading",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 15.49,
+        "apca": -92.3
+      },
+      {
+        "fg": "euiColorTextHeading",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 13.93,
+        "apca": -91.2
+      },
+      {
+        "fg": "euiColorTextSubdued",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 7.9,
+        "apca": -54.1
+      },
+      {
+        "fg": "euiColorTextSubdued",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 7.11,
+        "apca": -53
+      },
+      {
+        "fg": "euiColorTextPrimary",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 7.36,
+        "apca": -51.1
+      },
+      {
+        "fg": "euiColorTextPrimary",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 6.62,
+        "apca": -50.1
+      },
+      {
+        "fg": "euiColorTextAccent",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 6.88,
+        "apca": -48.5
+      },
+      {
+        "fg": "euiColorTextAccent",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 6.19,
+        "apca": -47.4
+      },
+      {
+        "fg": "euiColorTextSuccess",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 8.34,
+        "apca": -57.2
+      },
+      {
+        "fg": "euiColorTextSuccess",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 7.5,
+        "apca": -56.1
+      },
+      {
+        "fg": "euiColorTextWarning",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 13.86,
+        "apca": -84.9
+      },
+      {
+        "fg": "euiColorTextWarning",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 12.46,
+        "apca": -83.8
+      },
+      {
+        "fg": "euiColorTextDanger",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 6.83,
+        "apca": -48.3
+      },
+      {
+        "fg": "euiColorTextDanger",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 6.14,
+        "apca": -47.2
+      },
+      {
+        "fg": "euiLinkColor",
+        "bg": "euiPageBackgroundColor",
+        "kind": "text",
+        "ratio": 7.36,
+        "apca": -51.1
+      },
+      {
+        "fg": "euiLinkColor",
+        "bg": "euiColorBackgroundBasePlain",
+        "kind": "text",
+        "ratio": 6.62,
+        "apca": -50.1
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@elastic/eui-theme-borealis/-/eui-theme-borealis-8.2.0.tgz",
+        "note": "lib/eui_theme_borealis_light.json and _dark.json read as text: text colours declared by name (euiColorTextParagraph, Heading, Subdued, Primary, Accent, Success, Warning, Danger, euiLinkColor) on euiPageBackgroundColor and euiColorBackgroundBasePlain; 18 pairs per mode, all at or above 4.5:1 (lowest 4.77 light, 6.14 dark); three pairs recomputed by hand"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "cypress-axe",
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/.buildkite/pipelines/pipeline_pull_request_test.yml#L71-L73",
+        "note": "pull request pipeline step Cypress accessibility (a11y) tests, TEST_TYPE cypress:a11y"
+      },
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/.buildkite/scripts/pipelines/pipeline_test.sh#L101-L103",
+        "note": "cypress:a11y runs the test-cypress-a11y script"
+      },
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui/scripts/test-cypress.js#L45",
+        "note": "a11y run selects ./src/**/*.a11y.tsx (47 spec files, for example accordion.a11y.tsx)"
+      },
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui/cypress/support/component.tsx#L17",
+        "note": "support file imports cypress-axe"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://eui.elastic.co/docs/components/navigation/buttons/button/"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://eui.elastic.co/docs/components/forms/selection/checkbox-and-checkbox-group/"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://eui.elastic.co/docs/containers/modal/"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://eui.elastic.co/docs/components/containers/tabs/"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://eui.elastic.co/docs/components/forms/selection/basic-select/"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://eui.elastic.co/docs/components/display/tooltip/"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://eui.elastic.co/docs/components/containers/accordion/"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://eui.elastic.co/docs/components/forms/text/"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://eui.elastic.co/docs/components/tables/basic/"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://eui.elastic.co/docs/components/display/toast/"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://eui.elastic.co/docs/components/navigation/buttons/button/",
+        "note": "Accessibility callout: icon-only buttons need an aria-label; tooltip and double announcement advice"
+      },
+      {
+        "url": "https://eui.elastic.co/docs/containers/modal/",
+        "note": "Accessibility requirement (aria-labelledby) and a Focus management section"
+      },
+      {
+        "url": "https://eui.elastic.co/docs/components/display/tooltip/",
+        "note": "Accessibility requirements (focusable anchors, keyboard) and Screen reader output sections"
+      },
+      {
+        "url": "https://eui.elastic.co/docs/components/containers/accordion/",
+        "note": "Accessibility requirement: the trigger must stay a focusable button"
+      },
+      {
+        "url": "https://eui.elastic.co/docs/components/tables/basic/",
+        "note": "Table sample read as Basic table (EuiBasicTable, the main table component); Accessibility section on action names and descriptions"
+      },
+      {
+        "url": "https://eui.elastic.co/docs/components/forms/selection/checkbox-and-checkbox-group/",
+        "note": "only the label sentence for screen readers, repeated unchanged on the Radio and Switch pages: not counted"
+      },
+      {
+        "url": "https://eui.elastic.co/docs/components/forms/text/",
+        "note": "Text input and Select pages carry only the shared EuiFormRow tip, repeated across form pages: not counted"
+      },
+      {
+        "url": "https://eui.elastic.co/docs/components/display/toast/",
+        "note": "Toast and Tabs: accessibility only in props tables (role prop of the toast list, tabs id for panel association): not counted; page sources under packages/website/docs/components at the pinned commit match"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui-theme-common/src/global_styling/mixins/_helpers.scss#L114",
+        "note": "prefers-reduced-motion: reduce (also in the Emotion helpers and flyout styles)"
+      },
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui/src/components/provider/system_defaults/system_defaults_provider.tsx#L21",
+        "note": "prefers-color-scheme: dark read for the system colour mode"
+      },
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui/src/components/provider/system_defaults/system_defaults_provider.tsx#L29",
+        "note": "forced-colors: active read to switch on high contrast mode; documented highContrastMode prop on the provider"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui-theme-borealis/src/variables",
+        "note": "typed TypeScript theme objects (colours, size, typography, borders, shadows, animation, levels, breakpoints) that Emotion turns into styles at run time; Sass partials beside them"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui-theme-borealis/src/variables/colors/_primitive_colors.ts",
+        "note": "primitive palette by hue and step"
+      },
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui-theme-borealis/src/variables/colors/_semantic_colors.ts",
+        "note": "purpose-named colours (text, background, border by role)"
+      },
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui-theme-borealis/src/variables/_components.ts#L25",
+        "note": "public per-component theme values (badgeBackground, buttonGroupBorderColor and others); Sass $euiFormControlHeight !default"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": true,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/website/docs/getting-started/theming/high-contrast-mode.mdx",
+        "note": "documented high contrast mode (highContrastMode on EuiProvider, with high contrast colour sets such as _colors_vis_hcm.ts); site header has a high contrast toggle"
+      },
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/website/docs/getting-started/theming/color-mode.mdx",
+        "note": "light and dark colour modes"
+      },
+      {
+        "url": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui-theme-borealis",
+        "note": "one shipped theme (Borealis); compressed is a per-component prop, no interface-wide density mode"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui-theme-borealis/src/variables",
+        "note": "_colors (light, dark), _typography.ts, _size.ts (size scale used for spacing), _borders.ts (width and radius), _shadows.ts, _animation.ts (durations and easings), _levels.ts (z-index), _breakpoint.ts"
+      },
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui-theme-common/src/global_styling/variables/_form.scss#L2-L3",
+        "note": "sizing: $euiFormMaxWidth and $euiFormControlHeight"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui-theme-borealis/src/variables",
+        "note": "run-time theme objects; the lib JSON files are static copies of the Sass values made by scripts/copy-json-files.js, not a source that generates the styles"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Flex grid",
+      "Flex group",
+      "Flex item",
+      "Header",
+      "Horizontal rule",
+      "Page header",
+      "Page components",
+      "Spacer",
+      "Accordion",
+      "Bottom bar",
+      "Card",
+      "Flyout",
+      "Modal",
+      "Panel",
+      "Popover",
+      "Resizable container",
+      "Tabs",
+      "Breadcrumbs",
+      "Button",
+      "Button group",
+      "Filter group",
+      "Key pad menu",
+      "Split button",
+      "Collapsible nav",
+      "Context menu",
+      "Facet",
+      "Link",
+      "Pagination",
+      "Side nav",
+      "Steps",
+      "Tree view",
+      "Aspect ratio",
+      "Avatar",
+      "Badge",
+      "Banner",
+      "Beacon",
+      "Callout",
+      "Code",
+      "Comment list",
+      "Description list",
+      "Drag and drop",
+      "Empty prompt",
+      "Health",
+      "Icon",
+      "Illustration",
+      "Image",
+      "List group",
+      "Loading",
+      "Progress",
+      "Skeleton",
+      "Stat",
+      "Text",
+      "Timeline",
+      "Title",
+      "Toast",
+      "Tooltip",
+      "Tour",
+      "Auto refresh",
+      "Date picker",
+      "Date picker range",
+      "Super date picker",
+      "Form control layout",
+      "Described form group",
+      "Form control button",
+      "Form label",
+      "Form prepend",
+      "Form append",
+      "Form row",
+      "Field number",
+      "Range",
+      "Dual range",
+      "Color picker",
+      "File picker",
+      "Color palette picker",
+      "Expression",
+      "Search bar",
+      "Field search",
+      "Select",
+      "Checkbox",
+      "Checkbox group",
+      "Combo box",
+      "Radio",
+      "Radio group",
+      "Selectable",
+      "Super select",
+      "Switch",
+      "Field text",
+      "Text area",
+      "Inline edit",
+      "Field password",
+      "Data grid",
+      "Basic table",
+      "In-memory table",
+      "Table",
+      "Page template",
+      "Selectable template sitewide",
+      "Markdown editor",
+      "Markdown format"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Callout",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": "Button group",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": "Color picker",
+      "Combobox": "Combo box",
+      "Date input": null,
+      "Datepicker": "Date picker",
+      "Drawer": "Flyout",
+      "Dropdown menu": "Context menu",
+      "Empty state": "Empty prompt",
+      "Fieldset": null,
+      "File": null,
+      "File upload": "File picker",
+      "Footer": null,
+      "Form": null,
+      "Header": "Header",
+      "Heading": "Title",
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": "Image",
+      "Label": "Form label",
+      "Link": "Link",
+      "List": "List group",
+      "Modal": "Modal",
+      "Navigation": "Side nav",
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress",
+      "Progress indicator": "Steps",
+      "Quote": null,
+      "Radio button": "Radio",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": "Search bar",
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": "Horizontal rule",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Range",
+      "Spinner": "Loading",
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": null,
+      "Textarea": "Text area",
+      "Toast": "Toast",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree view",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://eui.elastic.co/docs/components/",
+        "note": "Components navigation of the documentation site read 2026-12-16 (Layout, Containers, Navigation, Display, Forms, Data grid, Tables, Templates, Editors and syntax); page sources and keywords under packages/website/docs/components at the pinned commit"
+      },
+      {
+        "url": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz",
+        "note": "components named by page title or main export; no page carries a beta or deprecated status (Beta badges mark sub-features only); overview, guideline, usage, validation and data grid feature pages are not components; the Utilities section (screen reader only, skip link, portal, focus trap, provider and others) is filed by the site as utilities, not components"
+      },
+      {
+        "url": "https://eui.elastic.co/docs/components/display/banner/",
+        "note": "Banner is a product-level announcement, kept unmapped: it is not a hero; the Alert pattern is covered by Callout"
+      }
+    ]
+  },
+  "D1": {
+    "status": "measured",
+    "licence_class": "custom",
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/LICENSE.txt",
+        "note": "dual licence: Elastic License 2.0 or Server Side Public License v1 (some files under other licences per their headers); neither is an OSI open licence; package.json licence field SEE LICENSE IN LICENSE.txt"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/README.md#L25-L27",
+        "note": "FAQ What is the versioning, release, and upgrade strategy: semver; API changes to prop names or component functionality are breaking, CSS selector and style renames are not tracked as such"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/eui/changelogs/CHANGELOG_2026.md#L1",
+        "note": "entry for v123.4.0 at the top of the 2026 changelog"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/wiki/contributing-to-eui",
+        "note": "contributing guide (CONTRIBUTING.md points to this wiki folder)"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/discussions/categories/design-decision",
+        "note": "Design Decision category of GitHub Discussions, read 2026-12-16"
+      },
+      {
+        "url": "https://github.com/elastic/eui/discussions/9544",
+        "note": "maintainer post with a problem section giving the rationale and the intended direction (flyout masks to modals), with open questions"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz",
+        "note": "es/components: logical properties (padding-inline and others) in 46 style files, and a [dir='rtl'] rule in toast.styles.js"
+      },
+      {
+        "url": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/website/docs",
+        "note": "no page or section on right-to-left support in the documentation sources or the site sitemap; the RTL hits are React Testing Library"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://github.com/elastic/eui/blob/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/packages/website/docs/utilities/i18n.mdx",
+        "note": "I18n page: translations for the built-in strings of all components provided globally through EuiContext mapping, with a generated list of tokens"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://eui.elastic.co/llms.txt",
+        "note": "Page Not Found on 2026-12-16"
+      },
+      {
+        "url": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b/",
+        "note": "AGENTS.md and an instructions file named after a model vendor at the root are contributor guides for work on the repository, not for users; no MCP server or skill in the repository or on npm"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Documentation site read in the browser on 2026-12-16 (it serves v124.1.0) and checked against page sources at the pinned commit."
+}

@@ -1,0 +1,563 @@
+{
+  "id": "wonder-blocks",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--wb-semanticColor-core-foreground-neutral-strong",
+        "bg": "--wb-semanticColor-core-background-base-default",
+        "kind": "text",
+        "ratio": 15.51,
+        "apca": 102.5
+      },
+      {
+        "fg": "--wb-semanticColor-core-foreground-neutral-strong",
+        "bg": "--wb-semanticColor-core-background-base-subtle",
+        "kind": "text",
+        "ratio": 14.6,
+        "apca": 98.2
+      },
+      {
+        "fg": "--wb-semanticColor-core-foreground-neutral-default",
+        "bg": "--wb-semanticColor-core-background-base-default",
+        "kind": "text",
+        "ratio": 6.19,
+        "apca": 80.9
+      },
+      {
+        "fg": "--wb-semanticColor-core-foreground-neutral-default",
+        "bg": "--wb-semanticColor-core-background-base-subtle",
+        "kind": "text",
+        "ratio": 5.82,
+        "apca": 76.7
+      },
+      {
+        "fg": "--wb-semanticColor-core-foreground-instructive-default",
+        "bg": "--wb-semanticColor-core-background-base-default",
+        "kind": "text",
+        "ratio": 5.02,
+        "apca": 73.9
+      },
+      {
+        "fg": "--wb-semanticColor-core-foreground-instructive-default",
+        "bg": "--wb-semanticColor-core-background-base-subtle",
+        "kind": "text",
+        "ratio": 4.72,
+        "apca": 69.6
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--wb-semanticColor-core-foreground-neutral-strong",
+        "bg": "--wb-semanticColor-core-background-base-default",
+        "kind": "text",
+        "ratio": 12.93,
+        "apca": -93.1
+      },
+      {
+        "fg": "--wb-semanticColor-core-foreground-neutral-strong",
+        "bg": "--wb-semanticColor-core-background-base-subtle",
+        "kind": "text",
+        "ratio": 15.45,
+        "apca": -95.2
+      },
+      {
+        "fg": "--wb-semanticColor-core-foreground-neutral-default",
+        "bg": "--wb-semanticColor-core-background-base-default",
+        "kind": "text",
+        "ratio": 9.34,
+        "apca": -72.1
+      },
+      {
+        "fg": "--wb-semanticColor-core-foreground-neutral-default",
+        "bg": "--wb-semanticColor-core-background-base-subtle",
+        "kind": "text",
+        "ratio": 11.16,
+        "apca": -74.2
+      },
+      {
+        "fg": "--wb-semanticColor-core-foreground-instructive-default",
+        "bg": "--wb-semanticColor-core-background-base-default",
+        "kind": "text",
+        "ratio": 4.52,
+        "apca": -38
+      },
+      {
+        "fg": "--wb-semanticColor-core-foreground-instructive-default",
+        "bg": "--wb-semanticColor-core-background-base-subtle",
+        "kind": "text",
+        "ratio": 5.4,
+        "apca": -40.2
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz",
+        "note": "colours read from the companion tokens package @khanacademy/wonder-blocks-tokens@18.1.0, dist/css/vars.css, as text; default and syl-dark themes; core foreground neutral strong, neutral default and instructive default on core background base default (page) and base subtle (surface); no inverse pairs"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "@storybook/addon-a11y",
+    "evidence": [
+      {
+        "url": "https://github.com/Khan/wonder-blocks/blob/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/.github/workflows/chromatic-pr.yml#L75",
+        "note": "storybook_tests job runs pnpm test:storybook:ci once per theme (default, thunderblocks, syl-dark)"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/blob/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/package.json#L39",
+        "note": "test:storybook:ci runs vitest on the storybook project"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/blob/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/.storybook/vitest.setup.ts#L3",
+        "note": "applies the a11y addon annotations to every story test"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/blob/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/.storybook/preview.tsx#L100",
+        "note": "a11y test set to error: violations fail the tests in CI"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-button-guides-accessibility--docs"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-form-checkbox-accessibility--docs"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-modal-overview--docs"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-tabs-responsivetabs-subcomponents-tabs-accessibility--docs"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-dropdown-singleselect-accessibility--docs"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-tooltip-tooltip--docs"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-accordion-accessibility--docs"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-form-textfield--docs"
+      },
+      "Table": {
+        "shipped": false
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/__docs__",
+        "note": "page sources read at the pinned commit; the TextField page was also read live on 2026-12-16"
+      },
+      {
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-button-guides-accessibility--docs",
+        "note": "aria-label needed with the spinner; aria-disabled keeps the button focusable and in the tab order"
+      },
+      {
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-modal-overview--docs",
+        "note": "focus trap and restoration, Escape closes, initial and closing focus targets; a launcher must stay mounted to return keyboard focus"
+      },
+      {
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-dropdown-singleselect-accessibility--docs",
+        "note": "SingleSelect, the select of the system: label association, aria-labelledby and aria-label for screen readers"
+      },
+      {
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-tooltip-tooltip--docs",
+        "note": "anchor focusability, tooltip shown on focus, aria-describedby applied"
+      },
+      {
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-form-textfield--docs",
+        "note": "TextField: how to give the field a label (LabeledField, label, aria-label, aria-labelledby); aria-invalid; aria-disabled stays focusable for screen readers"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages",
+        "note": "no table component and no toast component in the wonder-blocks packages; Banner is not Toast"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": false,
+    "color_scheme": false,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages",
+        "note": "library source at the pinned commit: prefers-reduced-motion appears only in prop comments asking the app to turn animation off; no media query, no color-scheme, no forced-colors or -ms-high-contrast"
+      },
+      {
+        "url": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz",
+        "note": "same search in wonder-blocks-button 11.7.13 and wonder-blocks-tokens 18.1.0: none"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages/wonder-blocks-tokens/src/theme",
+        "note": "typed theme objects (default, syl-dark, thunderblocks; primitive and semantic files)"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/blob/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages/wonder-blocks-tokens/package.json#L30",
+        "note": "build:css runs src/build/generate-css-variables.ts to write dist/css/vars.css"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages/wonder-blocks-tokens/src/theme/primitive",
+        "note": "primitive border, font and sizing scales; primitive colours by hue"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/blob/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages/wonder-blocks-tokens/src/theme/semantic/semantic-color.ts",
+        "note": "semanticColor (core foreground and background, action, input...)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz",
+        "note": "dist/css/vars.css of wonder-blocks-button publishes --wb-c-button-* custom properties (height, radius, border width, font size)"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages/wonder-blocks-tokens/src/theme",
+        "note": "default, syl-dark (dark) and thunderblocks: one extra named theme, not two; no high-contrast or density theme"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": false,
+      "z_index": false,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages/wonder-blocks-tokens/src",
+        "note": "semanticColor and color, font, sizing and spacing, border radius and width, boxShadow, breakpoint media queries; no motion or z-index tokens"
+      },
+      {
+        "url": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz",
+        "note": "button control heights published as --wb-c-button-root-sizing-height-*"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/Khan/wonder-blocks/blob/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages/wonder-blocks-tokens/src/build/generate-css-variables.ts",
+        "note": "CSS custom properties generated from the typed theme objects"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Badge",
+      "DueBadge",
+      "GemBadge",
+      "NeutralBadge",
+      "StatusBadge",
+      "StreakBadge",
+      "Banner",
+      "BirthdayPicker",
+      "Breadcrumbs",
+      "ActivityButton",
+      "Button",
+      "Card",
+      "CompactCell",
+      "DetailCell",
+      "Clickable",
+      "View",
+      "DatePicker",
+      "ActionMenu",
+      "Combobox",
+      "Listbox",
+      "MultiSelect",
+      "SingleSelect",
+      "ExclusiveCategoryFilter",
+      "Floating",
+      "Checkbox",
+      "CheckboxGroup",
+      "RadioGroup",
+      "TextArea",
+      "TextField",
+      "Icon",
+      "PhosphorIcon",
+      "ActivityIconButton",
+      "ConversationIconButton",
+      "IconButton",
+      "NodeIconButton",
+      "LabeledField",
+      "ScrollableView",
+      "Link",
+      "ModalLauncher",
+      "OnePaneDialog",
+      "FlexibleDialog",
+      "ModalDialog",
+      "DrawerLauncher",
+      "DrawerDialog",
+      "Popover",
+      "CircularSpinner",
+      "SearchField",
+      "Switch",
+      "ResponsiveTabs",
+      "Tabs",
+      "TabsDropdown",
+      "ResponsiveNavigationTabs",
+      "NavigationTabs",
+      "NavigationTabsDropdown",
+      "Toolbar",
+      "Tooltip",
+      "BodyText",
+      "Heading",
+      "BodyMonospace"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Banner",
+      "Avatar": null,
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": null,
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Combobox",
+      "Date input": null,
+      "Datepicker": "DatePicker",
+      "Drawer": null,
+      "Dropdown menu": "ActionMenu",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": "Heading",
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": null,
+      "Label": null,
+      "Link": "Link",
+      "List": null,
+      "Modal": "ModalDialog",
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": "Popover",
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": "RadioGroup",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": "SearchField",
+      "Segmented control": null,
+      "Select": "SingleSelect",
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": "CircularSpinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": "Tabs",
+      "Text input": "TextField",
+      "Textarea": "TextArea",
+      "Toast": null,
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://khan.github.io/wonder-blocks/index.json",
+        "note": "Storybook index of the documentation site (Packages section), read 2026-12-16; page titles and their source files"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/__docs__",
+        "note": "page sources at the pinned commit: LabeledTextField, Strut, Spring and MediaLayout carry the deprecated tag and are left out; no page carries an experimental, beta or labs tag"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/__docs__/wonder-blocks-modal",
+        "note": "ModalHeader, ModalFooter and ModalPanel are sub-parts of a dialog; ModalDialog kept as the dialog container with its own page; likewise AccordionSection, ActionItem, OptionItem, CustomOpener, Choice, NavigationTabItem, PopoverContent, PopoverContentCore and TooltipContent are sub-parts"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages",
+        "note": "left out: hooks and utilities (Timing, Data, Core addStyle, Id, InitialFallback, Server, Styles, Tokens, Icon utilities, ClickableBehavior, the Announcer function), providers (WonderBlocksConfigProvider, ThemeSwitcher), the internal Radio, icon assets (GemIcon, StreakIcon)"
+      },
+      {
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-toolbar--docs",
+        "note": "Toolbar is a container header with a title and left and right content, not a group of buttons: Button group left uncovered"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages/wonder-blocks-dropdown",
+        "note": "SingleSelect, ActionMenu, CircularSpinner, DrawerLauncher, LabeledField and NavigationTabs do the jobs of Select, Dropdown menu, Spinner, Drawer, Label and Navigation but their names are not registered aliases"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": false,
+    "evidence": [
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9",
+        "note": "repository root: README, no versioning or releases page; the agent instructions file at the root repeats the coding-standards table below"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/blob/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/.github/instructions/frontend-rules.instructions.md#L250",
+        "note": "semver table (major = breaking) inside coding standards for people working on the repository, with how to write changesets; contributor guidance, not a policy for users"
+      },
+      {
+        "url": "https://khan.github.io/wonder-blocks/index.json",
+        "note": "documentation site: no versioning or releases page"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/Khan/wonder-blocks/blob/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages/wonder-blocks-button/CHANGELOG.md#L3",
+        "note": "entry for 11.7.13"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/Khan/wonder-blocks/blob/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages/eslint-plugin-wonder-blocks/CONTRIBUTING.md",
+        "note": "contributing guide for the lint plugin package"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/blob/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/README.md#L38",
+        "note": "Contributing section: external contributions not accepted for now; points to internal documentation"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "none",
+    "evidence": [
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9",
+        "note": "no ADR, RFC, decision, proposal or roadmap folder or file at the pinned commit"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/discussions",
+        "note": "404 on 2026-12-16: Discussions not enabled"
+      },
+      {
+        "url": "https://khan.github.io/wonder-blocks/index.json",
+        "note": "site navigation: no roadmap, RFC or decision page; the contributing section describes no proposal process"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-icon-phosphoricon-rtl-mirroring--docs",
+        "note": "RTL Mirroring page: which icons mirror in right-to-left content, that layout mirrors through logical CSS, and the mirrorInRtl override"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://khan.github.io/wonder-blocks/?path=/docs/packages-config-wonderblocksconfigprovider--docs",
+        "note": "read live 2026-12-16: the provider gives all components translated built-in strings and the locale through one i18n prop; default English otherwise"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/blob/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/packages/wonder-blocks-config/src/strings.ts",
+        "note": "strings of several components (icon alt texts, breadcrumbs, date picker, listbox, tabs...)"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://khan.github.io/wonder-blocks/llms.txt",
+        "note": "404"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/blob/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/README.md#L36",
+        "note": "Storybook MCP only by cloning the repository and running Storybook locally; no MCP server published"
+      },
+      {
+        "url": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9/.agents/skills/wonder-blocks",
+        "note": "agent skill for building interfaces with the system in a codebase that uses it (users of the system); the other skills folders guide work on the repository"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}
