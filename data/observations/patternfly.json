@@ -1930,24 +1930,32 @@
         "url": "https://www.patternfly.org/components/forms/text-input"
       },
       "Table": {
-        "shipped": true,
-        "guidance": true,
-        "url": "https://www.patternfly.org/components/table"
+        "shipped": false
       },
       "Toast": {
-        "shipped": true,
-        "guidance": true,
-        "url": "https://www.patternfly.org/components/alert/accessibility"
+        "shipped": false
       }
     },
     "evidence": [
       {
-        "url": "https://www.patternfly.org/components/overview",
-        "note": "Accessibility tab per component; Select and Text input have none and their React and design pages only carry props tables"
+        "url": "https://www.patternfly.org/components/button/accessibility",
+        "note": "live Accessibility tab: keyboard, accessible name, testing checklist"
       },
       {
-        "url": "https://www.patternfly.org/components/table",
-        "note": "no Accessibility tab; prose on keyboard and screen-reader access to truncated cells and on aria-level in tree tables"
+        "url": "https://github.com/patternfly/patternfly-org/blob/b4be610ba336d336a2e502740b95e46cdcdf7935/packages/documentation-site/patternfly-docs/content/components/accessibility",
+        "note": "accessibility tabs exist for button, checkbox, modal, tabs, tooltip and accordion, not for select or text input"
+      },
+      {
+        "url": "https://www.patternfly.org/components/menus/select",
+        "note": "live page: tabs React, CSS variables, React templates, Design guidelines; no accessibility prose"
+      },
+      {
+        "url": "https://github.com/patternfly/patternfly-org/blob/b4be610ba336d336a2e502740b95e46cdcdf7935/packages/documentation-site/patternfly-docs/content/components/text-input/text-input.md",
+        "note": "design guidelines with no accessibility prose; react example page likewise"
+      },
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-core/src/components",
+        "note": "Table lives in @patternfly/react-table, outside the listed packages; no Toast component (toast alerts are an Alert group mode)"
       }
     ]
   },
@@ -1981,6 +1989,10 @@
       {
         "url": "https://registry.npmjs.org/@patternfly/patternfly",
         "note": "generated stylesheet package"
+      },
+      {
+        "url": "https://github.com/patternfly/design-tokens/blob/main/README.md",
+        "note": "token JSON (type/value) exported from Figma into packages/module/tokens and built with Style Dictionary (packages/module/build.js)"
       }
     ]
   },
@@ -2068,46 +2080,37 @@
       "Brand",
       "Breadcrumb",
       "Button",
+      "Calendar month",
       "Card",
+      "Checkbox",
       "Clipboard copy",
       "Code block",
-      "Code editor",
       "Content",
       "Data list",
-      "Calendar month",
       "Date picker",
-      "Time picker",
       "Description list",
       "Divider",
-      "Drag and drop",
       "Drawer",
+      "Dropdown",
       "Dual list selector",
       "Empty state",
       "Expandable section",
-      "Multiple file upload",
       "File upload",
-      "Checkbox",
       "Form",
-      "Form control",
       "Form select",
-      "Radio",
-      "Text area",
-      "Text input",
       "Helper text",
       "Hint",
       "Icon",
-      "Inline edit",
       "Input group",
       "Jump links",
       "Label",
       "List",
       "Login page",
       "Masthead",
-      "Dropdown",
       "Menu",
       "Menu toggle",
-      "Select",
       "Modal",
+      "Multiple file upload",
       "Navigation",
       "Notification badge",
       "Notification drawer",
@@ -2119,7 +2122,9 @@
       "Popover",
       "Progress",
       "Progress stepper",
+      "Radio",
       "Search input",
+      "Select",
       "Sidebar",
       "Simple list",
       "Skeleton",
@@ -2127,9 +2132,11 @@
       "Slider",
       "Spinner",
       "Switch",
-      "Table",
       "Tabs",
+      "Text area",
+      "Text input",
       "Text input group",
+      "Time picker",
       "Timestamp",
       "Title",
       "Toggle group",
@@ -2137,7 +2144,14 @@
       "Tooltip",
       "Tree view",
       "Truncate",
-      "Wizard"
+      "Wizard",
+      "Bullseye",
+      "Flex",
+      "Gallery",
+      "Grid",
+      "Level",
+      "Split",
+      "Stack"
     ],
     "experimental": [
       "Compass",
@@ -2150,7 +2164,7 @@
       "Badge": "Badge",
       "Breadcrumbs": "Breadcrumb",
       "Button": "Button",
-      "Button group": "Toolbar",
+      "Button group": null,
       "Card": "Card",
       "Carousel": null,
       "Checkbox": "Checkbox",
@@ -2192,9 +2206,9 @@
       "Skip link": "Skip to content",
       "Slider": "Slider",
       "Spinner": "Spinner",
-      "Stack": null,
+      "Stack": "Stack",
       "Stepper": "Number input",
-      "Table": "Table",
+      "Table": null,
       "Tabs": "Tabs",
       "Text input": "Text input",
       "Textarea": "Text area",
@@ -2207,8 +2221,28 @@
     },
     "evidence": [
       {
-        "url": "https://www.patternfly.org/components/overview",
-        "note": "component list of the documentation"
+        "url": "https://github.com/patternfly/patternfly-react/tree/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-core/src/components",
+        "note": "component folders with an examples page each"
+      },
+      {
+        "url": "https://github.com/patternfly/patternfly-react/tree/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-core/src/layouts",
+        "note": "layouts with a page each (Bullseye, Flex, Gallery, Grid, Level, Split, Stack)"
+      },
+      {
+        "url": "https://www.patternfly.org/components/button/accessibility",
+        "note": "site navigation: Compass and Hero marked Beta; Chip and Tile deprecated; demo pages left out"
+      },
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-core/src/components/Compass/examples/Compass.md",
+        "note": "beta: true (Hero likewise)"
+      },
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-core/src/components/NumberInput/examples/NumberInput.md",
+        "note": "plus and minus controls"
+      },
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-core/src/components/FileUpload/examples/FileUpload.md",
+        "note": "page titled Simple file upload, main export FileUpload"
       }
     ]
   },
@@ -2299,5 +2333,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A1, A3, D6."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A1, A3, D6. Revised after the second comparison (round 2): A3, B1, C."
 }

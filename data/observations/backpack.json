@@ -153,7 +153,7 @@
       },
       "Modal": {
         "shipped": true,
-        "guidance": false,
+        "guidance": true,
         "url": "https://www.skyscanner.design/latest/components/modal/web-T4Oa73RC"
       },
       "Tabs": {
@@ -167,7 +167,7 @@
       "Tooltip": {
         "shipped": true,
         "guidance": true,
-        "url": "https://www.skyscanner.design/latest/components/tooltip/accessibility-XKCjDrBc"
+        "url": "https://www.skyscanner.design/latest/components/tooltip/web-drGKsdVv"
       },
       "Accordion": {
         "shipped": true,
@@ -185,15 +185,45 @@
         "url": "https://www.skyscanner.design/latest/components/table/web-0i0MzMkj"
       },
       "Toast": {
-        "shipped": true,
-        "guidance": false,
-        "url": "https://www.skyscanner.design/latest/components/floating-notification/web-geJh3KtV"
+        "shipped": false
       }
     },
     "evidence": [
       {
         "url": "https://www.skyscanner.design/latest/components/button/accessibility-A6FBXJ3V",
-        "note": "Accessibility tabs with keyboard and screen-reader testing for Button, Checkbox, Select, Tooltip and Accordion; the Modal, Text input, Table and Floating notification pages have none (Dialog has one); no in-page tabs component (Navigation Tab Group and Horizontal navigation are navigation)"
+        "note": "Accessibility tab: icon-only buttons, aria-expanded on toggles, keyboard and screen reader testing"
+      },
+      {
+        "url": "https://www.skyscanner.design/latest/components/checkbox/accessibility-YXTO7x4E",
+        "note": "keyboard testing (Tab, Space, focus state) and screen reader checks with NVDA, VoiceOver and TalkBack"
+      },
+      {
+        "url": "https://www.skyscanner.design/latest/components/select/accessibility-rP3SxlU0",
+        "note": "keyboard testing (Tab, Space, arrows, Enter, Esc, first letter) and screen reader checks"
+      },
+      {
+        "url": "https://www.skyscanner.design/latest/components/accordion/accessibility-JrnL6fg6",
+        "note": "keyboard testing and screen reader checks"
+      },
+      {
+        "url": "https://www.skyscanner.design/latest/components/tooltip/web-drGKsdVv",
+        "note": "README prose: keyboard focus remains on the target when the tooltip closes; tooltips are invisible to screen readers so ariaLabel is required"
+      },
+      {
+        "url": "https://www.skyscanner.design/latest/components/modal/web-T4Oa73RC",
+        "note": "Web tab README: getApplicationElement is needed to hide the application from screen readers while the modal is open; Compose tab has no accessibility prose"
+      },
+      {
+        "url": "https://www.skyscanner.design/latest/components/text-input/web-nRg9O75F",
+        "note": "tabs Android, Compose, iOS, SwiftUI and Web read; only a props-table description of the clear button's accessible label, no prose"
+      },
+      {
+        "url": "https://www.skyscanner.design/latest/components/table/web-0i0MzMkj",
+        "note": "only a Web tab; usage and props, no keyboard, ARIA or screen reader prose"
+      },
+      {
+        "url": "https://www.skyscanner.design/latest/components/navigation-tab-group/compose-wfjiCPyb",
+        "note": "Navigation Tab Group and Horizontal navigation are navigation tabs, not Tabs; Floating notification is not named Toast"
       }
     ]
   },
@@ -486,21 +516,35 @@
   },
   "E3": {
     "status": "measured",
-    "level": "code",
+    "level": "documented",
     "evidence": [
       {
-        "url": "https://github.com/Skyscanner/backpack/tree/2445895e69e4dcff1e2a09d6afb772faf6cb109a",
-        "note": "shipped source at the pinned commit"
+        "url": "https://www.skyscanner.design/latest/localisation/localisation/for-engineers-ek6nPdIb",
+        "note": "section Enable right-to-left alignment"
       },
       {
-        "url": "https://www.skyscanner.design",
-        "note": "no right-to-left page in the navigation"
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/packages/backpack-web/src/bpk-component-modal/README.md#L82",
+        "note": "RTL support note: the Ark-based modal needs BpkProvider for direction"
+      },
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/packages/backpack-web/src/bpk-component-collapsible/src/BpkCollapsible.module.scss#L98",
+        "note": "margin-inline-start; logical properties in shipped CSS"
       }
     ]
   },
   "E4": {
-    "status": "not_applicable",
-    "reason": "components ship no text of their own: labels are required from the consumer"
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/packages/backpack-web/src/bpk-component-chat-bubble/src/BpkChatBubble.tsx#L58",
+        "note": "built-in English default for the thumbs-up label, replaced through a prop"
+      },
+      {
+        "url": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz",
+        "note": "bpk-component-layout/src/BpkProvider.js: the provider passes locale and direction only; no string bundle or global configuration"
+      }
+    ]
   },
   "E5": {
     "status": "measured",
@@ -518,5 +562,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, C, E5."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, C, E5. Revised after the second comparison (round 2): A3, E3, E4."
 }

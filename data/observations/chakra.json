@@ -281,11 +281,19 @@
     "status": "measured",
     "primitive": true,
     "semantic": true,
-    "component": false,
+    "component": true,
     "evidence": [
       {
-        "url": "https://github.com/chakra-ui/chakra-ui/tree/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/theme",
-        "note": "typed token objects"
+        "url": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz",
+        "note": "dist/esm/theme/tokens/colors.js: gray.50 ... by hue and scale"
+      },
+      {
+        "url": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz",
+        "note": "dist/esm/theme/semantic-tokens/colors.js: fg, bg, border by purpose"
+      },
+      {
+        "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/src/theme/recipes/tooltip.ts#L9",
+        "note": "public per-component custom property --tooltip-bg, documented on the Tooltip page"
       }
     ]
   },
@@ -602,5 +610,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, C, D6."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, C, D6. Revised after the second comparison (round 2): B2."
 }

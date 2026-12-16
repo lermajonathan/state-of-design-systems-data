@@ -194,20 +194,32 @@
     "status": "measured",
     "categories": {
       "colour": true,
-      "typography": false,
+      "typography": true,
       "spacing": true,
-      "sizing": false,
+      "sizing": true,
       "radius": true,
       "border_width": true,
       "shadow": true,
       "motion": true,
-      "z_index": false,
+      "z_index": true,
       "breakpoints": false
     },
     "evidence": [
       {
-        "url": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/themes",
-        "note": "hand-written custom properties"
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/themes/default/variables.css",
+        "note": "colours, --spacing, --border-width, --radius, --surface-shadow, --overlay-shadow, --field-shadow"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/themes/shared/theme.css",
+        "note": "--radius-* scale, --ease-* curves, --animate-*"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/base/base.css#L41",
+        "note": "--z-index-overlay and --z-index-toast"
+      },
+      {
+        "url": "https://registry.npmjs.org/@heroui/styles/-/styles-3.2.7.tgz",
+        "note": "dist/heroui.min.css root: --font-sans, --text-xs ... --text-4xl, --font-weight-*, --container-xs ... ; no breakpoint variables"
       }
     ]
   },
@@ -417,11 +429,15 @@
   },
   "E3": {
     "status": "measured",
-    "level": "documented",
+    "level": "code",
     "evidence": [
       {
-        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/apps/docs/content/docs/en/react/getting-started/(overview)/frameworks.mdx",
-        "note": "locale setup with right-to-left direction"
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/components/input-group.css#L132",
+        "note": "border-inline-end and border-inline-start; ps-/pe- and rtl: utilities elsewhere (calendar.css line 128)"
+      },
+      {
+        "url": "https://heroui.com/en/docs/react/getting-started/frameworks",
+        "note": "Locale Setup sets dir from isRTL; no page or section about right-to-left support"
       }
     ]
   },
@@ -452,5 +468,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: D6."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: D6. Revised after the second comparison (round 2): B4, E3."
 }
