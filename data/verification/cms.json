@@ -389,7 +389,7 @@
       },
       {
         "url": "https://github.com/CMSgov/design-system/discussions",
-        "note": "not read: the fetch service hit its rate limit on github.com on all four tries, so GitHub Discussions could not be checked for decision records; the roadmap level rests on CONTRIBUTING.md"
+        "note": "not read: the fetch service hit its rate limit on github.com on all six tries (four in an earlier pass, then two more spaced four minutes apart), so GitHub Discussions could not be checked for decision records; the roadmap level rests on CONTRIBUTING.md"
       }
     ]
   },
