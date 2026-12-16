@@ -49,6 +49,7 @@ function evaluate(system, isReference) {
   const c = obs.C.status === 'measured' ? obs.C : null;
   return {
     id: system.id, name: system.name, group: system.group ?? 'reference', reference: isReference,
+    archived: system.archived ?? null,
     snapshot: { commit: capture.commit, package: capture.main_package, version: capture.version, captured: capture.captured },
     dimensions,
     contrast: contrastSummary(obs.A1),
@@ -108,9 +109,9 @@ const summary = {
 mkdirSync(`${root}data/results`, { recursive: true });
 write('data/results/scores.json', `${JSON.stringify({ summary, systems: results }, null, 2)}\n`);
 write('data/results/scores.csv', csv([
-  ['id', 'name', 'group', 'reference', 'version', 'commit', 'captured', ...DIMENSIONS, ...SUB_IDS, 'a1_pair_rule'],
+  ['id', 'name', 'group', 'reference', 'version', 'commit', 'captured', 'archived', ...DIMENSIONS, ...SUB_IDS, 'a1_pair_rule'],
   ...results.map((r) => [
-    r.id, r.name, r.group, r.reference, r.snapshot.version, r.snapshot.commit, r.snapshot.captured,
+    r.id, r.name, r.group, r.reference, r.snapshot.version, r.snapshot.commit, r.snapshot.captured, r.archived,
     ...DIMENSIONS.map((d) => r.dimensions[d].score ?? 'not_measurable'),
     ...SUB_IDS.map((id) => { const s = r.dimensions[id[0]].subs[id]; return s.status === 'measured' ? s.points : s.status; }),
     r.contrast.pair_rule,
