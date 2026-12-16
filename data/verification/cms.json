@@ -356,8 +356,14 @@
     ]
   },
   "D4": {
-    "status": "not_measurable",
-    "reason": "No changelog file in the repository or the package; the site blog only has major-release posts (release-18.0). Release notes live in GitHub Releases (tag @cmsgov/design-system@18.2.0 exists), but the release page could not be read: the fetch service was rate-limited on github.com three times and a direct request was refused (403) by this environment."
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/releases/tag/@cmsgov/design-system@18.2.0",
+        "note": "GitHub release \"Release 18.2.0\" (tag @cmsgov/design-system@18.2.0, 04 Nov) with notes \"Design System [18.2.0] Security updates, preparation for version 19, new icons...\"; no changelog file in the repository or the package"
+      }
+    ]
   },
   "D5": {
     "status": "measured",
@@ -380,6 +386,10 @@
       {
         "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/CONTRIBUTING.md",
         "note": "described four-step proposal process (proposal issue, review, draft, ready); no public decision records (GOVERNANCE.md points to a non-public Confluence page)"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/discussions",
+        "note": "not read: the fetch service hit its rate limit on github.com on all four tries, so GitHub Discussions could not be checked for decision records; the roadmap level rests on CONTRIBUTING.md"
       }
     ]
   },
