@@ -1,0 +1,520 @@
+{
+  "id": "uswds",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "theme-text-color",
+        "bg": "theme-body-background-color",
+        "kind": "text",
+        "ratio": 17.22,
+        "apca": 104.1
+      },
+      {
+        "fg": "theme-link-color",
+        "bg": "theme-body-background-color",
+        "kind": "text",
+        "ratio": 6.72,
+        "apca": 82.5
+      },
+      {
+        "fg": "theme-link-visited-color",
+        "bg": "theme-body-background-color",
+        "kind": "text",
+        "ratio": 10.17,
+        "apca": 92.9
+      },
+      {
+        "fg": "theme-link-hover-color",
+        "bg": "theme-body-background-color",
+        "kind": "text",
+        "ratio": 9.62,
+        "apca": 91.9
+      },
+      {
+        "fg": "theme-link-active-color",
+        "bg": "theme-body-background-color",
+        "kind": "text",
+        "ratio": 13.6,
+        "apca": 99.9
+      },
+      {
+        "fg": "theme-text-reverse-color",
+        "bg": "theme-color-base-darker",
+        "kind": "text",
+        "ratio": 9.68,
+        "apca": -96.7
+      },
+      {
+        "fg": "theme-link-reverse-color",
+        "bg": "theme-color-base-darker",
+        "kind": "text",
+        "ratio": 7.38,
+        "apca": -77.1
+      },
+      {
+        "fg": "theme-link-reverse-hover-color",
+        "bg": "theme-color-base-darker",
+        "kind": "text",
+        "ratio": 8.49,
+        "apca": -86.8
+      },
+      {
+        "fg": "theme-link-reverse-active-color",
+        "bg": "theme-color-base-darker",
+        "kind": "text",
+        "ratio": 9.68,
+        "apca": -96.7
+      }
+    ],
+    "dark": null,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@uswds/uswds/-/uswds-3.14.0.tgz",
+        "note": "packages/uswds-core/src/styles/settings/_settings-color.scss and tokens/color/_<family>.scss, read as text (decision 61): theme-text-color and the four theme-link-* on theme-body-background-color; theme-text-reverse-color and the three theme-link-reverse-* on theme-color-base-darker; light only"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "axe-playwright",
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/.circleci/config.yml",
+        "note": "runs npm run test:ci"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/package.json",
+        "note": "test:ci includes test:a11y (Storybook test runner)"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/.storybook/test-runner.js",
+        "note": "injectAxe and checkA11y from axe-playwright on every story"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://designsystem.digital.gov/components/button/"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://designsystem.digital.gov/components/checkbox/"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://designsystem.digital.gov/components/modal/"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://designsystem.digital.gov/components/select/"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://designsystem.digital.gov/components/tooltip/"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://designsystem.digital.gov/components/accordion/"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://designsystem.digital.gov/components/text-input/"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://designsystem.digital.gov/components/table/"
+      },
+      "Tabs": {
+        "shipped": false
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://designsystem.digital.gov/components/",
+        "note": "component pages read; each of the 8 shipped sample components has an Accessibility guidance section with component-specific notes; no Tabs or Toast component (component status page: proposal in progress, discussion started)"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/packages/uswds-core/src/styles/mixins/utilities/_transition.scss",
+        "note": "prefers-reduced-motion rule"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/packages/usa-checkbox/src/styles/_usa-checkbox.scss",
+        "note": "forced-colors: active rule (line 47)"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5/packages",
+        "note": "no color-scheme declaration in shipped source"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "css",
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5/packages/uswds-core/src/styles/tokens",
+        "note": "hand-written Sass maps and variables; no token files in a structured format"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/packages/uswds-core/src/styles/tokens/color/_blue.scss",
+        "note": "system palettes named by hue and grade"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/packages/uswds-core/src/styles/settings/_settings-color.scss",
+        "note": "purpose-named $theme-* colours (text, link, body background)"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/packages/uswds-core/src/styles/settings/_settings-components.scss",
+        "note": "public per-component !default settings ($theme-accordion-border-width, $theme-card-border-width)"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": false,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/packages/uswds-core/src/styles/settings/_settings-color.scss",
+        "note": "one light theme set through $theme-* settings; no dark, density or named brand themes"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/packages/uswds-core/src/styles/tokens/color/high-contrast-mode-colors.scss",
+        "note": "a map of CSS system colour keywords used in forced-colors rules, not a high-contrast theme (counted in A4)"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5/packages/uswds-core/src/styles/tokens",
+        "note": "color, font and units (spacing.scss, input-widths.scss, layout-grid-widths.scss, breakpoints.scss)"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/packages/uswds-core/src/styles/settings/_settings-spacing.scss",
+        "note": "$theme-border-radius-*"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/packages/uswds-core/src/styles/_properties.scss",
+        "note": "named border-width, box-shadow (1 to 5) and z-index maps"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/packages/uswds-core/src/styles/variables/project-easing.scss",
+        "note": "$project-easing"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5/packages/uswds-core/src/styles/",
+        "note": "values live in Sass with no generation step"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Alert",
+      "Banner",
+      "Breadcrumb",
+      "Button",
+      "Button group",
+      "Card",
+      "Character count",
+      "Checkbox",
+      "Collection",
+      "Combo box",
+      "Date picker",
+      "Date range picker",
+      "File input",
+      "Footer",
+      "Form",
+      "Header",
+      "Icon",
+      "Icon list",
+      "Identifier",
+      "In-page navigation",
+      "Input prefix/suffix",
+      "Language selector",
+      "Link",
+      "List",
+      "Memorable date",
+      "Modal",
+      "Pagination",
+      "Process list",
+      "Prose",
+      "Radio",
+      "Range",
+      "Search",
+      "Select",
+      "Side navigation",
+      "Site alert",
+      "Step indicator",
+      "Summary box",
+      "Table",
+      "Tag",
+      "Text input",
+      "Time picker",
+      "Tooltip",
+      "Typography",
+      "Validation"
+    ],
+    "experimental": [
+      "Input mask"
+    ],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": null,
+      "Badge": "Tag",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": "Button group",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Combo box",
+      "Date input": "Memorable date",
+      "Datepicker": "Date picker",
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": "File input",
+      "Footer": "Footer",
+      "Form": "Form",
+      "Header": "Header",
+      "Heading": null,
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": null,
+      "Label": null,
+      "Link": "Link",
+      "List": "List",
+      "Modal": "Modal",
+      "Navigation": "Side navigation",
+      "Pagination": "Pagination",
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": "Step indicator",
+      "Quote": null,
+      "Radio button": "Radio",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": "Search",
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": "Range",
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": null,
+      "Text input": "Text input",
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://designsystem.digital.gov/components/overview/",
+        "note": "47 components listed; Data visualizations is guidance with no exported package and is left out; Radio buttons and Range slider are recorded by their main exports usa-radio and usa-range"
+      },
+      {
+        "url": "https://designsystem.digital.gov/components/status/",
+        "note": "Input mask marked Use with caution; all other listed components Stable; Tabs and Toast are proposals"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5/packages",
+        "note": "a usa-* package for each listed component"
+      }
+    ]
+  },
+  "D1": {
+    "status": "measured",
+    "licence_class": "open",
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/LICENSE.md",
+        "note": "GSA work dedicated to the public domain under CC0 1.0; bundled fonts and icons under OFL 1.1, Apache 2.0 and MIT"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/wiki/Release-process",
+        "note": "Versioning and The public API sections: semantic versioning, what bumps patch, minor and major, and what counts as a breaking change (the page marks only its checklist as historical)"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/GOVERNANCE.md",
+        "note": "semver line is inside an HTML comment, not shown"
+      },
+      {
+        "url": "https://designsystem.digital.gov/about/whats-new/",
+        "note": "no versioning policy on the site's release pages"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/releases/tag/v3.14.0",
+        "note": "GitHub release USWDS 3.14.0 with release notes"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/CONTRIBUTING.md",
+        "note": "propose new components or patterns in the Proposals discussion category; maintainers review proposal decisions"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5/.github/DISCUSSION_TEMPLATE",
+        "note": "proposals form"
+      },
+      {
+        "url": "https://designsystem.digital.gov/about/product-roadmap/",
+        "note": "public product roadmap; no recorded decisions with rationale"
+      },
+      {
+        "url": "https://designsystem.digital.gov/sitemap.xml",
+        "note": "no ADR, RFC or decision log pages"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/packages/usa-accordion/src/styles/_usa-accordion.scss",
+        "note": "logical properties (padding-inline-start, inset-inline-start) and [dir=rtl] styles in shipped source"
+      },
+      {
+        "url": "https://designsystem.digital.gov/sitemap.xml",
+        "note": "no right-to-left page in the sitemap"
+      },
+      {
+        "url": "https://designsystem.digital.gov/llms.txt",
+        "note": "no right-to-left page in the site index"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/packages/usa-in-page-navigation/src/index.js",
+        "note": "title text replaceable per instance through data-title-text"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/packages/usa-file-input/src/index.js",
+        "note": "error message replaceable per instance through data-errormessage"
+      },
+      {
+        "url": "https://designsystem.digital.gov/patterns/select-a-language/",
+        "note": "language patterns describe content in several languages, not a mechanism that translates component strings"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://designsystem.digital.gov/llms.txt"
+      },
+      {
+        "url": "https://github.com/uswds/uswds/tree/029d6d792241b3b4107a630590a27ee951a152b5/.agents",
+        "note": "the agent skills folder and an agent instructions file at the root guide work on the repository itself, not use of the system"
+      },
+      {
+        "url": "https://www.npmjs.com/package/uswds-mcp",
+        "note": "describes itself as unofficial; no server published by USWDS"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

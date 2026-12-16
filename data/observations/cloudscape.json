@@ -1,0 +1,639 @@
+{
+  "id": "cloudscape",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "color-text-body-default",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 18.49,
+        "apca": 105.1
+      },
+      {
+        "fg": "color-text-body-secondary",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 9.44,
+        "apca": 91.9
+      },
+      {
+        "fg": "color-text-heading-default",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 18.49,
+        "apca": 105.1
+      },
+      {
+        "fg": "color-text-heading-secondary",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 9.44,
+        "apca": 91.9
+      },
+      {
+        "fg": "color-text-link-default",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 4.97,
+        "apca": 73.5
+      },
+      {
+        "fg": "color-text-status-error",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 5.23,
+        "apca": 73
+      },
+      {
+        "fg": "color-text-status-success",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 5.08,
+        "apca": 74.4
+      },
+      {
+        "fg": "color-text-status-warning",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 6.12,
+        "apca": 80.3
+      },
+      {
+        "fg": "color-text-status-info",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 4.97,
+        "apca": 73.5
+      },
+      {
+        "fg": "color-text-status-inactive",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 5.56,
+        "apca": 77.8
+      }
+    ],
+    "dark": [
+      {
+        "fg": "color-text-body-default",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 9.98,
+        "apca": -70.8
+      },
+      {
+        "fg": "color-text-body-secondary",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 9.98,
+        "apca": -70.8
+      },
+      {
+        "fg": "color-text-heading-default",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 14.27,
+        "apca": -93.4
+      },
+      {
+        "fg": "color-text-heading-secondary",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 6.86,
+        "apca": -51.7
+      },
+      {
+        "fg": "color-text-link-default",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 7.43,
+        "apca": -55.9
+      },
+      {
+        "fg": "color-text-status-error",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 6.71,
+        "apca": -51.4
+      },
+      {
+        "fg": "color-text-status-success",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 6.27,
+        "apca": -48.3
+      },
+      {
+        "fg": "color-text-status-warning",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 11.68,
+        "apca": -80.4
+      },
+      {
+        "fg": "color-text-status-info",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 7.43,
+        "apca": -55.9
+      },
+      {
+        "fg": "color-text-status-inactive",
+        "bg": "color-background-layout-main",
+        "kind": "text",
+        "ratio": 6.86,
+        "apca": -51.7
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@cloudscape-design/design-tokens/-/design-tokens-3.0.117.tgz",
+        "note": "@cloudscape-design/design-tokens@3.0.117 (listed companion package, decision 69) index-visual-refresh.json, light and dark value per token; ten text tokens on color-background-layout-main (page) per METHODOLOGY"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "evidence": [
+      {
+        "url": "https://github.com/cloudscape-design/components/blob/16955952ad5c86a8f90bfd94423744aadc77db3b/.github/workflows/dry-run.yml",
+        "note": "runs on pull requests and merge queue; calls the reusable dry-run workflow of cloudscape-design/actions"
+      },
+      {
+        "url": "https://github.com/cloudscape-design/actions/blob/75352d4b1652ffee5e47a8231a995b6e1fa2c5e9/.github/workflows/dry-run.yml",
+        "note": "reusable workflow at the last commit before the capture (2026-10-26): job \"Accessibility tests\" runs npm run test:a11y"
+      },
+      {
+        "url": "https://github.com/cloudscape-design/components/blob/16955952ad5c86a8f90bfd94423744aadc77db3b/build-tools/tasks/a11y.js",
+        "note": "test:a11y runs src/**/__a11y__/**/*.test.ts with jest against the dev pages"
+      },
+      {
+        "url": "https://github.com/cloudscape-design/components/blob/16955952ad5c86a8f90bfd94423744aadc77db3b/src/__a11y__/axe.ts",
+        "note": "imports axe-core"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://cloudscape.design/components/button/?tabId=usage"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://cloudscape.design/components/checkbox/?tabId=usage"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://cloudscape.design/components/modal/?tabId=usage"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://cloudscape.design/components/tabs/?tabId=usage"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://cloudscape.design/components/select/?tabId=usage"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://cloudscape.design/components/tooltip/?tabId=usage"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://cloudscape.design/components/expandable-section/?tabId=usage"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://cloudscape.design/components/input/?tabId=usage"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://cloudscape.design/components/table/?tabId=usage"
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://cloudscape.design",
+        "note": "Usage tab of each component page, section Accessibility guidelines: a general block repeated on every page (not counted) and a Component-specific guidelines block; read 2026-11-20 (decision 87) and rechecked 2026-12-16 for Tooltip, Input, Checkbox and Expandable section"
+      },
+      {
+        "url": "https://cloudscape.design/components/tooltip/?tabId=usage",
+        "note": "trigger must be focusable; show on focus or hover, hide on blur or Escape; content not exposed to assistive technology, so aria-label or aria-describedby on the trigger"
+      },
+      {
+        "url": "https://cloudscape.design/components/input/?tabId=usage",
+        "note": "visible labels instead of placeholders; ariaLabel for search inputs; prefix and suffix are aria-hidden, so the unit goes in the label"
+      },
+      {
+        "url": "https://cloudscape.design/components/expandable-section/?tabId=usage",
+        "note": "Expandable section stands for Accordion (decision 87); its component-specific note: no extra alternative text or roles, the caret icon is part of the component"
+      },
+      {
+        "url": "https://cloudscape.design/components/flashbar/?tabId=usage",
+        "note": "Flashbar is a stack of status notifications, not a component named Toast (CRITERIA A3), so Toast is not shipped"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz",
+        "note": "51 files with prefers-reduced-motion (e.g. alert/styles.scoped.css); no color-scheme or forced-colors rule in the package"
+      },
+      {
+        "url": "https://registry.npmjs.org/@cloudscape-design/component-toolkit/-/component-toolkit-1.0.0-beta.202.tgz",
+        "note": "same-system dependencies component-toolkit, theming-runtime, collection-hooks and test-utils-core searched: only prefers-reduced-motion (visual-mode); no color-scheme or forced-colors"
+      },
+      {
+        "url": "https://github.com/cloudscape-design/components/blob/16955952ad5c86a8f90bfd94423744aadc77db3b/src/control-group/styles.scss",
+        "note": "repository source: forced-colors appears only in a comment, no rule"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b/style-dictionary",
+        "note": "token sources are typed TypeScript objects (visual-refresh/colors.ts, spacing.ts ...) with light and dark values, built into CSS, Sass and JSON by build-tools/tasks/styles.js; the published JSON uses $value but is a build output"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@cloudscape-design/design-tokens/-/design-tokens-3.0.117.tgz",
+        "note": "index-visual-refresh.json: color-charts-red-300 ... (palette by hue and scale, 155 tokens) as primitives; color-text-body-default, color-background-layout-main (purpose); color-background-button-normal-default, border-radius-button, space-card-* (per component)"
+      },
+      {
+        "url": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b/style-dictionary/visual-refresh",
+        "note": "color-palette.ts reference tokens colorPrimary50 ... colorNeutral1000, which the theming API (theming/index.d.ts, referenceTokens) accepts"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": true,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@cloudscape-design/design-tokens/-/design-tokens-3.0.117.tgz",
+        "note": "every colour token has a light and a dark value"
+      },
+      {
+        "url": "https://cloudscape.design/foundation/visual-foundation/visual-modes/",
+        "note": "visual modes: light and dark only, no high-contrast mode (read 2026-12-16)"
+      },
+      {
+        "url": "https://cloudscape.design/foundation/visual-foundation/content-density/",
+        "note": "comfortable and compact density for the whole interface; createDensityMode in style-dictionary/utils/modes.ts"
+      },
+      {
+        "url": "https://cloudscape.design/foundation/visual-foundation/theming/",
+        "note": "Cloudscape offers a default theme; theming is a way to author your own, not a shipped brand; classic and visual refresh are versions of one visual language"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": false,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@cloudscape-design/design-tokens/-/design-tokens-3.0.117.tgz",
+        "note": "color-*, font-*, line-height-*, letter-spacing-*, space-*, size-*, border-radius-*, border-width-*, shadow-*, motion-* tokens; no z-index or breakpoint token"
+      },
+      {
+        "url": "https://github.com/cloudscape-design/components/blob/16955952ad5c86a8f90bfd94423744aadc77db3b/src/internal/styles/foundation/breakpoints.scss",
+        "note": "library source: Sass variables $breakpoint-xx-small ... $breakpoint-xx-large (Sass variables count, CRITERIA B4); z-index values are literals"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/cloudscape-design/components/blob/16955952ad5c86a8f90bfd94423744aadc77db3b/build-tools/tasks/styles.js",
+        "note": "builds the style outputs and the style-dictionary package from the style-dictionary sources"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Action card",
+      "Alert",
+      "Anchor navigation",
+      "App layout",
+      "App layout toolbar",
+      "Attribute editor",
+      "Autosuggest",
+      "Badge",
+      "Box",
+      "Breadcrumb group",
+      "Button",
+      "Button dropdown",
+      "Button group",
+      "Calendar",
+      "Cards",
+      "Checkbox",
+      "Code editor",
+      "Collection preferences",
+      "Column layout",
+      "Container",
+      "Content layout",
+      "Control group",
+      "Copy to clipboard",
+      "Date input",
+      "Date picker",
+      "Date range picker",
+      "Dialog",
+      "Divider",
+      "Drawer",
+      "Dropdown",
+      "Expandable section",
+      "File dropzone",
+      "File input",
+      "File token group",
+      "File upload",
+      "Flashbar",
+      "Form",
+      "Form field",
+      "Grid",
+      "Header",
+      "Help panel",
+      "Hotspot",
+      "Icon",
+      "Input",
+      "Item card",
+      "Key-value pairs",
+      "Link",
+      "List",
+      "Modal",
+      "Multiselect",
+      "Navigable group",
+      "Option list",
+      "Pagination",
+      "Panel layout",
+      "Popover",
+      "Progress bar",
+      "Prompt input",
+      "Property filter",
+      "Radio button",
+      "Radio group",
+      "S3 resource selector",
+      "Segmented control",
+      "Select",
+      "Side navigation",
+      "Skeleton",
+      "Slider",
+      "Space between",
+      "Spinner",
+      "Split panel",
+      "Status indicator",
+      "Steps",
+      "Table",
+      "Table body",
+      "Table body cell",
+      "Table head",
+      "Table header cell",
+      "Table root",
+      "Table row",
+      "Tabs",
+      "Tag editor",
+      "Text area",
+      "Text content",
+      "Text filter",
+      "Tiles",
+      "Time input",
+      "Toggle",
+      "Toggle button",
+      "Token",
+      "Token group",
+      "Tooltip",
+      "Top navigation",
+      "Tree view",
+      "Truncated text",
+      "Tutorial panel",
+      "Wizard"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Expandable section",
+      "Alert": "Alert",
+      "Avatar": null,
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumb group",
+      "Button": "Button",
+      "Button group": "Button group",
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Autosuggest",
+      "Date input": "Date input",
+      "Datepicker": "Date picker",
+      "Drawer": "Drawer",
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": "File upload",
+      "Footer": null,
+      "Form": "Form",
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": null,
+      "Label": null,
+      "Link": "Link",
+      "List": "List",
+      "Modal": "Modal",
+      "Navigation": "Side navigation",
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress bar",
+      "Progress indicator": "Steps",
+      "Quote": null,
+      "Radio button": "Radio group",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": "Segmented control",
+      "Select": "Select",
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": "Text area",
+      "Toast": null,
+      "Toggle": "Toggle",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree view",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://cloudscape.design/components/",
+        "note": "component navigation read 2026-12-16 (123 entries, no beta or experimental labels) intersected with the folders of @cloudscape-design/components@3.0.1413"
+      },
+      {
+        "url": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz",
+        "note": "left out: pages for other packages (Board, Board item, Items palette, Code view, Chat bubble, Avatar, Loading bar, Support prompt group, Cartesian and new pie charts, Collection select filter), Charts (Legacy) pages (area, bar, line, mixed and pie charts), providers and utilities (Annotation context, Icon provider, Error boundary, Live region) and group or example pages"
+      },
+      {
+        "url": "https://cloudscape.design/components/dialog/",
+        "note": "Dialog is non-modal, so Modal maps to Modal; Dropdown is a generic overlay, not a menu; Header is a section heading, not a page header; Expandable section and Breadcrumb group are not registered names"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/cloudscape-design/components/blob/16955952ad5c86a8f90bfd94423744aadc77db3b/docs/GENERAL_GUIDE.md",
+        "note": "Public APIs section lists what the public API is and says inner HTML and class names are not, so changing them is not breaking; Versioning section: daily patch releases for fixes, features and components, with no breaking changes"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/cloudscape-design/components/releases/tag/3.0.1413",
+        "note": "GitHub release 3.0.1413 (2026-11-11) with its features, read 2026-12-16"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/cloudscape-design/components/blob/16955952ad5c86a8f90bfd94423744aadc77db3b/CONTRIBUTING.md",
+        "note": "how to report bugs, request features and send pull requests (bug fixes only)"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/cloudscape-design/components/blob/16955952ad5c86a8f90bfd94423744aadc77db3b/CONTRIBUTING.md",
+        "note": "described way to propose changes: feature requests as issues, and open an issue to discuss any significant work before a pull request; no decision records in the repository"
+      },
+      {
+        "url": "https://github.com/cloudscape-design/components/discussions",
+        "note": "categories Announcements, General, Q&A, Show and tell; no RFC or decision category (read 2026-12-16)"
+      },
+      {
+        "url": "https://cloudscape.design/llms.txt",
+        "note": "site index lists no roadmap, RFC or decision log page"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://cloudscape.design/foundation/core-principles/bidirectionality/",
+        "note": "Bidirectionality page: how the interface adapts to right-to-left text direction"
+      },
+      {
+        "url": "https://cloudscape.design/get-started/dev-guides/bidirectionality/",
+        "note": "developer guide: right-to-left development requirements and best practices"
+      },
+      {
+        "url": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz",
+        "note": "package styles use logical properties and direction selectors"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://cloudscape.design/get-started/for-developers/internationalization/",
+        "note": "Built-in internationalization: I18nProvider and message library for the components' own strings in 13 locales, custom locales in ICU format (read 2026-12-16)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz",
+        "note": "i18n/messages bundles in the package"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://cloudscape.design/llms.txt",
+        "note": "served on 2026-12-16"
+      },
+      {
+        "url": "https://cloudscape.design/get-started/for-developers/ai-tools-support/",
+        "note": "AI tools pages offer llms.txt, Markdown pages and JSON API definitions only; no MCP server or skill"
+      },
+      {
+        "url": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b/",
+        "note": "the repository root and .github folder hold agent instruction files for working on the repository, not for people using the system; the package ships none"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

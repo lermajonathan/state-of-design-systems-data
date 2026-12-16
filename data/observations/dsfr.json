@@ -1,0 +1,675 @@
+{
+  "id": "dsfr",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--text-default-grey",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 11.37,
+        "apca": 96.3
+      },
+      {
+        "fg": "--text-default-grey",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 10.52,
+        "apca": 90.9
+      },
+      {
+        "fg": "--text-title-grey",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 18.09,
+        "apca": 104.8
+      },
+      {
+        "fg": "--text-title-grey",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 16.74,
+        "apca": 99.4
+      },
+      {
+        "fg": "--text-label-grey",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 18.09,
+        "apca": 104.8
+      },
+      {
+        "fg": "--text-label-grey",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 16.74,
+        "apca": 99.4
+      },
+      {
+        "fg": "--text-mention-grey",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 5.74,
+        "apca": 78.8
+      },
+      {
+        "fg": "--text-mention-grey",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 5.31,
+        "apca": 73.4
+      },
+      {
+        "fg": "--text-action-high-blue-france",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 14.9,
+        "apca": 99.4
+      },
+      {
+        "fg": "--text-action-high-blue-france",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 13.79,
+        "apca": 94
+      },
+      {
+        "fg": "--text-default-error",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 5.75,
+        "apca": 76.1
+      },
+      {
+        "fg": "--text-default-error",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 5.32,
+        "apca": 70.7
+      },
+      {
+        "fg": "--text-default-success",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 5.75,
+        "apca": 78.4
+      },
+      {
+        "fg": "--text-default-success",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 5.32,
+        "apca": 73
+      },
+      {
+        "fg": "--text-default-info",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 5.75,
+        "apca": 78
+      },
+      {
+        "fg": "--text-default-info",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 5.32,
+        "apca": 72.6
+      },
+      {
+        "fg": "--text-default-warning",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 5.75,
+        "apca": 77.8
+      },
+      {
+        "fg": "--text-default-warning",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 5.32,
+        "apca": 72.4
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--text-default-grey",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 11.49,
+        "apca": -76
+      },
+      {
+        "fg": "--text-default-grey",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 10.59,
+        "apca": -75
+      },
+      {
+        "fg": "--text-title-grey",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 18.09,
+        "apca": -107
+      },
+      {
+        "fg": "--text-title-grey",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 16.67,
+        "apca": -106
+      },
+      {
+        "fg": "--text-label-grey",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 18.09,
+        "apca": -107
+      },
+      {
+        "fg": "--text-label-grey",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 16.67,
+        "apca": -106
+      },
+      {
+        "fg": "--text-mention-grey",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 5.81,
+        "apca": -42.7
+      },
+      {
+        "fg": "--text-mention-grey",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 5.35,
+        "apca": -41.8
+      },
+      {
+        "fg": "--text-action-high-blue-france",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 5.75,
+        "apca": -42.5
+      },
+      {
+        "fg": "--text-action-high-blue-france",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 5.3,
+        "apca": -41.6
+      },
+      {
+        "fg": "--text-default-error",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 5.78,
+        "apca": -43.6
+      },
+      {
+        "fg": "--text-default-error",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 5.33,
+        "apca": -42.7
+      },
+      {
+        "fg": "--text-default-success",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 5.75,
+        "apca": -42.8
+      },
+      {
+        "fg": "--text-default-success",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 5.3,
+        "apca": -41.9
+      },
+      {
+        "fg": "--text-default-info",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 5.79,
+        "apca": -42.9
+      },
+      {
+        "fg": "--text-default-info",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 5.33,
+        "apca": -42
+      },
+      {
+        "fg": "--text-default-warning",
+        "bg": "--background-default-grey",
+        "kind": "text",
+        "ratio": 5.77,
+        "apca": -43.6
+      },
+      {
+        "fg": "--text-default-warning",
+        "bg": "--background-alt-grey",
+        "kind": "text",
+        "ratio": 5.32,
+        "apca": -42.7
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz",
+        "note": "dist/core/core.css (light); dist/scheme/scheme.css (dark, :root[data-fr-theme=dark])"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "present",
+    "tool": "pa11y",
+    "evidence": [
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/tool/test/test.js",
+        "note": "npm test runs lint and pa11y"
+      },
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022/.github/workflows",
+        "note": "only notify.yml, which notifies on release; no workflow runs the tests"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/button/_part/doc/accessibility/index.md"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/checkbox/_part/doc/accessibility/index.md"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/modal/_part/doc/accessibility/index.md"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/tab/_part/doc/accessibility/index.md"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/select/_part/doc/accessibility/index.md"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/tooltip/_part/doc/accessibility/index.md"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/accordion/_part/doc/accessibility/index.md"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/input/_part/doc/accessibility/index.md"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/table/_part/doc/accessibility/index.md"
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component",
+        "note": "Markdown sources of the site component pages; each Accessibilité tab has keyboard interactions and accessibility rules for that component"
+      },
+      {
+        "url": "https://www.systeme-de-design.gouv.fr/version-courante/fr/composants",
+        "note": "component list on the site; no toast (Alerte is a static message)"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz",
+        "note": "dist/dsfr.css: prefers-reduced-motion, prefers-color-scheme, forced-colors and -ms-high-contrast media queries"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "css",
+    "evidence": [
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022/src/module/color/variable",
+        "note": "Sass maps written by hand, compiled to CSS custom properties"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": false,
+    "evidence": [
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/module/color/variable/_options.scss",
+        "note": "palette by hue and grade (grey-50, blue-france-113 ...)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz",
+        "note": "dist/core/core.css: decision tokens by context and use (--text-default-grey, --background-alt-grey, --border-default-grey)"
+      },
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component",
+        "note": "no per-component tokens or public per-component settings; custom properties such as --tabs-height are set at run time by the scripts"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz",
+        "note": "dist/scheme/scheme.css: dark theme under data-fr-theme"
+      },
+      {
+        "url": "https://www.systeme-de-design.gouv.fr/version-courante/fr/a-propos/articles-et-actualites/le-dsfr-et-les-modes-de-contraste-eleves",
+        "note": "high contrast support is forced-colors rules (counted in A4), not a theme"
+      },
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/module/color/variable/_accent.scss",
+        "note": "accent colours are per-element modifiers, not themes; one brand"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": false,
+      "border_width": false,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022/src/module",
+        "note": "Sass variables: color, elevation (shadows, z-indexes), media-query breakpoints, spacing units"
+      },
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/core/style",
+        "note": "typography settings ($text-styles, $title-styles), grid max-width, $global-transition-duration; no radius or border-width variables"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022/src/module/color/variable",
+        "note": "values live in Sass maps; no token generation step"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Alert",
+      "Badge",
+      "Breadcrumb",
+      "Button",
+      "Callout",
+      "Card",
+      "Checkbox",
+      "Connect",
+      "Consent",
+      "Content",
+      "Display",
+      "Follow",
+      "Footer",
+      "Form",
+      "Header",
+      "Highlight",
+      "Input",
+      "Link",
+      "Logo",
+      "Modal",
+      "Navigation",
+      "Notice",
+      "Pagination",
+      "Password",
+      "Quote",
+      "Radio",
+      "Range",
+      "Search",
+      "Segmented",
+      "Select",
+      "Share",
+      "Sidemenu",
+      "Skiplink",
+      "Stepper",
+      "Summary",
+      "Tab",
+      "Table",
+      "Tag",
+      "Tile",
+      "Toggle",
+      "Tooltip",
+      "Transcription",
+      "Translate",
+      "Upload"
+    ],
+    "experimental": [
+      "Download"
+    ],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": null,
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": null,
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": "Upload",
+      "Footer": "Footer",
+      "Form": "Form",
+      "Header": "Header",
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": "Link",
+      "List": null,
+      "Modal": "Modal",
+      "Navigation": "Navigation",
+      "Pagination": "Pagination",
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": "Stepper",
+      "Quote": "Quote",
+      "Radio button": "Radio",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": "Search",
+      "Segmented control": "Segmented",
+      "Select": "Select",
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": "Skiplink",
+      "Slider": "Range",
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": null,
+      "Text input": "Input",
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": "Toggle",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://www.systeme-de-design.gouv.fr/version-courante/fr/a-propos/a-propos-du-site/plan-du-site",
+        "note": "component list of the site"
+      },
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component",
+        "note": "page sources; names are the English titleId of each page; Download is marked deprecated; Combobox, Composition, Dropdown, Tabnav and User are marked beta and ship no code in the package, so they are left out"
+      },
+      {
+        "url": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz",
+        "note": "dist/component lists the shipped components"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": false,
+    "evidence": [
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/CONTRIBUTING.md",
+        "note": "commit convention mapped to semver; contributor rule, not a versioning policy for users"
+      },
+      {
+        "url": "https://www.systeme-de-design.gouv.fr/version-courante/fr/a-propos/notes-de-versions",
+        "note": "release notes only; no versioning page in the site plan"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/CHANGELOG.md",
+        "note": "entry for v1.15.4"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/CONTRIBUTING.md"
+      },
+      {
+        "url": "https://www.systeme-de-design.gouv.fr/version-courante/fr/premiers-pas/vous-etes-developpeur/contribution",
+        "note": "listed in the site plan"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://www.systeme-de-design.gouv.fr/version-courante/fr/a-propos/feuille-de-route",
+        "note": "public product roadmap with status and planned release per item"
+      },
+      {
+        "url": "https://www.systeme-de-design.gouv.fr/version-courante/fr/a-propos/a-propos-du-site/plan-du-site",
+        "note": "no decision records in the site plan"
+      },
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022",
+        "note": "no ADR or RFC folder in the pinned tree; GitHub Discussions not enabled"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz",
+        "note": "dist/dsfr.css: padding-inline-start on lists (logical properties)"
+      },
+      {
+        "url": "https://www.systeme-de-design.gouv.fr/version-courante/fr/a-propos/a-propos-du-site/plan-du-site",
+        "note": "no right-to-left page in the site plan or the page sources"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/card/_part/doc/code/index.md",
+        "note": "file-size units of download cards and links switch to English with data-fr-assess-file=\"bytes\", set per element"
+      },
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/toggle/_part/doc/code/index.md",
+        "note": "toggle status labels set per element with data-fr-checked-label and data-fr-unchecked-label so they can be translated"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://www.systeme-de-design.gouv.fr/llms.txt",
+        "note": "404"
+      },
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022",
+        "note": "no MCP server, skill or instructions file in the pinned tree or the package"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

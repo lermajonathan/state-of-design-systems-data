@@ -1,0 +1,716 @@
+{
+  "id": "webawesome",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--wa-color-text-normal",
+        "bg": "--wa-color-surface-default",
+        "kind": "text",
+        "ratio": 16.79,
+        "apca": 103.7
+      },
+      {
+        "fg": "--wa-color-text-normal",
+        "bg": "--wa-color-surface-raised",
+        "kind": "text",
+        "ratio": 16.79,
+        "apca": 103.7
+      },
+      {
+        "fg": "--wa-color-text-quiet",
+        "bg": "--wa-color-surface-default",
+        "kind": "text",
+        "ratio": 7.06,
+        "apca": 84.5
+      },
+      {
+        "fg": "--wa-color-text-quiet",
+        "bg": "--wa-color-surface-raised",
+        "kind": "text",
+        "ratio": 7.06,
+        "apca": 84.5
+      },
+      {
+        "fg": "--wa-color-text-link",
+        "bg": "--wa-color-surface-default",
+        "kind": "text",
+        "ratio": 7,
+        "apca": 83.4
+      },
+      {
+        "fg": "--wa-color-text-link",
+        "bg": "--wa-color-surface-raised",
+        "kind": "text",
+        "ratio": 7,
+        "apca": 83.4
+      },
+      {
+        "fg": "--wa-color-brand-on-quiet",
+        "bg": "--wa-color-brand-fill-quiet",
+        "kind": "text",
+        "ratio": 6.23,
+        "apca": 75.4
+      },
+      {
+        "fg": "--wa-color-brand-on-normal",
+        "bg": "--wa-color-brand-fill-normal",
+        "kind": "text",
+        "ratio": 7.62,
+        "apca": 76.1
+      },
+      {
+        "fg": "--wa-color-brand-on-loud",
+        "bg": "--wa-color-brand-fill-loud",
+        "kind": "text",
+        "ratio": 4.59,
+        "apca": -76.5
+      },
+      {
+        "fg": "--wa-color-success-on-quiet",
+        "bg": "--wa-color-success-fill-quiet",
+        "kind": "text",
+        "ratio": 6.33,
+        "apca": 76.7
+      },
+      {
+        "fg": "--wa-color-success-on-normal",
+        "bg": "--wa-color-success-fill-normal",
+        "kind": "text",
+        "ratio": 7.65,
+        "apca": 76.9
+      },
+      {
+        "fg": "--wa-color-success-on-loud",
+        "bg": "--wa-color-success-fill-loud",
+        "kind": "text",
+        "ratio": 4.57,
+        "apca": -76.6
+      },
+      {
+        "fg": "--wa-color-warning-on-quiet",
+        "bg": "--wa-color-warning-fill-quiet",
+        "kind": "text",
+        "ratio": 6.32,
+        "apca": 76.6
+      },
+      {
+        "fg": "--wa-color-warning-on-normal",
+        "bg": "--wa-color-warning-fill-normal",
+        "kind": "text",
+        "ratio": 7.61,
+        "apca": 76.7
+      },
+      {
+        "fg": "--wa-color-warning-on-loud",
+        "bg": "--wa-color-warning-fill-loud",
+        "kind": "text",
+        "ratio": 4.58,
+        "apca": -76.8
+      },
+      {
+        "fg": "--wa-color-danger-on-quiet",
+        "bg": "--wa-color-danger-fill-quiet",
+        "kind": "text",
+        "ratio": 6.35,
+        "apca": 74.9
+      },
+      {
+        "fg": "--wa-color-danger-on-normal",
+        "bg": "--wa-color-danger-fill-normal",
+        "kind": "text",
+        "ratio": 7.57,
+        "apca": 75.3
+      },
+      {
+        "fg": "--wa-color-danger-on-loud",
+        "bg": "--wa-color-danger-fill-loud",
+        "kind": "text",
+        "ratio": 4.59,
+        "apca": -75.8
+      },
+      {
+        "fg": "--wa-color-neutral-on-quiet",
+        "bg": "--wa-color-neutral-fill-quiet",
+        "kind": "text",
+        "ratio": 6.3,
+        "apca": 76.7
+      },
+      {
+        "fg": "--wa-color-neutral-on-normal",
+        "bg": "--wa-color-neutral-fill-normal",
+        "kind": "text",
+        "ratio": 7.54,
+        "apca": 76.7
+      },
+      {
+        "fg": "--wa-color-neutral-on-loud",
+        "bg": "--wa-color-neutral-fill-loud",
+        "kind": "text",
+        "ratio": 12.73,
+        "apca": -102.2
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--wa-color-text-normal",
+        "bg": "--wa-color-surface-default",
+        "kind": "text",
+        "ratio": 16.68,
+        "apca": -98.7
+      },
+      {
+        "fg": "--wa-color-text-normal",
+        "bg": "--wa-color-surface-raised",
+        "kind": "text",
+        "ratio": 14.98,
+        "apca": -97.5
+      },
+      {
+        "fg": "--wa-color-text-quiet",
+        "bg": "--wa-color-surface-default",
+        "kind": "text",
+        "ratio": 6.2,
+        "apca": -44.3
+      },
+      {
+        "fg": "--wa-color-text-quiet",
+        "bg": "--wa-color-surface-raised",
+        "kind": "text",
+        "ratio": 5.56,
+        "apca": -43.1
+      },
+      {
+        "fg": "--wa-color-text-link",
+        "bg": "--wa-color-surface-default",
+        "kind": "text",
+        "ratio": 8.51,
+        "apca": -58.5
+      },
+      {
+        "fg": "--wa-color-text-link",
+        "bg": "--wa-color-surface-raised",
+        "kind": "text",
+        "ratio": 7.64,
+        "apca": -57.3
+      },
+      {
+        "fg": "--wa-color-brand-on-quiet",
+        "bg": "--wa-color-brand-fill-quiet",
+        "kind": "text",
+        "ratio": 5.57,
+        "apca": -43.4
+      },
+      {
+        "fg": "--wa-color-brand-on-normal",
+        "bg": "--wa-color-brand-fill-normal",
+        "kind": "text",
+        "ratio": 5.82,
+        "apca": -52.8
+      },
+      {
+        "fg": "--wa-color-brand-on-loud",
+        "bg": "--wa-color-brand-fill-loud",
+        "kind": "text",
+        "ratio": 4.59,
+        "apca": -76.5
+      },
+      {
+        "fg": "--wa-color-success-on-quiet",
+        "bg": "--wa-color-success-fill-quiet",
+        "kind": "text",
+        "ratio": 5.57,
+        "apca": -43.9
+      },
+      {
+        "fg": "--wa-color-success-on-normal",
+        "bg": "--wa-color-success-fill-normal",
+        "kind": "text",
+        "ratio": 5.8,
+        "apca": -53.1
+      },
+      {
+        "fg": "--wa-color-success-on-loud",
+        "bg": "--wa-color-success-fill-loud",
+        "kind": "text",
+        "ratio": 4.57,
+        "apca": -76.6
+      },
+      {
+        "fg": "--wa-color-warning-on-quiet",
+        "bg": "--wa-color-warning-fill-quiet",
+        "kind": "text",
+        "ratio": 5.54,
+        "apca": -43.4
+      },
+      {
+        "fg": "--wa-color-warning-on-normal",
+        "bg": "--wa-color-warning-fill-normal",
+        "kind": "text",
+        "ratio": 5.77,
+        "apca": -52.9
+      },
+      {
+        "fg": "--wa-color-warning-on-loud",
+        "bg": "--wa-color-warning-fill-loud",
+        "kind": "text",
+        "ratio": 4.58,
+        "apca": -76.8
+      },
+      {
+        "fg": "--wa-color-danger-on-quiet",
+        "bg": "--wa-color-danger-fill-quiet",
+        "kind": "text",
+        "ratio": 5.55,
+        "apca": -43.3
+      },
+      {
+        "fg": "--wa-color-danger-on-normal",
+        "bg": "--wa-color-danger-fill-normal",
+        "kind": "text",
+        "ratio": 5.76,
+        "apca": -52.4
+      },
+      {
+        "fg": "--wa-color-danger-on-loud",
+        "bg": "--wa-color-danger-fill-loud",
+        "kind": "text",
+        "ratio": 4.59,
+        "apca": -75.8
+      },
+      {
+        "fg": "--wa-color-neutral-on-quiet",
+        "bg": "--wa-color-neutral-fill-quiet",
+        "kind": "text",
+        "ratio": 5.56,
+        "apca": -43.1
+      },
+      {
+        "fg": "--wa-color-neutral-on-normal",
+        "bg": "--wa-color-neutral-fill-normal",
+        "kind": "text",
+        "ratio": 5.75,
+        "apca": -52.8
+      },
+      {
+        "fg": "--wa-color-neutral-on-loud",
+        "bg": "--wa-color-neutral-fill-loud",
+        "kind": "text",
+        "ratio": 14.86,
+        "apca": 89.9
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+        "note": "dist/styles/themes/default.css"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "chai-a11y-axe (axe-core)",
+    "evidence": [
+      {
+        "url": "https://github.com/shoelace-style/webawesome/blob/1828b3992c6fee46182150422fdf4945e6521012/.github/workflows/client_tests.yml#L37",
+        "note": "runs npm run test in packages/webawesome on push and pull request to next"
+      },
+      {
+        "url": "https://github.com/shoelace-style/webawesome/blob/1828b3992c6fee46182150422fdf4945e6521012/packages/webawesome/src/components/button/button.test.ts#L42",
+        "note": "expect(el).to.be.accessible(); 52 component test files use this check"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://webawesome.com/docs/components/button"
+      },
+      "checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://webawesome.com/docs/components/checkbox"
+      },
+      "modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://webawesome.com/docs/components/dialog"
+      },
+      "tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://webawesome.com/docs/components/tab-group"
+      },
+      "select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://webawesome.com/docs/components/select"
+      },
+      "tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://webawesome.com/docs/components/tooltip"
+      },
+      "accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://webawesome.com/docs/components/accordion"
+      },
+      "text-input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://webawesome.com/docs/components/input"
+      },
+      "toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://webawesome.com/docs/components/toast"
+      },
+      "table": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://webawesome.com/docs/components/",
+        "note": "component pages read 2026-12-16: button (accessible name for icon-only buttons), dialog (Escape closes, Initial Focus), tab group (Left and Right keys, manual activation), select and input (label gives the accessible label), tooltip (cannot be focused or operated by keyboard; hover focus trigger), accordion (headings for screen reader navigation, Accessibility Considerations with Tab order), toast (Accessibility Considerations); checkbox has no such prose"
+      },
+      {
+        "url": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+        "note": "wa-accordion and wa-toast are in dist/components of 3.14.0; no table component in the package (Data Grid is Pro, outside the listed package)"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+        "note": "dist/chunks (e.g. chunk.2H56ALYD.js): prefers-reduced-motion"
+      },
+      {
+        "url": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+        "note": "dist/styles/themes/default.css, awesome.css, shoelace.css: color-scheme light and dark"
+      },
+      {
+        "url": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+        "note": "dist/chunks (e.g. chunk.DWWFIQKG.js, chunk.C3KOHXUM.js): @media (forced-colors: active)"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "css",
+    "evidence": [
+      {
+        "url": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012/packages/webawesome/src/styles/themes",
+        "note": "themes and colour palettes are hand-written CSS custom properties (--wa-*); no token JSON source (docs/tokens/tokens.json is only page metadata)"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+        "note": "dist/styles/color/palettes/*.css: hue and step colours (--wa-color-blue-50 ...)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+        "note": "dist/styles/themes/default.css: purpose names (--wa-color-brand-fill-loud, --wa-color-surface-default, --wa-color-text-quiet) and component values (--wa-form-control-*, --wa-tooltip-*); each component page documents its CSS custom properties"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+        "note": "dist/styles/themes/default.css: light and dark (.wa-dark, color-scheme)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+        "note": "three named themes shipped (default, awesome, shoelace) and four colour palettes (base, bright, default, shoelace); no high-contrast theme or token set; size classes and scale variables only, no interface-wide density mode"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": false,
+      "breakpoints": false
+    },
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+        "note": "dist/styles/themes/default.css: --wa-color-*, --wa-font-*, --wa-line-height-*, --wa-space-*, --wa-form-control-height and --wa-form-control-toggle-size, --wa-border-radius-*, --wa-border-width-*, --wa-shadow-*, --wa-transition-*"
+      },
+      {
+        "url": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+        "note": "no z-index or breakpoint variable in dist/styles"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012/packages/webawesome/src/styles",
+        "note": "the CSS in src/styles is copied to dist; no generation step from a token source"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Animated Image",
+      "Avatar",
+      "Badge",
+      "Breadcrumb",
+      "Button",
+      "Button Group",
+      "Callout",
+      "Card",
+      "Checkbox",
+      "Checkbox Group",
+      "Color Picker",
+      "Comparison",
+      "Copy Button",
+      "Details",
+      "Dialog",
+      "Divider",
+      "Drawer",
+      "Dropdown",
+      "Icon",
+      "Input",
+      "Known Date",
+      "Number Input",
+      "OTP Input",
+      "Page",
+      "Pagination",
+      "Popover",
+      "Progress Bar",
+      "Progress Ring",
+      "QR Code",
+      "Radio Group",
+      "Rating",
+      "Scroller",
+      "Select",
+      "Skeleton",
+      "Slider",
+      "Spinner",
+      "Split Panel",
+      "Switch",
+      "Tab Group",
+      "Tag",
+      "Textarea",
+      "Time Input",
+      "Toast",
+      "Tooltip",
+      "Tree",
+      "Zoomable Frame"
+    ],
+    "experimental": [
+      "Carousel",
+      "Markdown",
+      "Stepper",
+      "Tag Input"
+    ],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Callout",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": "Button Group",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": "Color Picker",
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": "Drawer",
+      "Dropdown menu": "Dropdown",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": "Dialog",
+      "Navigation": null,
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress Bar",
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": "Radio Group",
+      "Rating": "Rating",
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": "Number Input",
+      "Table": null,
+      "Tabs": "Tab Group",
+      "Text input": "Input",
+      "Textarea": "Textarea",
+      "Toast": "Toast",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://webawesome.com/docs/components/",
+        "note": "component index and status badges; Pro components (Combobox, Data Grid, Date Input, Date Picker, File Input, Video, Rich Text Editor, charts) are outside @awesome.me/webawesome"
+      },
+      {
+        "url": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+        "note": "dist/custom-elements.json statuses: carousel, markdown, stepper and tag-input experimental; sub-parts (items, option, radio, tab, tab-panel, step) and helpers other than Popover left out"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://webawesome.com/docs/resources/changelog",
+        "note": "follows Semantic Versioning; Stable status means breaking changes land only in major releases (decision 37)"
+      },
+      {
+        "url": "https://github.com/shoelace-style/webawesome/blob/1828b3992c6fee46182150422fdf4945e6521012/packages/webawesome/docs/docs/resources/changelog.md#L9"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/shoelace-style/webawesome/blob/1828b3992c6fee46182150422fdf4945e6521012/packages/webawesome/docs/docs/resources/changelog.md#L114",
+        "note": "entry for 3.14.0, the captured version"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/shoelace-style/webawesome/blob/1828b3992c6fee46182150422fdf4945e6521012/CONTRIBUTING.md"
+      },
+      {
+        "url": "https://webawesome.com/docs/resources/contributing"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/shoelace-style/webawesome/blob/1828b3992c6fee46182150422fdf4945e6521012/packages/webawesome/docs/docs/resources/contributing.md#L38",
+        "note": "Feature Requests: proposals go to the Ideas discussion forum, search first, vote, give use cases; PRs need an issue first"
+      },
+      {
+        "url": "https://github.com/shoelace-style/webawesome/discussions",
+        "note": "categories Announcements, Ask For Help, General, Ideas & Suggestions, Polls, Show and tell; no RFC or decision records"
+      },
+      {
+        "url": "https://github.com/shoelace-style/webawesome/tree/1828b3992c6fee46182150422fdf4945e6521012",
+        "note": "no ADR or RFC folder"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://webawesome.com/docs/components/details",
+        "note": "section Right-to-Left Languages"
+      },
+      {
+        "url": "https://registry.npmjs.org/@awesome.me/webawesome/-/webawesome-3.14.0.tgz",
+        "note": "logical properties and :dir(rtl) rules in dist/chunks"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://webawesome.com/docs/localization",
+        "note": "translation files per language set by lang on html translate the built-in strings of all components; custom translations can be registered"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://webawesome.com/docs/ai/llms",
+        "note": "llms.txt ships in the package (dist/llms.txt), not served by the site (decisions 42 and 44)"
+      },
+      {
+        "url": "https://webawesome.com/docs/ai/agent-skills",
+        "note": "agent skills for people who use the library, shipped in dist/skills (webawesome, webawesome-design)"
+      },
+      {
+        "url": "https://webawesome.com/docs/ai",
+        "note": "no MCP server published"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

@@ -1,0 +1,630 @@
+{
+  "id": "fluent-2",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "colorNeutralForeground1",
+        "bg": "colorNeutralBackground1",
+        "kind": "text",
+        "ratio": 15.52,
+        "apca": 102.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForeground1",
+        "bg": "colorNeutralBackground2",
+        "kind": "text",
+        "ratio": 14.87,
+        "apca": 99.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForeground2",
+        "bg": "colorNeutralBackground1",
+        "kind": "text",
+        "ratio": 10.04,
+        "apca": 93.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForeground2",
+        "bg": "colorNeutralBackground2",
+        "kind": "text",
+        "ratio": 9.62,
+        "apca": 90.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForeground3",
+        "bg": "colorNeutralBackground1",
+        "kind": "text",
+        "ratio": 6.19,
+        "apca": 80.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForeground3",
+        "bg": "colorNeutralBackground2",
+        "kind": "text",
+        "ratio": 5.93,
+        "apca": 77.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorBrandForegroundLink",
+        "bg": "colorNeutralBackground1",
+        "kind": "text",
+        "ratio": 6.65,
+        "apca": 82.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorBrandForegroundLink",
+        "bg": "colorNeutralBackground2",
+        "kind": "text",
+        "ratio": 6.37,
+        "apca": 79.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForegroundOnBrand",
+        "bg": "colorBrandBackground",
+        "kind": "text",
+        "ratio": 5.38,
+        "apca": -81.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForegroundInverted",
+        "bg": "colorNeutralBackgroundInverted",
+        "kind": "text",
+        "ratio": 14.54,
+        "apca": -104.2,
+        "declared_via": "name"
+      }
+    ],
+    "dark": [
+      {
+        "fg": "colorNeutralForeground1",
+        "bg": "colorNeutralBackground1",
+        "kind": "text",
+        "ratio": 14.54,
+        "apca": -104.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForeground1",
+        "bg": "colorNeutralBackground2",
+        "kind": "text",
+        "ratio": 16.48,
+        "apca": -105.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForeground2",
+        "bg": "colorNeutralBackground1",
+        "kind": "text",
+        "ratio": 10,
+        "apca": -78.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForeground2",
+        "bg": "colorNeutralBackground2",
+        "kind": "text",
+        "ratio": 11.34,
+        "apca": -79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForeground3",
+        "bg": "colorNeutralBackground1",
+        "kind": "text",
+        "ratio": 6.48,
+        "apca": -54.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForeground3",
+        "bg": "colorNeutralBackground2",
+        "kind": "text",
+        "ratio": 7.34,
+        "apca": -55.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorBrandForegroundLink",
+        "bg": "colorNeutralBackground1",
+        "kind": "text",
+        "ratio": 5.17,
+        "apca": -44.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorBrandForegroundLink",
+        "bg": "colorNeutralBackground2",
+        "kind": "text",
+        "ratio": 5.86,
+        "apca": -46.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForegroundOnBrand",
+        "bg": "colorBrandBackground",
+        "kind": "text",
+        "ratio": 6.65,
+        "apca": -87.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "colorNeutralForegroundInverted",
+        "bg": "colorNeutralBackgroundInverted",
+        "kind": "text",
+        "ratio": 15.52,
+        "apca": 102.5,
+        "declared_via": "name"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@fluentui/tokens/-/tokens-1.0.0-alpha.24.tgz",
+        "note": "@fluentui/tokens@1.0.0-alpha.24 (the version the stable @fluentui/react-theme@9.2.2 depends on), lib/alias/lightColor.js and darkColor.js read as text for webLightTheme and webDarkTheme. Pairs by token name as METHODOLOGY sets them (base tokens only): colorNeutralForeground1, 2, 3 and colorBrandForegroundLink on colorNeutralBackground1 and 2, colorNeutralForegroundOnBrand on colorBrandBackground, colorNeutralForegroundInverted on colorNeutralBackgroundInverted; 10 per mode. Teams and high-contrast are other themes."
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "jest-axe",
+    "evidence": [
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/.github/workflows/pr.yml#L78",
+        "note": "CI workflow (push to master, pull_request) runs nx affected -t build test ..."
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/tools/workspace-plugin/src/plugins/workspace-plugin.ts#L456",
+        "note": "workspace plugin gives every project with a jest config a test target; nx.json#L194 applies it to packages/react-components/**"
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-calendar-preview/library/src/components/Calendar/Calendar.test.tsx#L51",
+        "note": "jest-axe (imported at L3; jest-axe 10.0.0 in the root package.json): expect(await axe(container)).toHaveNoViolations(); the same tool is used in the headless preview conformance helper and the v9 charts tests"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://fluent2.microsoft.design/components/web/react/core/button/usage"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-checkbox/stories/src/Checkbox/CheckboxAccessibilitySpec.mdx#L65"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-dialog/stories/src/Dialog/DialogBestPractices.md#L8"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://fluent2.microsoft.design/components/web/react/core/tablist/usage"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://fluent2.microsoft.design/components/web/react/core/select/usage"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://fluent2.microsoft.design/components/web/react/core/tooltip/usage"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://fluent2.microsoft.design/components/web/react/core/accordion/usage"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-input/stories/src/Input/InputAccessibilitySpec.mdx#L31"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-table/stories/src/Table/TableBestPractices.md#L6"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://fluent2.microsoft.design/components/web/react/core/toast/usage"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://fluent2.microsoft.design/components/web/react/core/button/usage",
+        "note": "Accessibility section: aria-describedby on split button options so the meaning reaches screen readers; tooltips for disabled buttons. The Storybook Button page adds an accessibility spec (ButtonAccessibilitySpec.mdx)"
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-checkbox/stories/src/Checkbox/CheckboxAccessibilitySpec.mdx#L65",
+        "note": "Checkbox accessibility spec on the Storybook page: native focus and keyboard contract, aria-label or aria-labelledby when no visible label, screen reader and voice control users"
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-dialog/stories/src/Dialog/DialogBestPractices.md#L8",
+        "note": "Dialog (the modal) best practices on the Storybook page: aria-describedby and aria-label or aria-labelledby on DialogSurface; no dialog without focusable elements; nested dialogs break focus restoration"
+      },
+      {
+        "url": "https://fluent2.microsoft.design/components/web/react/core/tablist/usage",
+        "note": "TabList is the tabs component (role tablist, not navigation; registered as Tabs on the site reading, decision 88). Accessibility section: aria-label for icon-only tabs, role tab on a custom overflow button, aria-current for screen readers. Storybook TabListBestPractices.md says the same"
+      },
+      {
+        "url": "https://fluent2.microsoft.design/components/web/react/core/select/usage",
+        "note": "Select (react-select, the component with the matching name, a native select wrapper) has no Accessibility section; its only label sentence is content advice. The Storybook Select page (SelectBestPractices.md) gives contrast advice only. Dropdown, a different component, is not the sample"
+      },
+      {
+        "url": "https://fluent2.microsoft.design/components/web/react/core/tooltip/usage",
+        "note": "Accessibility section: connect tooltips to the target with an id and aria-describedby for screen reader users; Storybook TooltipAccessibility.md: wrap interactive controls only"
+      },
+      {
+        "url": "https://fluent2.microsoft.design/components/web/react/core/accordion/usage",
+        "note": "Accessibility section: headers have a button role for assistive technologies; aria-expanded true when an item is open"
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-input/stories/src/Input/InputAccessibilitySpec.mdx#L31",
+        "note": "Input accessibility spec on the Storybook page: programmatic label, Field integration, what screen readers announce"
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-table/stories/src/Table/TableBestPractices.md#L6",
+        "note": "Table best practices on the Storybook Table page: aria-labelledby to a preceding heading, aria-label when there is no visible label. fluent2.microsoft.design has no table page"
+      },
+      {
+        "url": "https://fluent2.microsoft.design/components/web/react/core/toast/usage",
+        "note": "Accessibility section: intent sets the aria-live region and role; non-info toasts are assertive and interrupt screen readers; Behavior: toasts without actions get no keyboard focus"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-button/library/src/components/Button/useButtonStyles.styles.ts#L77",
+        "note": "@media screen and (prefers-reduced-motion: reduce) in the Button styles"
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-button/library/src/components/CompoundButton/useCompoundButtonStyles.styles.ts#L40",
+        "note": "@media (forced-colors: active)"
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/tree/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components",
+        "note": "no color-scheme declaration in the library source of the react-components packages (FluentProvider, react-theme and the rest), nor in @fluentui/tokens; the only hit is a Cypress test file"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/tokens/src/tokens.ts#L453",
+        "note": "tokens are typed TypeScript theme objects (webLightTheme, webDarkTheme and others); FluentProvider writes them as CSS custom properties at run time and the tokens object maps each name to var(--name). No $value sources"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": false,
+    "evidence": [
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/tokens/src/global/colors.ts#L6",
+        "note": "primitive ramps (grey, greyAlpha, brand and shared colour palettes) in src/global; semantic alias tokens (colorNeutralForeground1, colorBrandBackground...) in src/alias. No per-component tokens or public per-component custom properties"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": true,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/tokens/src/themes/index.ts",
+        "note": "exports webLightTheme, webDarkTheme, teamsLightTheme, teamsDarkTheme, teamsHighContrastTheme (and V21 versions of the Teams light and dark themes), all re-exported by @fluentui/react-components. Two named themes beyond light and dark: Web and Teams (V21 are versions of Teams, not more themes). No density or size mode in the tokens"
+      },
+      {
+        "url": "https://registry.npmjs.org/@fluentui/tokens/-/tokens-1.0.0-alpha.24.tgz",
+        "note": "lib/themes/teams/highContrastTheme.js ships the high-contrast token set"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": false,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": false
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/tokens/src/tokens.ts#L576",
+        "note": "tokens object: color*, fontSize/lineHeight/fontFamily/fontWeight, spacingHorizontal*/spacingVertical*, borderRadius*, strokeWidth*, shadow*, duration* and curve*, zIndex* (from L576, with default values). No size or control-height tokens and no breakpoint tokens"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/tokens/src/alias/lightColor.ts#L1",
+        "note": "alias colour files carry a do-not-edit header from an outside token pipeline, but the shipped values are run-time theme objects that FluentProvider turns into custom properties; no generation step from a declared source in the repository"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Avatar",
+      "AvatarGroup",
+      "Badge",
+      "Breadcrumb",
+      "Button",
+      "Card",
+      "Carousel",
+      "Checkbox",
+      "ColorPicker",
+      "Combobox",
+      "CompoundButton",
+      "CounterBadge",
+      "DataGrid",
+      "Dialog",
+      "Divider",
+      "Drawer",
+      "Dropdown",
+      "Field",
+      "Image",
+      "InfoLabel",
+      "Input",
+      "InteractionTag",
+      "Label",
+      "Link",
+      "List",
+      "Menu",
+      "MenuButton",
+      "MessageBar",
+      "Nav",
+      "Persona",
+      "Popover",
+      "PresenceBadge",
+      "ProgressBar",
+      "RadioGroup",
+      "Rating",
+      "RatingDisplay",
+      "SearchBox",
+      "Select",
+      "Skeleton",
+      "Slider",
+      "SpinButton",
+      "Spinner",
+      "SplitButton",
+      "SwatchPicker",
+      "Switch",
+      "TabList",
+      "Table",
+      "Tag",
+      "TagGroup",
+      "TagPicker",
+      "TeachingPopover",
+      "Text",
+      "Textarea",
+      "Toast",
+      "ToggleButton",
+      "Toolbar",
+      "Tooltip",
+      "Tree"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "MessageBar",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": "Toolbar",
+      "Card": "Card",
+      "Carousel": "Carousel",
+      "Checkbox": "Checkbox",
+      "Color picker": "ColorPicker",
+      "Combobox": "Combobox",
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": "Drawer",
+      "Dropdown menu": "Menu",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": "Image",
+      "Label": "Label",
+      "Link": "Link",
+      "List": "List",
+      "Modal": "Dialog",
+      "Navigation": "Nav",
+      "Pagination": null,
+      "Popover": "Popover",
+      "Progress bar": "ProgressBar",
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": "RadioGroup",
+      "Rating": "Rating",
+      "Rich text editor": null,
+      "Search input": "SearchBox",
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": "SpinButton",
+      "Table": "Table",
+      "Tabs": "TabList",
+      "Text input": "Input",
+      "Textarea": "Textarea",
+      "Toast": "Toast",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://storybooks.fluentui.dev/react/llms.txt",
+        "note": "Storybook docs index: the Components section lists the documented components (Preview Components Calendar, MenuGrid and RangeSlider and the Compat Components live in other packages, outside the listed packages); the fluent2.microsoft.design Web components menu lists the same set plus Icon (a separate icons package)"
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-components/src/index.ts",
+        "note": "every listed component is exported from the @fluentui/react-components 9.75.2 entry; all come from stable 9.x packages (Package Maturity Levels page: stable = 9.x in the suite). Left out: FluentProvider (provider), Portal and Overflow (utilities), sub-parts with their own Storybook page (CardHeader, CardFooter, CardPreview, CarouselNav, MenuList)"
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/apps/public-docsite-v9/src/Concepts/PackageMaturityLevels.mdx#L104",
+        "note": "deprecated and left out: Alert and InfoButton (only in the frozen react-components/unstable entry)"
+      },
+      {
+        "url": "https://fluent2.microsoft.design/components/web/react/core/select/usage",
+        "note": "the site shows the word Preview beside page headings in its fetched text (Button too), not as a component status; the Storybook and package status (stable 9.x) is used"
+      },
+      {
+        "url": "https://fluent2.microsoft.design/components/web/react/core/toolbar/usage",
+        "note": "Toolbar groups buttons, toggle buttons and menus (registered alias of Button group), not a filter and bulk-action bar. Unmapped for lack of a registered name: TabList (Tabs), MessageBar (Alert), SearchBox (Search input), SpinButton (Stepper)"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/docs/react-v9/contributing/dev-workflow.md#L89",
+        "note": "states the project follows semantic versioning and what major (only with team agreement, usually disabled), minor (backwards-compatible new API) and patch (no API change) mean; the public Package Maturity Levels page adds that stable 9.x has no breaking changes and preview packages use 0.major.(minor|patch)"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-components/CHANGELOG.md#L7",
+        "note": "entry for 9.75.2"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/docs/react-v9/contributing/README.md",
+        "note": "contributing guide for v9: setup, workflow, component implementation, testing"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/microsoft/fluentui/tree/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/docs/react-v9/contributing/rfcs",
+        "note": "RFC archive (react-components, convergence, shared, future) with a template; process in docs/react-v9/contributing/rfc-process.md"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-breadcrumb/library/src/components/BreadcrumbDivider/useBreadcrumbDivider.tsx#L74",
+        "note": "dir === 'rtl' flips the divider chevron; AvatarGroupItem styles branch on rtl; Nav uses marginInlineStart"
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-provider/stories/src/Provider/FluentProviderDir.stories.tsx",
+        "note": "the only v9 documentation is a one-line FluentProvider dir example, a setup step, not a section on right-to-left support; the RTL page in apps/public-docsite documents Fluent UI React v8, another package"
+      },
+      {
+        "url": "https://fluent2.microsoft.design/layout",
+        "note": "site menu (Get started, Design language, UX frameworks, Web tokens, components) has no right-to-left page; Layout and Iconography pages have no RTL section"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-combobox/library/src/components/Dropdown/useDropdown.tsx#L107",
+        "note": "built-in English string 'Clear selection' as a slot default, replaceable through the clearButton slot props"
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-spinbutton/library/src/components/SpinButton/useSpinButton.tsx#L323",
+        "note": "'Increment value' and 'Decrement value' defaults, replaceable per component through the button slots"
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/tree/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components",
+        "note": "no provider, message bundle or global configuration for component strings in the library source or the Storybook docs"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://storybooks.fluentui.dev/react/llms.txt",
+        "note": "served llms.txt for Fluent UI React v9 (react.fluentui.dev/llms.txt redirects here), with per-page text files; built by tools/storybook-llms-extractor. fluent2.microsoft.design/llms.txt is a 404 page"
+      },
+      {
+        "url": "https://registry.npmjs.org/@fluentui%2fmcp",
+        "note": "no MCP server published under @fluentui or in the repository; the npm package named fluentui-mcp is from a third party"
+      },
+      {
+        "url": "https://github.com/microsoft/fluentui/tree/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/",
+        "note": "the agent skill folders at the repository root (change, lint-check, token-lookup, v9-component, review-pr and others) all guide work on this repository (repo paths, change files, PR review), not use of the system"
+      }
+    ]
+  },
+  "reviewed": "2026-12-16",
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

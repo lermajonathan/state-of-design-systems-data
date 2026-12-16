@@ -1,0 +1,554 @@
+{
+  "id": "agds",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "lightForegroundText",
+        "bg": "lightBackgroundBody",
+        "kind": "text",
+        "ratio": 13,
+        "apca": 99.3
+      },
+      {
+        "fg": "lightForegroundText",
+        "bg": "lightBackgroundShade",
+        "kind": "text",
+        "ratio": 11.93,
+        "apca": 93.3
+      },
+      {
+        "fg": "lightForegroundMuted",
+        "bg": "lightBackgroundBody",
+        "kind": "text",
+        "ratio": 6.09,
+        "apca": 80.5
+      },
+      {
+        "fg": "lightForegroundMuted",
+        "bg": "lightBackgroundShade",
+        "kind": "text",
+        "ratio": 5.59,
+        "apca": 74.5
+      },
+      {
+        "fg": "lightForegroundAction",
+        "bg": "lightBackgroundBody",
+        "kind": "text",
+        "ratio": 6.14,
+        "apca": 80.1
+      },
+      {
+        "fg": "lightForegroundAction",
+        "bg": "lightBackgroundShade",
+        "kind": "text",
+        "ratio": 5.63,
+        "apca": 74.1
+      }
+    ],
+    "dark": [
+      {
+        "fg": "darkForegroundText",
+        "bg": "darkBackgroundBody",
+        "kind": "text",
+        "ratio": 7.33,
+        "apca": -90
+      },
+      {
+        "fg": "darkForegroundText",
+        "bg": "darkBackgroundShade",
+        "kind": "text",
+        "ratio": 9.1,
+        "apca": -95
+      },
+      {
+        "fg": "darkForegroundMuted",
+        "bg": "darkBackgroundBody",
+        "kind": "text",
+        "ratio": 4.66,
+        "apca": -59.1
+      },
+      {
+        "fg": "darkForegroundMuted",
+        "bg": "darkBackgroundShade",
+        "kind": "text",
+        "ratio": 5.79,
+        "apca": -64.1
+      },
+      {
+        "fg": "darkForegroundAction",
+        "bg": "darkBackgroundBody",
+        "kind": "text",
+        "ratio": 4.53,
+        "apca": -57.7
+      },
+      {
+        "fg": "darkForegroundAction",
+        "bg": "darkBackgroundShade",
+        "kind": "text",
+        "ratio": 5.62,
+        "apca": -62.7
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz",
+        "note": "src/core/goldTheme.ts (dist/goldTheme-*.js), the default theme applied by Core: ForegroundText, ForegroundMuted and ForegroundAction on BackgroundBody and BackgroundShade, light and dark palettes"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "jest-axe",
+    "evidence": [
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/.github/workflows/test.yml",
+        "note": "runs yarn test (jest)"
+      },
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/jest.config.js",
+        "note": "jest configuration notes the jest-axe tests"
+      },
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/button/Button.test.tsx",
+        "note": "axe check with toHaveNoViolations; 95 test files under packages/react/src use it"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design-system.agriculture.gov.au/components/button"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design-system.agriculture.gov.au/components/checkbox"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://design-system.agriculture.gov.au/components/modal"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://design-system.agriculture.gov.au/components/tabs"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://design-system.agriculture.gov.au/components/select"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design-system.agriculture.gov.au/components/accordion"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design-system.agriculture.gov.au/components/text-input"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design-system.agriculture.gov.au/components/table"
+      },
+      "Tooltip": {
+        "shipped": false
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://design-system.agriculture.gov.au/components",
+        "note": "every tab read (overview, code, accessibility, from the page sources in packages/react/src/<component>/docs); Modal has no accessibility prose; Tabs only points to the APG pattern; Select repeats the form-field hint and optional-label sentences shared with Checkbox and Text input; Accordion's accessibility tab asks for h2 to h6 titles so they reach assistive technology in order; no Tooltip or Toast component"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/core/utils/usePrefersReducedMotion.ts",
+        "note": "prefers-reduced-motion media query"
+      },
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/button/styles.ts",
+        "note": "forced-colors: active rule"
+      },
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/",
+        "note": "no color-scheme declaration in shipped source"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/core/tokens.ts",
+        "note": "typed token objects"
+      },
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/core/goldTheme.ts",
+        "note": "typed theme object turned into --agds-* custom properties by Core at run time"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": false,
+    "evidence": [
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/core/tokens.ts",
+        "note": "scale-named values (fontSize xs to xxxl, borderWidth sm to xxl, shadow sm to lg)"
+      },
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/core/theme.tsx",
+        "note": "purpose-named colours (foregroundText, backgroundBody, systemError) as --agds-* custom properties"
+      },
+      {
+        "url": "https://design-system.agriculture.gov.au/foundations/tokens",
+        "note": "no per-component tokens documented; the main nav's two local palette variables are internal"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://design-system.agriculture.gov.au/guides/custom-theme",
+        "note": "each theme has a light and a dark palette"
+      },
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/ag-branding/theme.ts",
+        "note": "Agriculture theme"
+      },
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/daff-branding/theme.ts",
+        "note": "DAFF theme, beside the default gold theme"
+      },
+      {
+        "url": "https://design-system.agriculture.gov.au/foundations/tokens",
+        "note": "no high-contrast theme and no density mode"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/core/tokens.ts",
+        "note": "font, fontSize, fontWeight, lineHeight, Spacing scale, maxWidth (container and field widths), borderRadius, borderWidth, shadow, transition, zIndex, breakpoint"
+      },
+      {
+        "url": "https://design-system.agriculture.gov.au/foundations/tokens/spacing",
+        "note": "documented spacing tokens"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/core/tokens.ts",
+        "note": "values live in TypeScript with no generation step; theme objects applied at run time"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "App layout",
+      "Autocomplete",
+      "Avatar",
+      "Box",
+      "Breadcrumbs",
+      "Button",
+      "Call to action",
+      "Callout",
+      "Card",
+      "Checkbox",
+      "Columns",
+      "Combobox",
+      "Conditional field container",
+      "Content",
+      "Control group",
+      "Date picker",
+      "Date picker (Next)",
+      "Date range picker",
+      "Date range picker (Next)",
+      "Details",
+      "Direction link",
+      "Divider",
+      "Divider with text",
+      "Drawer",
+      "Dropdown menu",
+      "Feature link list",
+      "Field",
+      "Fieldset",
+      "File input",
+      "File upload",
+      "Filter sidebar",
+      "Flex",
+      "Footer",
+      "Form stack",
+      "Global alert",
+      "Grouped fields",
+      "Header",
+      "Heading",
+      "Hero banner",
+      "Icon",
+      "Indicator dot",
+      "Inpage nav",
+      "Link list",
+      "List",
+      "Loading",
+      "Main nav",
+      "Modal",
+      "Notification badge",
+      "Page alert",
+      "Pagination",
+      "Password input",
+      "Progress indicator",
+      "Prose",
+      "Radio",
+      "Search box",
+      "Search input",
+      "Section alert",
+      "Select",
+      "Side nav",
+      "Skeleton",
+      "Skip link",
+      "Stack",
+      "Status badge",
+      "Sub nav",
+      "Summary list",
+      "Switch",
+      "Table",
+      "Tabs",
+      "Tags",
+      "Task list",
+      "Text",
+      "Text input",
+      "Text link",
+      "Textarea",
+      "Time input",
+      "Time picker",
+      "Toggle button"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Callout",
+      "Avatar": "Avatar",
+      "Badge": "Tags",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": null,
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Combobox",
+      "Date input": null,
+      "Datepicker": "Date picker",
+      "Drawer": "Drawer",
+      "Dropdown menu": "Dropdown menu",
+      "Empty state": null,
+      "Fieldset": "Fieldset",
+      "File": null,
+      "File upload": "File upload",
+      "Footer": "Footer",
+      "Form": null,
+      "Header": "Header",
+      "Heading": "Heading",
+      "Hero": "Hero banner",
+      "Icon": "Icon",
+      "Image": null,
+      "Label": null,
+      "Link": "Text link",
+      "List": "List",
+      "Modal": "Modal",
+      "Navigation": "Main nav",
+      "Pagination": "Pagination",
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": "Progress indicator",
+      "Quote": null,
+      "Radio button": "Radio",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": "Search input",
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": "Skip link",
+      "Slider": null,
+      "Spinner": "Loading",
+      "Stack": "Stack",
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Text input",
+      "Textarea": "Textarea",
+      "Toast": null,
+      "Toggle": "Switch",
+      "Tooltip": null,
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://design-system.agriculture.gov.au/components",
+        "note": "82 listed with no lifecycle labels; Core (provider), A11y (utilities page for VisuallyHidden and ExternalLinkCallout), AG branding and DAFF branding (themes and logos) left out; Badge, Control input and Filter drawer are deprecated in their page sources and not listed"
+      },
+      {
+        "url": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz",
+        "note": "every listed component is an export of the package"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://design-system.agriculture.gov.au/guides/change-management",
+        "note": "Change types: Semantic Versioning, what a patch, minor and major (breaking) change is"
+      },
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/docs/content/guides/change-management.mdx"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/CHANGELOG.md",
+        "note": "1.36.0 entry"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/CONTRIBUTING.md"
+      },
+      {
+        "url": "https://design-system.agriculture.gov.au/guides/contribution"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://design-system.agriculture.gov.au/guides/contribution",
+        "note": "described proposal process: propose in the Design System Teams chat, team review, then backlog"
+      },
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d/",
+        "note": "no ADR, RFC or decision folders; GitHub Discussions not enabled"
+      },
+      {
+        "url": "https://design-system.agriculture.gov.au/about",
+        "note": "no roadmap or decision log in the site navigation; the site serves no sitemap"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "none",
+    "evidence": [
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/",
+        "note": "no logical properties or right-to-left styles in shipped source"
+      },
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d/docs",
+        "note": "no right-to-left page in the documentation sources"
+      },
+      {
+        "url": "https://design-system.agriculture.gov.au/",
+        "note": "no right-to-left page in the site navigation; no sitemap served (404); the site has no search"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/field/useSecondaryLabel.tsx",
+        "note": "built-in (optional) text, hidden or replaced per field through hideOptionalLabel and secondaryLabel"
+      },
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/src/",
+        "note": "no provider, message bundle or global configuration for component strings"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://design-system.agriculture.gov.au/llms.txt",
+        "note": "404"
+      },
+      {
+        "url": "https://github.com/agriculturegovau/agds-next/tree/07dd5a6087362d6cca2caf25d02d5ecb576e523d/",
+        "note": "no agent skill or instructions file in the repository"
+      },
+      {
+        "url": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz",
+        "note": "no agent files in the package; no server among the @ag.ds-next packages on npm"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

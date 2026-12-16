@@ -1,0 +1,636 @@
+{
+  "id": "spectrum",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "heading-color",
+        "bg": "background-base-color",
+        "kind": "text",
+        "ratio": 18.58,
+        "apca": 105.2
+      },
+      {
+        "fg": "heading-color",
+        "bg": "background-layer-1-color",
+        "kind": "text",
+        "ratio": 17.49,
+        "apca": 101
+      },
+      {
+        "fg": "body-color",
+        "bg": "background-base-color",
+        "kind": "text",
+        "ratio": 14.54,
+        "apca": 101.4
+      },
+      {
+        "fg": "body-color",
+        "bg": "background-layer-1-color",
+        "kind": "text",
+        "ratio": 13.69,
+        "apca": 97.2
+      },
+      {
+        "fg": "neutral-subdued-content-color-default",
+        "bg": "background-base-color",
+        "kind": "text",
+        "ratio": 8.06,
+        "apca": 88
+      },
+      {
+        "fg": "neutral-subdued-content-color-default",
+        "bg": "background-layer-1-color",
+        "kind": "text",
+        "ratio": 7.59,
+        "apca": 83.8
+      },
+      {
+        "fg": "accent-content-color-default",
+        "bg": "background-base-color",
+        "kind": "text",
+        "ratio": 4.81,
+        "apca": 72.7
+      },
+      {
+        "fg": "accent-content-color-default",
+        "bg": "background-layer-1-color",
+        "kind": "text",
+        "ratio": 4.53,
+        "apca": 68.5
+      },
+      {
+        "fg": "negative-content-color-default",
+        "bg": "background-base-color",
+        "kind": "text",
+        "ratio": 4.8,
+        "apca": 71.8
+      },
+      {
+        "fg": "negative-content-color-default",
+        "bg": "background-layer-1-color",
+        "kind": "text",
+        "ratio": 4.52,
+        "apca": 67.6
+      }
+    ],
+    "dark": [
+      {
+        "fg": "heading-color",
+        "bg": "background-base-color",
+        "kind": "text",
+        "ratio": 16.86,
+        "apca": -98.8
+      },
+      {
+        "fg": "heading-color",
+        "bg": "background-layer-1-color",
+        "kind": "text",
+        "ratio": 15.38,
+        "apca": -97.9
+      },
+      {
+        "fg": "body-color",
+        "bg": "background-base-color",
+        "kind": "text",
+        "ratio": 13.63,
+        "apca": -84.3
+      },
+      {
+        "fg": "body-color",
+        "bg": "background-layer-1-color",
+        "kind": "text",
+        "ratio": 12.44,
+        "apca": -83.3
+      },
+      {
+        "fg": "neutral-subdued-content-color-default",
+        "bg": "background-base-color",
+        "kind": "text",
+        "ratio": 8.6,
+        "apca": -58.5
+      },
+      {
+        "fg": "neutral-subdued-content-color-default",
+        "bg": "background-layer-1-color",
+        "kind": "text",
+        "ratio": 7.85,
+        "apca": -57.5
+      },
+      {
+        "fg": "accent-content-color-default",
+        "bg": "background-base-color",
+        "kind": "text",
+        "ratio": 5.37,
+        "apca": -38.9
+      },
+      {
+        "fg": "accent-content-color-default",
+        "bg": "background-layer-1-color",
+        "kind": "text",
+        "ratio": 4.9,
+        "apca": -37.9
+      },
+      {
+        "fg": "negative-content-color-default",
+        "bg": "background-base-color",
+        "kind": "text",
+        "ratio": 5.37,
+        "apca": -40.1
+      },
+      {
+        "fg": "negative-content-color-default",
+        "bg": "background-layer-1-color",
+        "kind": "text",
+        "ratio": 4.9,
+        "apca": -39.1
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@adobe/spectrum-tokens/-/spectrum-tokens-15.7.0.tgz",
+        "note": "@adobe/spectrum-tokens@15.7.0 dist/json/variables.json, light and dark sets (wireframe not read); same values in 14.15.0, the version the pinned S2 package.json builds with"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "present",
+    "tool": "axe-playwright",
+    "evidence": [
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/.storybook/test-runner.js",
+        "note": "Storybook test-runner hook runs checkA11y from axe-playwright"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/package.json",
+        "note": "test-storybook script and axe-playwright dev dependency"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/.circleci/config.yml",
+        "note": "CI runs jest, SSR, browser, lint, ESM/CJS and build jobs; no job runs test-storybook or the docs accessibility script"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015/.github/workflows",
+        "note": "workflows run docs deploys, API diff, Chromatic and reports; none runs an accessibility tool"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/packages/dev/s2-docs/scripts/testAccessibility.mjs",
+        "note": "axe script for the docs site, not called by any workflow or CI job"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://react-spectrum.adobe.com/Button"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://react-spectrum.adobe.com/Checkbox"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://react-spectrum.adobe.com/Dialog"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://react-spectrum.adobe.com/Tabs"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://react-spectrum.adobe.com/Picker"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://react-spectrum.adobe.com/Tooltip"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://react-spectrum.adobe.com/Accordion"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://react-spectrum.adobe.com/TextField"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://react-spectrum.adobe.com/TableView"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://react-spectrum.adobe.com/Toast"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://react-spectrum.adobe.com/llms.txt",
+        "note": "component pages of the documentation site (markdown copies at /<Name>.md); read 2026-12-16; page sources at https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015/packages/dev/s2-docs/pages/s2"
+      },
+      {
+        "url": "https://react-spectrum.adobe.com/Picker",
+        "note": "Accessibility note: interactive elements in items break keyboard and screen reader navigation"
+      },
+      {
+        "url": "https://react-spectrum.adobe.com/Tooltip",
+        "note": "Accessibility note: tooltips must sit on focusable elements for keyboard and screen reader users"
+      },
+      {
+        "url": "https://react-spectrum.adobe.com/TableView",
+        "note": "Keyboard navigation section (arrow keys, keyboardNavigationBehavior)"
+      },
+      {
+        "url": "https://react-spectrum.adobe.com/Toast",
+        "note": "for accessibility a minimum timeout of 5 seconds; timers pause on focus"
+      },
+      {
+        "url": "https://react-spectrum.adobe.com/Button",
+        "note": "only an events sentence and that pending buttons remain focusable; API table lists aria-* props; not counted"
+      },
+      {
+        "url": "https://react-spectrum.adobe.com/Dialog",
+        "note": "no accessibility prose outside the property tables"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/packages/@react-spectrum/s2/src/Disclosure.tsx#L357",
+        "note": "prefers-reduced-motion"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/packages/@react-spectrum/s2/page.css",
+        "note": "color-scheme and prefers-color-scheme"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/packages/@react-spectrum/s2/src/TableView.tsx#L244",
+        "note": "forced-colors: active"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/packages/@react-spectrum/s2/style/tokens.ts",
+        "note": "S2 styles read @adobe/spectrum-tokens dist/json/variables.json at build time"
+      },
+      {
+        "url": "https://registry.npmjs.org/@adobe/spectrum-tokens/-/spectrum-tokens-15.7.0.tgz",
+        "note": "src/*.json token files use \"value\" with a $schema per token, not $value; style-dictionary in devDependencies"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@adobe/spectrum-tokens/-/spectrum-tokens-15.7.0.tgz",
+        "note": "src/color-palette.json: gray-100, blue-100 ... by hue and scale"
+      },
+      {
+        "url": "https://registry.npmjs.org/@adobe/spectrum-tokens/-/spectrum-tokens-15.7.0.tgz",
+        "note": "src/semantic-color-palette.json and color-aliases.json: accent-content-color-default, background-base-color ..."
+      },
+      {
+        "url": "https://registry.npmjs.org/@adobe/spectrum-tokens/-/spectrum-tokens-15.7.0.tgz",
+        "note": "per-component files (button.json, tooltip.json, accordion.json ...)"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": true,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@adobe/spectrum-tokens/-/spectrum-tokens-15.7.0.tgz",
+        "note": "colour tokens have light, dark and wireframe sets; sizing tokens have desktop and mobile sets"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/packages/@react-spectrum/s2/page.css",
+        "note": "--s2-scale 1 on fine pointers and 1.25 on touch devices scales every sizing token of the interface"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/packages/@react-spectrum/s2/style/spectrum-theme.ts",
+        "note": "forcedColors condition only (counted in A4); no high-contrast theme; no named brands (wireframe is a single extra set)"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": false,
+      "z_index": false,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@adobe/spectrum-tokens/-/spectrum-tokens-15.7.0.tgz",
+        "note": "dist/json/variables.json: colour, font-size, spacing-*, *-width/height, corner-radius-*, border-width-*, drop-shadow-* tokens; no duration, easing or z-index tokens"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/packages/@react-spectrum/s2/style/spectrum-theme.ts",
+        "note": "named breakpoints xs to 2xl; transition duration and zIndex take arbitrary values"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@adobe/spectrum-tokens/-/spectrum-tokens-15.7.0.tgz",
+        "note": "tokens generated from the design-data source with Style Dictionary into dist/json/variables.json"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/packages/@react-spectrum/s2/style/tokens.ts",
+        "note": "S2 style macro builds its CSS from that file"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "ActionBar",
+      "ActionButton",
+      "ActionButtonGroup",
+      "ActionMenu",
+      "Avatar",
+      "AvatarGroup",
+      "Badge",
+      "Breadcrumbs",
+      "Button",
+      "ButtonGroup",
+      "Calendar",
+      "Card",
+      "CardView",
+      "Checkbox",
+      "CheckboxGroup",
+      "ColorArea",
+      "ColorField",
+      "ColorSlider",
+      "ColorSwatch",
+      "ColorSwatchPicker",
+      "ColorWheel",
+      "ComboBox",
+      "ContextualHelp",
+      "DateField",
+      "DatePicker",
+      "DateRangePicker",
+      "Dialog",
+      "Disclosure",
+      "Divider",
+      "DropZone",
+      "Form",
+      "IllustratedMessage",
+      "Image",
+      "InlineAlert",
+      "LabeledValue",
+      "Link",
+      "LinkButton",
+      "ListView",
+      "Menu",
+      "Meter",
+      "NumberField",
+      "Picker",
+      "Popover",
+      "ProgressBar",
+      "ProgressCircle",
+      "RadioGroup",
+      "RangeCalendar",
+      "RangeSlider",
+      "SearchField",
+      "SegmentedControl",
+      "SelectBoxGroup",
+      "Skeleton",
+      "Slider",
+      "StatusLight",
+      "Switch",
+      "TableView",
+      "Tabs",
+      "TagGroup",
+      "TextArea",
+      "TextField",
+      "TimeField",
+      "Toast",
+      "ToggleButton",
+      "ToggleButtonGroup",
+      "Tooltip",
+      "TreeView"
+    ],
+    "experimental": [
+      "SideNav",
+      "SideNavPanel"
+    ],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "InlineAlert",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": "ButtonGroup",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "ComboBox",
+      "Date input": "DateField",
+      "Datepicker": "DatePicker",
+      "Drawer": null,
+      "Dropdown menu": "Menu",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": "DropZone",
+      "Footer": null,
+      "Form": "Form",
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": "Image",
+      "Label": null,
+      "Link": "Link",
+      "List": null,
+      "Modal": "Dialog",
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": "Popover",
+      "Progress bar": "ProgressBar",
+      "Progress indicator": "Meter",
+      "Quote": null,
+      "Radio button": "RadioGroup",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": "SearchField",
+      "Segmented control": "SegmentedControl",
+      "Select": null,
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": "NumberField",
+      "Table": "TableView",
+      "Tabs": "Tabs",
+      "Text input": "TextField",
+      "Textarea": "TextArea",
+      "Toast": "Toast",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": "TreeView",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://react-spectrum.adobe.com/llms.txt",
+        "note": "component pages listed by the documentation site; Provider, Icons and Illustrations pages left out (provider and icon sets)"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015/packages/dev/s2-docs/pages/s2",
+        "note": "page sources: SideNav and SideNavPanel carry version alpha; the AI components page documents another package and is alpha"
+      },
+      {
+        "url": "https://registry.npmjs.org/@react-spectrum/s2/-/s2-1.8.2.tgz",
+        "note": "exports/ has an entry for every listed component; no lifecycle word in component paths"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/packages/dev/docs/pages/react-spectrum/versioning.mdx",
+        "note": "Breaking changes: React Spectrum strictly follows semver; breaking changes only in a major release"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "exists",
+    "evidence": [
+      {
+        "url": "https://react-spectrum.adobe.com/releases/v1-8-0",
+        "note": "release notes for 1.8.0; no entry for 1.8.1 or 1.8.2"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/releases",
+        "note": "GitHub Releases has @react-spectrum/s2@1.8.0 and 1.9.0; search for 1.8.2 finds none (read 2026-12-16)"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015/",
+        "note": "no changelog file for the S2 package at the pinned commit"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015/rfcs",
+        "note": "RFCs with motivation and design, 2019 to 2025, and a template"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/adobe/react-spectrum/blob/23e1590c5d72c97de561a0f3afed394331c38015/packages/@react-spectrum/s2/src/Breadcrumbs.tsx",
+        "note": "direction selectors and logical properties in shipped source"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015/packages/dev/s2-docs/pages/s2",
+        "note": "no right-to-left page or section in the S2 docs; the Provider page only sets the locale; the home page has a one-line feature tile on mirroring"
+      },
+      {
+        "url": "https://react-spectrum.adobe.com/llms.txt",
+        "note": "site page list has no right-to-left or internationalization page"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://react-spectrum.adobe.com/Provider",
+        "note": "Locales section: Provider locale prop and list of supported locales for the built-in strings"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015/packages/@react-spectrum/s2/intl",
+        "note": "message bundles per locale"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": true,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://react-spectrum.adobe.com/llms.txt",
+        "note": "served on 2026-12-16"
+      },
+      {
+        "url": "https://github.com/adobe/react-spectrum/tree/23e1590c5d72c97de561a0f3afed394331c38015/packages/dev/mcp/s2",
+        "note": "MCP server published as @react-spectrum/mcp, documented on the site"
+      },
+      {
+        "url": "https://react-spectrum.adobe.com/ai",
+        "note": "agent skill for people who build with S2, installed from the documentation site; built by packages/dev/s2-docs/scripts/generateAgentSkills.mjs"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

@@ -1,0 +1,548 @@
+{
+  "id": "salt",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--salt-content-primary-foreground",
+        "bg": "--salt-container-primary-background",
+        "kind": "text",
+        "ratio": 18.09,
+        "apca": 104.8
+      },
+      {
+        "fg": "--salt-content-primary-foreground",
+        "bg": "--salt-container-secondary-background",
+        "kind": "text",
+        "ratio": 15.38,
+        "apca": 93.9
+      },
+      {
+        "fg": "--salt-content-secondary-foreground",
+        "bg": "--salt-container-primary-background",
+        "kind": "text",
+        "ratio": 5.84,
+        "apca": 79.2
+      },
+      {
+        "fg": "--salt-content-secondary-foreground",
+        "bg": "--salt-container-secondary-background",
+        "kind": "text",
+        "ratio": 4.96,
+        "apca": 68.3
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--salt-content-primary-foreground",
+        "bg": "--salt-container-primary-background",
+        "kind": "text",
+        "ratio": 15.35,
+        "apca": -105
+      },
+      {
+        "fg": "--salt-content-primary-foreground",
+        "bg": "--salt-container-secondary-background",
+        "kind": "text",
+        "ratio": 13.01,
+        "apca": -102.5
+      },
+      {
+        "fg": "--salt-content-secondary-foreground",
+        "bg": "--salt-container-primary-background",
+        "kind": "text",
+        "ratio": 7.64,
+        "apca": -60.5
+      },
+      {
+        "fg": "--salt-content-secondary-foreground",
+        "bg": "--salt-container-secondary-background",
+        "kind": "text",
+        "ratio": 6.48,
+        "apca": -58.1
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@salt-ds/theme/-/theme-1.48.0.tgz",
+        "note": "companion package @salt-ds/theme@1.48.0 css/theme.css read as text, light and dark modes: content primary and secondary foreground on container primary (page) and secondary background; rechecked; no inverse pairs"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "axe-core",
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/.github/workflows/test.yml#L126",
+        "note": "browser-tests job (push to main and pull requests) runs yarn run test:components"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/package.json#L28",
+        "note": "test:components runs vitest with the browser config"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/vitest.browser.config.mts#L214",
+        "note": "includes packages/*/src/__tests__/__e2e__/**/*.browser.test.tsx"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/test/browser/accessibility.tsx#L1",
+        "note": "checkAccessibility runs axe-core on every story and expects no violations"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/core/src/__tests__/__e2e__/overlay/overlay.browser.test.tsx#L13",
+        "note": "core component tests import checkAccessibility"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.saltdesignsystem.com/salt/components/button/accessibility"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.saltdesignsystem.com/salt/components/checkbox/accessibility"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.saltdesignsystem.com/salt/components/dialog/accessibility"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.saltdesignsystem.com/salt/components/tabs/accessibility"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.saltdesignsystem.com/salt/components/dropdown/accessibility"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.saltdesignsystem.com/salt/components/tooltip/accessibility"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.saltdesignsystem.com/salt/components/accordion/accessibility"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.saltdesignsystem.com/salt/components/input/accessibility"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.saltdesignsystem.com/salt/components/table/accessibility"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.saltdesignsystem.com/salt/components/toast/accessibility"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs/components",
+        "note": "accessibility tab sources at the pinned commit, one per component; all ten components are in @salt-ds/core"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs/components/dialog/accessibility.mdx",
+        "note": "Dialog, the modal of the system: accessible name, focus trap and focus return"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs/components/dropdown/accessibility.mdx",
+        "note": "Dropdown, the select of the system: keyboard interactions"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs/components/input/accessibility.mdx",
+        "note": "labelling through FormField, empty read-only marker for screen readers"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs/components/table/accessibility.mdx",
+        "note": "accessible name through caption, aria-labelledby or aria-label"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs/components/toast/accessibility.mdx",
+        "note": "keyboard interactions and focusable content"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/core/src/accordion/AccordionPanel.css#L36",
+        "note": "prefers-reduced-motion media query in library source (also in css/salt-core.css of the package)"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/theme/src/css/global.css#L14",
+        "note": "color-scheme light and dark set per mode in the shipped theme package (@salt-ds/theme css/global.css)"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/core/src",
+        "note": "no forced-colors or -ms-high-contrast rule in core or theme source, nor in the two packages"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "css",
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/theme/src/css",
+        "note": "tokens are hand-written CSS custom properties (foundations, palette, characteristics per mode)"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/theme/scripts/build.mjs",
+        "note": "the build only bundles the CSS entry points with esbuild"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/theme/src/css/foundations",
+        "note": "foundation tokens by scale and hue (--salt-color-*, --salt-size-*, --salt-spacing-*)"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/theme/src/css/next",
+        "note": "palette and characteristics tokens that state a purpose (--salt-content-primary-foreground, --salt-container-primary-background)"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/core/src/button/Button.css",
+        "note": "public per-component custom properties such as --saltButton-background and --saltButton-borderRadius"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": true,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/theme/src/css/global.css#L17",
+        "note": "data-mode light and dark"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/theme/src/css/foundations/size.css#L1",
+        "note": "density classes high, medium, low, touch and mobile change sizes for the whole interface"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/theme/src/css/next/palette/accent.css#L1",
+        "note": "accent colour variants blue and teal chosen through the provider accent prop"
+      },
+      {
+        "url": "https://www.saltdesignsystem.com/salt/themes/index",
+        "note": "Legacy (UITK) and J.P. Morgan themes ship in the theme package (a legacy and a refreshed look); two further themes are internal; no high-contrast theme"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/theme/src/css/foundations",
+        "note": "color, typography, spacing, size (--salt-size-base, --salt-size-border), shadow, duration, curve and animation, zindex (--salt-zIndex-*) files; corner radius in the palette (--salt-palette-corner-*)"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/core/src/breakpoints/Breakpoints.tsx#L10",
+        "note": "named breakpoints xs to xl exported by core"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/theme/scripts/build.mjs",
+        "note": "CSS sources are bundled, not generated from another declared source"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Avatar",
+      "Badge",
+      "Banner",
+      "Breadcrumbs",
+      "Button",
+      "Card",
+      "Checkbox",
+      "Collapsible",
+      "Combo box",
+      "Dialog",
+      "Divider",
+      "Drawer",
+      "Dropdown",
+      "File drop zone",
+      "Form field",
+      "Input",
+      "Kbd",
+      "Border layout",
+      "Flex layout",
+      "Flow layout",
+      "Grid layout",
+      "Parent-child layout",
+      "Split layout",
+      "Stack layout",
+      "Link",
+      "Link button",
+      "List box",
+      "Mega menu",
+      "Menu",
+      "Multiline input",
+      "Navigation item",
+      "Number input",
+      "Overlay",
+      "Pagination",
+      "Panel",
+      "Pill",
+      "Progress",
+      "Radio button",
+      "Rating",
+      "Scrim",
+      "Segmented button group",
+      "Side panel",
+      "Skip link",
+      "Slider",
+      "Range slider",
+      "Spinner",
+      "Status indicator",
+      "Stepper",
+      "Switch",
+      "Table",
+      "Tabs",
+      "Tag",
+      "Text",
+      "Toast",
+      "Toggle button",
+      "Toggletip",
+      "Toolbar",
+      "Tooltip",
+      "Tree",
+      "Vertical navigation"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Banner",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": "Toolbar",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Combo box",
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": "Drawer",
+      "Dropdown menu": "Menu",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": "File drop zone",
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": "Link",
+      "List": null,
+      "Modal": "Dialog",
+      "Navigation": "Vertical navigation",
+      "Pagination": "Pagination",
+      "Popover": null,
+      "Progress bar": "Progress",
+      "Progress indicator": "Stepper",
+      "Quote": null,
+      "Radio button": "Radio button",
+      "Rating": "Rating",
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": "Dropdown",
+      "Separator": "Divider",
+      "Skeleton": null,
+      "Skip link": "Skip link",
+      "Slider": "Slider",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": "Number input",
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": null,
+      "Toast": "Toast",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://www.saltdesignsystem.com/salt/components/",
+        "note": "site index read 2026-12-16: stable components carry no symbol and live in @salt-ds/core; release candidates (Avatar Group, Static list) live in @salt-ds/lab"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs/components",
+        "note": "page sources at the pinned commit; each index names its package; pages in @salt-ds/lab, date-components, embla-carousel, ag-grid-theme, highcharts-theme, icons, countries and react-resizable-panels-theme are outside the listed packages; Salt provider and Semantic icon provider are providers; no core page is deprecated (only some props and sub-parts)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz",
+        "note": "every listed component is exported from @salt-ds/core 1.75.0 (dist-types)"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs/components/toolbar/usage.mdx",
+        "note": "Toolbar groups related controls such as actions and commands (alias of Button group); not limited to filters and bulk actions"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs/components/number-input/index.mdx",
+        "note": "NumberInput has increase and decrease controls (Stepper pattern); Salt Stepper shows progress through a linear process (Progress indicator)"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs/components/segmented-button-group",
+        "note": "Segmented button group, Multiline input, File drop zone and Stack layout do pattern jobs under names that are not registered aliases"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs/about/glossary.mdx#L98",
+        "note": "glossary (site About section): Salt follows Semantic Versioning, with major, minor and patch numbers"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/README.md#L22",
+        "note": "core receives features and patch updates; lab may have major breaking changes"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/core/CHANGELOG.md#L3",
+        "note": "entry for 1.75.0"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/CONTRIBUTING.md",
+        "note": "contributing guide"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs/about/roadmap.mdx",
+        "note": "public roadmap page with how work is prioritised"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/discussions",
+        "note": "read 2026-12-16: categories Feedback, Figma library releases and Q&A; no RFC or decision category"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888",
+        "note": "no ADR, RFC or decision folder at the pinned commit"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/core/src/toolbar/Tooltray.css#L14",
+        "note": "logical properties in library source (margin-inline and inset-inline also in css/salt-core.css of the package)"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs",
+        "note": "no right-to-left page or section in the site sources"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/packages/core/src",
+        "note": "no core mechanism for built-in strings; some strings can be replaced per component (overflowLabel, minLabel and maxLabel, stepper texts) while others are fixed English aria labels (pagination, close buttons)"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/blob/c69bf4650e6193e5161d57fe3bf78dce6f2c7888/site/docs/components/localization-provider/usage.mdx",
+        "note": "LocalizationProvider belongs to @salt-ds/date-components, outside the listed packages, and only sets date adapters and locales for date formats"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://www.saltdesignsystem.com/llms.txt",
+        "note": "served on 2026-12-16"
+      },
+      {
+        "url": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888",
+        "note": "no MCP server package and no agent skill or instructions file at the pinned commit; the site does not mention one"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

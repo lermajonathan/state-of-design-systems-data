@@ -1,0 +1,645 @@
+{
+  "id": "material-3",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--md-sys-color-on-primary",
+        "bg": "--md-sys-color-primary",
+        "kind": "text",
+        "ratio": 6.44,
+        "apca": -86.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-primary-container",
+        "bg": "--md-sys-color-primary-container",
+        "kind": "text",
+        "ratio": 7.23,
+        "apca": 74.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-primary-fixed",
+        "bg": "--md-sys-color-primary-fixed",
+        "kind": "text",
+        "ratio": 13.31,
+        "apca": 86.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-secondary",
+        "bg": "--md-sys-color-secondary",
+        "kind": "text",
+        "ratio": 6.45,
+        "apca": -87.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-secondary-container",
+        "bg": "--md-sys-color-secondary-container",
+        "kind": "text",
+        "ratio": 7.18,
+        "apca": 74.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-secondary-fixed",
+        "bg": "--md-sys-color-secondary-fixed",
+        "kind": "text",
+        "ratio": 13.24,
+        "apca": 87,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-tertiary",
+        "bg": "--md-sys-color-tertiary",
+        "kind": "text",
+        "ratio": 6.46,
+        "apca": -87.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-tertiary-container",
+        "bg": "--md-sys-color-tertiary-container",
+        "kind": "text",
+        "ratio": 7.19,
+        "apca": 74.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-tertiary-fixed",
+        "bg": "--md-sys-color-tertiary-fixed",
+        "kind": "text",
+        "ratio": 13.18,
+        "apca": 86.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-error",
+        "bg": "--md-sys-color-error",
+        "kind": "text",
+        "ratio": 6.53,
+        "apca": -86,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-error-container",
+        "bg": "--md-sys-color-error-container",
+        "kind": "text",
+        "ratio": 7.16,
+        "apca": 73.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-surface",
+        "bg": "--md-sys-color-surface",
+        "kind": "text",
+        "ratio": 16.23,
+        "apca": 100.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-inverse-on-surface",
+        "bg": "--md-sys-color-inverse-surface",
+        "kind": "text",
+        "ratio": 11.65,
+        "apca": -93.5,
+        "declared_via": "name"
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--md-sys-color-on-primary",
+        "bg": "--md-sys-color-primary",
+        "kind": "text",
+        "ratio": 7.71,
+        "apca": 66.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-primary-container",
+        "bg": "--md-sys-color-primary-container",
+        "kind": "text",
+        "ratio": 7.23,
+        "apca": -77.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-primary-fixed",
+        "bg": "--md-sys-color-primary-fixed",
+        "kind": "text",
+        "ratio": 13.31,
+        "apca": 86.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-secondary",
+        "bg": "--md-sys-color-secondary",
+        "kind": "text",
+        "ratio": 7.73,
+        "apca": 66.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-secondary-container",
+        "bg": "--md-sys-color-secondary-container",
+        "kind": "text",
+        "ratio": 7.18,
+        "apca": -77.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-secondary-fixed",
+        "bg": "--md-sys-color-secondary-fixed",
+        "kind": "text",
+        "ratio": 13.24,
+        "apca": 87,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-tertiary",
+        "bg": "--md-sys-color-tertiary",
+        "kind": "text",
+        "ratio": 7.75,
+        "apca": 66.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-tertiary-container",
+        "bg": "--md-sys-color-tertiary-container",
+        "kind": "text",
+        "ratio": 7.19,
+        "apca": -77,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-tertiary-fixed",
+        "bg": "--md-sys-color-tertiary-fixed",
+        "kind": "text",
+        "ratio": 13.18,
+        "apca": 86.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-error",
+        "bg": "--md-sys-color-error",
+        "kind": "text",
+        "ratio": 7.66,
+        "apca": 65.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-error-container",
+        "bg": "--md-sys-color-error-container",
+        "kind": "text",
+        "ratio": 7.16,
+        "apca": -76.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-on-surface",
+        "bg": "--md-sys-color-surface",
+        "kind": "text",
+        "ratio": 14.34,
+        "apca": -88.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "--md-sys-color-inverse-on-surface",
+        "bg": "--md-sys-color-inverse-surface",
+        "kind": "text",
+        "ratio": 10.16,
+        "apca": 82.4,
+        "declared_via": "name"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz",
+        "note": "@material/web@2.5.0, labs/gb/styles/color/md-color-tokens.css (light-dark() values, first colour light, second dark), the only file in the package that sets the system colour roles; it sits under labs, the experimental path. Declared pairs only: each on-X on X (primary, secondary, tertiary, error, their containers and fixed roles, surface) and inverse-on-surface on inverse-surface, 13 per mode. on-surface-variant has no surface-variant to pair with."
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "none",
+    "tool": null,
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/.github/workflows/test.yml#L42",
+        "note": "CI runs npm test (web-test-runner with jasmine in Chromium); other workflows build, publish and deploy the catalog"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/package.json",
+        "note": "no accessibility tool in devDependencies or scripts (catalog/package.json neither)"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/web-test-runner.config.js",
+        "note": "test configuration loads no accessibility checker; no test file imports one"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/components/button.md#L229"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/components/checkbox.md#L104"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/components/dialog.md#L133"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/components/tabs.md#L230"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://m3.material.io/components/menus/accessibility"
+      },
+      "Tooltip": {
+        "shipped": false
+      },
+      "Accordion": {
+        "shipped": false
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/components/text-field.md#L363"
+      },
+      "Table": {
+        "shipped": false
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/components/button.md#L229",
+        "note": "Accessibility section: labels, and keyboard focus of disabled and soft-disabled buttons"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/components/checkbox.md#L104",
+        "note": "checkboxes are not labelled by a label element and always need aria-label"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/components/dialog.md#L133",
+        "note": "dialogs are labelled by their headline; type alert for alertdialog; focus trap in the property table"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/components/tabs.md#L251",
+        "note": "tab panels: each tab references a role tabpanel with aria-controls and aria-labelledby"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/components/select.md#L96",
+        "note": "Select page: its Accessibility section is an empty template left in a comment; the page sends design guidance to the Menus page of m3.material.io (select menus)"
+      },
+      {
+        "url": "https://m3.material.io/components/menus/accessibility",
+        "note": "Menus accessibility tab (select menus are a menu type): focus on open, keyboard table (Tab, Space, Enter, arrows, letters, Escape), labels for screen readers"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/components/text-field.md#L153",
+        "note": "external labels need aria-label, aria-labelledby not supported; Accessibility section at L363"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905/",
+        "note": "no tooltip, accordion, table or snackbar component in @material/web (a snackbar exists only in the repository labs/gb folder, not in the package, with no page); Tooltip, Accordion, Table and Toast left out of the share"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/focus/internal/_focus-ring.scss#L108",
+        "note": "@media (prefers-reduced-motion) for the focus ring animation"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/labs/gb/styles/color/md-color-tokens.scss#L12",
+        "note": "color-scheme: light dark on :root, under the labs path of the package"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/button/internal/_shared.scss#L152",
+        "note": "@media (forced-colors: active)"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905/tokens/versions/v0_192",
+        "note": "token values as Sass maps generated from the Material token set (file header: automatically generated, design system version v0.192, do not modify by hand); a build step turns them into CSS custom properties. No $value sources."
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/tokens/versions/v0_192/_md-ref-palette.scss",
+        "note": "reference palette by hue and tone"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/tokens/versions/v0_192/_md-sys-color.scss",
+        "note": "system roles (primary, on-primary, surface...)"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905/tokens",
+        "note": "md-comp-* component tokens, exposed as public --md-<component>-* custom properties listed on each component page"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": true,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905/tokens/versions/latest/sass",
+        "note": "md-sys-color light and dark, plus high-contrast and medium-contrast colour sets (light and dark), shipped in the package"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/theming",
+        "note": "themes are built by the user from a seed colour (dynamic colour); no named brand themes and no density mode are shipped"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": false,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905/tokens/versions/v0_192",
+        "note": "md-sys-color, md-sys-typescale and md-ref-typeface, md-sys-shape (corner radii), md-sys-elevation (shadow levels), md-sys-motion"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/tokens/_md-comp-outlined-button.scss#L22",
+        "note": "component tokens container-height (sizing), leading-space (spacing) and outline-width (border width)"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/labs/gb/styles/space/md-space-tokens.scss",
+        "note": "md-sys-space scale (labs path)"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/labs/gb/styles/tailwind.scss#L249",
+        "note": "breakpoint variables in the shipped tailwind theme (labs path); no z-index tokens anywhere"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905/tokens/versions/v0_192",
+        "note": "one declared source (the generated token maps) from which the Sass and CSS outputs are built"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Button",
+      "Checkbox",
+      "Chip",
+      "Dialog",
+      "Divider",
+      "Elevation",
+      "FAB",
+      "Focus ring",
+      "Icon button",
+      "Icon",
+      "List",
+      "Menu",
+      "Progress",
+      "Radio button",
+      "Ripple",
+      "Select",
+      "Slider",
+      "Switch",
+      "Tabs",
+      "Text field"
+    ],
+    "experimental": [
+      "Badge",
+      "Card",
+      "Navigation bar",
+      "Navigation drawer",
+      "Navigation tab",
+      "Segmented button"
+    ],
+    "mapping": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": "Chip",
+      "Breadcrumbs": null,
+      "Button": "Button",
+      "Button group": null,
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": "Menu",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": "List",
+      "Modal": "Dialog",
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": "Progress",
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": "Radio button",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": "Divider",
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": "Tabs",
+      "Text input": "Text field",
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": "Switch",
+      "Tooltip": null,
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/components",
+        "note": "20 component pages, served on material-web.dev (site navigation lists 16; Divider, Elevation, Focus ring and Icon pages are served but not in the navigation). Plural titles recorded under the module and element name (Buttons as Button, Chips as Chip, Dialogs as Dialog, Lists as List, Menus as Menu, Sliders as Slider, Progress indicators as Progress)."
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/labs/README.md",
+        "note": "labs: experimental, breaking changes without a major bump. Badge, Card, navigation bar, drawer and tab, segmented button and the labs/gb components are exported from labs only and have no component page"
+      },
+      {
+        "url": "https://material-web.dev/",
+        "note": "site navigation: About, Theming and Components (Buttons to Text field)"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/components/chip.md",
+        "note": "Chips (assist, filter, input, suggestion) mapped to Badge through the registered alias Chip"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": false,
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905/",
+        "note": "no versioning policy at the root or in docs (intro, support, roadmap, size, quick-start, theming); labs/README.md and tokens/versions/README.md only warn that those folders may break without a major bump"
+      },
+      {
+        "url": "https://material-web.dev/",
+        "note": "site navigation has no versioning or releases page"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/CHANGELOG.md#L3",
+        "note": "entry for 2.5.0 (2026-07-14)"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/docs/roadmap.md",
+        "note": "public roadmap (maintenance mode, no new work planned)"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/CONTRIBUTING.md#L40",
+        "note": "new components are proposed in a discussion with design docs and draft pull requests"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/discussions",
+        "note": "categories Announcements, General, Ideas, Polls, Q&A, Show and tell; no decision records"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://m3.material.io/m3/pages/bidirectionality-rtl",
+        "note": "Material 3 bidirectionality page, linked from the layout overview: designing for left-to-right and right-to-left languages"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/field/internal/_outlined-field.scss#L325",
+        "note": ":dir(rtl) styles and logical properties in shipped source"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/material-components/material-web/blob/37aa14b843dcaeb3a46f898679fa6fcd109b1905/chips/internal/multi-action-chip.ts#L19",
+        "note": "built-in label \"Remove <label>\" replaced through the ariaLabelRemove property of each chip"
+      },
+      {
+        "url": "https://material-web.dev/",
+        "note": "no localisation page in the navigation; no provider or message bundle in the package"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://material-web.dev/llms.txt",
+        "note": "not served (client error); m3.material.io/llms.txt not served either"
+      },
+      {
+        "url": "https://github.com/material-components/material-web/tree/37aa14b843dcaeb3a46f898679fa6fcd109b1905/",
+        "note": "no MCP server, skill or agent instructions file in the repository or the package; none published on npm under @material"
+      }
+    ]
+  },
+  "reviewed": "2026-12-16",
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

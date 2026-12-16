@@ -1,0 +1,556 @@
+{
+  "id": "primereact",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "text.color",
+        "bg": "formField.background",
+        "kind": "text",
+        "ratio": 10.35,
+        "apca": 94
+      },
+      {
+        "fg": "text.color",
+        "bg": "content.background",
+        "kind": "text",
+        "ratio": 10.35,
+        "apca": 94
+      },
+      {
+        "fg": "text.hoverColor",
+        "bg": "formField.background",
+        "kind": "text",
+        "ratio": 14.62,
+        "apca": 101.4
+      },
+      {
+        "fg": "text.hoverColor",
+        "bg": "content.background",
+        "kind": "text",
+        "ratio": 14.62,
+        "apca": 101.4
+      },
+      {
+        "fg": "text.mutedColor",
+        "bg": "formField.background",
+        "kind": "text",
+        "ratio": 4.75,
+        "apca": 73
+      },
+      {
+        "fg": "text.mutedColor",
+        "bg": "content.background",
+        "kind": "text",
+        "ratio": 4.75,
+        "apca": 73
+      },
+      {
+        "fg": "text.hoverMutedColor",
+        "bg": "formField.background",
+        "kind": "text",
+        "ratio": 7.57,
+        "apca": 86.3
+      },
+      {
+        "fg": "text.hoverMutedColor",
+        "bg": "content.background",
+        "kind": "text",
+        "ratio": 7.57,
+        "apca": 86.3
+      }
+    ],
+    "dark": [
+      {
+        "fg": "text.color",
+        "bg": "formField.background",
+        "kind": "text",
+        "ratio": 19.89,
+        "apca": -107.8
+      },
+      {
+        "fg": "text.color",
+        "bg": "content.background",
+        "kind": "text",
+        "ratio": 17.71,
+        "apca": -106.7
+      },
+      {
+        "fg": "text.hoverColor",
+        "bg": "formField.background",
+        "kind": "text",
+        "ratio": 19.89,
+        "apca": -107.8
+      },
+      {
+        "fg": "text.hoverColor",
+        "bg": "content.background",
+        "kind": "text",
+        "ratio": 17.71,
+        "apca": -106.7
+      },
+      {
+        "fg": "text.mutedColor",
+        "bg": "formField.background",
+        "kind": "text",
+        "ratio": 7.76,
+        "apca": -51.6
+      },
+      {
+        "fg": "text.mutedColor",
+        "bg": "content.background",
+        "kind": "text",
+        "ratio": 6.91,
+        "apca": -50.6
+      },
+      {
+        "fg": "text.hoverMutedColor",
+        "bg": "formField.background",
+        "kind": "text",
+        "ratio": 13.46,
+        "apca": -80.6
+      },
+      {
+        "fg": "text.hoverMutedColor",
+        "bg": "content.background",
+        "kind": "text",
+        "ratio": 11.98,
+        "apca": -79.5
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@primeuix/themes/-/themes-3.1.1.tgz",
+        "note": "dist/aura/base/index.mjs, Aura preset (decision 78); primereact itself ships no colours"
+      }
+    ]
+  },
+  "A2": {
+    "status": "not_measurable",
+    "reason": "The pinned public repository holds the v10 code and has no CI configuration (.github has only issue and pull request templates and dependabot); the v11 source that builds the measured package lives in a repository that is not public.",
+    "evidence": [
+      {
+        "url": "https://github.com/primefaces/primereact/tree/5cd9b145ce7d8b498e745002624ba958f307897e/.github",
+        "note": "no workflows folder"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://primereact.dev/docs/primitive/components/button"
+      },
+      "checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://primereact.dev/docs/primitive/components/checkbox"
+      },
+      "modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://primereact.dev/docs/primitive/components/dialog"
+      },
+      "tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://primereact.dev/docs/primitive/components/tabs"
+      },
+      "select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://primereact.dev/docs/primitive/components/select"
+      },
+      "tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://primereact.dev/docs/primitive/components/tooltip"
+      },
+      "accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://primereact.dev/docs/primitive/components/accordion"
+      },
+      "text-input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://primereact.dev/docs/primitive/components/inputtext"
+      },
+      "table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://primereact.dev/docs/primitive/components/datatable"
+      },
+      "toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://primereact.dev/docs/primitive/components/toast"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://primereact.dev/docs/primitive/components/",
+        "note": "Primitive component pages (the docs of the primereact package): Accessibility section with Screen Reader and Keyboard Support for each; the Styled pages only point here"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@primeuix/motion/-/motion-1.0.0.tgz",
+        "note": "dist/index.mjs checks prefers-reduced-motion (isPrefersReducedMotion from @primeuix/utils) before running enter and leave animations; dependency of @primereact/core"
+      },
+      {
+        "url": "https://registry.npmjs.org/@primeuix/styled/-/styled-1.2.0.tgz",
+        "note": "styling engine emits @media (prefers-color-scheme: dark) and color-scheme for the dark mode selector; dependency of @primereact/core"
+      },
+      {
+        "url": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz",
+        "note": "no forced-colors or -ms-high-contrast rule in primereact, @primereact/core, headless, hooks, types or the @primeuix dependencies; no documented high-contrast mode"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@primeuix/themes/-/themes-3.1.1.tgz",
+        "note": "presets are typed JavaScript objects (primitive, semantic, components) that the @primeuix/styled engine turns into CSS variables at run time; read from @primeuix/themes, listed for PrimeReact in systems.json, because primereact ships no token values"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@primeuix/themes/-/themes-3.1.1.tgz",
+        "note": "dist/aura/base/index.mjs: primitive palette by hue and step (emerald.50 ... stone.950) and borderRadius scale; semantic primary, surface, text, formField, content, overlay, focusRing"
+      },
+      {
+        "url": "https://registry.npmjs.org/@primeuix/themes/-/themes-3.1.1.tgz",
+        "note": "dist/aura/button/index.mjs and one file per component: public component tokens (button borderRadius, paddingX, iconOnlyWidth ...)"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@primeuix/themes/-/themes-3.1.1.tgz",
+        "note": "semantic colours set with light-dark() for light and dark modes"
+      },
+      {
+        "url": "https://registry.npmjs.org/@primeuix/themes/-/themes-3.1.1.tgz",
+        "note": "four named presets shipped: Aura, Lara, Material and Nora (each with a -compat variant of the same preset); no high-contrast preset or token set; sm and lg are per-component sizes, no interface-wide density mode"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": false,
+      "breakpoints": false
+    },
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@primeuix/themes/-/themes-3.1.1.tgz",
+        "note": "Aura base: palettes and colour roles, typography (fontSize, fontWeight, lineHeight), formField paddingX and list gap, iconSize, borderRadius scale, focusRing width, overlay and formField shadow, transitionDuration"
+      },
+      {
+        "url": "https://registry.npmjs.org/@primeuix/themes/-/themes-3.1.1.tgz",
+        "note": "component files: borderWidth (19 components), iconOnlyWidth and badgeSize; no z-index or breakpoint token in any preset"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@primeuix/themes/-/themes-3.1.1.tgz",
+        "note": "run-time theme objects resolved by @primeuix/styled; token metadata under ./tokens is generated from type comments, not a style source"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "AutoComplete",
+      "Avatar",
+      "Badge",
+      "Breadcrumb",
+      "Button",
+      "ButtonGroup",
+      "Card",
+      "Carousel",
+      "Checkbox",
+      "CheckboxGroup",
+      "Chip",
+      "Collapsible",
+      "Compare",
+      "ContextMenu",
+      "DataTable",
+      "DataView",
+      "DatePicker",
+      "Dialog",
+      "Divider",
+      "Drawer",
+      "Fieldset",
+      "FileUpload",
+      "FloatLabel",
+      "Gallery",
+      "IconField",
+      "IftaLabel",
+      "Inplace",
+      "InputColor",
+      "InputNumber",
+      "InputOtp",
+      "InputPassword",
+      "InputTags",
+      "InputText",
+      "Knob",
+      "Label",
+      "Listbox",
+      "Menu",
+      "Message",
+      "MeterGroup",
+      "NavigationMenu",
+      "OrganizationChart",
+      "Paginator",
+      "Panel",
+      "Popover",
+      "ProgressBar",
+      "ProgressSpinner",
+      "RadioButton",
+      "Rating",
+      "ScrollArea",
+      "Select",
+      "Sidebar",
+      "Skeleton",
+      "Slider",
+      "SpeedDial",
+      "Splitter",
+      "Stepper",
+      "Tabs",
+      "Tag",
+      "Terminal",
+      "Textarea",
+      "Timeline",
+      "Toast",
+      "ToggleButton",
+      "ToggleButtonGroup",
+      "ToggleSwitch",
+      "Toolbar",
+      "Tooltip",
+      "Tree",
+      "VisuallyHidden"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Message",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": "ButtonGroup",
+      "Card": "Card",
+      "Carousel": "Carousel",
+      "Checkbox": "Checkbox",
+      "Color picker": "InputColor",
+      "Combobox": "AutoComplete",
+      "Date input": null,
+      "Datepicker": "DatePicker",
+      "Drawer": "Drawer",
+      "Dropdown menu": "ContextMenu",
+      "Empty state": null,
+      "Fieldset": "Fieldset",
+      "File": null,
+      "File upload": "FileUpload",
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": "Label",
+      "Link": null,
+      "List": null,
+      "Modal": "Dialog",
+      "Navigation": "Menu",
+      "Pagination": "Paginator",
+      "Popover": "Popover",
+      "Progress bar": "ProgressBar",
+      "Progress indicator": "Stepper",
+      "Quote": null,
+      "Radio button": "RadioButton",
+      "Rating": "Rating",
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": "ToggleButtonGroup",
+      "Select": "Select",
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "ProgressSpinner",
+      "Stack": null,
+      "Stepper": "InputNumber",
+      "Table": "DataTable",
+      "Tabs": "Tabs",
+      "Text input": "InputText",
+      "Textarea": "Textarea",
+      "Toast": "Toast",
+      "Toggle": "ToggleSwitch",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree",
+      "Video": null,
+      "Visually hidden": "VisuallyHidden"
+    },
+    "evidence": [
+      {
+        "url": "https://primereact.dev/docs/primitive/components/accordion",
+        "note": "Primitive component navigation; no lifecycle labels"
+      },
+      {
+        "url": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz",
+        "note": "one export folder per component; TreeTable is a DataTable mode with no export of its own; AnimateOnScroll, StyleClass, FocusTrap, Portal and Motion are utilities"
+      }
+    ]
+  },
+  "D1": {
+    "status": "measured",
+    "licence_class": "custom",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz",
+        "note": "LICENSE.md: PrimeUI License, a commercial licence (free community licence for small organisations, paid commercial licence, licence key)"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": false,
+    "evidence": [
+      {
+        "url": "https://github.com/primefaces/primereact/tree/5cd9b145ce7d8b498e745002624ba958f307897e",
+        "note": "README, CONTRIBUTING, DEVELOPMENT and CHANGELOG state no versioning policy (DEVELOPMENT only asks for a valid semantic version number)"
+      },
+      {
+        "url": "https://primereact.dev/docs/primitive/resources/introduction",
+        "note": "site has no releases or versioning page (guides, components and resources only)"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "exists",
+    "evidence": [
+      {
+        "url": "https://github.com/primefaces/primereact/blob/5cd9b145ce7d8b498e745002624ba958f307897e/CHANGELOG.md",
+        "note": "changelog ends at 10.9.9"
+      },
+      {
+        "url": "https://github.com/primefaces/primereact/releases",
+        "note": "latest release 10.9.9; v11 only as 11.0.0 alphas; no 11.2.3"
+      },
+      {
+        "url": "https://primereact.dev/docs/primitive/resources/introduction",
+        "note": "site has no release notes"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/primefaces/primereact/blob/5cd9b145ce7d8b498e745002624ba958f307897e/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/primefaces/primereact/blob/5cd9b145ce7d8b498e745002624ba958f307897e/CONTRIBUTING.md#L31",
+        "note": "proposals are first discussed with the project members in a discussion thread"
+      },
+      {
+        "url": "https://github.com/orgs/primefaces/discussions",
+        "note": "no RFC or decision category"
+      },
+      {
+        "url": "https://github.com/primefaces/primereact/tree/5cd9b145ce7d8b498e745002624ba958f307897e",
+        "note": "no ADR or RFC folder in the pinned tree; site navigation has no decisions page"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://primereact.dev/docs/primitive/guides/misc/rtl",
+        "note": "RTL Support page"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://primereact.dev/docs/primitive/guides/misc/internationalization",
+        "note": "locale registry (@primeuix/locale) set on PrimeReactProvider translates the built-in strings of all components"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": true,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://primereact.dev/llms.txt"
+      },
+      {
+        "url": "https://primereact.dev/docs/primitive/guides/ai/mcp",
+        "note": "MCP server published by PrimeTek as @primereact/mcp"
+      },
+      {
+        "url": "https://primereact.dev/docs/primitive/guides/ai/plugin",
+        "note": "workflow skills for people building with PrimeReact, published by PrimeTek"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

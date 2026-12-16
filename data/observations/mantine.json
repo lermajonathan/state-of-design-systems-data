@@ -1,0 +1,567 @@
+{
+  "id": "mantine",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "derived",
+    "light": [
+      {
+        "fg": "--mantine-color-text",
+        "bg": "--mantine-color-body",
+        "kind": "text",
+        "ratio": 21,
+        "apca": 106
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--mantine-color-text",
+        "bg": "--mantine-color-body",
+        "kind": "text",
+        "ratio": 9.37,
+        "apca": -71.1
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz",
+        "note": "styles/default-css-variables.layer.css: --mantine-color-text on --mantine-color-body, light and dark blocks (derived pair, decision 43)"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "jest-axe",
+    "evidence": [
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/.github/workflows/npm_test.yml",
+        "note": "pull request workflow runs npm test"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/package.json",
+        "note": "npm test ends with jest; jest-axe declared"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/jest.config.ts",
+        "note": "test match covers *.test.tsx in all packages"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@mantine-tests/core/src/axe.tsx",
+        "note": "axe helper with toHaveNoViolations"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@mantine/core/src/components/Tabs/Tabs.test.tsx",
+        "note": "component tests call tests.axe (57 core test files)"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://mantine.dev/core/button/"
+      },
+      "checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://mantine.dev/core/checkbox/"
+      },
+      "modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://mantine.dev/core/modal/"
+      },
+      "tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://mantine.dev/core/tabs/"
+      },
+      "select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://mantine.dev/core/select/"
+      },
+      "tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://mantine.dev/core/tooltip/"
+      },
+      "accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://mantine.dev/core/accordion/"
+      },
+      "text-input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://mantine.dev/core/text-input/"
+      },
+      "table": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://mantine.dev/core/table/"
+      },
+      "toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://mantine.dev/core/checkbox/",
+        "note": "Accessibility sections: Checkbox (aria-label or label for screen readers), Modal (title gives aria-labelledby), Tabs (role tab on links, keyboard interactions), Select (label and clear button aria-label), Tooltip (focus events needed for keyboard and screen-reader users), Text input (label needed for screen readers)"
+      },
+      {
+        "url": "https://mantine.dev/core/accordion/",
+        "note": "pointer to the WAI-ARIA pattern plus a keyboard interactions table specific to Accordion"
+      },
+      {
+        "url": "https://mantine.dev/core/button/",
+        "note": "Button and Table pages: no keyboard, ARIA or screen-reader prose"
+      },
+      {
+        "url": "https://mantine.dev/core/notification/",
+        "note": "Notification is not Toast by name; no component named Toast in @mantine/core"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@mantine/core/src/core/MantineProvider/global.css#L2",
+        "note": "prefers-reduced-motion (also Indicator.module.css)"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@mantine/core/src/core/MantineProvider/baseline.css#L3",
+        "note": "color-scheme set from --mantine-color-scheme"
+      },
+      {
+        "url": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz",
+        "note": "no forced-colors or -ms-high-contrast rule in styles.css or the per-component styles; no documented high-contrast mode"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@mantine/core/src/core/MantineProvider/default-theme.ts",
+        "note": "typed theme object (colors, spacing, radius, fontSizes, shadows, breakpoints)"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@mantine/core/src/core/MantineProvider/convert-css-variables",
+        "note": "theme object turned into CSS variables by MantineProvider at run time"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@mantine/core/src/core/MantineProvider/default-colors.ts",
+        "note": "ten-shade scales by hue (--mantine-color-blue-0 ... -9)"
+      },
+      {
+        "url": "https://mantine.dev/styles/css-variables-list/",
+        "note": "purpose names: --mantine-color-body, --mantine-color-text, --mantine-color-dimmed, --mantine-color-error, --mantine-color-anchor"
+      },
+      {
+        "url": "https://mantine.dev/core/button/",
+        "note": "documented per-component CSS variables (--button-height, --button-bg ...)"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@docs/styles-api/src/data/Button.styles-api.ts"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://mantine.dev/theming/color-schemes/",
+        "note": "light and dark colour schemes"
+      },
+      {
+        "url": "https://mantine.dev/theming/colors/",
+        "note": "theme.primaryColor picks one of the shipped named palettes (blue, cyan, grape, green ...); colour variants the user chooses"
+      },
+      {
+        "url": "https://mantine.dev/styles/rem/",
+        "note": "theme.scale only compensates a changed root font size; no density mode; no high-contrast theme or mode in the documentation"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@mantine/core/src/core/MantineProvider/default-css-variables.css",
+        "note": "root variables: colours, font family, size, weight and line height, spacing, radius, shadow, z-index, breakpoints"
+      },
+      {
+        "url": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz",
+        "note": "styles.css: --input-height-xs ... -xl control heights and --container-size-xs ... -xl widths"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@docs/styles-api/src/data/Button.styles-api.ts",
+        "note": "documented --button-height and --button-border-width"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@docs/styles-api/src/data/Accordion.styles-api.ts",
+        "note": "documented --accordion-transition-duration (motion); --divider-size controls border width"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@mantine/core/src/core/MantineProvider/default-theme.ts",
+        "note": "run-time theme object, no token generation step"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Container",
+      "Center",
+      "Group",
+      "Stack",
+      "Aspect Ratio",
+      "App Shell",
+      "Simple Grid",
+      "Grid",
+      "Space",
+      "Flex",
+      "Splitter",
+      "Input",
+      "Color Picker",
+      "Alpha Slider",
+      "Hue Slider",
+      "Native Select",
+      "Segmented Control",
+      "Slider",
+      "Range Slider",
+      "Switch",
+      "Text Input",
+      "Mask Input",
+      "Checkbox",
+      "Radio",
+      "Fieldset",
+      "Pin Input",
+      "Chip",
+      "Rating",
+      "Textarea",
+      "Json Input",
+      "Password Input",
+      "File Input",
+      "Color Input",
+      "Number Input",
+      "Phone Input",
+      "Angle Slider",
+      "Combobox",
+      "Pill",
+      "Pills Input",
+      "Autocomplete",
+      "Tags Input",
+      "Select",
+      "Multi Select",
+      "Mentions",
+      "Combobox Popover",
+      "Tree Select",
+      "Cascader",
+      "Action Icon",
+      "Button",
+      "Close Button",
+      "Copy Button",
+      "File Button",
+      "Toggle",
+      "Unstyled Button",
+      "Anchor",
+      "Tabs",
+      "Breadcrumbs",
+      "Burger",
+      "Pagination",
+      "Stepper",
+      "Nav Link",
+      "Table Of Contents",
+      "Tree",
+      "Loader",
+      "Alert",
+      "Notification",
+      "Skeleton",
+      "Empty State",
+      "Progress",
+      "Ring Progress",
+      "Semi Circle Progress",
+      "Popover",
+      "Tooltip",
+      "Overlay",
+      "Affix",
+      "Modal",
+      "Drawer",
+      "Hover Card",
+      "Menu",
+      "Menubar",
+      "Loading Overlay",
+      "Dialog",
+      "Action Bar",
+      "Floating Indicator",
+      "Floating Window",
+      "Tour",
+      "Background Image",
+      "Color Swatch",
+      "Kbd",
+      "Badge",
+      "Avatar",
+      "Accordion",
+      "Indicator",
+      "Card",
+      "Image",
+      "Theme Icon",
+      "Timeline",
+      "Spoiler",
+      "Rolling Number",
+      "Overflow List",
+      "Data List",
+      "Blockquote",
+      "Code",
+      "Highlight",
+      "Mark",
+      "Table",
+      "Text",
+      "Title",
+      "List",
+      "Toolbar",
+      "Marquee",
+      "Paper",
+      "Scroll Area",
+      "Scroller",
+      "Visually Hidden",
+      "Divider",
+      "Box"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": "Toolbar",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": "Color Picker",
+      "Combobox": "Combobox",
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": "Drawer",
+      "Dropdown menu": "Menu",
+      "Empty state": "Empty State",
+      "Fieldset": "Fieldset",
+      "File": null,
+      "File upload": "File Input",
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": "Title",
+      "Hero": null,
+      "Icon": null,
+      "Image": "Image",
+      "Label": null,
+      "Link": "Anchor",
+      "List": "List",
+      "Modal": "Modal",
+      "Navigation": null,
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress",
+      "Progress indicator": "Stepper",
+      "Quote": "Blockquote",
+      "Radio button": "Radio",
+      "Rating": "Rating",
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": "Segmented Control",
+      "Select": "Select",
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "Loader",
+      "Stack": "Stack",
+      "Stepper": "Number Input",
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Text Input",
+      "Textarea": "Textarea",
+      "Toast": null,
+      "Toggle": "Toggle",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree",
+      "Video": null,
+      "Visually hidden": "Visually Hidden"
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/apps/mantine.dev/src/mdx/mdx-nav-data.ts#L255",
+        "note": "core component navigation at the pinned commit (123 pages); no lifecycle labels. Left out as utilities or providers: Portal, Transition, Collapse (presence animation), Focus Trap, Number Formatter, Typography (styles provider for HTML content)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz",
+        "note": "esm/components exports each counted component; the live site also lists components added after 9.8.0, not counted"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://mantine.dev/about/",
+        "note": "Releases cycle: all @mantine/* packages follow semver; major versions when breaking changes are required"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/apps/mantine.dev/src/pages/about.mdx#L15"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/mantinedev/mantine/releases/tag/9.8.0",
+        "note": "GitHub release 9.8.0"
+      },
+      {
+        "url": "https://mantine.dev/changelog/9-8-0/",
+        "note": "site release notes Version v9.8.0"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/apps/mantine.dev/src/pages/changelog/9-8-0.mdx"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/CONTRIBUTING.md",
+        "note": "points to the guide on the site"
+      },
+      {
+        "url": "https://mantine.dev/contribute/"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/apps/mantine.dev/src/pages/contribute.mdx#L15",
+        "note": "described way to propose: propose new features through issues and discuss a new feature with the maintainer before coding"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/apps/help.mantine.dev/src/pages/q/roadmap.mdx",
+        "note": "the roadmap itself is private"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/discussions",
+        "note": "categories AI and LLM usage feedback, Feature requests, Feedback, Kind words, Polls, Q&A, Releases, Show; no RFC or decision category"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9",
+        "note": "no ADR, RFC or decision folder in the pinned tree"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://mantine.dev/styles/rtl/",
+        "note": "Right-to-left direction page"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/apps/mantine.dev/src/pages/styles/rtl.mdx"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@mantine/core/src/components/PasswordInput/PasswordInput.tsx#L184",
+        "note": "built-in English aria-label, replaced through visibilityToggleButtonProps"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@mantine/core/src/components/Scroller/Scroller.tsx#L142",
+        "note": "built-in Scroll left and Scroll right labels, replaced through control props; Tour labels prop"
+      },
+      {
+        "url": "https://mantine.dev/llms.txt",
+        "note": "no page on translating component text; localisation only for dates and RTL"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": true,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://mantine.dev/llms.txt",
+        "note": "served by the documentation site, seen 2026-12-16"
+      },
+      {
+        "url": "https://mantine.dev/guides/llms/",
+        "note": "documents llms.txt, the @mantine/mcp-server package and skills for users in the official skills repository"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/@mantine/mcp-server/package.json",
+        "note": "MCP server published by the system"
+      },
+      {
+        "url": "https://github.com/mantinedev/mantine/tree/17172b23e8f1b7d201e4e77a3e1e58ba361858f9",
+        "note": "agent instructions files at the root guide work on the repository and are not counted"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

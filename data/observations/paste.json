@@ -1,0 +1,755 @@
+{
+  "id": "paste",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "derived",
+    "light": [
+      {
+        "fg": "color-text",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 17.07,
+        "apca": 103.9
+      },
+      {
+        "fg": "color-text",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 15.54,
+        "apca": 97.5
+      },
+      {
+        "fg": "color-text-weak",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 5.33,
+        "apca": 76.5
+      },
+      {
+        "fg": "color-text-weak",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 4.85,
+        "apca": 70.1
+      },
+      {
+        "fg": "color-text-link",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 5.43,
+        "apca": 76.2
+      },
+      {
+        "fg": "color-text-link",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 4.94,
+        "apca": 69.7
+      },
+      {
+        "fg": "color-text-primary",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 5.43,
+        "apca": 76.2
+      },
+      {
+        "fg": "color-text-primary",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 4.94,
+        "apca": 69.7
+      },
+      {
+        "fg": "color-text-success",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 5.29,
+        "apca": 75.8
+      },
+      {
+        "fg": "color-text-success",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 4.82,
+        "apca": 69.3
+      },
+      {
+        "fg": "color-text-warning",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 8.12,
+        "apca": 87.3
+      },
+      {
+        "fg": "color-text-warning",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 7.39,
+        "apca": 80.8
+      },
+      {
+        "fg": "color-text-error",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 5.07,
+        "apca": 72.6
+      },
+      {
+        "fg": "color-text-error",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 4.61,
+        "apca": 66.2
+      },
+      {
+        "fg": "color-text-destructive",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 5.07,
+        "apca": 72.6
+      },
+      {
+        "fg": "color-text-destructive",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 4.61,
+        "apca": 66.2
+      },
+      {
+        "fg": "color-text-neutral",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 14.37,
+        "apca": 99.7
+      },
+      {
+        "fg": "color-text-neutral",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 13.08,
+        "apca": 93.2
+      },
+      {
+        "fg": "color-text-new",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 7.09,
+        "apca": 83.5
+      },
+      {
+        "fg": "color-text-new",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 6.45,
+        "apca": 77
+      }
+    ],
+    "dark": [
+      {
+        "fg": "color-text",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 16.96,
+        "apca": -100.1
+      },
+      {
+        "fg": "color-text",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 13.96,
+        "apca": -97.8
+      },
+      {
+        "fg": "color-text-weak",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 5.92,
+        "apca": -42.6
+      },
+      {
+        "fg": "color-text-weak",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 4.87,
+        "apca": -40.2
+      },
+      {
+        "fg": "color-text-link",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 5.49,
+        "apca": -40.5
+      },
+      {
+        "fg": "color-text-link",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 4.52,
+        "apca": -38.2
+      },
+      {
+        "fg": "color-text-primary",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 5.49,
+        "apca": -40.5
+      },
+      {
+        "fg": "color-text-primary",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 4.52,
+        "apca": -38.2
+      },
+      {
+        "fg": "color-text-success",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 14.64,
+        "apca": -89.8
+      },
+      {
+        "fg": "color-text-success",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 12.05,
+        "apca": -87.5
+      },
+      {
+        "fg": "color-text-warning",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 10.63,
+        "apca": -70.2
+      },
+      {
+        "fg": "color-text-warning",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 8.75,
+        "apca": -67.9
+      },
+      {
+        "fg": "color-text-error",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 5.51,
+        "apca": -40.7
+      },
+      {
+        "fg": "color-text-error",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 4.54,
+        "apca": -38.3
+      },
+      {
+        "fg": "color-text-destructive",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 5.51,
+        "apca": -40.7
+      },
+      {
+        "fg": "color-text-destructive",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 4.54,
+        "apca": -38.3
+      },
+      {
+        "fg": "color-text-neutral",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 14.29,
+        "apca": -88.1
+      },
+      {
+        "fg": "color-text-neutral",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 11.76,
+        "apca": -85.8
+      },
+      {
+        "fg": "color-text-new",
+        "bg": "color-background-body",
+        "kind": "text",
+        "ratio": 14.21,
+        "apca": -87.7
+      },
+      {
+        "fg": "color-text-new",
+        "bg": "color-background",
+        "kind": "text",
+        "ratio": 11.7,
+        "apca": -85.4
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@twilio-paste/design-tokens/-/design-tokens-10.15.0.tgz",
+        "note": "@twilio-paste/design-tokens@10.15.0 (listed package): dist/tokens.raw.json (default theme, light) and dist/themes/dark/tokens.raw.json (dark); base semantic text tokens (text, weak, link, primary and the six status tones) on color-background-body (page) and color-background (default container surface); weaker and weakest (disabled only), inverse, brand and brand-inverse (fixed backgrounds) and the strong or weak interaction shades are not paired"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/tokens/global/background-color.yml",
+        "note": "token comments: color-background-body is the main page body, color-background the default container background"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "axe-playwright",
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/.github/workflows/on_pull_request.yml#L382",
+        "note": "job storybook_tests runs yarn test-storybook on every pull request"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/.storybook/test-runner.js",
+        "note": "test runner injects axe and calls checkA11y on every story"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/button/index.mdx"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/checkbox/index.mdx"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/modal/index.mdx"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/tabs/index.mdx"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/select/index.mdx"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/tooltip/index.mdx"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/disclosure/index.mdx"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/input/index.mdx"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/table/index.mdx"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/toast/index.mdx"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components",
+        "note": "page sources of the documentation site at the pinned commit; paste.twilio.design redirects to the GitHub repository on 2026-12-16, so the site's own pages cannot be opened"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/disclosure/index.mdx",
+        "note": "Accordion sample is Disclosure (registered alias); Accessibility section on nested focusable elements"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/select/index.mdx",
+        "note": "form-field label list shared with Input and Slider, plus a Select-specific callout on connecting Label and Select for assistive technology; counted"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/tabs/index.mdx",
+        "note": "keyboard interactions for horizontal and vertical tabs"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-theme/src/styles/global.ts#L35",
+        "note": "@media (prefers-reduced-motion: reduce) in the global styles of @twilio-paste/theme"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-theme/src/styles/base.ts#L5",
+        "note": "colorScheme set from the color-scheme token (dark themes set dark)"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85/packages",
+        "note": "shipped source searched; no forced-colors or -ms-high-contrast rule and no documented high-contrast mode"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/tokens",
+        "note": "YAML token files with value (no $value), built with Theo through gulp"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/tokens/aliases/color-palette.yml",
+        "note": "palette by hue and step (palette-blue-60...), scales for size, space, radius"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/tokens/global/background-color.yml",
+        "note": "purpose-named tokens (color-background-body, -success, -error...)"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/tokens/global/sizing.yml",
+        "note": "published per-component tokens: size-sidebar, size-sidebar-compact, size-topbar; also shadow-card, color-text-user (user avatar), color-text-subaccount (subaccount badge)"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/tokens/themes",
+        "note": "themes dark, twilio, twilio-dark, sendgrid, evergreen; no high-contrast or density set"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/theme/index.mdx",
+        "note": "Choosing a theme: Default, Dark, Twilio, Twilio Dark, Evergreen (for Segment)"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": false,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/tokens/global",
+        "note": "colour, font-family/size/weight, line-height, spacing, sizing, border-radius, border-width, box-shadow, z-index; no duration or easing tokens"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-theme/src/generateThemeFromTokens.ts#L64",
+        "note": "theme.breakpoints, derived from sizing tokens and documented as the ThemeProvider default"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-design-tokens/package.json",
+        "note": "gulp with gulp-theo builds every platform output (CSS, SCSS, LESS, JS, JSON, Android, iOS) from the YAML source"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Account Switcher",
+      "AI Chat Log",
+      "Alert",
+      "Alert Dialog",
+      "Anchor",
+      "Aspect Ratio",
+      "Avatar",
+      "Badge",
+      "Blockquote",
+      "Breadcrumb",
+      "Button",
+      "Button Group",
+      "Callout",
+      "Card",
+      "Chat Composer",
+      "Checkbox",
+      "Code Block",
+      "Combobox",
+      "Corner Ornament",
+      "Date Picker",
+      "Description List",
+      "Detail Text",
+      "Disclosure",
+      "Display Heading",
+      "Display Pill Group",
+      "Example Text",
+      "File Picker",
+      "File Uploader",
+      "Flex",
+      "Form",
+      "Form Pill Group",
+      "Grid",
+      "Heading",
+      "Help Text",
+      "In Page Navigation",
+      "Inline Code",
+      "Input",
+      "Keyboard Key",
+      "Label",
+      "List",
+      "Media Object",
+      "Menu",
+      "Meter",
+      "Minimizable Dialog",
+      "Modal",
+      "Multiselect Combobox",
+      "Page Header",
+      "Pagination",
+      "Paragraph",
+      "Popover",
+      "Product Switcher",
+      "Progress Steps",
+      "Radio Button Group",
+      "Radio Group",
+      "Screen Reader Only",
+      "Select",
+      "Separator",
+      "Side Modal",
+      "Side Panel",
+      "Skeleton Loader",
+      "Slider",
+      "Spinner",
+      "Stack",
+      "Status Badge",
+      "Status Menu",
+      "Summary Detail",
+      "Switch",
+      "Table",
+      "Tabs",
+      "Textarea",
+      "Time Picker",
+      "Timeline",
+      "Toast",
+      "Tooltip",
+      "Truncate",
+      "User Dialog",
+      "Visual Picker"
+    ],
+    "experimental": [
+      "Chat Log",
+      "Data Grid",
+      "Editable CodeBlock",
+      "Progress Bar",
+      "Sidebar Container",
+      "Sidebar Navigation",
+      "Topbar"
+    ],
+    "mapping": {
+      "Accordion": "Disclosure",
+      "Alert": "Alert",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": "Button Group",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Combobox",
+      "Date input": null,
+      "Datepicker": "Date Picker",
+      "Drawer": "Side Panel",
+      "Dropdown menu": "Menu",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": "File Uploader",
+      "Footer": null,
+      "Form": "Form",
+      "Header": null,
+      "Heading": "Heading",
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": "Label",
+      "Link": "Anchor",
+      "List": "List",
+      "Modal": "Modal",
+      "Navigation": null,
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": null,
+      "Progress indicator": "Meter",
+      "Quote": "Blockquote",
+      "Radio button": "Radio Group",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": "Separator",
+      "Skeleton": "Skeleton Loader",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "Spinner",
+      "Stack": "Stack",
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": "Textarea",
+      "Toast": "Toast",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": "Screen Reader Only"
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components",
+        "note": "one page per component (page titles); icons list left out; Chart Provider is a beta provider for charts and left out"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-core/components",
+        "note": "status field of each package.json: alpha for chat-log, data-grid, editable-code-block, progress-bar, sidebar, topbar, beta for chart-provider; the rest production"
+      },
+      {
+        "url": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz",
+        "note": "dist re-exports every listed package; Footnote, Inline Control Group, Input Box and Base Radio Checkbox are exported without a page; primitives (Box, Text and the unstyled *-primitive packages) are filed under Primitives, not Components, and left out"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/components/form-layout/index.mdx",
+        "note": "page titled Form Layout documents the Form export"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/internal-docs/engineering/developer-workflow.md#versioning",
+        "note": "Versioning: follows semver and states what a major, minor and patch version mean for a consumer, and what a breaking change is"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-core/core-bundle/CHANGELOG.md",
+        "note": "entry for 21.5.0"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/CONTRIBUTING.md"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/introduction/contributing",
+        "note": "contributing guides for components, patterns and icons"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85/internal-docs/engineering/ADR",
+        "note": "only 0000-template.md; no decision record"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/introduction/contributing/components/index.mdx",
+        "note": "described process for proposing a new component, starting with a GitHub Discussion"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/roadmap/index.mdx",
+        "note": "roadmap page of the documentation site"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "none",
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages",
+        "note": "page sources searched: no page or section on right-to-left support (Corner Ornament says an RTL variant is not supported; the rtl prop of the primitives only inverts keyboard navigation)"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85/packages",
+        "note": "shipped source searched: no logical properties or direction selectors"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/twilio-labs/paste/blob/080ab853ecbe94008f8337c68d917d4e1f637d85/packages/paste-website/src/pages/foundations/localization/index.mdx",
+        "note": "Usage guide: built-in English text is overridable with i18n props on each component; no provider or bundle"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://paste.twilio.design/llms.txt",
+        "note": "redirects to the GitHub repository; not served"
+      },
+      {
+        "url": "https://github.com/twilio-labs/paste/tree/080ab853ecbe94008f8337c68d917d4e1f637d85/",
+        "note": "no agent instructions or skill for users and no server in the repository; none published under the @twilio-paste scope on npm"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. The documentation site paste.twilio.design redirects to the GitHub repository on 2026-12-16, so site readings (A3, C, D6, E3, E4) come from the site's page sources in packages/paste-website at the pinned commit."
+}

@@ -1,0 +1,799 @@
+{
+  "id": "nord",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "derived",
+    "light": [
+      {
+        "fg": "--n-color-text",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 16.45,
+        "apca": 101.3
+      },
+      {
+        "fg": "--n-color-text",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 17.06,
+        "apca": 103.8
+      },
+      {
+        "fg": "--n-color-text-link",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 5.94,
+        "apca": 77.8
+      },
+      {
+        "fg": "--n-color-text-link",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 6.16,
+        "apca": 80.3
+      },
+      {
+        "fg": "--n-color-text-weak",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 9.84,
+        "apca": 91.2
+      },
+      {
+        "fg": "--n-color-text-weak",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 10.2,
+        "apca": 93.7
+      },
+      {
+        "fg": "--n-color-text-weaker",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 4.53,
+        "apca": 70.1
+      },
+      {
+        "fg": "--n-color-text-weaker",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 4.7,
+        "apca": 72.7
+      },
+      {
+        "fg": "--n-color-text-error",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 4.5,
+        "apca": 68.7
+      },
+      {
+        "fg": "--n-color-text-error",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 4.66,
+        "apca": 71.2
+      },
+      {
+        "fg": "--n-color-text-danger",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 6.08,
+        "apca": 77.6
+      },
+      {
+        "fg": "--n-color-text-danger",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 6.31,
+        "apca": 80.1
+      },
+      {
+        "fg": "--n-color-text-success",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 5.55,
+        "apca": 75.8
+      },
+      {
+        "fg": "--n-color-text-success",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 5.76,
+        "apca": 78.3
+      },
+      {
+        "fg": "--n-color-text-neutral",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 6.81,
+        "apca": 82
+      },
+      {
+        "fg": "--n-color-text-neutral",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 7.06,
+        "apca": 84.5
+      },
+      {
+        "fg": "--n-color-text-neutral-strong",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 17.29,
+        "apca": 102.2
+      },
+      {
+        "fg": "--n-color-text-neutral-strong",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 17.92,
+        "apca": 104.7
+      },
+      {
+        "fg": "--n-color-text-warning",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 4.73,
+        "apca": 71.2
+      },
+      {
+        "fg": "--n-color-text-warning",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 4.9,
+        "apca": 73.7
+      },
+      {
+        "fg": "--n-color-text-highlight",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 6.66,
+        "apca": 80.8
+      },
+      {
+        "fg": "--n-color-text-highlight",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 6.91,
+        "apca": 83.3
+      },
+      {
+        "fg": "--n-color-text-info",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 6.82,
+        "apca": 81.6
+      },
+      {
+        "fg": "--n-color-text-info",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 7.08,
+        "apca": 84.1
+      },
+      {
+        "fg": "--n-color-text-progress",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 5.76,
+        "apca": 76.8
+      },
+      {
+        "fg": "--n-color-text-progress",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 5.97,
+        "apca": 79.3
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--n-color-text",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 11.51,
+        "apca": -84.3
+      },
+      {
+        "fg": "--n-color-text",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 12.25,
+        "apca": -85.1
+      },
+      {
+        "fg": "--n-color-text-link",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 4.36,
+        "apca": -36.3
+      },
+      {
+        "fg": "--n-color-text-link",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 4.64,
+        "apca": -37.1
+      },
+      {
+        "fg": "--n-color-text-weak",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 11.51,
+        "apca": -84.3
+      },
+      {
+        "fg": "--n-color-text-weak",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 12.25,
+        "apca": -85.1
+      },
+      {
+        "fg": "--n-color-text-weaker",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 5.04,
+        "apca": -41.6
+      },
+      {
+        "fg": "--n-color-text-weaker",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 5.36,
+        "apca": -42.4
+      },
+      {
+        "fg": "--n-color-text-error",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 3.04,
+        "apca": -25.3
+      },
+      {
+        "fg": "--n-color-text-error",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 3.23,
+        "apca": -26.1
+      },
+      {
+        "fg": "--n-color-text-danger",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 5.84,
+        "apca": -48.3
+      },
+      {
+        "fg": "--n-color-text-danger",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 6.21,
+        "apca": -49.1
+      },
+      {
+        "fg": "--n-color-text-success",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 6.88,
+        "apca": -55.5
+      },
+      {
+        "fg": "--n-color-text-success",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 7.32,
+        "apca": -56.3
+      },
+      {
+        "fg": "--n-color-text-neutral",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 5.88,
+        "apca": -48
+      },
+      {
+        "fg": "--n-color-text-neutral",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 6.25,
+        "apca": -48.8
+      },
+      {
+        "fg": "--n-color-text-neutral-strong",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 13.1,
+        "apca": -93.1
+      },
+      {
+        "fg": "--n-color-text-neutral-strong",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 13.93,
+        "apca": -93.9
+      },
+      {
+        "fg": "--n-color-text-warning",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 6.66,
+        "apca": -54
+      },
+      {
+        "fg": "--n-color-text-warning",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 7.08,
+        "apca": -54.8
+      },
+      {
+        "fg": "--n-color-text-highlight",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 5.3,
+        "apca": -44
+      },
+      {
+        "fg": "--n-color-text-highlight",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 5.64,
+        "apca": -44.8
+      },
+      {
+        "fg": "--n-color-text-info",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 5.79,
+        "apca": -47.5
+      },
+      {
+        "fg": "--n-color-text-info",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 6.15,
+        "apca": -48.3
+      },
+      {
+        "fg": "--n-color-text-progress",
+        "bg": "--n-color-background",
+        "kind": "text",
+        "ratio": 7.73,
+        "apca": -61.6
+      },
+      {
+        "fg": "--n-color-text-progress",
+        "bg": "--n-color-surface",
+        "kind": "text",
+        "ratio": 8.23,
+        "apca": -62.4
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@nordhealth/tokens/-/tokens-9.0.6.tgz",
+        "note": "lib/color-nord.custom-properties.css (light) and lib/color-nord-dark.custom-properties.css (dark, the same tokens with a -dark suffix, theme nord-dark in lib/color-nord-dark.raw.json); default therapy brand only, vet and high-contrast files not read"
+      },
+      {
+        "url": "https://registry.npmjs.org/@nordhealth/tokens/-/tokens-9.0.6.tgz",
+        "note": "no on-X names and no pair table, so pairs are derived: every --n-color-text-* token on --n-color-background (page) and --n-color-surface (surface), except text-weakest (disabled and placeholder text), text-on-accent (text on the accent fill) and text-warning-strong (badge text on the yellow warning fill, same value in both themes)"
+      }
+    ]
+  },
+  "A2": {
+    "status": "not_measurable",
+    "reason": "no public repository: the repository linked from the documentation site asks for a sign-in, so its CI configuration cannot be read"
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nordhealth.design/components/button/"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nordhealth.design/components/checkbox/"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nordhealth.design/components/modal/"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nordhealth.design/components/tab-group/"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nordhealth.design/components/select/"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nordhealth.design/components/tooltip/"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nordhealth.design/components/accordion/"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nordhealth.design/components/input/"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nordhealth.design/components/table/"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://nordhealth.design/components/toast/"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/components/",
+        "note": "component pages read on 2026-12-16; each has an Accessibility section with component-specific notes (accessible name, aria-labelledby, aria-describedby, live region, arrow keys); Accordion is labelled Beta but ships in the package"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz",
+        "note": "lib/bundle.js: @media (prefers-reduced-motion:reduce), color-scheme:inherit (also lib/Select.js) and @media (forced-colors:active)"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/tokens/",
+        "note": "tokens authored in YAML and transformed with Theo into Sass, CSS, Less, Stylus, JS, JSON, iOS and Android outputs"
+      },
+      {
+        "url": "https://registry.npmjs.org/@nordhealth/tokens/-/tokens-9.0.6.tgz",
+        "note": "lib/*.raw.json carries the alias references (originalValue); no $value"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@nordhealth/tokens/-/tokens-9.0.6.tgz",
+        "note": "lib/tokens.custom-properties.css: scale-named values (--n-space-m, --n-font-size-l, --n-border-radius-s)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@nordhealth/tokens/-/tokens-9.0.6.tgz",
+        "note": "lib/color-nord.custom-properties.css: purpose-named colours (--n-color-text, --n-color-surface, --n-color-border)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz",
+        "note": "custom-elements.json: public per-component custom properties (--n-button-background-color, --n-card-padding), listed on the component pages"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": true,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@nordhealth/tokens/-/tokens-9.0.6.tgz",
+        "note": "color-nord, color-nord-dark, color-nord-high-contrast, color-nord-dark-high-contrast, and the same four for the vet brand"
+      },
+      {
+        "url": "https://nordhealth.design/tokens/",
+        "note": "brand tokens: therapy (default) and veterinary (-vet)"
+      },
+      {
+        "url": "https://nordhealth.design/docs/developer/",
+        "note": "themes set the brand, colour mode and high-contrast variant; no density or size mode found"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@nordhealth/tokens/-/tokens-9.0.6.tgz",
+        "note": "lib/tokens.custom-properties.css: --n-font-size-*, --n-space-*, --n-size-icon-*, --n-size-top-bar, --n-border-radius-*, --n-box-shadow-*, --n-transition-*, --n-index-*"
+      },
+      {
+        "url": "https://registry.npmjs.org/@nordhealth/css/-/css-5.3.2.tgz",
+        "note": "lib/tailwind/theme.css: --breakpoint-*, --container-*, --border-width"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/tokens/",
+        "note": "one YAML source transformed by Theo into the outputs of @nordhealth/tokens"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Aside",
+      "Autocomplete",
+      "Avatar",
+      "Badge",
+      "Banner",
+      "Button",
+      "Button Group",
+      "Calendar",
+      "Card",
+      "Checkbox",
+      "Collapsible",
+      "Combobox",
+      "Command Menu",
+      "Date Picker",
+      "Divider",
+      "Drawer",
+      "Dropdown",
+      "Empty State",
+      "Footer",
+      "Header",
+      "Icon",
+      "Input",
+      "Kbd",
+      "Layout",
+      "Message",
+      "Modal",
+      "Navigation",
+      "Notification",
+      "Number Field",
+      "Overflow List",
+      "Popout",
+      "Progress",
+      "Progress Bar",
+      "Qrcode",
+      "Radio",
+      "Range",
+      "Scroll Area",
+      "Segmented Control",
+      "Select",
+      "Skeleton",
+      "Spinner",
+      "Stack",
+      "Table",
+      "Tabs",
+      "Tag",
+      "Textarea",
+      "Toast",
+      "Toggle",
+      "Tooltip",
+      "Top Bar",
+      "Truncate",
+      "Visually Hidden"
+    ],
+    "experimental": [
+      "Accordion",
+      "Color Picker",
+      "Date Range Picker",
+      "Field",
+      "Input Group",
+      "Item",
+      "Meter",
+      "Otp Field",
+      "Outline",
+      "Pagination",
+      "Resizable",
+      "Time Picker",
+      "Timestamp"
+    ],
+    "mapping": {
+      "Accordion": "Collapsible",
+      "Alert": "Banner",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": null,
+      "Button": "Button",
+      "Button group": "Button Group",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Combobox",
+      "Date input": null,
+      "Datepicker": "Date Picker",
+      "Drawer": "Drawer",
+      "Dropdown menu": "Dropdown",
+      "Empty state": "Empty State",
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": "Footer",
+      "Form": null,
+      "Header": "Header",
+      "Heading": null,
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": "Modal",
+      "Navigation": "Navigation",
+      "Pagination": null,
+      "Popover": "Popout",
+      "Progress bar": "Progress Bar",
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": "Radio",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": "Segmented Control",
+      "Select": "Select",
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Range",
+      "Spinner": "Spinner",
+      "Stack": "Stack",
+      "Stepper": "Number Field",
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": "Textarea",
+      "Toast": "Toast",
+      "Toggle": "Toggle",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": "Visually Hidden"
+    },
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/components/",
+        "note": "component index read on 2026-12-16 with its New, Beta and Deprecated badges; Beta components listed as experimental; Fieldset (Deprecated) left out; Tabs is the page of nord-tab-group"
+      },
+      {
+        "url": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz",
+        "note": "every listed component is exported by the package (custom-elements.json)"
+      }
+    ]
+  },
+  "D1": {
+    "status": "measured",
+    "licence_class": "custom",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz",
+        "note": "LICENSE.md: limited, revocable licence to use the package only for work for Nordhealth"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/raw/docs/developer/faq.md",
+        "note": "How do you version the system's parts: follows Semantic Versioning, links the specification"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/changelogs",
+        "note": "Web Components changelog has a 5.5.2 entry, release date 5.11.2026"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/resources/contributing",
+        "note": "contribution model and steps"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/resources/contributing",
+        "note": "proposal process: conversation, kick-off, collaboration, review, publish"
+      },
+      {
+        "url": "https://nordhealth.design/resources/backlog-prioritization",
+        "note": "how requests are prioritised; no recorded decisions"
+      },
+      {
+        "url": "https://nordhealth.design/sitemap.xml",
+        "note": "no ADR, RFC or decision pages"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/components/button/#rtl",
+        "note": "RTL section on the component page: buttons follow the document or container direction"
+      },
+      {
+        "url": "https://nordhealth.design/templates/rtl",
+        "note": "Right-to-left template in the documentation"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/docs/developer/localization",
+        "note": "registerTranslation and the lang attribute switch the built-in strings of all components"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": false,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/llms.txt"
+      },
+      {
+        "url": "https://nordhealth.design/docs/developer/working-with-ai/skills/",
+        "note": "agent skill for people who build with Nord, served from the site's discovery endpoint"
+      },
+      {
+        "url": "https://www.npmjs.com/search?q=%40nordhealth",
+        "note": "no server among the published @nordhealth packages; no server on the site"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. No public repository: measured from the npm packages and the documentation site."
+}

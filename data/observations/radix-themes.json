@@ -1,0 +1,573 @@
+{
+  "id": "radix-themes",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--gray-11",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 5.91,
+        "apca": 79.6
+      },
+      {
+        "fg": "--gray-11",
+        "bg": "--color-panel-solid",
+        "kind": "text",
+        "ratio": 5.91,
+        "apca": 79.6
+      },
+      {
+        "fg": "--gray-12",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 16.29,
+        "apca": 103.3
+      },
+      {
+        "fg": "--gray-12",
+        "bg": "--color-panel-solid",
+        "kind": "text",
+        "ratio": 16.29,
+        "apca": 103.3
+      },
+      {
+        "fg": "--indigo-11",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 5.99,
+        "apca": 79.5
+      },
+      {
+        "fg": "--indigo-11",
+        "bg": "--color-panel-solid",
+        "kind": "text",
+        "ratio": 5.99,
+        "apca": 79.5
+      },
+      {
+        "fg": "--indigo-12",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 13.22,
+        "apca": 99.4
+      },
+      {
+        "fg": "--indigo-12",
+        "bg": "--color-panel-solid",
+        "kind": "text",
+        "ratio": 13.22,
+        "apca": 99.4
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--gray-11",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 9.1,
+        "apca": -61.3
+      },
+      {
+        "fg": "--gray-11",
+        "bg": "--color-panel-solid",
+        "kind": "text",
+        "ratio": 8.47,
+        "apca": -60.6
+      },
+      {
+        "fg": "--gray-12",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 16.27,
+        "apca": -96.3
+      },
+      {
+        "fg": "--gray-12",
+        "bg": "--color-panel-solid",
+        "kind": "text",
+        "ratio": 15.15,
+        "apca": -95.5
+      },
+      {
+        "fg": "--indigo-11",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 9.15,
+        "apca": -61.6
+      },
+      {
+        "fg": "--indigo-11",
+        "bg": "--color-panel-solid",
+        "kind": "text",
+        "ratio": 8.52,
+        "apca": -60.9
+      },
+      {
+        "fg": "--indigo-12",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 14.45,
+        "apca": -88.1
+      },
+      {
+        "fg": "--indigo-12",
+        "bg": "--color-panel-solid",
+        "kind": "text",
+        "ratio": 13.45,
+        "apca": -87.4
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz",
+        "note": "tokens/colors/gray.css, tokens/colors/indigo.css, tokens/base.css (sRGB hex values; steps 11 and 12 of gray and indigo on --color-background and --color-panel-solid, decision 79)"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "none",
+    "tool": null,
+    "evidence": [
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/.github/workflows/ci.yml",
+        "note": "jobs: build, lint, format check, Playwright visual regression; no accessibility test step"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/apps/playground/tests/visual-regression.spec.ts",
+        "note": "only test file: screenshot comparison, no accessibility tool"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/package.json",
+        "note": "scripts build and lint only; eslint-plugin-jsx-a11y is a lint plugin, not a test tool; no axe or other accessibility test tool declared"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://www.radix-ui.com/themes/docs/components/button"
+      },
+      "checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://www.radix-ui.com/themes/docs/components/checkbox"
+      },
+      "modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.radix-ui.com/themes/docs/components/dialog"
+      },
+      "tabs": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://www.radix-ui.com/themes/docs/components/tabs"
+      },
+      "select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.radix-ui.com/themes/docs/components/select"
+      },
+      "tooltip": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://www.radix-ui.com/themes/docs/components/tooltip"
+      },
+      "accordion": {
+        "shipped": false
+      },
+      "text-input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://www.radix-ui.com/themes/docs/components/text-field"
+      },
+      "table": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://www.radix-ui.com/themes/docs/components/table"
+      },
+      "toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://www.radix-ui.com/themes/docs/components/dialog",
+        "note": "Title and Description parts: accessible title and description announced when the dialog opens; how to drop aria-describedby"
+      },
+      {
+        "url": "https://www.radix-ui.com/themes/docs/components/select",
+        "note": "Group with Select.Label for automatic labelling; Label not focusable with arrow keys"
+      },
+      {
+        "url": "https://www.radix-ui.com/themes/docs/components/button",
+        "note": "Button, Checkbox, Tabs, Tooltip, Text Field and Table pages: no keyboard, ARIA or screen-reader prose; Accordion and Toast are not in the component list"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/components/animations.css#L91",
+        "note": "prefers-reduced-motion media query"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/styles/tokens/color.css#L58",
+        "note": "color-scheme: light and dark"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src",
+        "note": "no forced-colors or -ms-high-contrast rule in shipped source or the published CSS; highContrast is a per-component colour prop, not a high-contrast mode"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "css",
+    "evidence": [
+      {
+        "url": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/styles/tokens",
+        "note": "hand-written CSS custom properties; colour scales imported as CSS from @radix-ui/colors"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/styles/tokens/colors/indigo.css",
+        "note": "colour scales by hue and step (--indigo-1 ... --indigo-12, from @radix-ui/colors)"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/styles/tokens/color.css",
+        "note": "purpose names: --color-background, --color-panel-solid, --color-surface, --accent-*, --focus-*"
+      },
+      {
+        "url": "https://www.radix-ui.com/themes/docs/theme/cursors",
+        "note": "public per-component tokens --cursor-button, --cursor-checkbox, --cursor-switch and others, documented"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": true,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://www.radix-ui.com/themes/docs/theme/dark-mode",
+        "note": "light and dark appearance"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/styles/tokens/scaling.css",
+        "note": "Theme scaling 90% to 110% sets --scaling, which multiplies space, type and radius tokens across the interface"
+      },
+      {
+        "url": "https://www.radix-ui.com/themes/docs/theme/color",
+        "note": "named accent colours (indigo, crimson, cyan ...) and gray colours the user chooses on Theme"
+      },
+      {
+        "url": "https://www.radix-ui.com/themes/docs/theme/overview",
+        "note": "no high-contrast theme; highContrast is a per-component prop"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": false,
+      "shadow": true,
+      "motion": true,
+      "z_index": false,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/styles/tokens",
+        "note": "colour scales, --font-size-*, --space-*, --radius-*, --shadow-* on .radix-themes"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/components/container.css#L1",
+        "note": "--container-1 ... --container-4 layout widths on .radix-themes"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/components/spinner.css#L2",
+        "note": "--spinner-animation-duration and --segmented-control-transition-duration on .radix-themes"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/styles/breakpoints.css",
+        "note": "named breakpoints --xs ... --xl as custom media"
+      },
+      {
+        "url": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz",
+        "note": "tokens.css and styles.css: border widths only as private per-component variables (--card-border-width inside .rt-Card); no z-index variables"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/styles/tokens",
+        "note": "hand-written CSS, no token generation step"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Box",
+      "Flex",
+      "Grid",
+      "Container",
+      "Section",
+      "Text",
+      "Heading",
+      "Blockquote",
+      "Code",
+      "Em",
+      "Kbd",
+      "Link",
+      "Quote",
+      "Strong",
+      "Alert Dialog",
+      "Aspect Ratio",
+      "Avatar",
+      "Badge",
+      "Button",
+      "Callout",
+      "Card",
+      "Checkbox",
+      "Checkbox Group",
+      "Checkbox Cards",
+      "Context Menu",
+      "Data List",
+      "Dialog",
+      "Dropdown Menu",
+      "Hover Card",
+      "Icon Button",
+      "Inset",
+      "Popover",
+      "Progress",
+      "Radio",
+      "Radio Group",
+      "Radio Cards",
+      "Scroll Area",
+      "Segmented Control",
+      "Select",
+      "Separator",
+      "Skeleton",
+      "Slider",
+      "Spinner",
+      "Switch",
+      "Table",
+      "Tabs",
+      "Tab Nav",
+      "Text Area",
+      "Text Field",
+      "Tooltip",
+      "Visually Hidden"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": null,
+      "Alert": "Callout",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": null,
+      "Button": "Button",
+      "Button group": null,
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": "Dropdown Menu",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": "Heading",
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": "Link",
+      "List": null,
+      "Modal": "Dialog",
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": "Popover",
+      "Progress bar": "Progress",
+      "Progress indicator": null,
+      "Quote": "Blockquote",
+      "Radio button": "Radio Group",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": "Segmented Control",
+      "Select": "Select",
+      "Separator": "Separator",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Text Field",
+      "Textarea": "Text Area",
+      "Toast": null,
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": "Visually Hidden"
+    },
+    "evidence": [
+      {
+        "url": "https://www.radix-ui.com/themes/docs/components/button",
+        "note": "navigation of the documentation: Layout, Typography, Components and Utilities sections; no lifecycle labels. Utilities Accessible Icon, Portal, Reset, Slot and Theme are utilities or a provider, not counted"
+      },
+      {
+        "url": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz",
+        "note": "dist/esm/components/index.js exports every listed component"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": false,
+    "evidence": [
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/release-process.md",
+        "note": "release steps only; does not say what major, minor or patch mean"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/README.md",
+        "note": "no versioning policy"
+      },
+      {
+        "url": "https://www.radix-ui.com/themes/docs/overview/releases",
+        "note": "release notes; no versioning policy"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/CHANGELOG.md",
+        "note": "entry for 3.3.0"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/.github/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/.github/CONTRIBUTING.md",
+        "note": "described way to propose changes: open an issue to discuss a large change with maintainers before a pull request"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/discussions",
+        "note": "categories Announcements, General, Ideas, Polls, Q&A, Show and tell; no RFC or decision category"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566",
+        "note": "no ADR, RFC or decision folder in the pinned tree"
+      },
+      {
+        "url": "https://www.radix-ui.com/themes/docs/overview/getting-started",
+        "note": "site navigation: no roadmap, RFC or decision page"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/components/text-field.css#L8",
+        "note": "flow-relative text-align: start in text field, text area, select and data list styles"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/components/theme.tsx#L57",
+        "note": "Theme wraps content in a direction provider fixed to ltr"
+      },
+      {
+        "url": "https://www.radix-ui.com/themes/docs/overview/getting-started",
+        "note": "no right-to-left page or section in the site navigation; repository docs have none"
+      }
+    ]
+  },
+  "E4": {
+    "status": "not_applicable",
+    "reason": "components ship no text of their own: labels, titles and placeholders are passed by the user; the only fixed English strings are in ThemePanel, a development preview panel with no component page",
+    "evidence": [
+      {
+        "url": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/src/components",
+        "note": "no built-in strings outside theme-panel.tsx"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://www.radix-ui.com/llms.txt",
+        "note": "404 on 2026-12-16 (also /themes/llms.txt)"
+      },
+      {
+        "url": "https://github.com/radix-ui/themes/tree/1faff10ac26ae17f09944d418c6949b93fc6b566",
+        "note": "an agent instructions file at the root and a copy named after a model vendor guide work on this repository, not use of the system; no MCP server or skill"
+      },
+      {
+        "url": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz",
+        "note": "no llms.txt, skill or MCP files in the package"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}

@@ -1,0 +1,493 @@
+{
+  "id": "lightning",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--slds-g-color-on-surface-1",
+        "bg": "--slds-g-color-surface-1",
+        "kind": "text",
+        "ratio": 4.6,
+        "apca": 72
+      },
+      {
+        "fg": "--slds-g-color-on-surface-2",
+        "bg": "--slds-g-color-surface-2",
+        "kind": "text",
+        "ratio": 12.23,
+        "apca": 93
+      },
+      {
+        "fg": "--slds-g-color-on-surface-3",
+        "bg": "--slds-g-color-surface-3",
+        "kind": "text",
+        "ratio": 14.09,
+        "apca": 89.2
+      },
+      {
+        "fg": "--slds-g-color-on-surface-inverse-1",
+        "bg": "--slds-g-color-surface-inverse-1",
+        "kind": "text",
+        "ratio": 13.56,
+        "apca": -102.8
+      },
+      {
+        "fg": "--slds-g-color-on-surface-inverse-2",
+        "bg": "--slds-g-color-surface-inverse-2",
+        "kind": "text",
+        "ratio": 8.06,
+        "apca": -57.2
+      },
+      {
+        "fg": "--slds-g-color-on-accent-1",
+        "bg": "--slds-g-color-accent-1",
+        "kind": "text",
+        "ratio": 3.06,
+        "apca": -62.2
+      },
+      {
+        "fg": "--slds-g-color-on-accent-2",
+        "bg": "--slds-g-color-accent-2",
+        "kind": "text",
+        "ratio": 4.63,
+        "apca": -76.9
+      },
+      {
+        "fg": "--slds-g-color-on-accent-3",
+        "bg": "--slds-g-color-accent-3",
+        "kind": "text",
+        "ratio": 6.7,
+        "apca": -87.5
+      },
+      {
+        "fg": "--slds-g-color-on-error-1",
+        "bg": "--slds-g-color-error-1",
+        "kind": "text",
+        "ratio": 6.72,
+        "apca": -85.8
+      },
+      {
+        "fg": "--slds-g-color-on-warning-1",
+        "bg": "--slds-g-color-warning-1",
+        "kind": "text",
+        "ratio": 2.64,
+        "apca": 19.8
+      },
+      {
+        "fg": "--slds-g-color-on-success-1",
+        "bg": "--slds-g-color-success-1",
+        "kind": "text",
+        "ratio": 4.65,
+        "apca": -77.4
+      },
+      {
+        "fg": "--slds-g-color-on-info-1",
+        "bg": "--slds-g-color-info-1",
+        "kind": "text",
+        "ratio": 9.73,
+        "apca": -96.8
+      }
+    ],
+    "dark": null,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz",
+        "note": "assets/styles/salesforce-lightning-design-system.sanitized.css, :root global styling hooks read as text; pairs by name (--slds-g-color-on-X on --slds-g-color-X), disabled left out; accent-1 and accent-2 resolved to their var() fallback (--lwc-brandPrimary is not defined in the package); no dark values shipped"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "evidence": [
+      {
+        "url": "https://github.com/salesforce-ux/design-system/blob/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/.github/workflows/a11y.yml",
+        "note": "runs on pull requests: generates the accessibility tests and runs the a11y specs with @axe-core/playwright"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/7733f8-button/b/74d5d4"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/980561-checkbox/b/74d5d4"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/01c12a-modals/b/464754"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/1152cf-tabs/b/74d5d4"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/60fa86-select/b/62ec79"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/532fc5-tooltip/b/74d5d4"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/8488c4-accordion/b/74d5d4"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/8268ee-input/b/74d5d4"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/86f13a-data-table/b/74d5d4"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/216f79-toast/b/74d5d4"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://www.lightningdesignsystem.com",
+        "note": "Accessibility tab of each component page of the SLDS 2 site, read 2026-12-16 (decision 88): keyboard interaction, ARIA roles and attributes and screen reader notes specific to each component"
+      },
+      {
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/7733f8-button/b/74d5d4",
+        "note": "Enter and Space activate; aria-pressed for stateful buttons; icon-only buttons need an accessible label"
+      },
+      {
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/216f79-toast/b/74d5d4",
+        "note": "role status, or alert when several toasts stack; assistive text for the toast type; dismiss timing"
+      },
+      {
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/86f13a-data-table/b/74d5d4",
+        "note": "data table keyboard navigation and actionable modes; scope on header cells; labelling the grid"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz",
+        "note": "assets/styles/salesforce-lightning-design-system.sanitized.css has @media (prefers-reduced-motion: reduce); no prefers-color-scheme, color-scheme or forced-colors in the package styles"
+      },
+      {
+        "url": "https://github.com/salesforce-ux/design-system/blob/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/ui/dependencies/_kinetics.scss",
+        "note": "repository source: reduced-motion multiplier for kinetics animations"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/design-tokens",
+        "note": "token sources are YAML files with props and value keys (Theo format), built into Sass, CSS and JSON by a build step; not DTCG $value"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz",
+        "note": "sanitized.css: reference palette hooks --slds-r-color-brand-60, --slds-r-color-neutral-* (primitive); global hooks --slds-g-color-surface-1, --slds-g-color-on-error-1 (semantic); component hooks --slds-c-button-*, --slds-c-card-* (component)"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": false,
+    "high_contrast": false,
+    "density": true,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz",
+        "note": "one set of colour values only; no dark or high-contrast values ship in the package styles or token files"
+      },
+      {
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/805bbe-display-density",
+        "note": "Display Density page (comfy and compact); form-factor tokens in design-tokens/form-factor and touch styles in the package"
+      },
+      {
+        "url": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/design-tokens/form-factor",
+        "note": "density tokens by form factor"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/design-tokens",
+        "note": "token files for colour (bg-*, color aliases), font, spacing, sizing, radius, border width, shadow, duration, z-index and media query breakpoints (force-mq-commons.yml)"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/design-tokens",
+        "note": "token YAML is turned into the published Sass, CSS custom properties and JSON by the build (Theo), not hand-written in each output"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Avatar",
+      "Badge",
+      "Breadcrumbs",
+      "Button",
+      "Button Groups",
+      "Button Icons",
+      "Cards",
+      "Carousel",
+      "Checkbox",
+      "Checkbox Button",
+      "Checkbox Toggle",
+      "Color Picker",
+      "Combobox",
+      "Data Table",
+      "Datepicker",
+      "Datetime Picker",
+      "Dual Listbox",
+      "Empty State",
+      "File Selector",
+      "Form Element",
+      "Input",
+      "Map",
+      "Menu",
+      "Modals",
+      "Pills",
+      "Progress Indicator",
+      "Progress Bar",
+      "Progress Ring",
+      "Prompt",
+      "Radio Button Group",
+      "Radio Group",
+      "Rich Text Editor",
+      "Scoped Tabs",
+      "Select",
+      "Slider",
+      "Spinners",
+      "Tabs",
+      "Textarea",
+      "Tiles",
+      "Timepicker",
+      "Toast",
+      "Tooltip",
+      "Tree Grid",
+      "Tree",
+      "Vertical Navigation"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": null,
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": null,
+      "Card": null,
+      "Carousel": "Carousel",
+      "Checkbox": "Checkbox",
+      "Color picker": "Color Picker",
+      "Combobox": "Combobox",
+      "Date input": null,
+      "Datepicker": "Datepicker",
+      "Drawer": null,
+      "Dropdown menu": "Menu",
+      "Empty state": "Empty State",
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": "Vertical Navigation",
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": "Progress Bar",
+      "Progress indicator": "Progress Indicator",
+      "Quote": null,
+      "Radio button": "Radio Group",
+      "Rating": null,
+      "Rich text editor": "Rich Text Editor",
+      "Search input": null,
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Data Table",
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": "Textarea",
+      "Toast": "Toast",
+      "Toggle": null,
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://www.lightningdesignsystem.com",
+        "note": "Components section of the SLDS 2 site navigation, read 2026-12-16: 48 entries; Icons and Dynamic Icons left out as icon sets; no beta, experimental or deprecated label on the pages"
+      },
+      {
+        "url": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz",
+        "note": "every listed component has a blueprint folder under css/ in the package (Dual Listbox ships as dueling-picklist, Empty State as illustration)"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": false,
+    "evidence": [
+      {
+        "url": "https://github.com/salesforce-ux/design-system/tree/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/",
+        "note": "repository root and docs folders: no versioning or release policy; guidelines/COMMIT_GUIDELINES.md defines major, minor and patch for commit messages, a contributor convention, not a policy for users (CRITERIA D3, decision 38)"
+      },
+      {
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/313db3-faqs",
+        "note": "FAQ says SLDS 2 is updated about three times a year with the platform releases: cadence only, no meaning of major, minor or patch"
+      },
+      {
+        "url": "https://www.lightningdesignsystem.com",
+        "note": "site navigation (Get Started, Visual Language, Styling API, Patterns, Tools, Resources) has no release or versioning page"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz",
+        "note": "RELEASENOTES.md in the published package: \"Release 2.264.3 - October 21, 2026\""
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/salesforce-ux/design-system/blob/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/CONTRIBUTING.md",
+        "note": "how to report bugs, request features and submit pull requests"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/salesforce-ux/design-system/blob/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/CONTRIBUTING.md",
+        "note": "described way to propose changes: feature requests as issues that make the case, and ask first in an issue before a significant pull request; no recorded decisions (no ADR or RFC folder) and Discussions not enabled (decision 48)"
+      },
+      {
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/63cfc2-resources",
+        "note": "Resources page links a public roadmap on the vendor ideas site (link not opened)"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz",
+        "note": "package styles use logical properties and [dir=rtl] rules"
+      },
+      {
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/962e74-localization",
+        "note": "Patterns > Localization page has no right-to-left section; the site navigation has no RTL page; one bullet on the Button accessibility tab only"
+      },
+      {
+        "url": "https://github.com/salesforce-ux/design-system/blob/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/ui/components/checkbox/docs.mdx",
+        "note": "repository docs show an RTL example of checkbox (and of spinners): variant demos, not a section on RTL support"
+      }
+    ]
+  },
+  "E4": {
+    "status": "not_applicable",
+    "reason": "CSS and markup blueprints: the package styles carry only punctuation in content strings and every visible string in the blueprints is markup the user writes (CRITERIA E4: strings the user must pass are not text of the component's own); the site Localization page is design guidance (decision 89)"
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": true,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://www.lightningdesignsystem.com/llms.txt",
+        "note": "not served on 2026-12-16 (site not-found page)"
+      },
+      {
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/75a154-vibe-coding-and-slds",
+        "note": "the Salesforce DX MCP server, published by Salesforce, includes SLDS guidelines, styling hook metadata and SLDS linter rules"
+      },
+      {
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/8225d4-ai-development-skills",
+        "note": "Tools > AI Development Skills: skills for people using SLDS (validate, apply, migrate to SLDS 2) in the Salesforce skills library"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+}
