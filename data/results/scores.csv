@@ -1,1 +1,42 @@
-id,name,group,reference,version,commit,captured,A,B,C,D,E,A1,A2,A3,A4,B1,B2,B3,B4,B5,C,D1,D2,D3,D4,D5,D6,E1,E2,E3,E4,E5,a1_pair_rule
+id,name,group,reference,version,commit,captured,archived,A,B,C,D,E,A1,A2,A3,A4,B1,B2,B3,B4,B5,C,D1,D2,D3,D4,D5,D6,E1,E2,E3,E4,E5,a1_pair_rule
+material-3,Material 3 (Material Web),company,false,2.5.0,37aa14b843dcaeb3a46f898679fa6fcd109b1905,2026-11-12,,80,85,25,75,63,40,0,20,20,15,30,12,18,10,25,15,10,10,15,15,10,20,20,15,8,0,declared
+fluent-2,Fluent 2,company,false,9.75.2,f9720c35ba893c9630f4c0389d07dc6d6fd6068d,2026-11-12,,92,72,65,100,66,40,20,18,14,15,20,16,16,5,65,15,20,15,15,15,20,20,20,8,8,10,declared
+carbon,Carbon,company,false,1.120.0,1e17b61f5dc8873d68eabcc5c3cce2da41c4e5ba,2026-11-12,,100,90,52,100,83,40,20,20,20,20,30,12,18,10,52,15,20,15,15,15,20,20,20,15,8,20,declared
+primer,Primer,company,false,38.45.0,29cb99fe85301967df277f33abc03d5e5cdb9b97,2026-11-12,,100,96,43,100,76,40,20,20,20,20,30,16,20,10,43,15,20,15,15,15,20,20,20,8,8,20,declared
+spectrum,Spectrum,company,false,1.8.2,23e1590c5d72c97de561a0f3afed394331c38015,2026-11-12,,78,83,60,93,93,40,10,8,20,15,30,12,16,10,60,15,20,15,8,15,20,20,20,8,15,30,declared
+atlassian,Atlassian Design System,company,false,25.8.1,,2026-11-12,,87,81,48,100,76,40,not_measurable,17.5,12,15,30,12,14,10,48,15,20,15,15,15,not_measurable,20,20,8,8,20,declared
+lightning,Lightning Design System,company,false,2.264.3,9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2,2026-11-12,,81,79,43,85,33,33.3,20,20,8,15,30,4,20,10,43,15,20,10,15,15,10,0,0,8,not_applicable,20,declared
+cloudscape,Cloudscape,company,false,3.0.1413,16955952ad5c86a8f90bfd94423744aadc77db3b,2026-11-12,,88,85,60,90,80,40,20,20,8,15,30,12,18,10,60,15,20,15,15,15,10,20,20,15,15,10,declared
+gestalt,Gestalt,company,false,177.0.12,7c1f32cb621ac75edfad1d549c0306348bcc64ec,2026-11-12,,90,79,53,95,70,40,20,16,14,15,30,8,16,10,53,15,15,15,15,15,20,20,20,15,15,0,derived
+paste,Paste,company,false,21.5.0,080ab853ecbe94008f8337c68d917d4e1f637d85,2026-11-12,,94,85,65,75,28,40,20,20,14,15,30,12,18,10,65,15,5,15,15,15,10,0,20,0,8,0,derived
+clarity,Clarity,company,false,18.5.0,9d223a9a1eed96dc997d9637fff81f5892b5b15f,2026-11-12,,83,81,48,90,83,40,10,12.5,20,10,30,16,20,5,48,15,20,15,15,15,10,20,20,8,15,20,declared
+orbit,Orbit,company,false,27.7.0,126c4060f5897f88dec3c7c96f54675f6bf1af4d,2026-11-12,,73,75,55,75,90,35,10,20,8,15,30,0,20,10,55,15,5,15,15,15,10,20,20,15,8,not_measurable,declared
+backpack,Backpack,company,false,43.19.0,2445895e69e4dcff1e2a09d6afb772faf6cb109a,2026-11-12,2026-08-05,83,88,60,100,53,40,20,15,8,20,30,8,20,10,60,15,20,15,15,15,20,0,20,15,8,10,derived
+blueprint,Blueprint,company,false,6.22.0,348b743ebd53005fff7cc7cbe07ba54fa2b3cf88,2026-11-12,,51,86,48,100,63,23.3,10,6,12,20,30,8,18,10,48,15,20,15,15,15,20,20,20,15,8,0,declared
+eui,Elastic UI,company,false,123.4.0,08ad0130bd9be0545bc2c6495c9008ba33e03e8b,2026-11-12,,90,82,72,93,63,40,20,10,20,15,30,12,20,5,72,8,20,15,15,15,20,20,20,8,15,0,declared
+patternfly,PatternFly,company,false,6.7.0,75b6b802bd91ee4bd622bfb0d7986747a2c36110,2026-11-12,,95,91,68,85,83,40,20,15,20,15,30,16,20,10,68,15,15,15,15,15,10,20,20,15,8,20,declared
+base-web,Base Web,company,false,18.2.0,ed21081e33f7db2770922b4e04d16dcf5bbdfa85,2026-11-12,,62,78,68,53,50,40,10,12,0,15,30,8,20,5,68,15,15,15,8,0,0,0,20,15,15,0,declared
+wonder-blocks,Wonder Blocks,company,false,11.7.13,8a9b4c1a76d9c7e0da2ff612de95435656e761c9,2026-11-12,,80,79,40,75,80,40,20,20,0,15,30,8,16,10,40,15,20,10,15,15,0,20,20,15,15,10,declared
+pajamas,Pajamas,company,false,140.0.2,90a1552aa95a4b1c0617179ba97ff6f6f20d0f84,2026-11-12,,94,92,50,90,53,40,20,20,14,20,30,12,20,10,50,15,20,15,15,15,10,20,0,8,15,10,declared
+zendesk-garden,Zendesk Garden,company,false,9.16.1,2bdc8f86f0eb1db10f97c252f14dee353a0a842c,2026-11-12,,64,64,50,100,63,40,10,2.2,12,15,20,8,16,5,50,15,20,15,15,15,20,20,20,15,8,0,declared
+wix,Wix Design System,company,false,1.350.0,,2026-11-12,,73,86,55,86,76,40,not_measurable,4,14,not_measurable,30,12,18,not_measurable,55,15,20,not_measurable,8,not_measurable,not_measurable,20,20,8,8,20,declared
+salt,Salt,company,false,1.75.0,c69bf4650e6193e5161d57fe3bf78dce6f2c7888,2026-11-12,,94,81,57,90,66,40,20,20,14,10,30,16,20,5,57,15,20,15,15,15,10,20,20,8,8,10,declared
+nord,Nord,company,false,5.5.2,,2026-11-12,,97,91,62,83,90,37.7,not_measurable,20,20,15,30,16,20,10,62,8,20,15,15,15,10,20,20,15,15,20,derived
+govuk,GOV.UK Design System,government,false,6.6.0,a11bd3316363ab4702fcef81d6ce06a947c464ef,2026-11-12,,83,57,32,95,45,40,20,17.1,6,10,30,0,12,5,32,15,15,15,15,15,20,20,10,0,15,0,declared
+uswds,U.S. Web Design System,government,false,3.14.0,029d6d792241b3b4107a630590a27ee951a152b5,2026-11-12,,94,65,48,80,56,40,20,20,14,10,30,0,20,5,48,15,10,15,15,15,10,20,10,8,8,10,declared
+agds,Agriculture Design System (AgDS),government,false,1.36.0,07dd5a6087362d6cca2caf25d02d5ecb576e523d,2026-11-12,,87,72,63,85,48,40,20,12.5,14,15,20,12,20,5,63,15,15,15,15,15,10,20,20,0,8,0,declared
+gcds,GC Design System,government,false,1.7.0,79a0d28d02cc90b16a3c000c7da442acdcc80cec,2026-11-12,,85,69,40,80,56,40,20,13.3,12,15,30,0,14,10,40,15,15,10,15,15,10,20,20,8,8,0,declared
+nlds,NL Design System (Utrecht component library),government,false,9.0.16,4deae95ff93e0849bbb931dbb22437eed617ce6f,2026-11-12,,80,86,2,90,not_measurable,40,10,10,20,20,30,8,18,10,2,15,20,15,15,15,10,not_applicable,not_applicable,15,not_applicable,0,declared
+cms,CMS Design System,government,false,18.2.0,269a1abeb3159824800e134064db8a7b35821ccd,2026-11-12,,93,82,38,90,83,40,not_measurable,20,14,20,30,4,18,10,38,15,15,10,15,15,20,20,20,8,15,20,declared
+dsfr,Système de Design de l'État (DSFR),government,false,1.15.4,f18688f7292dc3c45322a1e203923291b18b7022,2026-11-12,,90,59,45,73,16,40,10,20,20,10,20,8,16,5,45,8,15,10,15,15,10,0,0,8,8,0,declared
+mui,MUI (Material UI),library,false,9.5.0,eae02e6d007340a01bb7edf6b225d278c08421ce,2026-11-12,,95,80,62,100,100,35,20,20,20,15,30,12,18,5,62,15,20,15,15,15,20,20,20,15,15,30,declared
+antd,Ant Design,library,false,6.7.0,94ae623993a0c55570a683e7c78be5a094966dee,2026-11-12,,59,82,65,100,100,26.7,20,4.4,8,15,30,12,20,5,65,15,20,15,15,15,20,20,20,15,15,30,derived
+chakra,Chakra UI,library,false,3.38.0,4d3fda5dfd956188786a641ba47ec49dbe7dce93,2026-11-12,,64,78,82,80,93,30,10,4,20,15,30,8,20,5,82,15,15,10,15,15,10,20,20,15,8,30,declared
+radix-themes,Radix Themes,library,false,3.3.0,1faff10ac26ae17f09944d418c6949b93fc6b566,2026-11-12,,59,77,45,75,56,40,0,5,14,10,30,16,16,5,45,15,10,10,15,15,10,20,20,8,not_applicable,0,declared
+shadcn,shadcn/ui,library,false,4.23.0,dd41d19e2f80ff6891951f7ced74c2c9a650b065,2026-11-12,,45,65,60,85,93,37.1,0,0,8,15,20,12,8,10,60,15,20,10,15,15,10,20,20,15,8,30,declared
+mantine,Mantine,library,false,9.8.0,17172b23e8f1b7d201e4e77a3e1e58ba361858f9,2026-11-12,,90,82,73,90,93,40,20,15.6,14,15,30,12,20,5,73,15,20,15,15,15,10,20,20,15,8,30,derived
+bootstrap,Bootstrap,library,false,5.3.9,f9a7a8941e7c1c91b0cae8a0c906537c26086ae2,2026-11-12,,72,73,42,80,76,40,0,18,14,10,30,8,20,5,42,15,10,15,15,15,10,20,10,15,not_applicable,20,derived
+heroui,HeroUI,library,false,3.2.7,8037a0198427faf1c1d09c6eb9e7bd09290ea3e2,2026-11-12,,65,71,67,85,93,35,10,6,14,10,30,8,18,5,67,15,20,10,15,15,10,20,20,8,15,30,declared
+primereact,PrimeReact,library,false,11.2.3,5cd9b145ce7d8b498e745002624ba958f307897e,2026-11-12,,93,78,70,66,100,40,not_measurable,20,14,15,30,12,16,5,70,8,15,10,8,15,10,20,20,15,15,30,declared
+webawesome,Web Awesome,library,false,3.14.0,1828b3992c6fee46182150422fdf4945e6521012,2026-11-12,,98,73,53,90,80,40,20,17.8,20,10,30,12,16,5,53,15,20,15,15,15,10,20,20,15,15,10,declared
+pance,Pance,reference,true,1.6.0,300b4b0f7fb73762b198567a143ef1714698980b,2026-11-12,,94,88,58,95,100,40,20,20,14,20,30,8,20,10,58,15,15,15,15,15,20,20,20,15,15,30,declared
