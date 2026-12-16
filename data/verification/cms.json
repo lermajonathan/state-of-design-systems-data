@@ -381,15 +381,23 @@
   },
   "D6": {
     "status": "measured",
-    "level": "roadmap",
+    "level": "records",
     "evidence": [
       {
         "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/CONTRIBUTING.md",
-        "note": "described four-step proposal process (proposal issue, review, draft, ready); no public decision records (GOVERNANCE.md points to a non-public Confluence page)"
+        "note": "described four-step proposal process (proposal issue, review, draft, ready); no decision-record folder in the repository (GOVERNANCE.md points to a non-public Confluence page); the RFCs are in GitHub Discussions"
       },
       {
-        "url": "https://github.com/CMSgov/design-system/discussions",
-        "note": "not read: the fetch service hit its rate limit on github.com on all six tries (four in an earlier pass, then two more spaced four minutes apart), so GitHub Discussions could not be checked for decision records; the roadmap level rests on CONTRIBUTING.md"
+        "url": "https://github.com/CMSgov/design-system/discussions/categories/rfcs",
+        "note": "RFCs category of GitHub Discussions, \"Formal requests for comment (RFCs) for implementation plans or prioritized discovery efforts\", with RFCs from 2022 to 2025 (e.g. \"Implementation of design tokens\", \"Upgrading to React 18.3.1\", \"React Table Component Deprecation Discussion\")"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/discussions/3259",
+        "note": "RFC \"Only distribute bundled web components\" with Background, Problem, Solution and Conclusion sections giving the rationale; the author adds \"I wanted to document the thought process behind it and the decision made so it can be referenced in the future\""
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/discussions/3432",
+        "note": "RFC \"Upgrading to React 18.3.1\" by a maintainer, with the reasons for the move, a plan of action and a Consequences section"
       }
     ]
   },
