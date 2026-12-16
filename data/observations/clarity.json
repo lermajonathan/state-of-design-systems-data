@@ -1,0 +1,581 @@
+{
+  "id": "clarity",
+  "reviewed": "2026-12-04",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "--cds-alias-typography-color-200",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 6.47,
+        "apca": 82.1
+      },
+      {
+        "fg": "--cds-alias-typography-color-200",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 6.34,
+        "apca": 80.7
+      },
+      {
+        "fg": "--cds-alias-typography-color-300",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 10.82,
+        "apca": 95.1
+      },
+      {
+        "fg": "--cds-alias-typography-color-300",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 10.59,
+        "apca": 93.6
+      },
+      {
+        "fg": "--cds-alias-typography-color-400",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 13.11,
+        "apca": 99.4
+      },
+      {
+        "fg": "--cds-alias-typography-color-400",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 12.84,
+        "apca": 97.9
+      },
+      {
+        "fg": "--cds-alias-typography-color-450",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 14.63,
+        "apca": 101.4
+      },
+      {
+        "fg": "--cds-alias-typography-color-450",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 14.33,
+        "apca": 100
+      },
+      {
+        "fg": "--cds-alias-typography-color-500",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 21,
+        "apca": 106
+      },
+      {
+        "fg": "--cds-alias-typography-color-500",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 20.56,
+        "apca": 104.6
+      },
+      {
+        "fg": "--cds-alias-typography-link-color",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 4.81,
+        "apca": 72.8
+      },
+      {
+        "fg": "--cds-alias-typography-link-color",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 4.71,
+        "apca": 71.3
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--cds-alias-typography-color-200",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 6.47,
+        "apca": -57.7
+      },
+      {
+        "fg": "--cds-alias-typography-color-200",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 7.23,
+        "apca": -59.4
+      },
+      {
+        "fg": "--cds-alias-typography-color-300",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 8.67,
+        "apca": -74.1
+      },
+      {
+        "fg": "--cds-alias-typography-color-300",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 9.68,
+        "apca": -75.7
+      },
+      {
+        "fg": "--cds-alias-typography-color-400",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 10.77,
+        "apca": -88.1
+      },
+      {
+        "fg": "--cds-alias-typography-color-400",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 12.02,
+        "apca": -89.8
+      },
+      {
+        "fg": "--cds-alias-typography-color-450",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 12.06,
+        "apca": -96.2
+      },
+      {
+        "fg": "--cds-alias-typography-color-450",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 13.46,
+        "apca": -97.9
+      },
+      {
+        "fg": "--cds-alias-typography-color-500",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 13.11,
+        "apca": -102.6
+      },
+      {
+        "fg": "--cds-alias-typography-color-500",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 14.63,
+        "apca": -104.3
+      },
+      {
+        "fg": "--cds-alias-typography-link-color",
+        "bg": "--cds-alias-object-container-background",
+        "kind": "text",
+        "ratio": 6.32,
+        "apca": -57
+      },
+      {
+        "fg": "--cds-alias-typography-link-color",
+        "bg": "--cds-alias-object-app-background",
+        "kind": "text",
+        "ratio": 7.05,
+        "apca": -58.7
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@clr/angular/-/angular-18.5.0.tgz",
+        "note": "@cds/core@6.17.0/styles/module.tokens.css, @cds/core@6.17.0/styles/theme.dark.css"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "present",
+    "tool": "@storybook/addon-a11y",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/.github/workflows/pr-build.yml",
+        "note": "Playwright runs visual snapshots; no accessibility check"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://clarity.design/documentation/button"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://clarity.design/documentation/checkbox"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://clarity.design/documentation/modal"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://clarity.design/documentation/tabs"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://clarity.design/documentation/select"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://clarity.design/documentation/tooltip"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://clarity.design/documentation/accordion"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://clarity.design/documentation/input"
+      },
+      "Table": {
+        "shipped": false
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/buttons/buttons.demo.html#L427",
+        "note": "icon buttons need an aria-label that describes the action for screen readers"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/checkboxes/checkboxes.demo.html#L403",
+        "note": "accessibility behaviours: labels are required, keyboard and screen reader notes"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/modal/modal.demo.html#L104",
+        "note": "section Accessibility and managing focus"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/tabs/tabs.demo.html#L81",
+        "note": "aria-controls, aria-selected and aria-labelledby guidance (also line 123)"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/tooltips/tooltips.demo.html#L126",
+        "note": "do not rely on tooltips to meet accessibility requirements; ARIA roles"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/select/select.demo.html",
+        "note": "accessibility text repeated unchanged across the form control pages, plus a nesting table"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/accordion/accordion.demo.html",
+        "note": "only a nesting table, no component-specific prose"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/input/input.demo.html",
+        "note": "same repeated form text and nesting table"
+      },
+      {
+        "url": "https://clarity.design/documentation/accordion",
+        "note": "live page tabs Overview, Code, API and an agent tab; read in full"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/tables/tables.demo.html",
+        "note": "Table is a CSS-only component from @clr/ui, outside the listed packages; no Toast component"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f",
+        "note": "shipped source at the pinned commit"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "css",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/angular/styles",
+        "note": "Sass sources of the custom properties"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/angular/styles",
+        "note": "Sass sources of the custom properties"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": true,
+    "density": true,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/angular/styles",
+        "note": "Sass sources of the custom properties"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/angular/styles",
+        "note": "Sass sources of the custom properties"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/angular/styles",
+        "note": "Sass sources of the custom properties"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Alert",
+      "Badge",
+      "Breadcrumbs",
+      "Button",
+      "Button Group",
+      "Card",
+      "Checkbox",
+      "Combobox",
+      "Datagrid",
+      "Datalist",
+      "Date Picker",
+      "Date Range Picker",
+      "Dropdown",
+      "File Picker",
+      "Header",
+      "Input",
+      "Label",
+      "Modal",
+      "Password",
+      "Popover",
+      "Progress Bar",
+      "Radio Button",
+      "Range Input",
+      "Select",
+      "Side Panel",
+      "Signpost",
+      "Spinner",
+      "Stack View",
+      "Stepper",
+      "Tabs",
+      "Textarea",
+      "Toggle Switch",
+      "Tooltip",
+      "Timeline",
+      "Tree View",
+      "Vertical Nav",
+      "Wizard"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": null,
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": "Button Group",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Combobox",
+      "Date input": null,
+      "Datepicker": "Date Picker",
+      "Drawer": "Side Panel",
+      "Dropdown menu": "Dropdown",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": "File Picker",
+      "Footer": null,
+      "Form": null,
+      "Header": "Header",
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": "Modal",
+      "Navigation": "Vertical Nav",
+      "Pagination": null,
+      "Popover": "Popover",
+      "Progress bar": "Progress Bar",
+      "Progress indicator": "Timeline",
+      "Quote": null,
+      "Radio button": "Radio Button",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": null,
+      "Slider": "Range Input",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": "Textarea",
+      "Toast": null,
+      "Toggle": "Toggle Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree View",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/settings/componentlist.json",
+        "note": "entries of type component on clarity.design"
+      },
+      {
+        "url": "https://registry.npmjs.org/@clr/angular/-/angular-18.5.0.tgz",
+        "note": "types: Clr* classes exported for each listed component (toggle switch through ClrCheckbox with clrToggle, date range through ClrDateContainer)"
+      },
+      {
+        "url": "https://clarity.design/llms.txt",
+        "note": "Label is the emphasis tag, not a form label; Stepper is a multi-step form, not increment controls"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/tables/tables.demo.html",
+        "note": "Table, List and Login Page are CSS-only (@clr/ui, not a listed package), so left out; Datagrid kept"
+      },
+      {
+        "url": "https://clarity.design/storybook/core",
+        "note": "the @cds/core web components link from its README returns 404, so they are undocumented and left out"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/themes/themes.demo.html",
+        "note": "no beta, experimental or preview labels on component pages"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/content/pages/support-policies.md"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/releases",
+        "note": "release v18.5.0"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/docs/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/discussions",
+        "note": "categories Announcements, General, Ideas, Polls, Q&A, Show and tell; no RFC or decision category"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/docs",
+        "note": "contribution and build docs; no ADR or RFC folder"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f",
+        "note": "shipped source at the pinned commit"
+      },
+      {
+        "url": "https://clarity.design",
+        "note": "no right-to-left page in the navigation"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://clarity.design/documentation/internationalization",
+        "note": "ClrCommonStringsService"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": false,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://clarity.design/llms.txt"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/angular/ai/SKILL.md"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, C, D6. Revised after the second comparison (round 2): A3, C."
+}

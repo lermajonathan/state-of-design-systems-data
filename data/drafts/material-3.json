@@ -49,7 +49,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 6 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 4 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 101 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 13 derived pair(s) in light, 13 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -955,5 +955,212 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://m3.material.io",
+    "shipped": 8,
+    "with_guidance": 8,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 2,
+    "components": {
+      "button": {
+        "page": "https://m3.material.io/components/buttons/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, etiquetas)"
+      },
+      "checkbox": {
+        "page": "https://m3.material.io/components/checkbox/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "modal": {
+        "page": "https://m3.material.io/components/dialogs/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Dialogs"
+      },
+      "tabs": {
+        "page": "https://m3.material.io/components/tabs/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "select": {
+        "page": "https://m3.material.io/components/menus/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Menus (selector; M3 no tiene un componente Select aparte)"
+      },
+      "tooltip": {
+        "page": "https://m3.material.io/components/tooltips/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "accordion": {
+        "page": "https://m3.material.io/components/",
+        "shipped": false,
+        "note": "M3 no tiene acordeón"
+      },
+      "text-input": {
+        "page": "https://m3.material.io/components/text-fields/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Text fields"
+      },
+      "table": {
+        "page": "https://m3.material.io/components/",
+        "shipped": false,
+        "note": "M3 no tiene tabla de datos"
+      },
+      "toast": {
+        "page": "https://m3.material.io/components/snackbar/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Snackbar"
+      }
+    },
+    "evidence": [
+      "https://m3.material.io/components/buttons/accessibility",
+      "https://m3.material.io/components/checkbox/accessibility",
+      "https://m3.material.io/components/dialogs/accessibility",
+      "https://m3.material.io/components/tabs/accessibility",
+      "https://m3.material.io/components/menus/accessibility",
+      "https://m3.material.io/components/tooltips/accessibility",
+      "https://m3.material.io/components/",
+      "https://m3.material.io/components/text-fields/accessibility",
+      "https://m3.material.io/components/snackbar/accessibility"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://m3.material.io",
+    "level": null,
+    "evidence": [],
+    "note": "Solo guía de escritura global y de bidireccionalidad (RTL); sin página sobre traducir texto de componentes. La biblioteca Material Web no se revisó en su sitio. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Badge": {
+        "component": "badge",
+        "lifecycle": "labs",
+        "evidence": "path: labs/badge"
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": "labs",
+        "evidence": "path: labs/card"
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 16,
+    "marked": 2,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@material/web/-/web-2.5.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://m3.material.io",
+    "page": "/components",
+    "components": {
+      "Badge": null,
+      "Button": null,
+      "Card": null,
+      "Checkbox": null,
+      "Icon": null,
+      "Label": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Progress bar": null,
+      "Radio button": null,
+      "Select": null,
+      "Separator": null,
+      "Slider": null,
+      "Tabs": null,
+      "Toggle": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida. Badge y Card ya salen en labs por el paquete (C_stable_pkg)"
   }
 }

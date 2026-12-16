@@ -71,7 +71,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 0 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 10 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 2 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 9 derived pair(s) in light, dark not detected; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "none",
@@ -498,5 +498,98 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://designsystem.digital.gov/components/",
+    "shipped": 8,
+    "with_guidance": 8,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 2,
+    "components": {
+      "button": {
+        "page": "button/",
+        "guidance": true,
+        "chars": 979
+      },
+      "checkbox": {
+        "page": "checkbox/",
+        "guidance": true,
+        "chars": 921
+      },
+      "modal": {
+        "page": "modal/",
+        "guidance": true,
+        "chars": 1140
+      },
+      "tabs": {
+        "page": null,
+        "shipped": false,
+        "note": "404; USWDS has no tabs component"
+      },
+      "select": {
+        "page": "select/",
+        "guidance": true,
+        "chars": 792
+      },
+      "tooltip": {
+        "page": "tooltip/",
+        "guidance": true,
+        "chars": 440
+      },
+      "accordion": {
+        "page": "accordion/",
+        "guidance": true,
+        "chars": 1433
+      },
+      "text-input": {
+        "page": "text-input/",
+        "guidance": true,
+        "chars": 1469
+      },
+      "table": {
+        "page": "table/",
+        "guidance": true,
+        "chars": 1788
+      },
+      "toast": {
+        "page": null,
+        "shipped": false,
+        "note": "404; USWDS has no toast (it has alert)"
+      }
+    },
+    "evidence": [
+      "button/",
+      "checkbox/",
+      "modal/",
+      "select/",
+      "tooltip/",
+      "accordion/",
+      "text-input/",
+      "table/"
+    ],
+    "note": "Each page has an 'Accessibility guidance' section with component-specific notes (read in full for checkbox and tooltip)."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://designsystem.digital.gov",
+    "level": null,
+    "evidence": [
+      {
+        "url": "https://designsystem.digital.gov/patterns/select-a-language/",
+        "note": "Patrón Select a language (selector de idioma de un sitio)"
+      }
+    ],
+    "note": "Solo hay un componente y un patrón de selector de idioma del sitio (257 URLs del sitemap revisadas por nombre), no un mecanismo para traducir el texto de los componentes. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {},
+    "covered": 0,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@uswds/uswds/-/uswds-3.14.0.tgz"
   }
 }

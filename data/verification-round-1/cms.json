@@ -1,0 +1,434 @@
+{
+  "id": "cms",
+  "reviewed": "2026-12-04",
+  "pass": "verification",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "derived",
+    "light": [
+      {
+        "fg": "--color-base",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 15.13,
+        "apca": 102
+      },
+      {
+        "fg": "--color-muted",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 6.89,
+        "apca": 83.9
+      },
+      {
+        "fg": "--link__color",
+        "bg": "--color-background",
+        "kind": "text",
+        "ratio": 5.13,
+        "apca": 74.7
+      }
+    ],
+    "dark": null,
+    "evidence": [
+      {
+        "url": "https://unpkg.com/@cmsgov/design-system@18.2.0/dist/css/core-theme.css",
+        "note": "single :root block; --link__color is var(--color-primary); no dark theme"
+      }
+    ]
+  },
+  "A2": {
+    "status": "not_measurable",
+    "tool": "@axe-core/playwright",
+    "reason": "The pinned tree has no CI configuration (no .github/workflows or other CI file); @axe-core/playwright is used by tests/browser/expectNoAxeViolations.ts and stories.test.ts, but no public workflow can be followed.",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/.github",
+        "note": "ISSUE_TEMPLATE, PULL_REQUEST_TEMPLATE, dependabot.yml, release.yml only"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/tests/browser/expectNoAxeViolations.ts",
+        "note": "AxeBuilder from @axe-core/playwright"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/button/"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/checkbox/"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/modal-dialog/"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/tabs/"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/dropdown/"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/tooltip/"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/accordion/"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/text-field/text-field/"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design.cms.gov/components/table/"
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://design.cms.gov/components/",
+        "note": "component pages; Accessibility sections read on 2026-12-04"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": false,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system/src/styles/_reset.scss",
+        "note": "@media (prefers-reduced-motion: reduce)"
+      },
+      {
+        "url": "https://unpkg.com/@cmsgov/design-system@18.2.0/dist/css/index.css",
+        "note": "@media (forced-colors:active) rules (Accordion, Alert, Dropdown...); no color-scheme or prefers-color-scheme in dist or src"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "dtcg",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system-tokens/src/tokens/System.Value.json",
+        "note": "$value / $type tokens"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system-tokens/src/css/index.ts",
+        "note": "build turns token JSON into CSS"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system-tokens/src/tokens/System.Value.json",
+        "note": "color scales by hue (granite, ocean...)"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system-tokens/src/tokens/Theme.core.json",
+        "note": "theme.color (base, muted, background...) and component.* (accordion, alert, button...)"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": false,
+    "high_contrast": false,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/themes.json",
+        "note": "core, cmsgov, healthcare and medicare themes; the three brands are separate packages (@cmsgov/ds-cms-gov, ds-healthcare-gov, ds-medicare-gov)"
+      },
+      {
+        "url": "https://unpkg.com/@cmsgov/design-system@18.2.0/dist/css/core-theme.css",
+        "note": "one light :root theme, no dark"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": false,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://unpkg.com/@cmsgov/design-system@18.2.0/dist/css/core-theme.css",
+        "note": "--color-*, --font-size-*, --spacer-*, --field-max-width, --radius-*, --<component>__border-width, --box-shadow, --animation-speed-*, --media-width-*; no z-index token"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system-tokens/src/tokens/System.Value.json",
+        "note": "no z-index group"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system-tokens/package.json",
+        "note": "build: tsx ./src/css/index.ts generates the theme CSS from the token JSON"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Alert",
+      "Autocomplete",
+      "Badge",
+      "Button",
+      "Calendar Picker",
+      "Card",
+      "Checkbox",
+      "Drawer",
+      "Dropdown",
+      "Filter Chip",
+      "Help Drawer",
+      "HHS Logo",
+      "Hint",
+      "Icon",
+      "Idle Timeout",
+      "Inline Error",
+      "Label",
+      "Label-Masked Field",
+      "Masked Field",
+      "Modal Dialog",
+      "Month Picker",
+      "Multi-Input Date Field",
+      "Note Box",
+      "Pagination",
+      "Radio Button",
+      "Review",
+      "Single-Input Date Field",
+      "Skip Nav",
+      "Spinner",
+      "Step List",
+      "Table",
+      "Tabs",
+      "Text Field",
+      "Third Party External Link",
+      "Tooltip",
+      "USA Banner",
+      "Vertical Navigation"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": null,
+      "Badge": "Badge",
+      "Breadcrumbs": null,
+      "Button": "Button",
+      "Button group": null,
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": "Autocomplete",
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": "Drawer",
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": null,
+      "Label": "Label",
+      "Link": null,
+      "List": null,
+      "Modal": "Modal Dialog",
+      "Navigation": "Vertical Navigation",
+      "Pagination": "Pagination",
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": "Step List",
+      "Quote": null,
+      "Radio button": "Radio Button",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": "Dropdown",
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": "Skip Nav",
+      "Slider": null,
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Text Field",
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://design.cms.gov/components/overview/",
+        "note": "component pages; every core page has status level 'use'"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system/src/components/index.ts",
+        "note": "main package exports"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/docs/content/components",
+        "note": "page frontmatter: Inset (HC.gov), Stars (M.gov), headers, footers and logos belong to the child packages and are left out"
+      }
+    ]
+  },
+  "D1": {
+    "status": "measured",
+    "licence_class": "open",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/LICENSE.md",
+        "note": "public domain in the US and CC0 1.0 worldwide, except fonts, icons and one MIT file; the package field points at LICENSE.md, which the tarball does not include"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://design.cms.gov/guidelines/support-policies/",
+        "note": "the current major receives minor updates, including non-breaking changes and bug fixes"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/releases/tag/%40cmsgov%2Fdesign-system%4018.2.0",
+        "note": "release notes for 18.2.0"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/CONTRIBUTING.md",
+        "note": "contribution guide and pattern proposal process"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/CMSgov/design-system/discussions/categories/rfcs",
+        "note": "RFCs category in GitHub Discussions (e.g. Consolidating packages, Upgrading to React 18.3.1)"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/CONTRIBUTING.md",
+        "note": "proposal process"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://unpkg.com/@cmsgov/design-system@18.2.0/dist/css/index.css",
+        "note": "margin-inline-* and margin-block-* in shipped styles"
+      },
+      {
+        "url": "https://design.cms.gov/sitemap-0.xml",
+        "note": "no right-to-left page; no rtl mention in packages/docs/content"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://design.cms.gov/getting-started/for-developers/",
+        "note": "setLanguage / getLanguage switch the built-in strings (en, es)"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system/src/components/i18n.ts",
+        "note": "locale/en.json and es.json bundles, addTranslations"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": false,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://design.cms.gov/llms.txt",
+        "note": "HTTP 200 text/plain on 2026-12-04"
+      },
+      {
+        "url": "https://design.cms.gov/using-ai/cmsds-skills/",
+        "note": "official skills package (implement-cmsds-react-components, review-cmsds-accessibility)"
+      },
+      {
+        "url": "https://github.com/orgs/CMSgov/repositories?q=mcp",
+        "note": "no MCP repository; the docs point to the design tool vendor's MCP server, not one published by CMS"
+      }
+    ]
+  },
+  "notes": "Second pass (cross-verification). A1 uses the CMS reading in METHODOLOGY Limits (base, muted, link on background; no surface token, status colours left out). Doubtful: A2 is not_measurable because the pinned tree has no CI file, although tests mention CI; A3 counts Table's scope/headers/caption notes as screen-reader guidance; D3 rests on one support-policy sentence (minor = non-breaking); C leaves Calendar Picker and the date fields unmapped because their names are not pattern names or aliases; Dropdown is a select, so it maps to Select, not Dropdown menu; the .github folder has an assistant instructions file for working on the repository, which does not count for E5. Process: after this record was written, scripts/build.mjs --check cms was run by mistake and printed the first-pass dimension scores for CMS; the record was not edited after that. Aliases listed under 'added' in component-patterns.json are applied."
+}

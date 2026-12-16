@@ -65,7 +65,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 8 of 10 sample components have a page in the repository files (3 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 6 derived pair(s) in light, 6 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -1011,5 +1011,340 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://design-system.agriculture.gov.au",
+    "shipped": 8,
+    "with_guidance": 4,
+    "without_guidance": 1,
+    "undecided": 3,
+    "not_shipped": 2,
+    "components": {
+      "button": {
+        "page": "https://design-system.agriculture.gov.au/components/button/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (aria-label, aria-expanded)"
+      },
+      "checkbox": {
+        "page": "https://design-system.agriculture.gov.au/components/checkbox/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (aria-checked, aria-required)"
+      },
+      "modal": {
+        "page": "https://design-system.agriculture.gov.au/components/modal",
+        "guidance": false,
+        "shipped": true,
+        "note": "Página corta sin notas de teclado/ARIA; sin pestaña Accessibility"
+      },
+      "tabs": {
+        "page": "https://design-system.agriculture.gov.au/components/tabs/accessibility",
+        "guidance": null,
+        "shipped": true,
+        "note": "Solo dice que implementa las prácticas de accesibilidad de APG"
+      },
+      "select": {
+        "page": "https://design-system.agriculture.gov.au/components/select/accessibility",
+        "guidance": null,
+        "shipped": true,
+        "note": "Pestaña Accessibility con requisitos WCAG de etiquetas y errores; sin teclado/ARIA explícito"
+      },
+      "tooltip": {
+        "page": "https://design-system.agriculture.gov.au/components/",
+        "shipped": false,
+        "note": "/components/tooltip da 404"
+      },
+      "accordion": {
+        "page": "https://design-system.agriculture.gov.au/components/accordion/accessibility",
+        "guidance": null,
+        "shipped": true,
+        "note": "Pestaña Accessibility con requisitos WCAG de títulos; sin teclado/ARIA explícito"
+      },
+      "text-input": {
+        "page": "https://design-system.agriculture.gov.au/components/text-input/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (aria-invalid, aria-required)"
+      },
+      "table": {
+        "page": "https://design-system.agriculture.gov.au/components/table/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (aria-label, aria-rowcount)"
+      },
+      "toast": {
+        "page": "https://design-system.agriculture.gov.au/components/",
+        "shipped": false,
+        "note": "/components/toast da 404"
+      }
+    },
+    "evidence": [
+      "https://design-system.agriculture.gov.au/components/button/accessibility",
+      "https://design-system.agriculture.gov.au/components/checkbox/accessibility",
+      "https://design-system.agriculture.gov.au/components/modal",
+      "https://design-system.agriculture.gov.au/components/tabs/accessibility",
+      "https://design-system.agriculture.gov.au/components/select/accessibility",
+      "https://design-system.agriculture.gov.au/components/",
+      "https://design-system.agriculture.gov.au/components/accordion/accessibility",
+      "https://design-system.agriculture.gov.au/components/text-input/accessibility",
+      "https://design-system.agriculture.gov.au/components/table/accessibility"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://design-system.agriculture.gov.au",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en los enlaces de inicio, componentes, fundamentos ni guías (sitemap no publicado). Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "callout",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "combobox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Dropdown menu": {
+        "component": "dropdown-menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "file-upload",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Footer": {
+        "component": "footer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Heading": {
+        "component": "heading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "progress-indicator",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Search input": {
+        "component": "search-input",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skip link": {
+        "component": "skip-link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "loading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stack": {
+        "component": "stack",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Text input": {
+        "component": "text-input",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 38,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@ag.ds-next/react/-/react-1.36.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://design-system.agriculture.gov.au",
+    "page": "/components",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Checkbox": null,
+      "Combobox": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Fieldset": null,
+      "File upload": null,
+      "Footer": null,
+      "Header": null,
+      "Heading": null,
+      "Icon": null,
+      "List": null,
+      "Modal": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress indicator": null,
+      "Radio button": null,
+      "Search input": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": null,
+      "Spinner": null,
+      "Stack": null,
+      "Table": null,
+      "Tabs": null,
+      "Text input": null,
+      "Textarea": null,
+      "Toggle": null,
+      "Visually hidden": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida"
   }
 }

@@ -23,7 +23,7 @@
     "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 5 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero",
+    "A1: 14 derived pair(s) in light, 14 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice",
     "repo checks missing: no public repository at the capture date"
   ],
   "tokens": {
@@ -283,11 +283,524 @@
     "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 5,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 8.24,
+      "pairs": [
+        {
+          "text": "--gl-text-color-default",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.58,
+          "apca": 96.7,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 834
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 762
+          }
+        },
+        {
+          "text": "--gl-text-color-default",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.79,
+          "apca": 91.8,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 834
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 763
+          }
+        },
+        {
+          "text": "--gl-text-color-subtle",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.11,
+          "apca": 80.6,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 835
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 762
+          }
+        },
+        {
+          "text": "--gl-text-color-subtle",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.7,
+          "apca": 75.7,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 835
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 763
+          }
+        },
+        {
+          "text": "--gl-text-color-strong",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.8,
+          "apca": 104.6,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 836
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 762
+          }
+        },
+        {
+          "text": "--gl-text-color-strong",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.6,
+          "apca": 99.7,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 836
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 763
+          }
+        },
+        {
+          "text": "--gl-text-color-link",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.96,
+          "apca": 83.8,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 838
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 762
+          }
+        },
+        {
+          "text": "--gl-text-color-link",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.49,
+          "apca": 78.9,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 838
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 763
+          }
+        },
+        {
+          "text": "--gl-text-color-warning",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.73,
+          "apca": 77.7,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 839
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 762
+          }
+        },
+        {
+          "text": "--gl-text-color-warning",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.34,
+          "apca": 72.9,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 839
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 763
+          }
+        },
+        {
+          "text": "--gl-text-color-danger",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.73,
+          "apca": 76.9,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 840
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 762
+          }
+        },
+        {
+          "text": "--gl-text-color-danger",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.35,
+          "apca": 72,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 840
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 763
+          }
+        },
+        {
+          "text": "--gl-text-color-success",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.81,
+          "apca": 78.6,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 841
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 762
+          }
+        },
+        {
+          "text": "--gl-text-color-success",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.42,
+          "apca": 73.8,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 841
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.css",
+            "line": 763
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 9.62,
+      "pairs": [
+        {
+          "text": "--gl-text-color-default",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.95,
+          "apca": -93.8,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 850
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 779
+          }
+        },
+        {
+          "text": "--gl-text-color-default",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.43,
+          "apca": -91.5,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 850
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 780
+          }
+        },
+        {
+          "text": "--gl-text-color-subtle",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.72,
+          "apca": -67.2,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 851
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 779
+          }
+        },
+        {
+          "text": "--gl-text-color-subtle",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.08,
+          "apca": -64.9,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 851
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 780
+          }
+        },
+        {
+          "text": "--gl-text-color-strong",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.8,
+          "apca": -106.8,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 852
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 779
+          }
+        },
+        {
+          "text": "--gl-text-color-strong",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.8,
+          "apca": -104.5,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 852
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 780
+          }
+        },
+        {
+          "text": "--gl-text-color-link",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.15,
+          "apca": -69.6,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 854
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 779
+          }
+        },
+        {
+          "text": "--gl-text-color-link",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.44,
+          "apca": -67.3,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 854
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 780
+          }
+        },
+        {
+          "text": "--gl-text-color-warning",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.95,
+          "apca": -51.4,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 855
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 779
+          }
+        },
+        {
+          "text": "--gl-text-color-warning",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.78,
+          "apca": -49.1,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 855
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 780
+          }
+        },
+        {
+          "text": "--gl-text-color-danger",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.97,
+          "apca": -51.4,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 856
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 779
+          }
+        },
+        {
+          "text": "--gl-text-color-danger",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.8,
+          "apca": -49.1,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 856
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 780
+          }
+        },
+        {
+          "text": "--gl-text-color-success",
+          "background": "--gl-background-color-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.96,
+          "apca": -51.2,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 857
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 779
+          }
+        },
+        {
+          "text": "--gl-text-color-success",
+          "background": "--gl-background-color-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.78,
+          "apca": -48.8,
+          "text_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 857
+          },
+          "background_source": {
+            "file": "src/tokens/build/css/tokens.dark.css",
+            "line": 780
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
+    "read_from": "@gitlab/ui"
   },
   "B3_brands": {
     "package": {
@@ -305,5 +818,267 @@
       "evidence": [],
       "note": "Looked at https://design.gitlab.com/ (navigation only; sitemap not reachable) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://design.gitlab.com",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://design.gitlab.com/components/button/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://design.gitlab.com/components/checkbox/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://design.gitlab.com/components/modal/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://design.gitlab.com/components/tabs/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true,
+        "note": "Cita WAI-ARIA Authoring Practices 1.1; lector de pantalla en contadores"
+      },
+      "select": {
+        "page": "https://design.gitlab.com/components/select/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true,
+        "note": "Solo nombre accesible via GlFormGroup (label-for); ARIA/nombre, sin teclado"
+      },
+      "tooltip": {
+        "page": "https://design.gitlab.com/components/tooltip/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://design.gitlab.com/components/accordion/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://design.gitlab.com/components/text-input/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true,
+        "note": "Igual que Select: nombre accesible via GlFormGroup"
+      },
+      "table": {
+        "page": "https://design.gitlab.com/components/table/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://design.gitlab.com/components/toast/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      }
+    },
+    "evidence": [
+      "https://design.gitlab.com/components/button/",
+      "https://design.gitlab.com/components/checkbox/",
+      "https://design.gitlab.com/components/modal/",
+      "https://design.gitlab.com/components/tabs/",
+      "https://design.gitlab.com/components/select/",
+      "https://design.gitlab.com/components/tooltip/",
+      "https://design.gitlab.com/components/accordion/",
+      "https://design.gitlab.com/components/text-input/",
+      "https://design.gitlab.com/components/table/",
+      "https://design.gitlab.com/components/toast/"
+    ],
+    "note": "Pagina de cada componente tiene 'Accessibility'."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://design.gitlab.com",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://design.gitlab.com/contribute/internationalization/",
+        "note": "Internationalization: mapa de traducciones por clave con setConfigs, para todas las etiquetas internas de @gitlab/ui, más sobreescritura en contexto"
+      }
+    ]
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button_group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "datepicker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Empty state": {
+        "component": "empty_state",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Hero": {
+        "component": "banner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "nav",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress_bar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "segmented_control",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "dropdown",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton_loader",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "toggle",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 29,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://design.gitlab.com",
+    "page": null,
+    "components": null,
+    "labelled": 0,
+    "note": "/components/status redirige a un desafio de Cloudflare en gitlab.com, no se rodeo. Sin leer"
   }
 }

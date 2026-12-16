@@ -60,7 +60,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 218 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 10 derived pair(s) in light, dark not detected; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "none",
@@ -861,5 +861,288 @@
       "count": 1,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://www.lightningdesignsystem.com",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/7733f8-button/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "checkbox": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/980561-checkbox/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "modal": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/01c12a-modals/b/464754",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "tabs": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/1152cf-tabs/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "select": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/60fa86-select/b/62ec79",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "tooltip": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/532fc5-tooltip/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "accordion": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/8488c4-accordion/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "text-input": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/8268ee-input/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "table": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/86f13a-data-table/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      },
+      "toast": {
+        "page": "https://www.lightningdesignsystem.com/2e1ef8501/p/216f79-toast/b/74d5d4",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, ARIA, lectores)"
+      }
+    },
+    "evidence": [
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/7733f8-button/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/980561-checkbox/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/01c12a-modals/b/464754",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/1152cf-tabs/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/60fa86-select/b/62ec79",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/532fc5-tooltip/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/8488c4-accordion/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/8268ee-input/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/86f13a-data-table/b/74d5d4",
+      "https://www.lightningdesignsystem.com/2e1ef8501/p/216f79-toast/b/74d5d4"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://www.lightningdesignsystem.com",
+    "level": null,
+    "evidence": [
+      {
+        "url": "https://www.lightningdesignsystem.com/2e1ef8501/p/962e74-localization",
+        "note": "Página Localization: guía de expansión de texto y alineación en layouts"
+      }
+    ],
+    "note": "La página es guía de maquetación para texto traducido, no un mecanismo para traducir texto de componentes. SLDS es sobre todo CSS y marcado: el revisor puede considerarlo not_applicable. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "toolbar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "combobox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "datetime-picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "drop-zone",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "image",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "progress-indicator",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Rich text editor": {
+        "component": "rich-text-editor",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stepper": {
+        "component": "counter",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 28,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@salesforce-ux/design-system/-/design-system-2.264.3.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://www.lightningdesignsystem.com",
+    "page": "/components/overview/",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Carousel": null,
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": null,
+      "Datepicker": null,
+      "File upload": null,
+      "Header": null,
+      "Image": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Radio button": null,
+      "Rich text editor": null,
+      "Select": null,
+      "Slider": null,
+      "Stepper": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Toast": null
+    },
+    "labelled": 0,
+    "note": "Redirige a la pagina de componentes de Lightning Design System 2. Sin etiquetas de ciclo de vida"
   }
 }

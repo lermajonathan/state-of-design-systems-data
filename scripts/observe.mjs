@@ -10,6 +10,7 @@
 //   node scripts/observe.mjs --part strings [--only id]  E4, localisation pages in the pinned commit and locale bundles in the package
 //   node scripts/observe.mjs --part tokensrc [--only id]  B1 and B5, token files and token build tools in the pinned commit (only evidence is stored)
 //   node scripts/observe.mjs --part cdocs  [--only id]   C, doc pages of the components C_names found, from the file tree of the pinned commit
+//   node scripts/observe.mjs --part cstable [--only id]  C, lifecycle signals (path word, prefixed export, @deprecated) for the components C_names found, from the pinned npm tarball
 //   node scripts/observe.mjs --part brands [--only id]   B3, candidate brand or theme folders in the pinned commit and the package (names only)
 //   node scripts/observe.mjs --part flags                 marks drafts a reviewer must not take at face value
 import { execFileSync } from 'node:child_process';
@@ -19,6 +20,7 @@ import { measureContrastFiles, isDefaultThemeFile } from './lib/tokens.mjs';
 import { measureThemeFiles, THEME_OBJECTS } from './lib/jstokens.mjs';
 import { isTokenPackage, stableVersionOnOrBefore } from './lib/registry.mjs';
 import { A3_COMPONENTS, detectComponentDocs, detectBrands, CHANGELOG_FILE, detectA11yCi, detectA11yDocs, detectLocalisation, detectChangelog, detectContributing, detectDecisionRecords, detectLogicalProperties, detectMediaFeatures, detectTokenFacts, detectTokenSource, TOKEN_FILE, TOKEN_BUILD_FILE } from './lib/detect.mjs';
+import { detectPackageLifecycle } from './lib/cstable.mjs';
 import { candidateMapping, coverage, normalise } from './lib/coverage.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -26,7 +28,7 @@ const args = process.argv.slice(2);
 const arg = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
 const part = arg('--part');
 const only = arg('--only');
-if (!['tarball', 'styles', 'components', 'repo', 'docs', 'strings', 'contrast', 'tokensrc', 'cdocs', 'brands', 'flags'].includes(part)) throw new Error('Use --part tarball, styles, components, repo, docs, strings, contrast, tokensrc, cdocs, brands or flags');
+if (!['tarball', 'styles', 'components', 'repo', 'docs', 'strings', 'contrast', 'tokensrc', 'cdocs', 'cstable', 'brands', 'flags'].includes(part)) throw new Error('Use --part tarball, styles, components, repo, docs, strings, contrast, tokensrc, cdocs, cstable, brands or flags');
 
 const run = (cmd, argv, cwd) =>
   execFileSync(cmd, argv, { cwd, encoding: 'utf8', maxBuffer: 512 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe'] });
@@ -156,6 +158,16 @@ function draftCDocs(capture, draft) {
   return { C_docs: { pages, covered: entries.length, with_page: entries.filter((e) => e.docs.length).length, lifecycle: entries.filter((e) => e.lifecycle).length, tree_paths: paths.length, source: `${capture.repository}/tree/${capture.commit}` } };
 }
 
+// C, stable: lifecycle signals in the pinned npm package. Null is "not marked by the package", not "stable".
+function draftCStable(capture, draft) {
+  if (!draft.C_names) throw new Error('run --part components first');
+  const dir = unpackTarball(capture);
+  const files = readText(dir, walk(dir).filter((p) => /\.(d\.ts|d\.mts|js|mjs|cjs)$/.test(p)));
+  const components = detectPackageLifecycle({ mapping: draft.C_names.mapping, files });
+  const entries = Object.values(components);
+  return { C_stable_pkg: { components, covered: entries.length, marked: entries.filter((e) => e.lifecycle).length, confirmed: false, source: capture.sources.tarball } };
+}
+
 // B3, brands: folder and file names only, from the pinned commit's tree and the published package.
 function draftBrands(capture) {
   const out = { package: detectBrands(walk(unpackTarball(capture))), source: capture.sources.tarball };
@@ -229,7 +241,7 @@ function draftTokenSource(capture, draft) {
 // Companion token packages are pinned to the newest stable version published on or before the capture day (DECISIONES.md n.º 52).
 function companionTokenFiles(capture, system) {
   const found = [];
-  for (const name of system.packages.filter((n) => n !== system.main_package && isTokenPackage(n))) {
+  for (const name of system.packages.filter((n) => n !== system.main_package && (isTokenPackage(n) || THEME_OBJECTS[system.id]?.package === n))) {
     try {
       const doc = JSON.parse(run('curl', ['-sS', '--fail', `https://registry.npmjs.org/${name.replace('/', '%2f')}`]));
       const exception = THEME_OBJECTS[system.id]?.package === name ? THEME_OBJECTS[system.id].pin : null;
@@ -250,6 +262,23 @@ function companionTokenFiles(capture, system) {
   return found;
 }
 
+// Files of the pinned commit whose path matches `pattern`, fetched without the rest of the tree's blobs.
+function repoFiles(capture, pattern) {
+  const dir = `${root}.cache/${capture.id}-repofiles`;
+  rmSync(dir, { recursive: true, force: true });
+  mkdirSync(dir, { recursive: true });
+  run('git', ['init', '-q'], dir);
+  run('git', ['config', 'gc.auto', '0'], dir);
+  run('git', ['config', 'maintenance.auto', 'false'], dir);
+  run('git', ['remote', 'add', 'origin', capture.repository], dir);
+  run('git', ['fetch', '-q', '--depth=1', '--filter=blob:none', 'origin', capture.commit], dir);
+  const wanted = run('git', ['ls-tree', '-r', '--name-only', 'FETCH_HEAD'], dir).split('\n').filter((p) => p && pattern.test(p));
+  if (wanted.length > 0) run('git', ['checkout', '-q', 'FETCH_HEAD', '--', ...wanted], dir);
+  const files = wanted.filter((p) => existsSync(`${dir}/${p}`)).map((p) => ({ path: p, text: readFileSync(`${dir}/${p}`, 'utf8') }));
+  rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 });
+  return files;
+}
+
 function draftContrast(capture) {
   const system = list.systems ? list.systems.find((x) => x.id === capture.id) : list.find((x) => x.id === capture.id);
   const dir = unpackTarball(capture);
@@ -259,6 +288,12 @@ function draftContrast(capture) {
   const base = { measurable: mainResult.measurable, css_files: own.length, light: trim(mainResult.light), dark: trim(mainResult.dark), source: capture.sources.tarball };
   if (mainResult.measurable) return { A1: base };
   const themes = THEME_OBJECTS[system.id];
+  if (themes?.source === 'repo') {
+    // The package carries no colours (shadcn is only a CLI): the values are in a file of the repository at the pinned commit, read as text (DECISIONES.md n.º 81).
+    const files = repoFiles(capture, themes.files);
+    const result = measureThemeFiles(files, themes);
+    return { A1: { ...base, measurable: result.measurable, css_files: files.length, light: trim(result.light), dark: trim(result.dark), read_from: `${capture.repository}/tree/${capture.commit}` } };
+  }
   if (themes && themes.package === system.main_package) {
     // The values are SCSS settings inside the main package itself (GOV.UK, USWDS): read as text, never compiled.
     const scss = readText(dir, walk(dir)).filter((f) => themes.files.test(f.path));
@@ -307,7 +342,7 @@ for (const system of [...list.systems, list.reference]) {
   const draft = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { id: system.id };
   try {
     if (part === 'flags') draft.review = reviewFlags(draft);
-    else Object.assign(draft, { tarball: draftTarball, styles: draftStyles, components: draftComponents, repo: draftRepo, docs: draftDocs, strings: draftStrings, contrast: draftContrast, tokensrc: draftTokenSource, cdocs: draftCDocs, brands: draftBrands }[part](capture, draft));
+    else Object.assign(draft, { tarball: draftTarball, styles: draftStyles, components: draftComponents, repo: draftRepo, docs: draftDocs, strings: draftStrings, contrast: draftContrast, tokensrc: draftTokenSource, cdocs: draftCDocs, cstable: draftCStable, brands: draftBrands }[part](capture, draft));
     writeFileSync(file, `${JSON.stringify(draft, null, 2)}\n`);
     console.log(`drafted ${part} ${system.id}`);
   } catch (error) {

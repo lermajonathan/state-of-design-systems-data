@@ -1,0 +1,559 @@
+{
+  "id": "govuk",
+  "pass": "verification",
+  "reviewed": "2026-12-15",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "text",
+        "bg": "body-background",
+        "kind": "text",
+        "ratio": 19.58,
+        "apca": 105.8,
+        "fg_at": "dist/govuk/settings/_colours-functional.scss:20",
+        "bg_at": "dist/govuk/settings/_colours-functional.scss:33",
+        "declared_via": "name"
+      },
+      {
+        "fg": "secondary-text",
+        "bg": "body-background",
+        "kind": "text",
+        "ratio": 9.03,
+        "apca": 90.8,
+        "fg_at": "dist/govuk/settings/_colours-functional.scss:39",
+        "bg_at": "dist/govuk/settings/_colours-functional.scss:33",
+        "declared_via": "name"
+      },
+      {
+        "fg": "link",
+        "bg": "body-background",
+        "kind": "text",
+        "ratio": 6.07,
+        "apca": 79.9,
+        "fg_at": "dist/govuk/settings/_colours-functional.scss:76",
+        "bg_at": "dist/govuk/settings/_colours-functional.scss:33",
+        "declared_via": "name"
+      },
+      {
+        "fg": "link-visited",
+        "bg": "body-background",
+        "kind": "text",
+        "ratio": 9.06,
+        "apca": 90.2,
+        "fg_at": "dist/govuk/settings/_colours-functional.scss:80",
+        "bg_at": "dist/govuk/settings/_colours-functional.scss:33",
+        "declared_via": "name"
+      },
+      {
+        "fg": "link-hover",
+        "bg": "body-background",
+        "kind": "text",
+        "ratio": 12.06,
+        "apca": 97.3,
+        "fg_at": "dist/govuk/settings/_colours-functional.scss:83",
+        "bg_at": "dist/govuk/settings/_colours-functional.scss:33",
+        "declared_via": "name"
+      },
+      {
+        "fg": "link-active",
+        "bg": "body-background",
+        "kind": "text",
+        "ratio": 19.58,
+        "apca": 105.8,
+        "fg_at": "dist/govuk/settings/_colours-functional.scss:87",
+        "bg_at": "dist/govuk/settings/_colours-functional.scss:33",
+        "declared_via": "name"
+      },
+      {
+        "fg": "error",
+        "bg": "body-background",
+        "kind": "text",
+        "ratio": 5.15,
+        "apca": 74.2,
+        "fg_at": "dist/govuk/settings/_colours-functional.scss:54",
+        "bg_at": "dist/govuk/settings/_colours-functional.scss:33",
+        "declared_via": "name"
+      },
+      {
+        "fg": "surface-text",
+        "bg": "surface-background",
+        "kind": "text",
+        "ratio": 18.34,
+        "apca": 101.2,
+        "fg_at": "dist/govuk/settings/_colours-functional.scss:96",
+        "bg_at": "dist/govuk/settings/_colours-functional.scss:92",
+        "declared_via": "name"
+      },
+      {
+        "fg": "inverse-text",
+        "bg": "brand",
+        "kind": "text",
+        "ratio": 5.16,
+        "apca": -80.5,
+        "fg_at": "dist/govuk/settings/_colours-functional.scss:23",
+        "bg_at": "dist/govuk/settings/_colours-functional.scss:17",
+        "declared_via": "name"
+      },
+      {
+        "fg": "focus-text",
+        "bg": "focus",
+        "kind": "text",
+        "ratio": 14.54,
+        "apca": 86.6,
+        "fg_at": "dist/govuk/settings/_colours-functional.scss:50",
+        "bg_at": "dist/govuk/settings/_colours-functional.scss:45",
+        "declared_via": "name"
+      }
+    ],
+    "dark": null,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz",
+        "note": "dist/govuk/settings/_colours-functional.scss (default functional colours) resolved against dist/govuk/settings/_colours-palette--internal.scss; text, secondary-text, link, link-visited, link-hover, link-active and error on body-background, surface-text on surface-background, inverse-text on brand and focus-text on focus, the reading METHODOLOGY gives for GOV.UK; file and line in fg_at and bg_at. No dark theme"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "@axe-core/puppeteer",
+    "evidence": [
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/.github/workflows/tests.yml",
+        "note": "test-accessibility task runs jest with the Accessibility tests project"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/jest.config.mjs",
+        "note": "Accessibility tests project matches **/accessibility.puppeteer.test.mjs"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/shared/helpers/puppeteer.js",
+        "note": "axe helper built on AxePuppeteer"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/components/button/accessibility.puppeteer.test.mjs",
+        "note": "expects axe(page) to have no violations"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://design-system.service.gov.uk/components/button/"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design-system.service.gov.uk/components/checkboxes/"
+      },
+      "Modal": {
+        "shipped": false
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design-system.service.gov.uk/components/tabs/"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design-system.service.gov.uk/components/select/"
+      },
+      "Tooltip": {
+        "shipped": false
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design-system.service.gov.uk/components/accordion/"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design-system.service.gov.uk/components/text-input/"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://design-system.service.gov.uk/components/table/"
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://design-system.service.gov.uk/components/button/",
+        "note": "guidance on wording, colour, contrast and double clicks; no keyboard, ARIA or screen-reader prose"
+      },
+      {
+        "url": "https://design-system.service.gov.uk/components/checkboxes/",
+        "note": "legend as page heading so screen reader users hear it once; conditional reveal tested with screen reader users"
+      },
+      {
+        "url": "https://design-system.service.gov.uk/components/tabs/",
+        "note": "heading in each tab for screen reader users; research on screen reader and keyboard users"
+      },
+      {
+        "url": "https://design-system.service.gov.uk/components/select/",
+        "note": "no multiple select because of poor assistive technology support"
+      },
+      {
+        "url": "https://design-system.service.gov.uk/components/accordion/",
+        "note": "how screen readers read the button text and the visually hidden call to action"
+      },
+      {
+        "url": "https://design-system.service.gov.uk/components/text-input/",
+        "note": "screen readers do not read prefixes and suffixes"
+      },
+      {
+        "url": "https://design-system.service.gov.uk/components/table/",
+        "note": "scope attribute for users of assistive technology"
+      },
+      {
+        "url": "https://design-system.service.gov.uk/components/",
+        "note": "no modal, tooltip or toast component; the repeated note on links in hint text is not counted"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": false,
+    "color_scheme": false,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/components/header/_mixin.scss#L55",
+        "note": "@media (forced-colors: active)"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/",
+        "note": "no prefers-reduced-motion, prefers-color-scheme or color-scheme in library source"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "css",
+    "evidence": [
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/settings/_colours-functional.scss",
+        "note": "Sass maps and variables written by hand"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/settings/_colours-palette--internal.scss",
+        "note": "palette by hue and tint or shade"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/settings/_colours-functional.scss",
+        "note": "functional colours named by purpose (text, link, error ...)"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/components/button/_settings.import.scss#L10",
+        "note": "public per-component !default settings such as $govuk-button-background-colour"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": false,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz",
+        "note": "one set of functional colours; the refreshed GOV.UK brand replaces the earlier one and is the same visual language"
+      },
+      {
+        "url": "https://frontend.design-system.service.gov.uk/using-govuk-frontend-without-govuk-branding/",
+        "note": "guidance for authoring your own look, not a shipped brand"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": false,
+      "border_width": true,
+      "shadow": false,
+      "motion": false,
+      "z_index": false,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/settings/_measurements.scss",
+        "note": "$govuk-page-width, $govuk-grid-widths, $govuk-border-width* and focus widths"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/settings/_spacing.scss",
+        "note": "$govuk-spacing-points"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/settings/_typography-responsive.scss",
+        "note": "$govuk-typography-scale"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/settings/_media-queries.scss",
+        "note": "$govuk-breakpoints"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/settings",
+        "note": "no radius, shadow, motion or z-index variables"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/settings",
+        "note": "values live in hand-written Sass with no generation step"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Back link",
+      "Breadcrumbs",
+      "Button",
+      "Character count",
+      "Checkboxes",
+      "Cookie banner",
+      "Date input",
+      "Details",
+      "Error message",
+      "Error summary",
+      "Exit this page",
+      "Fieldset",
+      "File upload",
+      "Generic header",
+      "Footer",
+      "Header",
+      "Inset text",
+      "Notification banner",
+      "Pagination",
+      "Panel",
+      "Password input",
+      "Phase banner",
+      "Radios",
+      "Select",
+      "Service navigation",
+      "Skip link",
+      "Summary list",
+      "Table",
+      "Tabs",
+      "Tag",
+      "Task list",
+      "Text input",
+      "Textarea",
+      "Warning text"
+    ],
+    "experimental": [
+      "Feedback",
+      "Language navigation"
+    ],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Notification banner",
+      "Avatar": null,
+      "Badge": "Tag",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": null,
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": "Checkboxes",
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": "Date input",
+      "Datepicker": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Empty state": null,
+      "Fieldset": "Fieldset",
+      "File": null,
+      "File upload": "File upload",
+      "Footer": "Footer",
+      "Form": null,
+      "Header": "Header",
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": "Pagination",
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": "Radios",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": null,
+      "Skeleton": null,
+      "Skip link": "Skip link",
+      "Slider": null,
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Text input",
+      "Textarea": "Textarea",
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/components",
+        "note": "components in the package"
+      },
+      {
+        "url": "https://design-system.service.gov.uk/components/",
+        "note": "component pages listed in the site navigation"
+      },
+      {
+        "url": "https://design-system.service.gov.uk/components/language-navigation/",
+        "note": "Trial status; Feedback is also in Trial"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/components",
+        "note": "Hint and Label have no page of their own and are not counted"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/docs/contributing/versioning.md",
+        "note": "follows Semantic Versioning: breaking changes are major, new features or deprecations minor, bug fixes patch"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/CHANGELOG.md#L32",
+        "note": "## v6.6.0 (Feature release)"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/CONTRIBUTING.md",
+        "note": "contribution guide"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef/docs/contributing",
+        "note": "contributing docs"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/alphagov/govuk-design-system-architecture",
+        "note": "public repository of proposals and decision records for GOV.UK Frontend and the Design System"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/docs/contributing/versioning.md",
+        "note": "breaking changes may first be proposed in the architecture repository"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "none",
+    "evidence": [
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/tree/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/",
+        "note": "no logical properties, dir or rtl rules in library source"
+      },
+      {
+        "url": "https://design-system.service.gov.uk/components/language-navigation/",
+        "note": "says that right-to-left scripts need changes to components and layouts; no page or section about right-to-left support"
+      },
+      {
+        "url": "https://design-system.service.gov.uk/styles/font-override-classes/",
+        "note": "only advice on text alignment"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://frontend.design-system.service.gov.uk/localise-govuk-frontend/",
+        "note": "translations of built-in strings by Nunjucks options, data-i18n attributes or JavaScript configuration, including initAll"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/init.mjs",
+        "note": "initAll(config) passes config.accordion, config.characterCount, config.passwordInput ... to each component"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://design-system.service.gov.uk/llms.txt",
+        "note": "page not found"
+      },
+      {
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/",
+        "note": "no agent instructions, skill or MCP server in the repository"
+      },
+      {
+        "url": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz",
+        "note": "none in the package"
+      }
+    ]
+  },
+  "notes": "Light theme only. Modal, Tooltip and Toast are not shipped. Feedback and Language navigation are in Trial status and counted as experimental. The cookie banner on the documentation site was answered with the reject option. Component guidance was read from the source of the documentation site (alphagov/govuk-design-system, main) and checked live on the Button and Language navigation pages."
+}

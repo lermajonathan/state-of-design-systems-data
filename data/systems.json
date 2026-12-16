@@ -217,12 +217,13 @@
       "maintainer": "Elastic",
       "repository": "https://github.com/elastic/eui",
       "packages": [
-        "@elastic/eui"
+        "@elastic/eui",
+        "@elastic/eui-theme-borealis"
       ],
       "main_package": "@elastic/eui",
       "head_seen": "08ad013 2026-11-12",
       "npm_latest_seen": "123.4.0 2026-11-09",
-      "note": ""
+      "note": "@elastic/eui-theme-borealis (exact dependency of the main package) added for A1 only (decision 72)"
     },
     {
       "id": "patternfly",
@@ -260,12 +261,13 @@
       "maintainer": "Khan Academy",
       "repository": "https://github.com/Khan/wonder-blocks",
       "packages": [
-        "@khanacademy/wonder-blocks-*"
+        "@khanacademy/wonder-blocks-*",
+        "@khanacademy/wonder-blocks-tokens"
       ],
       "main_package": "@khanacademy/wonder-blocks-button",
       "head_seen": "8a9b4c1 2026-11-10",
       "npm_latest_seen": "button 11.7.13 2026-10-21",
-      "note": "one npm package per component"
+      "note": "one npm package per component; the exact name of the tokens package (already covered by the wildcard) was added so A1 can find the colours (decision 84)"
     },
     {
       "id": "pajamas",
@@ -288,12 +290,13 @@
       "maintainer": "Zendesk",
       "repository": "https://github.com/zendeskgarden/react-components",
       "packages": [
-        "@zendeskgarden/react-*"
+        "@zendeskgarden/react-*",
+        "@zendeskgarden/react-theming"
       ],
       "main_package": "@zendeskgarden/react-buttons",
       "head_seen": "2bdc8f8 2026-11-10",
       "npm_latest_seen": "buttons 9.16.1 2026-09-25",
-      "note": ""
+      "note": "the exact name of the theming package (already covered by the wildcard) was added so A1 can find the colours (decision 85)"
     },
     {
       "id": "wix",
@@ -508,7 +511,7 @@
       "main_package": "shadcn",
       "head_seen": "dd41d19 2026-11-11",
       "npm_latest_seen": "4.23.0 2026-10-27",
-      "note": "distributed as copied source through a CLI, not as a component package"
+      "note": "distributed as copied source through a CLI, not as a component package; A1 colours read from apps/v4/registry/themes.ts of the pinned commit because the CLI package carries none (decision 81)"
     },
     {
       "id": "mantine",
@@ -545,12 +548,13 @@
       "maintainer": "HeroUI Inc.",
       "repository": "https://github.com/heroui-inc/heroui",
       "packages": [
-        "@heroui/react"
+        "@heroui/react",
+        "@heroui/styles"
       ],
       "main_package": "@heroui/react",
       "head_seen": "8037a01 2026-11-09",
       "npm_latest_seen": "3.2.7 2026-10-28",
-      "note": ""
+      "note": "@heroui/styles (exact dependency of the main package) added for A1 only (decision 74)"
     },
     {
       "id": "primereact",
@@ -559,12 +563,13 @@
       "maintainer": "PrimeTek",
       "repository": "https://github.com/primefaces/primereact",
       "packages": [
-        "primereact"
+        "primereact",
+        "@primeuix/themes"
       ],
       "main_package": "primereact",
       "head_seen": "5cd9b14 2026-09-24",
       "npm_latest_seen": "11.2.3 2026-11-11",
-      "note": "public repo is security-fixes only; v11 is developed elsewhere under a custom licence; measured from the npm package"
+      "note": "public repo is security-fixes only; v11 is developed elsewhere under a custom licence; measured from the npm package; @primeuix/themes (holds the colours; primereact is unstyled and does not depend on it) added for A1 only (decision 78)"
     },
     {
       "id": "webawesome",

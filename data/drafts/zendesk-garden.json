@@ -50,7 +50,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 0 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 10 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 12 derived pair(s) in light, 12 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -281,11 +281,458 @@
     "source": "https://github.com/zendeskgarden/react-components/tree/2bdc8f86f0eb1db10f97c252f14dee353a0a842c"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 0,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@zendeskgarden/react-buttons/-/react-buttons-9.16.1.tgz"
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 8.13,
+      "pairs": [
+        {
+          "text": "foreground.default",
+          "background": "background.default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.04,
+          "apca": 99.3,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 119
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 91
+          }
+        },
+        {
+          "text": "foreground.default",
+          "background": "background.raised",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.04,
+          "apca": 99.3,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 119
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 92
+          }
+        },
+        {
+          "text": "foreground.subtle",
+          "background": "background.default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.66,
+          "apca": 78.3,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 120
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 91
+          }
+        },
+        {
+          "text": "foreground.subtle",
+          "background": "background.raised",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.66,
+          "apca": 78.3,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 120
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 92
+          }
+        },
+        {
+          "text": "foreground.onEmphasis",
+          "background": "background.emphasis",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.66,
+          "apca": -83.6,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 121
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 95
+          }
+        },
+        {
+          "text": "foreground.onEmphasis",
+          "background": "background.primaryEmphasis",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5,
+          "apca": -79.6,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 121
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 99
+          }
+        },
+        {
+          "text": "foreground.onEmphasis",
+          "background": "background.successEmphasis",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.04,
+          "apca": -79.7,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 121
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 100
+          }
+        },
+        {
+          "text": "foreground.onEmphasis",
+          "background": "background.warningEmphasis",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5,
+          "apca": -79.5,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 121
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 101
+          }
+        },
+        {
+          "text": "foreground.onEmphasis",
+          "background": "background.dangerEmphasis",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.99,
+          "apca": -78.7,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 121
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 102
+          }
+        },
+        {
+          "text": "foreground.successEmphasis",
+          "background": "background.success",
+          "background_role": "status",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.58,
+          "apca": 92.7,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 126
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 96
+          }
+        },
+        {
+          "text": "foreground.warningEmphasis",
+          "background": "background.warning",
+          "background_role": "status",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.42,
+          "apca": 92,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 127
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 97
+          }
+        },
+        {
+          "text": "foreground.dangerEmphasis",
+          "background": "background.danger",
+          "background_role": "status",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.47,
+          "apca": 91.2,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 128
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 98
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 8.17,
+      "pairs": [
+        {
+          "text": "foreground.default",
+          "background": "background.default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.69,
+          "apca": -83.7,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 71
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 43
+          }
+        },
+        {
+          "text": "foreground.default",
+          "background": "background.raised",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.63,
+          "apca": -82.7,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 71
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 44
+          }
+        },
+        {
+          "text": "foreground.subtle",
+          "background": "background.default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.26,
+          "apca": -46.7,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 72
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 43
+          }
+        },
+        {
+          "text": "foreground.subtle",
+          "background": "background.raised",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.73,
+          "apca": -45.6,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 72
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 44
+          }
+        },
+        {
+          "text": "foreground.onEmphasis",
+          "background": "background.emphasis",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.31,
+          "apca": 42,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 73
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 47
+          }
+        },
+        {
+          "text": "foreground.onEmphasis",
+          "background": "background.primaryEmphasis",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.24,
+          "apca": 42,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 73
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 51
+          }
+        },
+        {
+          "text": "foreground.onEmphasis",
+          "background": "background.successEmphasis",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.38,
+          "apca": 43,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 73
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 52
+          }
+        },
+        {
+          "text": "foreground.onEmphasis",
+          "background": "background.warningEmphasis",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.26,
+          "apca": 42.3,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 73
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 53
+          }
+        },
+        {
+          "text": "foreground.onEmphasis",
+          "background": "background.dangerEmphasis",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.22,
+          "apca": 42.3,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 73
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 54
+          }
+        },
+        {
+          "text": "foreground.successEmphasis",
+          "background": "background.success",
+          "background_role": "status",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.83,
+          "apca": -83.8,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 78
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 48
+          }
+        },
+        {
+          "text": "foreground.warningEmphasis",
+          "background": "background.warning",
+          "background_role": "status",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.77,
+          "apca": -83.5,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 79
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 49
+          }
+        },
+        {
+          "text": "foreground.dangerEmphasis",
+          "background": "background.danger",
+          "background_role": "status",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.73,
+          "apca": -83.1,
+          "text_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 80
+          },
+          "background_source": {
+            "file": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js",
+            "line": 50
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@zendeskgarden/react-buttons/-/react-buttons-9.16.1.tgz",
+    "companion_packages": [
+      {
+        "name": "@zendeskgarden/react-theming",
+        "version": "9.16.1",
+        "published": "2026-09-25T06:48:50.173Z"
+      }
+    ]
   },
   "C_docs": {
     "pages": {
@@ -323,5 +770,119 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://garden.zendesk.com/components/",
+    "shipped": 10,
+    "with_guidance": 1,
+    "without_guidance": 8,
+    "undecided": 1,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "button",
+        "guidance": false
+      },
+      "checkbox": {
+        "page": "checkbox",
+        "guidance": false,
+        "note": "Only says Field provides accessibility attributes (prop description)"
+      },
+      "modal": {
+        "page": "modal",
+        "guidance": false,
+        "note": "Only the focusOnMount prop description"
+      },
+      "tabs": {
+        "page": "tabs",
+        "guidance": false
+      },
+      "select": {
+        "page": "select",
+        "guidance": false,
+        "note": "Only says Field provides accessibility attributes"
+      },
+      "tooltip": {
+        "page": "tooltip",
+        "guidance": false
+      },
+      "accordion": {
+        "page": "accordion",
+        "guidance": null,
+        "note": "Borderline: one sentence says it follows the W3C Accordion pattern and provides state and accessibility attributes; no keyboard or screen-reader notes"
+      },
+      "text-input": {
+        "page": "input",
+        "guidance": false
+      },
+      "table": {
+        "page": "table",
+        "guidance": true,
+        "note": "Implementation notes point to the W3C Grid accessibility pattern and MDN table accessibility practices for screen readers; example includes keyboard logic for row selection"
+      },
+      "toast": {
+        "page": "notifications",
+        "guidance": false
+      }
+    },
+    "evidence": [
+      "button",
+      "checkbox",
+      "modal",
+      "tabs",
+      "select",
+      "tooltip",
+      "accordion",
+      "input",
+      "table",
+      "notifications"
+    ],
+    "note": "No component page has an Accessibility section; mentions are incidental (prop descriptions, one-line notes)."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://garden.zendesk.com",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el menú ni en el sitemap (79 URLs). Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Button": {
+        "component": "Button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "Anchor",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "ToggleButton",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 3,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@zendeskgarden/react-buttons/-/react-buttons-9.16.1.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://garden.zendesk.com",
+    "page": "/components/",
+    "components": {
+      "Button": null,
+      "Link": null,
+      "Toggle": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida"
   }
 }

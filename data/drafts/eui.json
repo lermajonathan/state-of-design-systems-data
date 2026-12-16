@@ -68,7 +68,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (5 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
-    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 18 derived pair(s) in light, 18 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "exists",
@@ -491,11 +491,602 @@
     "source": "https://github.com/elastic/eui/tree/08ad0130bd9be0545bc2c6495c9008ba33e03e8b"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 0,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz"
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 7.77,
+      "pairs": [
+        {
+          "text": "euiColorTextParagraph",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.16,
+          "apca": 82.7,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextParagraph",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.26,
+          "apca": 91.3,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextHeading",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.09,
+          "apca": 95.4,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextHeading",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.12,
+          "apca": 104,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextSubdued",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.36,
+          "apca": 71.8,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextSubdued",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.08,
+          "apca": 80.4,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextPrimary",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.4,
+          "apca": 75.9,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextPrimary",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.25,
+          "apca": 84.5,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextAccent",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.66,
+          "apca": 75.9,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextAccent",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.55,
+          "apca": 84.5,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextSuccess",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.25,
+          "apca": 70.7,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextSuccess",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.95,
+          "apca": 79.3,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextWarning",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.2,
+          "apca": 79.5,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextWarning",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.17,
+          "apca": 88.1,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextDanger",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.64,
+          "apca": 75.7,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiColorTextDanger",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.53,
+          "apca": 84.3,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiLinkColor",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.77,
+          "apca": 67.5,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        },
+        {
+          "text": "euiLinkColor",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.41,
+          "apca": 76.1,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_light.json"
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 8.91,
+      "pairs": [
+        {
+          "text": "euiColorTextParagraph",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.45,
+          "apca": -68.1,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextParagraph",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.4,
+          "apca": -67,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextHeading",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.49,
+          "apca": -92.3,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextHeading",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.93,
+          "apca": -91.2,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextSubdued",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.9,
+          "apca": -54.1,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextSubdued",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.11,
+          "apca": -53,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextPrimary",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.36,
+          "apca": -51.1,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextPrimary",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.62,
+          "apca": -50.1,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextAccent",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.88,
+          "apca": -48.5,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextAccent",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.19,
+          "apca": -47.4,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextSuccess",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.34,
+          "apca": -57.2,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextSuccess",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.5,
+          "apca": -56.1,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextWarning",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.86,
+          "apca": -84.9,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextWarning",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.46,
+          "apca": -83.8,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextDanger",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.83,
+          "apca": -48.3,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiColorTextDanger",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.14,
+          "apca": -47.2,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiLinkColor",
+          "background": "euiPageBackgroundColor",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.36,
+          "apca": -51.1,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        },
+        {
+          "text": "euiLinkColor",
+          "background": "euiColorBackgroundBasePlain",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.62,
+          "apca": -50.1,
+          "text_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          },
+          "background_source": {
+            "file": "@elastic/eui-theme-borealis@8.2.0/lib/eui_theme_borealis_dark.json"
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz",
+    "companion_packages": [
+      {
+        "name": "@elastic/eui-theme-borealis",
+        "version": "8.2.0",
+        "published": "2026-11-09T21:38:15.901Z"
+      }
+    ]
   },
   "C_docs": {
     "pages": {
@@ -840,5 +1431,327 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://eui.elastic.co",
+    "shipped": 10,
+    "with_guidance": 8,
+    "without_guidance": 0,
+    "undecided": 2,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://eui.elastic.co/docs/components/navigation/buttons/button/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota: aria-label obligatorio para accesibilidad"
+      },
+      "checkbox": {
+        "page": "https://eui.elastic.co/docs/components/forms/selection/checkbox-and-checkbox-group/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota sobre lectores de pantalla y etiqueta"
+      },
+      "modal": {
+        "page": "https://eui.elastic.co/docs/containers/modal/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Accessibility requirement (aria-labelledby, foco)"
+      },
+      "tabs": {
+        "page": "https://eui.elastic.co/docs/components/containers/tabs/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de accesibilidad (asociar pestaña y panel)"
+      },
+      "select": {
+        "page": "https://eui.elastic.co/docs/components/forms/selection/basic-select/",
+        "guidance": null,
+        "shipped": true,
+        "note": "Solo una nota de asociar etiqueta/ayuda/error con EuiFormRow"
+      },
+      "tooltip": {
+        "page": "https://eui.elastic.co/docs/components/display/tooltip/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Accessibility requirements y Screen reader output"
+      },
+      "accordion": {
+        "page": "https://eui.elastic.co/docs/components/containers/accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Accessibility recommendation"
+      },
+      "text-input": {
+        "page": "https://eui.elastic.co/docs/components/forms/text/",
+        "guidance": null,
+        "shipped": true,
+        "note": "Solo una nota de asociar etiqueta/ayuda/error con EuiFormRow"
+      },
+      "table": {
+        "page": "https://eui.elastic.co/docs/components/tables/basic/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota Accessibility action",
+        "note": "Basic table"
+      },
+      "toast": {
+        "page": "https://eui.elastic.co/docs/components/display/toast/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota sobre lectores de pantalla y alertas"
+      }
+    },
+    "evidence": [
+      "https://eui.elastic.co/docs/components/navigation/buttons/button/",
+      "https://eui.elastic.co/docs/components/forms/selection/checkbox-and-checkbox-group/",
+      "https://eui.elastic.co/docs/containers/modal/",
+      "https://eui.elastic.co/docs/components/containers/tabs/",
+      "https://eui.elastic.co/docs/components/forms/selection/basic-select/",
+      "https://eui.elastic.co/docs/components/display/tooltip/",
+      "https://eui.elastic.co/docs/components/containers/accordion/",
+      "https://eui.elastic.co/docs/components/forms/text/",
+      "https://eui.elastic.co/docs/components/tables/basic/",
+      "https://eui.elastic.co/docs/components/display/toast/"
+    ]
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "banner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button_group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Color picker": {
+        "component": "color_picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "combo_box",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "date_picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "flyout",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File": {
+        "component": "download",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Footer": {
+        "component": "footer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "image",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "form_label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "steps",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Quote": {
+        "component": "quote",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "horizontal_rule",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skip link": {
+        "component": "skip_link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "range_input",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "loading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "text_area",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tool_tip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tree view": {
+        "component": "tree_view",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Video": {
+        "component": "video_player",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "screen_reader_only",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 44,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@elastic/eui/-/eui-123.4.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://eui.elastic.co",
+    "page": null,
+    "components": null,
+    "labelled": 0,
+    "note": "La pagina de componentes no lista los componentes (la navegacion se despliega por categoria) y no hay pagina de estado. Sin leer"
   }
 }

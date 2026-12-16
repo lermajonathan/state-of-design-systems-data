@@ -856,5 +856,368 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://mantine.dev",
+    "shipped": 10,
+    "with_guidance": 8,
+    "without_guidance": 2,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://mantine.dev/core/button/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin sección de accesibilidad"
+      },
+      "checkbox": {
+        "page": "https://mantine.dev/core/checkbox/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "modal": {
+        "page": "https://mantine.dev/core/modal/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "tabs": {
+        "page": "https://mantine.dev/core/tabs/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Accessibility y Keyboard interactions"
+      },
+      "select": {
+        "page": "https://mantine.dev/core/select/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "tooltip": {
+        "page": "https://mantine.dev/core/tooltip/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (patrón WAI-ARIA)"
+      },
+      "accordion": {
+        "page": "https://mantine.dev/core/accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Accessibility y Keyboard interactions"
+      },
+      "text-input": {
+        "page": "https://mantine.dev/core/text-input/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "table": {
+        "page": "https://mantine.dev/core/table/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo un aria-label en un demo; sin sección"
+      },
+      "toast": {
+        "page": "https://mantine.dev/core/notification/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility",
+        "note": "Notification"
+      }
+    },
+    "evidence": [
+      "https://mantine.dev/core/button/",
+      "https://mantine.dev/core/checkbox/",
+      "https://mantine.dev/core/modal/",
+      "https://mantine.dev/core/tabs/",
+      "https://mantine.dev/core/select/",
+      "https://mantine.dev/core/tooltip/",
+      "https://mantine.dev/core/accordion/",
+      "https://mantine.dev/core/text-input/",
+      "https://mantine.dev/core/table/",
+      "https://mantine.dev/core/notification/"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://mantine.dev",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página general sobre traducir el texto de los componentes en llms.txt. Solo hay localización de fechas y RTL. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "Accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "Alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "Button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "Card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Color picker": {
+        "component": "ColorPicker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "Combobox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Empty state": {
+        "component": "EmptyState",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Fieldset": {
+        "component": "Fieldset",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "FileInput",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "Image",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "Anchor",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "List",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "Menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "Progress",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "Timeline",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Quote": {
+        "component": "Blockquote",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "Radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Rating": {
+        "component": "Rating",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "Select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "Slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "Loader",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stack": {
+        "component": "Stack",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stepper": {
+        "component": "Stepper",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "Table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Text input": {
+        "component": "TextInput",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "Textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "Toggle",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 42,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@mantine/core/-/core-9.8.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://mantine.dev",
+    "page": "/core/button/ (barra lateral de componentes)",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": null,
+      "Drawer": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "File upload": null,
+      "Image": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Quote": null,
+      "Radio button": null,
+      "Rating": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Slider": null,
+      "Spinner": null,
+      "Stack": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": null,
+      "Text input": null,
+      "Textarea": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Visually hidden": null
+    },
+    "labelled": 0,
+    "note": "Sin pagina indice. Se leyo la barra lateral de componentes, sin etiquetas de ciclo de vida"
   }
 }

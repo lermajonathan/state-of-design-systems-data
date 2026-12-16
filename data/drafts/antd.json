@@ -1037,5 +1037,319 @@
       "count": 1,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://ant.design",
+    "shipped": 10,
+    "with_guidance": 1,
+    "without_guidance": 8,
+    "undecided": 1,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://ant.design/components/button/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin guía de accesibilidad"
+      },
+      "checkbox": {
+        "page": "https://ant.design/components/checkbox/",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://ant.design/components/modal/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo la prop keyboard (Esc) en la API; no es guía"
+      },
+      "tabs": {
+        "page": "https://ant.design/components/tabs/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo mención de navegación por teclado en la API"
+      },
+      "select": {
+        "page": "https://ant.design/components/select/",
+        "guidance": null,
+        "shipped": true,
+        "note": "Solo una pregunta de FAQ sobre props aria- en reportes a11y; no es guía"
+      },
+      "tooltip": {
+        "page": "https://ant.design/components/tooltip/",
+        "guidance": true,
+        "shipped": true,
+        "via": "FAQ How to support keyboard accessibility?"
+      },
+      "accordion": {
+        "page": "https://ant.design/components/collapse/",
+        "guidance": false,
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://ant.design/components/input/",
+        "guidance": false,
+        "shipped": true
+      },
+      "table": {
+        "page": "https://ant.design/components/table/",
+        "guidance": false,
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://ant.design/components/message/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Message; solo nota sobre contexto accesible"
+      }
+    },
+    "evidence": [
+      "https://ant.design/components/button/",
+      "https://ant.design/components/checkbox/",
+      "https://ant.design/components/modal/",
+      "https://ant.design/components/tabs/",
+      "https://ant.design/components/select/",
+      "https://ant.design/components/tooltip/",
+      "https://ant.design/components/collapse/",
+      "https://ant.design/components/input/",
+      "https://ant.design/components/table/",
+      "https://ant.design/components/message/"
+    ]
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "collapse",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "auto-complete",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "Header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "image",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "Link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "Progress",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "Steps",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radioButton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Search input": {
+        "component": "Search",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 36,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/antd/-/antd-6.7.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://ant.design",
+    "page": "/components/overview/",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Form": null,
+      "Header": null,
+      "Icon": null,
+      "Image": null,
+      "Link": null,
+      "List": "deprecated",
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Radio button": null,
+      "Search input": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Slider": null,
+      "Table": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Toggle": null,
+      "Tooltip": null
+    },
+    "labelled": 1,
+    "note": "Indice con etiqueta DEPRECATED en List (sustituto Listy, 6.6.0)"
   }
 }

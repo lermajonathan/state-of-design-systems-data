@@ -60,7 +60,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 1 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 9 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 25 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 39 derived pair(s) in light, 39 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -2042,5 +2042,344 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://www.patternfly.org",
+    "shipped": 10,
+    "with_guidance": 6,
+    "without_guidance": 3,
+    "undecided": 1,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://www.patternfly.org/components/button/accessibility",
+        "guidance": true,
+        "via": "Pestaña Accessibility",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://www.patternfly.org/components/forms/checkbox/accessibility",
+        "guidance": true,
+        "via": "Pestaña Accessibility",
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://www.patternfly.org/components/modal/accessibility",
+        "guidance": true,
+        "via": "Pestaña Accessibility",
+        "shipped": true,
+        "note": "aria-label y boton de cierre; sin teclado"
+      },
+      "tabs": {
+        "page": "https://www.patternfly.org/components/tabs/accessibility",
+        "guidance": null,
+        "via": "Pestaña Accessibility",
+        "shipped": true,
+        "note": "Solo 'texto unico en cada pestaña'; ni teclado ni ARIA: borderline, decide el revisor"
+      },
+      "select": {
+        "page": "https://www.patternfly.org/components/menus/select",
+        "guidance": false,
+        "via": "Sin pestaña Accessibility",
+        "shipped": true,
+        "note": "Sin pestaña Accessibility (solo ejemplos, design-guidelines, css-variables)"
+      },
+      "tooltip": {
+        "page": "https://www.patternfly.org/components/tooltip/accessibility",
+        "guidance": true,
+        "via": "Pestaña Accessibility",
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://www.patternfly.org/components/accordion/accessibility",
+        "guidance": true,
+        "via": "Pestaña Accessibility",
+        "shipped": true,
+        "note": "aria-expanded / etiqueta; sin teclado"
+      },
+      "text-input": {
+        "page": "https://www.patternfly.org/components/forms/text-input",
+        "guidance": false,
+        "via": "Sin pestaña Accessibility",
+        "shipped": true,
+        "note": "Sin pestaña Accessibility"
+      },
+      "table": {
+        "page": "https://www.patternfly.org/components/table",
+        "guidance": false,
+        "via": "Sin pestaña Accessibility",
+        "shipped": true,
+        "note": "Sin pestaña Accessibility; menciones de teclado solo en props/demos"
+      },
+      "toast": {
+        "page": "https://www.patternfly.org/components/alert/accessibility",
+        "guidance": true,
+        "via": "Pestaña Accessibility",
+        "shipped": true,
+        "note": "Alert y Alert group; ARIA live"
+      }
+    },
+    "evidence": [
+      "https://www.patternfly.org/components/button/accessibility",
+      "https://www.patternfly.org/components/forms/checkbox/accessibility",
+      "https://www.patternfly.org/components/modal/accessibility",
+      "https://www.patternfly.org/components/tabs/accessibility",
+      "https://www.patternfly.org/components/menus/select",
+      "https://www.patternfly.org/components/tooltip/accessibility",
+      "https://www.patternfly.org/components/accordion/accessibility",
+      "https://www.patternfly.org/components/forms/text-input",
+      "https://www.patternfly.org/components/table",
+      "https://www.patternfly.org/components/alert/accessibility"
+    ],
+    "note": "Rutas /components/<x>/accessibility; select, table y text-input no la tienen."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://www.patternfly.org",
+    "level": null,
+    "evidence": [
+      {
+        "url": "https://www.patternfly.org/content-design/accessibility-and-localization/",
+        "note": "Accessibility and localization: guía de escritura para contenido"
+      }
+    ],
+    "note": "Es guía de contenido, no un mecanismo para traducir el texto de los componentes (686 URLs del sitemap revisadas por nombre). Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "Accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "Alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "Button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "Toolbar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "Card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "DatePicker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Empty state": {
+        "component": "EmptyState",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "FileUpload",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "Form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Hero": {
+        "component": "Hero",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "Icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "Label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "List",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "Menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "Radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Search input": {
+        "component": "SearchInput",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "Select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "Slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "Spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stack": {
+        "component": "Stack",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Text input": {
+        "component": "TextInput",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "Switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tree view": {
+        "component": "TreeView",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 36,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://www.patternfly.org",
+    "page": "/components/overview",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Checkbox": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Empty state": null,
+      "File upload": null,
+      "Form": null,
+      "Hero": "beta",
+      "Icon": null,
+      "Label": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Radio button": null,
+      "Search input": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Slider": null,
+      "Spinner": null,
+      "Stack": null,
+      "Tabs": null,
+      "Text input": null,
+      "Textarea": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Tree view": null
+    },
+    "labelled": 1,
+    "note": "Indice con Beta y Deprecated junto al nombre. Hero en Beta. Chip y Tile deprecated y Compass beta, no cubiertos"
   }
 }

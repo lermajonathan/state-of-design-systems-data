@@ -42,7 +42,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
-    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 11 derived pair(s) in light, 11 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -1144,5 +1144,290 @@
       "count": 3,
       "candidate": true
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://paste.twilio.design",
+    "shipped": 10,
+    "with_guidance": 0,
+    "without_guidance": 0,
+    "undecided": 10,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://paste.twilio.design/components/button",
+        "guidance": null,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://paste.twilio.design/components/checkbox",
+        "guidance": null,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://paste.twilio.design/components/modal",
+        "guidance": null,
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://paste.twilio.design/components/tabs",
+        "guidance": null,
+        "shipped": true
+      },
+      "select": {
+        "page": "https://paste.twilio.design/components/select",
+        "guidance": null,
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://paste.twilio.design/components/tooltip",
+        "guidance": null,
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://paste.twilio.design/components/disclosure",
+        "guidance": null,
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://paste.twilio.design/components/input",
+        "guidance": null,
+        "shipped": true
+      },
+      "table": {
+        "page": "https://paste.twilio.design/components/data-grid",
+        "guidance": null,
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://paste.twilio.design/components/toast",
+        "guidance": null,
+        "shipped": true
+      }
+    },
+    "evidence": [
+      "https://paste.twilio.design/components/button",
+      "https://paste.twilio.design/components/checkbox",
+      "https://paste.twilio.design/components/modal",
+      "https://paste.twilio.design/components/tabs",
+      "https://paste.twilio.design/components/select",
+      "https://paste.twilio.design/components/tooltip",
+      "https://paste.twilio.design/components/disclosure",
+      "https://paste.twilio.design/components/input",
+      "https://paste.twilio.design/components/data-grid",
+      "https://paste.twilio.design/components/toast"
+    ],
+    "note": "El sitio de documentación (paste.twilio.design) redirige al repositorio de GitHub el 2026-11-20; no se pudo leer ninguna página de componente. Todo queda sin leer."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://paste.twilio.design",
+    "level": null,
+    "evidence": [],
+    "note": "El sitio redirige a GitHub; sin documentación propia que leer. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "disclosure",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "combobox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "file-uploader",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Heading": {
+        "component": "heading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "anchor",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "meter",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Quote": {
+        "component": "blockquote",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "separator",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton-loader",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stack": {
+        "component": "stack",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "screen-reader-only",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 37,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@twilio-paste/core/-/core-21.5.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://paste.twilio.design",
+    "page": null,
+    "components": null,
+    "labelled": 0,
+    "note": "El sitio redirige a GitHub (igual que en A3 y E4). Sin leer"
   }
 }

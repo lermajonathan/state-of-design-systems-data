@@ -67,7 +67,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (1 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 4 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 6 derived pair(s) in light, 6 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "exists",
@@ -456,11 +456,236 @@
     "source": "https://github.com/palantir/blueprint/tree/348b743ebd53005fff7cc7cbe07ba54fa2b3cf88"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 4,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz"
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 6.52,
+      "pairs": [
+        {
+          "text": "--bp-typography-color-default-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.2,
+          "apca": 103.2,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 181
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 142
+          }
+        },
+        {
+          "text": "--bp-typography-color-muted",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.41,
+          "apca": 77,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 180
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 142
+          }
+        },
+        {
+          "text": "--bp-typography-color-primary-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.72,
+          "apca": 72.3,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 185
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 142
+          }
+        },
+        {
+          "text": "--bp-typography-color-success-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.62,
+          "apca": 71.7,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 189
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 142
+          }
+        },
+        {
+          "text": "--bp-typography-color-warning-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.46,
+          "apca": 61.8,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 193
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 142
+          }
+        },
+        {
+          "text": "--bp-typography-color-danger-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.7,
+          "apca": 71.6,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 197
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 142
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 4.75,
+      "pairs": [
+        {
+          "text": "--bp-typography-color-default-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.91,
+          "apca": -55.3,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 243
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 239
+          }
+        },
+        {
+          "text": "--bp-typography-color-muted",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.41,
+          "apca": -24,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 180
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 239
+          }
+        },
+        {
+          "text": "--bp-typography-color-primary-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.91,
+          "apca": -28.6,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 185
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 239
+          }
+        },
+        {
+          "text": "--bp-typography-color-success-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.99,
+          "apca": -29.2,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 189
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 239
+          }
+        },
+        {
+          "text": "--bp-typography-color-warning-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.33,
+          "apca": -39.2,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 193
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 239
+          }
+        },
+        {
+          "text": "--bp-typography-color-danger-rest",
+          "background": "--bp-surface-background-color-default-rest",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 3.92,
+          "apca": -29.4,
+          "text_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 197
+          },
+          "background_source": {
+            "file": "lib/css/blueprint-design-tokens.css",
+            "line": 239
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz",
+    "read_from": "@blueprintjs/core"
   },
   "E5_site": {
     "checked": "2026-11-13",
@@ -695,5 +920,285 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://blueprintjs.com",
+    "shipped": 10,
+    "with_guidance": 0,
+    "without_guidance": 8,
+    "undecided": 2,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://blueprintjs.com/docs/#core/components/buttons",
+        "guidance": false,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://blueprintjs.com/docs/#core/components/checkbox",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://blueprintjs.com/docs/#core/components/dialog",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo props aria-* en la API"
+      },
+      "tabs": {
+        "page": "https://blueprintjs.com/docs/#core/components/tabs",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo mención de atributos ARIA generados"
+      },
+      "select": {
+        "page": "https://blueprintjs.com/docs/#select/select-component",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo props de teclado en la API"
+      },
+      "tooltip": {
+        "page": "https://blueprintjs.com/docs/#core/components/tooltip",
+        "guidance": null,
+        "shipped": true,
+        "note": "Una sola nota: el target recibe tabindex=0 para ser enfocable con teclado; sin sección de guía"
+      },
+      "accordion": {
+        "page": "https://blueprintjs.com/docs/#core/components/collapse",
+        "guidance": false,
+        "shipped": true,
+        "note": "Collapse"
+      },
+      "text-input": {
+        "page": "https://blueprintjs.com/docs/#core/components/input-group",
+        "guidance": false,
+        "shipped": true,
+        "note": "Input group"
+      },
+      "table": {
+        "page": "https://blueprintjs.com/docs/#core/components/html-table",
+        "guidance": null,
+        "shipped": true,
+        "note": "HTML table (estilos); el paquete Table de Blueprint no se leyó"
+      },
+      "toast": {
+        "page": "https://blueprintjs.com/docs/#core/components/toast",
+        "guidance": false,
+        "shipped": true
+      }
+    },
+    "evidence": [
+      "https://blueprintjs.com/docs/#core/components/buttons",
+      "https://blueprintjs.com/docs/#core/components/checkbox",
+      "https://blueprintjs.com/docs/#core/components/dialog",
+      "https://blueprintjs.com/docs/#core/components/tabs",
+      "https://blueprintjs.com/docs/#select/select-component",
+      "https://blueprintjs.com/docs/#core/components/tooltip",
+      "https://blueprintjs.com/docs/#core/components/collapse",
+      "https://blueprintjs.com/docs/#core/components/input-group",
+      "https://blueprintjs.com/docs/#core/components/html-table",
+      "https://blueprintjs.com/docs/#core/components/toast"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://blueprintjs.com",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://blueprintjs.com/docs/#core/typography.internationalization",
+        "note": "Sección Internationalization: los componentes exponen props para personalizar cualquier texto, y se usa la biblioteca que el equipo elija"
+      }
+    ],
+    "note": "Los selectores de fecha tienen sección de localización con locale, pero eso es formato de fechas, no el texto de los componentes."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "collapse",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "tag",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "FileInput",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "Label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "RadioGroup",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "textArea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "Switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 28,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@blueprintjs/core/-/core-6.22.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://blueprintjs.com",
+    "page": "/docs/",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Checkbox": null,
+      "Drawer": null,
+      "File upload": null,
+      "Icon": null,
+      "Label": null,
+      "Link": null,
+      "Modal": null,
+      "Navigation": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Radio button": null,
+      "Segmented control": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Slider": null,
+      "Spinner": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas en componentes de core. LABS es un paquete aparte (@blueprintjs/labs) y C_names se leyo de core"
   }
 }

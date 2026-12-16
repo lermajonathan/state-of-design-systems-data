@@ -77,7 +77,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 8 of 10 sample components have a page in the repository files (4 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 3 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 6 derived pair(s) in light, 6 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "exists",
@@ -660,5 +660,103 @@
       "count": 3,
       "candidate": true
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://nldesignsystem.nl",
+    "shipped": 9,
+    "with_guidance": 4,
+    "without_guidance": 5,
+    "undecided": 0,
+    "not_shipped": 1,
+    "components": {
+      "button": {
+        "page": "https://nldesignsystem.nl/button/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Checklist voor toegankelijkheid"
+      },
+      "checkbox": {
+        "page": "https://nldesignsystem.nl/checkbox/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Página corta sin notas de accesibilidad"
+      },
+      "modal": {
+        "page": "https://nldesignsystem.nl/modal-dialog/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Página corta sin notas de accesibilidad"
+      },
+      "tabs": {
+        "page": "https://nldesignsystem.nl/tabs/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Página corta sin notas de accesibilidad"
+      },
+      "select": {
+        "page": "https://nldesignsystem.nl/select/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Página corta sin notas de accesibilidad"
+      },
+      "tooltip": {
+        "page": "https://nldesignsystem.nl/tooltip/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin términos de teclado/ARIA/lectores en la página"
+      },
+      "accordion": {
+        "page": "https://nldesignsystem.nl/accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Secciones Toegankelijkheid toetsenbord y screenreader"
+      },
+      "text-input": {
+        "page": "https://nldesignsystem.nl/text-input/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Checklist voor toegankelijkheid"
+      },
+      "table": {
+        "page": "https://nldesignsystem.nl/table/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de lectores de pantalla (aria-sort, scope)"
+      },
+      "toast": {
+        "page": "https://nldesignsystem.nl/",
+        "shipped": false,
+        "note": "/toast da 404"
+      }
+    },
+    "evidence": [
+      "https://nldesignsystem.nl/button/",
+      "https://nldesignsystem.nl/checkbox/",
+      "https://nldesignsystem.nl/modal-dialog/",
+      "https://nldesignsystem.nl/tabs/",
+      "https://nldesignsystem.nl/select/",
+      "https://nldesignsystem.nl/tooltip/",
+      "https://nldesignsystem.nl/accordion/",
+      "https://nldesignsystem.nl/text-input/",
+      "https://nldesignsystem.nl/table/",
+      "https://nldesignsystem.nl/"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://nldesignsystem.nl",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el menú de un componente (224 enlaces). Solo el componente Language Navigation. No tiene sitemap. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {},
+    "covered": 0,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@utrecht/component-library-css/-/component-library-css-9.0.16.tgz"
   }
 }

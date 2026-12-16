@@ -64,7 +64,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 10 derived pair(s) in light, 10 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "exists",
@@ -1186,5 +1186,339 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://www.carbondesignsystem.com",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/button/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado, etiquetas)"
+      },
+      "checkbox": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/checkbox/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "modal": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/modal/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (foco)"
+      },
+      "tabs": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/tabs/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "select": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/select/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "tooltip": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/tooltip/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "accordion": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/accordion/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "text-input": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/text-input/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "table": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Data table"
+      },
+      "toast": {
+        "page": "https://www.carbondesignsystem.com/building-blocks/core/components/notification/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Notification"
+      }
+    },
+    "evidence": [
+      "https://www.carbondesignsystem.com/building-blocks/core/components/button/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/checkbox/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/modal/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/tabs/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/select/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/tooltip/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/accordion/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/text-input/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/accessibility",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/notification/accessibility"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://www.carbondesignsystem.com",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el menú (164 enlaces) ni en el sitemap (7 URLs). Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "Accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "Notification",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "Tag",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "Button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "Card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "ComboBox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "DatePicker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "FileUploader",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "Form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "Header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "Icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "FormLabel",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "Link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "ProgressIndicator",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "RadioButton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Search input": {
+        "component": "Search",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "Select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "Slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "Loading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stack": {
+        "component": "Stack",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "Table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Text input": {
+        "component": "TextInput",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "Toggle",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tree view": {
+        "component": "TreeView",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 37,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@carbon/react/-/react-1.120.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://www.carbondesignsystem.com",
+    "page": "/components/overview/components/",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Badge": null,
+      "Button": null,
+      "Card": null,
+      "Checkbox": null,
+      "Combobox": null,
+      "Datepicker": null,
+      "File upload": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Icon": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Radio button": null,
+      "Search input": null,
+      "Select": null,
+      "Skeleton": null,
+      "Slider": null,
+      "Spinner": null,
+      "Stack": null,
+      "Table": null,
+      "Tabs": null,
+      "Text input": null,
+      "Textarea": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Tree view": null,
+      "Visually hidden": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida. Los componentes no estables de Carbon salen con prefijo unstable_ o preview_ en el paquete y ninguno cubierto lo lleva"
   }
 }

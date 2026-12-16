@@ -57,7 +57,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (4 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 1 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 7 derived pair(s) in light, 7 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -351,11 +351,272 @@
     "source": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
   },
   "A1": {
-    "measurable": false,
+    "measurable": true,
     "css_files": 1,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz"
+    "light": {
+      "mean_ratio": 16.24,
+      "pairs": [
+        {
+          "text": "--foreground",
+          "background": "--background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.79,
+          "apca": 105.8,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 11
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 10
+          }
+        },
+        {
+          "text": "--card-foreground",
+          "background": "--card",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.79,
+          "apca": 105.8,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 13
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 12
+          }
+        },
+        {
+          "text": "--popover-foreground",
+          "background": "--popover",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.79,
+          "apca": 105.8,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 15
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 14
+          }
+        },
+        {
+          "text": "--primary-foreground",
+          "background": "--primary",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.15,
+          "apca": -103.5,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 17
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 16
+          }
+        },
+        {
+          "text": "--secondary-foreground",
+          "background": "--secondary",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.42,
+          "apca": 98.7,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 19
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 18
+          }
+        },
+        {
+          "text": "--muted-foreground",
+          "background": "--muted",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.33,
+          "apca": 66.9,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 21
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 20
+          }
+        },
+        {
+          "text": "--accent-foreground",
+          "background": "--accent",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.42,
+          "apca": 98.7,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 23
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 22
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 14.6,
+      "pairs": [
+        {
+          "text": "--foreground",
+          "background": "--background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.95,
+          "apca": -104.4,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 45
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 44
+          }
+        },
+        {
+          "text": "--card-foreground",
+          "background": "--card",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.15,
+          "apca": -103.5,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 47
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 46
+          }
+        },
+        {
+          "text": "--popover-foreground",
+          "background": "--popover",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.15,
+          "apca": -103.5,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 49
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 48
+          }
+        },
+        {
+          "text": "--primary-foreground",
+          "background": "--primary",
+          "background_role": "emphasis",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.22,
+          "apca": 89.4,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 51
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 50
+          }
+        },
+        {
+          "text": "--secondary-foreground",
+          "background": "--secondary",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.47,
+          "apca": -101.4,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 53
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 52
+          }
+        },
+        {
+          "text": "--muted-foreground",
+          "background": "--muted",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.82,
+          "apca": -48.1,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 55
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 54
+          }
+        },
+        {
+          "text": "--accent-foreground",
+          "background": "--accent",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.47,
+          "apca": -101.4,
+          "text_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 57
+          },
+          "background_source": {
+            "file": "apps/v4/registry/themes.ts",
+            "line": 56
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz",
+    "read_from": "https://github.com/shadcn-ui/ui/tree/dd41d19e2f80ff6891951f7ced74c2c9a650b065"
   },
   "E5_site": {
     "checked": "2026-11-13",
@@ -394,5 +655,102 @@
       "count": 5,
       "candidate": true
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://ui.shadcn.com",
+    "shipped": 10,
+    "with_guidance": 0,
+    "without_guidance": 9,
+    "undecided": 1,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://ui.shadcn.com/docs/components/base/button",
+        "guidance": false,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://ui.shadcn.com/docs/components/base/checkbox",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://ui.shadcn.com/docs/components/base/dialog",
+        "guidance": false,
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://ui.shadcn.com/docs/components/base/tabs",
+        "guidance": false,
+        "shipped": true
+      },
+      "select": {
+        "page": "https://ui.shadcn.com/docs/components/base/select",
+        "guidance": false,
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://ui.shadcn.com/docs/components/base/tooltip",
+        "guidance": null,
+        "shipped": true,
+        "note": "Solo la descripción del componente menciona el foco de teclado; sin sección de guía"
+      },
+      "accordion": {
+        "page": "https://ui.shadcn.com/docs/components/base/accordion",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo un texto de demo (¿Es accesible?)"
+      },
+      "text-input": {
+        "page": "https://ui.shadcn.com/docs/components/base/input",
+        "guidance": false,
+        "shipped": true
+      },
+      "table": {
+        "page": "https://ui.shadcn.com/docs/components/base/table",
+        "guidance": false,
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://ui.shadcn.com/docs/components/base/sonner",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sonner"
+      }
+    },
+    "evidence": [
+      "https://ui.shadcn.com/docs/components/base/button",
+      "https://ui.shadcn.com/docs/components/base/checkbox",
+      "https://ui.shadcn.com/docs/components/base/dialog",
+      "https://ui.shadcn.com/docs/components/base/tabs",
+      "https://ui.shadcn.com/docs/components/base/select",
+      "https://ui.shadcn.com/docs/components/base/tooltip",
+      "https://ui.shadcn.com/docs/components/base/accordion",
+      "https://ui.shadcn.com/docs/components/base/input",
+      "https://ui.shadcn.com/docs/components/base/table",
+      "https://ui.shadcn.com/docs/components/base/sonner"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://ui.shadcn.com",
+    "level": null,
+    "evidence": [
+      {
+        "url": "https://ui.shadcn.com/docs/rtl",
+        "note": "Página RTL (no es traducción de texto)"
+      }
+    ],
+    "note": "Solo hay páginas de RTL en el sitemap (517 URLs). Los componentes se copian al proyecto, así que el texto queda en el código de quien los usa. El revisor puede considerarlo not_applicable. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {},
+    "covered": 0,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/shadcn/-/shadcn-4.23.0.tgz"
   }
 }

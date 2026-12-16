@@ -27,7 +27,7 @@
     "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero",
+    "A1: 16 derived pair(s) in light, dark not detected; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice",
     "repo checks missing: no public repository at the capture date"
   ],
   "tokens": {
@@ -602,5 +602,331 @@
       ],
       "note": "Page documents how the backlog is created and prioritized (Product Manager decides); it is a process page, not a public roadmap or decision records: no level proposed."
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://nordhealth.design",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://nordhealth.design/components/button/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://nordhealth.design/components/checkbox/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://nordhealth.design/components/modal/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://nordhealth.design/components/tab-group/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "select": {
+        "page": "https://nordhealth.design/components/select/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://nordhealth.design/components/tooltip/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://nordhealth.design/components/accordion/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true,
+        "note": "Etiquetado 'New · Beta' en el sitio"
+      },
+      "text-input": {
+        "page": "https://nordhealth.design/components/input/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "table": {
+        "page": "https://nordhealth.design/components/table/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://nordhealth.design/components/toast/",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' en la pagina del componente",
+        "shipped": true
+      }
+    },
+    "evidence": [
+      "https://nordhealth.design/components/button/",
+      "https://nordhealth.design/components/checkbox/",
+      "https://nordhealth.design/components/modal/",
+      "https://nordhealth.design/components/tab-group/",
+      "https://nordhealth.design/components/select/",
+      "https://nordhealth.design/components/tooltip/",
+      "https://nordhealth.design/components/accordion/",
+      "https://nordhealth.design/components/input/",
+      "https://nordhealth.design/components/table/",
+      "https://nordhealth.design/components/toast/"
+    ],
+    "note": "Todas las paginas leidas con fetch; texto de la seccion revisado."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://nordhealth.design",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://nordhealth.design/docs/developer/localization",
+        "note": "Localization: mecanismo para traducir el texto fijo de los componentes (lee el atributo lang), con traducciones en-US incluidas"
+      }
+    ]
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "Accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "Banner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "Button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "Card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "Combobox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "DatePicker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Empty state": {
+        "component": "EmptyState",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Fieldset": {
+        "component": "FieldSet",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Footer": {
+        "component": "Footer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "Header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "Icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "Navigation",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "Meter",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "Radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "Select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "Spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stack": {
+        "component": "Stack",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "Table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "Textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "Toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "Toggle",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 35,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://nordhealth.design",
+    "page": "/components/",
+    "components": {
+      "Accordion": "beta",
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Checkbox": null,
+      "Combobox": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Empty state": null,
+      "Fieldset": "deprecated",
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Icon": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": "beta",
+      "Progress bar": null,
+      "Progress indicator": "beta",
+      "Radio button": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Spinner": null,
+      "Stack": null,
+      "Table": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Visually hidden": null
+    },
+    "labelled": 4,
+    "note": "Indice de web components con insignias Beta y Deprecated sobre cada tarjeta. Meter (Progress indicator) en Beta. Fieldset deprecated en favor de Field"
   }
 }

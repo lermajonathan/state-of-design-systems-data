@@ -783,5 +783,179 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://www.skyscanner.design",
+    "shipped": 10,
+    "with_guidance": 5,
+    "without_guidance": 5,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://www.skyscanner.design/latest/components/button/accessibility-A6FBXJ3V",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (pruebas con teclado y lectores de pantalla)"
+      },
+      "checkbox": {
+        "page": "https://www.skyscanner.design/latest/components/checkbox/accessibility-YXTO7x4E",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (pruebas con teclado y lectores de pantalla)"
+      },
+      "modal": {
+        "page": "https://www.skyscanner.design/latest/components/modal/web-T4Oa73RC",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin pestaña Accessibility"
+      },
+      "tabs": {
+        "page": "https://www.skyscanner.design/latest/components/navigation-tab-group/web-4wIhe9UI",
+        "guidance": false,
+        "shipped": true,
+        "note": "Navigation Tab Group: equivalente elegido; sin pestaña Accessibility"
+      },
+      "select": {
+        "page": "https://www.skyscanner.design/latest/components/select/accessibility-rP3SxlU0",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (pruebas con teclado y lectores de pantalla)"
+      },
+      "tooltip": {
+        "page": "https://www.skyscanner.design/latest/components/tooltip/accessibility-XKCjDrBc",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (pruebas con teclado y lectores de pantalla)"
+      },
+      "accordion": {
+        "page": "https://www.skyscanner.design/latest/components/accordion/accessibility-JrnL6fg6",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (pruebas con teclado y lectores de pantalla)"
+      },
+      "text-input": {
+        "page": "https://www.skyscanner.design/latest/components/text-input/web-nRg9O75F",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin pestaña Accessibility"
+      },
+      "table": {
+        "page": "https://www.skyscanner.design/latest/components/table/web-0i0MzMkj",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin pestaña Accessibility"
+      },
+      "toast": {
+        "page": "https://www.skyscanner.design/latest/components/floating-notification/web-geJh3KtV",
+        "guidance": false,
+        "shipped": true,
+        "note": "Floating notification: equivalente elegido; sin pestaña Accessibility"
+      }
+    },
+    "evidence": [
+      "https://www.skyscanner.design/latest/components/button/accessibility-A6FBXJ3V",
+      "https://www.skyscanner.design/latest/components/checkbox/accessibility-YXTO7x4E",
+      "https://www.skyscanner.design/latest/components/modal/web-T4Oa73RC",
+      "https://www.skyscanner.design/latest/components/navigation-tab-group/web-4wIhe9UI",
+      "https://www.skyscanner.design/latest/components/select/accessibility-rP3SxlU0",
+      "https://www.skyscanner.design/latest/components/tooltip/accessibility-XKCjDrBc",
+      "https://www.skyscanner.design/latest/components/accordion/accessibility-JrnL6fg6",
+      "https://www.skyscanner.design/latest/components/text-input/web-nRg9O75F",
+      "https://www.skyscanner.design/latest/components/table/web-0i0MzMkj",
+      "https://www.skyscanner.design/latest/components/floating-notification/web-geJh3KtV"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://www.skyscanner.design",
+    "level": null,
+    "evidence": [
+      {
+        "url": "https://www.skyscanner.design/latest/localisation/localisation/for-engineers-ek6nPdIb",
+        "note": "Sección Localisation: guía de marcadores y contenido para traductores"
+      }
+    ],
+    "note": "La sección Localisation es guía de contenido y de proceso de Skyscanner. No explica cómo traducir el texto que traen los componentes. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "collapse",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "calendar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File": {
+        "component": "download",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Footer": {
+        "component": "Footer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "Header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "picture",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Search input": {
+        "component": "search",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stepper": {
+        "component": "Nudger",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 12,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@skyscanner/backpack-web/-/backpack-web-43.19.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://www.skyscanner.design",
+    "page": null,
+    "components": null,
+    "labelled": 0,
+    "note": "/latest/components redirige a la bienvenida y no se encontro indice de componentes. Sin leer"
   }
 }

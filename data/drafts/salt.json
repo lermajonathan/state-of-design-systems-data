@@ -44,7 +44,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: 3 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
-    "A1: no system-level text/page-background token pair in the 1 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 4 derived pair(s) in light, 4 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -416,10 +416,162 @@
     "source": "https://github.com/jpmorganchase/salt-ds/tree/c69bf4650e6193e5161d57fe3bf78dce6f2c7888"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 7,
-    "light": null,
-    "dark": null,
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 11.07,
+      "pairs": [
+        {
+          "text": "--salt-content-primary-foreground",
+          "background": "--salt-container-primary-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.09,
+          "apca": 104.8,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1896
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1878
+          }
+        },
+        {
+          "text": "--salt-content-primary-foreground",
+          "background": "--salt-container-secondary-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.38,
+          "apca": 93.9,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1896
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1880
+          }
+        },
+        {
+          "text": "--salt-content-secondary-foreground",
+          "background": "--salt-container-primary-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.84,
+          "apca": 79.2,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1898
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1878
+          }
+        },
+        {
+          "text": "--salt-content-secondary-foreground",
+          "background": "--salt-container-secondary-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.96,
+          "apca": 68.3,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1898
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1880
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 10.62,
+      "pairs": [
+        {
+          "text": "--salt-content-primary-foreground",
+          "background": "--salt-container-primary-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.35,
+          "apca": -105,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1896
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1878
+          }
+        },
+        {
+          "text": "--salt-content-primary-foreground",
+          "background": "--salt-container-secondary-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.01,
+          "apca": -102.5,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1896
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1880
+          }
+        },
+        {
+          "text": "--salt-content-secondary-foreground",
+          "background": "--salt-container-primary-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.64,
+          "apca": -60.5,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1898
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1878
+          }
+        },
+        {
+          "text": "--salt-content-secondary-foreground",
+          "background": "--salt-container-secondary-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.48,
+          "apca": -58.1,
+          "text_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1898
+          },
+          "background_source": {
+            "file": "@salt-ds/theme@1.48.0/css/theme.css",
+            "line": 1880
+          }
+        }
+      ]
+    },
     "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz",
     "companion_packages": [
       {
@@ -752,5 +904,308 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://www.saltdesignsystem.com",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://www.saltdesignsystem.com/salt/components/button/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "checkbox": {
+        "page": "https://www.saltdesignsystem.com/salt/components/checkbox/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "modal": {
+        "page": "https://www.saltdesignsystem.com/salt/components/dialog/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility",
+        "note": "Dialog"
+      },
+      "tabs": {
+        "page": "https://www.saltdesignsystem.com/salt/components/tabs/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado y ARIA)"
+      },
+      "select": {
+        "page": "https://www.saltdesignsystem.com/salt/components/dropdown/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado)",
+        "note": "Dropdown"
+      },
+      "tooltip": {
+        "page": "https://www.saltdesignsystem.com/salt/components/tooltip/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "accordion": {
+        "page": "https://www.saltdesignsystem.com/salt/components/accordion/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "text-input": {
+        "page": "https://www.saltdesignsystem.com/salt/components/input/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility"
+      },
+      "table": {
+        "page": "https://www.saltdesignsystem.com/salt/components/table/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (caption, aria-label)"
+      },
+      "toast": {
+        "page": "https://www.saltdesignsystem.com/salt/components/toast/accessibility",
+        "guidance": true,
+        "shipped": true,
+        "via": "Pestaña Accessibility (teclado)"
+      }
+    },
+    "evidence": [
+      "https://www.saltdesignsystem.com/salt/components/button/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/checkbox/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/dialog/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/tabs/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/dropdown/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/tooltip/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/accordion/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/input/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/table/accessibility",
+      "https://www.saltdesignsystem.com/salt/components/toast/accessibility"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://saltdesignsystem.com",
+    "level": null,
+    "evidence": [
+      {
+        "url": "https://www.saltdesignsystem.com/salt/patterns/international-address-form",
+        "note": "Patrón de formulario de dirección internacional (no traduce textos de componentes)"
+      }
+    ],
+    "note": "Sin página de localización en inicio, getting-started, fundamentos, componentes ni patrones. Solo hay patrones de dirección y teléfono internacionales. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "banner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "toolbar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "combo-box",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "Label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio-button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Rating": {
+        "component": "rating",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "toggle-button-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "dropdown",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skip link": {
+        "component": "skip-link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stepper": {
+        "component": "stepper",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 31,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@salt-ds/core/-/core-1.75.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://www.saltdesignsystem.com",
+    "page": "/salt/components/",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Checkbox": null,
+      "Combobox": null,
+      "Drawer": null,
+      "Label": null,
+      "Link": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Progress bar": null,
+      "Radio button": null,
+      "Rating": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Skip link": null,
+      "Slider": null,
+      "Spinner": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null
+    },
+    "labelled": 0,
+    "note": "El indice dice que los componentes estables van sin simbolo y estan en @salt-ds/core. C_names se leyo de @salt-ds/core, asi que ninguno queda marcado"
   }
 }

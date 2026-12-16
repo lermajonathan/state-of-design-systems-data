@@ -80,7 +80,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 2 of 10 sample components have a page in the repository files (2 with accessibility guidance); the other 8 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 105 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 14 derived pair(s) in light, 14 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -1152,5 +1152,316 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://primer.style",
+    "shipped": 9,
+    "with_guidance": 9,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 1,
+    "components": {
+      "button": {
+        "page": "https://primer.style/product/components/button/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://primer.style/product/components/checkbox/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://primer.style/product/components/dialog/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://primer.style/product/components/underline-panels/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true,
+        "note": "Equivalente: UnderlinePanels (tambien UnderlineNav)"
+      },
+      "select": {
+        "page": "https://primer.style/product/components/select/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://primer.style/product/components/tooltip/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://primer.style/product/components/details/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true,
+        "note": "Sin Accordion; el equivalente mas cercano es Details. Decide el revisor"
+      },
+      "text-input": {
+        "page": "https://primer.style/product/components/text-input/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "table": {
+        "page": "https://primer.style/product/components/data-table/accessibility/",
+        "guidance": true,
+        "via": "Pagina Accessibility del componente",
+        "shipped": true
+      },
+      "toast": {
+        "page": null,
+        "guidance": null,
+        "shipped": false,
+        "via": "Sin Toast en el indice de componentes",
+        "note": "Banner es un aviso en linea, no un toast"
+      }
+    },
+    "evidence": [
+      "https://primer.style/product/components/button/accessibility/",
+      "https://primer.style/product/components/checkbox/accessibility/",
+      "https://primer.style/product/components/dialog/accessibility/",
+      "https://primer.style/product/components/underline-panels/accessibility/",
+      "https://primer.style/product/components/select/accessibility/",
+      "https://primer.style/product/components/tooltip/accessibility/",
+      "https://primer.style/product/components/details/accessibility/",
+      "https://primer.style/product/components/text-input/accessibility/",
+      "https://primer.style/product/components/data-table/accessibility/"
+    ],
+    "note": "Rutas /product/components/<x>/accessibility/; las paginas inexistentes devuelven una pagina generica con titulo 'Primer'."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://primer.style",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el sitemap ni en llms.txt (354 URLs). Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "Details",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "Banner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "Button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "Card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "Autocomplete",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "Header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "Label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "Link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "List",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "Dialog",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "Timeline",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "Radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "Select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "Spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stack": {
+        "component": "Stack",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "Table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "lifecycle": "experimental",
+        "evidence": "path: dist/experimental/Tabs"
+      },
+      "Text input": {
+        "component": "TextInput",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "Textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tree view": {
+        "component": "TreeView",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 33,
+    "marked": 1,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@primer/react/-/react-38.45.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://primer.style",
+    "page": "/product/components/",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Checkbox": null,
+      "Combobox": null,
+      "Header": null,
+      "Heading": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Radio button": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Spinner": null,
+      "Stack": null,
+      "Table": null,
+      "Tabs": null,
+      "Text input": null,
+      "Textarea": null,
+      "Tooltip": null,
+      "Tree view": null,
+      "Visually hidden": null
+    },
+    "labelled": 0,
+    "note": "El indice no muestra estado. La pagina de estado solo define Experimental, Ready y Deprecated sin lista. El estado vive en la pagina de cada componente (Button: Ready) y no se leyo. generated/components.json del paquete dice alpha para Button, no coincide con el sitio y no se usa"
   }
 }

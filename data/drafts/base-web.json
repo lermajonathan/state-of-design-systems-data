@@ -59,7 +59,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (7 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: 1 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
-    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 6 derived pair(s) in light, 6 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "none",
@@ -456,11 +456,236 @@
     "source": "https://github.com/uber/baseweb/tree/ed21081e33f7db2770922b4e04d16dcf5bbdfa85"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 0,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/baseui/-/baseui-18.2.0.tgz"
+    "measurable": true,
+    "css_files": 5,
+    "light": {
+      "mean_ratio": 11.47,
+      "pairs": [
+        {
+          "text": "contentPrimary",
+          "background": "backgroundPrimary",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 21,
+          "apca": 106,
+          "text_source": {
+            "file": "themes/light-theme/color-semantic-tokens.js",
+            "line": 28
+          },
+          "background_source": {
+            "file": "themes/light-theme/color-semantic-tokens.js",
+            "line": 22
+          }
+        },
+        {
+          "text": "contentPrimary",
+          "background": "backgroundSecondary",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.92,
+          "apca": 98.9,
+          "text_source": {
+            "file": "themes/light-theme/color-semantic-tokens.js",
+            "line": 28
+          },
+          "background_source": {
+            "file": "themes/light-theme/color-semantic-tokens.js",
+            "line": 23
+          }
+        },
+        {
+          "text": "contentSecondary",
+          "background": "backgroundPrimary",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.72,
+          "apca": 89.9,
+          "text_source": {
+            "file": "themes/light-theme/color-semantic-tokens.js",
+            "line": 29
+          },
+          "background_source": {
+            "file": "themes/light-theme/color-semantic-tokens.js",
+            "line": 22
+          }
+        },
+        {
+          "text": "contentSecondary",
+          "background": "backgroundSecondary",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.86,
+          "apca": 82.8,
+          "text_source": {
+            "file": "themes/light-theme/color-semantic-tokens.js",
+            "line": 29
+          },
+          "background_source": {
+            "file": "themes/light-theme/color-semantic-tokens.js",
+            "line": 23
+          }
+        },
+        {
+          "text": "contentTertiary",
+          "background": "backgroundPrimary",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.48,
+          "apca": 82.2,
+          "text_source": {
+            "file": "themes/light-theme/color-semantic-tokens.js",
+            "line": 30
+          },
+          "background_source": {
+            "file": "themes/light-theme/color-semantic-tokens.js",
+            "line": 22
+          }
+        },
+        {
+          "text": "contentTertiary",
+          "background": "backgroundSecondary",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.84,
+          "apca": 75,
+          "text_source": {
+            "file": "themes/light-theme/color-semantic-tokens.js",
+            "line": 30
+          },
+          "background_source": {
+            "file": "themes/light-theme/color-semantic-tokens.js",
+            "line": 23
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 9.53,
+      "pairs": [
+        {
+          "text": "contentPrimary",
+          "background": "backgroundPrimary",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.45,
+          "apca": -85.7,
+          "text_source": {
+            "file": "themes/dark-theme/color-semantic-tokens.js",
+            "line": 26
+          },
+          "background_source": {
+            "file": "themes/dark-theme/color-semantic-tokens.js",
+            "line": 20
+          }
+        },
+        {
+          "text": "contentPrimary",
+          "background": "backgroundSecondary",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.81,
+          "apca": -83,
+          "text_source": {
+            "file": "themes/dark-theme/color-semantic-tokens.js",
+            "line": 26
+          },
+          "background_source": {
+            "file": "themes/dark-theme/color-semantic-tokens.js",
+            "line": 21
+          }
+        },
+        {
+          "text": "contentSecondary",
+          "background": "backgroundPrimary",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.37,
+          "apca": -70,
+          "text_source": {
+            "file": "themes/dark-theme/color-semantic-tokens.js",
+            "line": 27
+          },
+          "background_source": {
+            "file": "themes/dark-theme/color-semantic-tokens.js",
+            "line": 20
+          }
+        },
+        {
+          "text": "contentSecondary",
+          "background": "backgroundSecondary",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.34,
+          "apca": -67.3,
+          "text_source": {
+            "file": "themes/dark-theme/color-semantic-tokens.js",
+            "line": 27
+          },
+          "background_source": {
+            "file": "themes/dark-theme/color-semantic-tokens.js",
+            "line": 21
+          }
+        },
+        {
+          "text": "contentTertiary",
+          "background": "backgroundPrimary",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.88,
+          "apca": -55.9,
+          "text_source": {
+            "file": "themes/dark-theme/color-semantic-tokens.js",
+            "line": 28
+          },
+          "background_source": {
+            "file": "themes/dark-theme/color-semantic-tokens.js",
+            "line": 20
+          }
+        },
+        {
+          "text": "contentTertiary",
+          "background": "backgroundSecondary",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.33,
+          "apca": -53.1,
+          "text_source": {
+            "file": "themes/dark-theme/color-semantic-tokens.js",
+            "line": 28
+          },
+          "background_source": {
+            "file": "themes/dark-theme/color-semantic-tokens.js",
+            "line": 21
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/baseui/-/baseui-18.2.0.tgz",
+    "read_from": "baseui"
   },
   "C_docs": {
     "pages": {
@@ -761,5 +986,343 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://baseweb.design",
+    "shipped": 10,
+    "with_guidance": 5,
+    "without_guidance": 4,
+    "undecided": 1,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://baseweb.design/components/button/",
+        "guidance": false,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://baseweb.design/components/checkbox/",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://baseweb.design/components/modal/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (aria-modal, role)"
+      },
+      "tabs": {
+        "page": "https://baseweb.design/components/tabs/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Teclado y atributos aria"
+      },
+      "select": {
+        "page": "https://baseweb.design/components/select/",
+        "guidance": false,
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://baseweb.design/components/tooltip/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de orden de tabulación y ACCESSIBILITY_TYPE"
+      },
+      "accordion": {
+        "page": "https://baseweb.design/components/accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Teclado (Tab, Shift+Tab)"
+      },
+      "text-input": {
+        "page": "https://baseweb.design/components/input/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota sobre problemas de accesibilidad y lectores de pantalla"
+      },
+      "table": {
+        "page": "https://baseweb.design/components/table/",
+        "guidance": false,
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://baseweb.design/components/toast/",
+        "guidance": null,
+        "shipped": true,
+        "note": "La página no cargó contenido el 2026-11-20"
+      }
+    },
+    "evidence": [
+      "https://baseweb.design/components/button/",
+      "https://baseweb.design/components/checkbox/",
+      "https://baseweb.design/components/modal/",
+      "https://baseweb.design/components/tabs/",
+      "https://baseweb.design/components/select/",
+      "https://baseweb.design/components/tooltip/",
+      "https://baseweb.design/components/accordion/",
+      "https://baseweb.design/components/input/",
+      "https://baseweb.design/components/table/",
+      "https://baseweb.design/components/toast/"
+    ]
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "combobox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "datepicker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "file-uploader",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Heading": {
+        "component": "heading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Hero": {
+        "component": "banner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Rating": {
+        "component": "rating",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Search input": {
+        "component": "search",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stepper": {
+        "component": "stepper",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tree view": {
+        "component": "tree-view",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 40,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/baseui/-/baseui-18.2.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://baseweb.design",
+    "page": "/components/",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Checkbox": null,
+      "Combobox": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "File upload": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Radio button": null,
+      "Rating": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Slider": null,
+      "Spinner": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Tree view": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida en componentes (solo el paquete baseui/unstable-a11y)"
   }
 }

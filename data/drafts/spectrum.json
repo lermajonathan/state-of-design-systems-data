@@ -84,7 +84,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: 6 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
-    "A1: no system-level text/page-background token pair in the 95 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 10 derived pair(s) in light, 10 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "none",
@@ -1261,5 +1261,326 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://react-spectrum.adobe.com",
+    "shipped": 10,
+    "with_guidance": 3,
+    "without_guidance": 5,
+    "undecided": 2,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://react-spectrum.adobe.com/Button.md",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo props de API; la guía de diseño en spectrum.adobe.com no se leyó"
+      },
+      "checkbox": {
+        "page": "https://react-spectrum.adobe.com/Checkbox.md",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://react-spectrum.adobe.com/Dialog.md",
+        "guidance": null,
+        "shipped": true,
+        "note": "Solo notas dentro de la API (rol, cursor de lectores); sin sección de guía"
+      },
+      "tabs": {
+        "page": "https://react-spectrum.adobe.com/Tabs.md",
+        "guidance": false,
+        "shipped": true
+      },
+      "select": {
+        "page": "https://react-spectrum.adobe.com/Picker.md",
+        "guidance": null,
+        "shipped": true,
+        "note": "Notas de aria-label y teclado dentro de la API; sin sección de guía"
+      },
+      "tooltip": {
+        "page": "https://react-spectrum.adobe.com/Tooltip.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Non-interactive elements (accesible a teclado y lectores)"
+      },
+      "accordion": {
+        "page": "https://react-spectrum.adobe.com/Accordion.md",
+        "guidance": false,
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://react-spectrum.adobe.com/TextField.md",
+        "guidance": false,
+        "shipped": true
+      },
+      "table": {
+        "page": "https://react-spectrum.adobe.com/TableView.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Keyboard navigation",
+        "note": "TableView"
+      },
+      "toast": {
+        "page": "https://react-spectrum.adobe.com/Toast.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de accesibilidad (tiempo mínimo, región)"
+      }
+    },
+    "evidence": [
+      "https://react-spectrum.adobe.com/Button.md",
+      "https://react-spectrum.adobe.com/Checkbox.md",
+      "https://react-spectrum.adobe.com/Dialog.md",
+      "https://react-spectrum.adobe.com/Tabs.md",
+      "https://react-spectrum.adobe.com/Picker.md",
+      "https://react-spectrum.adobe.com/Tooltip.md",
+      "https://react-spectrum.adobe.com/Accordion.md",
+      "https://react-spectrum.adobe.com/TextField.md",
+      "https://react-spectrum.adobe.com/TableView.md",
+      "https://react-spectrum.adobe.com/Toast.md"
+    ]
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "Accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "Breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "Button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "Card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "ComboBox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "DatePicker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File": {
+        "component": "Download",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "DropZone",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Footer": {
+        "component": "Footer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "Form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "Header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "Icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "Image",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "Link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "Menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "ProgressBar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "Meter",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "RadioGroup",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Search input": {
+        "component": "Search",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "Skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "Slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "Toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "Switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tree view": {
+        "component": "TreeView",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Video": {
+        "component": "Video",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 37,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@react-spectrum/s2/-/s2-1.8.2.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://react-spectrum.adobe.com",
+    "page": "/ComboBox (barra lateral de componentes)",
+    "components": {
+      "Accordion": null,
+      "Avatar": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Checkbox": null,
+      "Combobox": null,
+      "Datepicker": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Icon": null,
+      "Image": null,
+      "Link": null,
+      "Modal": null,
+      "Navigation": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Radio button": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Slider": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Tree view": null,
+      "Video": null
+    },
+    "labelled": 0,
+    "note": "Spectrum 2 no tiene pagina indice. Se leyo la lista de componentes de la barra lateral, sin etiquetas de ciclo de vida"
   }
 }

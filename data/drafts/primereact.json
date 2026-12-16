@@ -40,7 +40,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 0 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 10 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 8 derived pair(s) in light, 8 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "exists",
@@ -389,11 +389,282 @@
     "source": "https://github.com/primefaces/primereact/tree/5cd9b145ce7d8b498e745002624ba958f307897e"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 0,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz"
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 9.32,
+      "pairs": [
+        {
+          "text": "text.color",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.35,
+          "apca": 94,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.color",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.35,
+          "apca": 94,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverColor",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.62,
+          "apca": 101.4,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverColor",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.62,
+          "apca": 101.4,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.mutedColor",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.75,
+          "apca": 73,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.mutedColor",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.75,
+          "apca": 73,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverMutedColor",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.57,
+          "apca": 86.3,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverMutedColor",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.57,
+          "apca": 86.3,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 14.41,
+      "pairs": [
+        {
+          "text": "text.color",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.89,
+          "apca": -107.8,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.color",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.71,
+          "apca": -106.7,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverColor",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.89,
+          "apca": -107.8,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverColor",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.71,
+          "apca": -106.7,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.mutedColor",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.76,
+          "apca": -51.6,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.mutedColor",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.91,
+          "apca": -50.6,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverMutedColor",
+          "background": "formField.background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.46,
+          "apca": -80.6,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        },
+        {
+          "text": "text.hoverMutedColor",
+          "background": "content.background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.98,
+          "apca": -79.5,
+          "text_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          },
+          "background_source": {
+            "file": "@primeuix/themes@3.1.1/dist/aura/base/index.mjs"
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz",
+    "companion_packages": [
+      {
+        "name": "@primeuix/themes",
+        "version": "3.1.1",
+        "published": "2026-11-11T15:34:02.028Z"
+      }
+    ]
   },
   "C_docs": {
     "pages": {
@@ -649,5 +920,385 @@
       "count": 50,
       "candidate": true
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://primereact.dev/docs/styled/components/",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "button",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 419
+      },
+      "checkbox": {
+        "page": "checkbox",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 372
+      },
+      "modal": {
+        "page": "dialog",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 432
+      },
+      "tabs": {
+        "page": "tabs",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 395
+      },
+      "select": {
+        "page": "select",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 520
+      },
+      "tooltip": {
+        "page": "tooltip",
+        "guidance": true,
+        "via": "direct",
+        "chars": 472,
+        "note": "States that tooltip content is not reachable with the keyboard; points to Popover"
+      },
+      "accordion": {
+        "page": "accordion",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 392
+      },
+      "text-input": {
+        "page": "inputtext",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 360
+      },
+      "table": {
+        "page": "datatable",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 733
+      },
+      "toast": {
+        "page": "toast",
+        "guidance": true,
+        "via": "pointer",
+        "chars": 444
+      }
+    },
+    "evidence": [
+      "button",
+      "checkbox",
+      "dialog",
+      "tabs",
+      "select",
+      "tooltip",
+      "accordion",
+      "inputtext",
+      "datatable",
+      "toast"
+    ],
+    "note": "Accessibility section on each styled page only points to the Primitive page ('See X Primitive for WAI-ARIA compliance details and keyboard support'); the Primitive pages (/docs/primitive/components/*) hold keyboard tables and ARIA notes (checked: button, dialog, accordion). Reviewer decides whether a pointer counts."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://primereact.dev",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://primereact.dev/docs/styled/guides/misc/internationalization",
+        "note": "Internationalization and Localization: registro de mensajes (locale) compartido, paquete @primeuix/locale, inglés por defecto"
+      }
+    ]
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "message",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "buttongroup",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Carousel": {
+        "component": "carousel",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "autocomplete",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "datepicker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File": {
+        "component": "download",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "fileupload",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Footer": {
+        "component": "footer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "image",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "dialog",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progressbar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "timeline",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radiobutton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Rating": {
+        "component": "rating",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "togglebuttongroup",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "separator",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "loading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stepper": {
+        "component": "stepper",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "toggle",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "visuallyhidden",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 44,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/primereact/-/primereact-11.2.3.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://primereact.dev",
+    "page": "/components",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": null,
+      "Combobox": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Header": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Radio button": null,
+      "Rating": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Slider": null,
+      "Spinner": null,
+      "Stepper": null,
+      "Table": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Visually hidden": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida"
   }
 }

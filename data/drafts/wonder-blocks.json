@@ -59,7 +59,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 6 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 4 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 1 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 6 derived pair(s) in light, 6 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -323,11 +323,242 @@
     "source": "https://github.com/Khan/wonder-blocks/tree/8a9b4c1a76d9c7e0da2ff612de95435656e761c9"
   },
   "A1": {
-    "measurable": false,
+    "measurable": true,
     "css_files": 1,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz"
+    "light": {
+      "mean_ratio": 8.64,
+      "pairs": [
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-strong",
+          "background": "--wb-semanticColor-core-background-base-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.51,
+          "apca": 102.5,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 89
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 63
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-strong",
+          "background": "--wb-semanticColor-core-background-base-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.6,
+          "apca": 98.2,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 89
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 62
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-default",
+          "background": "--wb-semanticColor-core-background-base-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.19,
+          "apca": 80.9,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 88
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 63
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-default",
+          "background": "--wb-semanticColor-core-background-base-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.82,
+          "apca": 76.7,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 88
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 62
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-instructive-default",
+          "background": "--wb-semanticColor-core-background-base-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.02,
+          "apca": 73.9,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 85
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 63
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-instructive-default",
+          "background": "--wb-semanticColor-core-background-base-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.72,
+          "apca": 69.6,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 85
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 62
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 9.8,
+      "pairs": [
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-strong",
+          "background": "--wb-semanticColor-core-background-base-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.93,
+          "apca": -93.1,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 662
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 636
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-strong",
+          "background": "--wb-semanticColor-core-background-base-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.45,
+          "apca": -95.2,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 662
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 635
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-default",
+          "background": "--wb-semanticColor-core-background-base-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.34,
+          "apca": -72.1,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 661
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 636
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-neutral-default",
+          "background": "--wb-semanticColor-core-background-base-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.16,
+          "apca": -74.2,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 661
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 635
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-instructive-default",
+          "background": "--wb-semanticColor-core-background-base-default",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.52,
+          "apca": -38,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 658
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 636
+          }
+        },
+        {
+          "text": "--wb-semanticColor-core-foreground-instructive-default",
+          "background": "--wb-semanticColor-core-background-base-subtle",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.4,
+          "apca": -40.2,
+          "text_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 658
+          },
+          "background_source": {
+            "file": "@khanacademy/wonder-blocks-tokens@18.1.0/dist/css/vars.css",
+            "line": 635
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz",
+    "companion_packages": [
+      {
+        "name": "@khanacademy/wonder-blocks-tokens",
+        "version": "18.1.0",
+        "published": "2026-10-21T23:00:29.456Z"
+      }
+    ]
   },
   "C_docs": {
     "pages": {
@@ -355,5 +586,122 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://khan.github.io",
+    "shipped": 9,
+    "with_guidance": 9,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 1,
+    "components": {
+      "button": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-button-guides-accessibility--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Guía Accessibility (etiquetas, aria-label)"
+      },
+      "checkbox": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-form-checkbox-accessibility--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Guía Accessibility (ARIA, teclado)"
+      },
+      "modal": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-modal-overview--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Overview: foco de teclado y accesibilidad",
+        "note": "No hay página Accessibility aparte"
+      },
+      "tabs": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-tabs-responsivetabs-subcomponents-tabs-accessibility--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Guía Accessibility (teclado, aria-label)"
+      },
+      "select": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-dropdown-singleselect-accessibility--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Guía Accessibility",
+        "note": "SingleSelect"
+      },
+      "tooltip": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-tooltip-tooltip--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de foco de teclado y accesibilidad"
+      },
+      "accordion": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-accordion-accessibility--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Guía Accessibility"
+      },
+      "text-input": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-labeledfield-accessibility--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Guía Accessibility",
+        "note": "LabeledField"
+      },
+      "table": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/",
+        "shipped": false,
+        "note": "Wonder Blocks no tiene tabla"
+      },
+      "toast": {
+        "page": "https://khan.github.io/wonder-blocks/?path=/docs/packages-banner--docs",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota Accessibility",
+        "note": "Banner: equivalente elegido, no es un toast efímero"
+      }
+    },
+    "evidence": [
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-button-guides-accessibility--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-form-checkbox-accessibility--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-modal-overview--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-tabs-responsivetabs-subcomponents-tabs-accessibility--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-dropdown-singleselect-accessibility--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-tooltip-tooltip--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-accordion-accessibility--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-labeledfield-accessibility--docs",
+      "https://khan.github.io/wonder-blocks/?path=/docs/",
+      "https://khan.github.io/wonder-blocks/?path=/docs/packages-banner--docs"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://khan.github.io",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el índice del Storybook. Solo hay espejado RTL de iconos y una regla de lint. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 1,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@khanacademy/wonder-blocks-button/-/wonder-blocks-button-11.7.13.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://khan.github.io",
+    "page": null,
+    "components": null,
+    "labelled": 0,
+    "note": "Documentacion en Storybook, sin indice con estado. Sin leer"
   }
 }

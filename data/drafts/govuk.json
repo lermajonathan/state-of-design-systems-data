@@ -68,7 +68,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 7 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 3 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 10 derived pair(s) in light, dark not detected; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -678,5 +678,232 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://design-system.service.gov.uk",
+    "shipped": 8,
+    "with_guidance": 7,
+    "without_guidance": 1,
+    "undecided": 0,
+    "not_shipped": 2,
+    "components": {
+      "button": {
+        "page": "https://design-system.service.gov.uk/components/button/",
+        "guidance": false,
+        "shipped": true,
+        "note": "Sin notas de teclado/ARIA/lectores en la página"
+      },
+      "checkbox": {
+        "page": "https://design-system.service.gov.uk/components/checkboxes/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de lectores de pantalla"
+      },
+      "modal": {
+        "page": "https://design-system.service.gov.uk/components/",
+        "shipped": false,
+        "note": "GOV.UK no tiene modal (/components/dialog da 404)"
+      },
+      "tabs": {
+        "page": "https://design-system.service.gov.uk/components/tabs/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de lectores de pantalla y teclado"
+      },
+      "select": {
+        "page": "https://design-system.service.gov.uk/components/select/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de tecnología de asistencia"
+      },
+      "tooltip": {
+        "page": "https://design-system.service.gov.uk/components/",
+        "shipped": false,
+        "note": "GOV.UK no tiene tooltip"
+      },
+      "accordion": {
+        "page": "https://design-system.service.gov.uk/components/accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de lectores de pantalla"
+      },
+      "text-input": {
+        "page": "https://design-system.service.gov.uk/components/text-input/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas de lectores de pantalla"
+      },
+      "table": {
+        "page": "https://design-system.service.gov.uk/components/table/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de tecnología de asistencia (scope)"
+      },
+      "toast": {
+        "page": "https://design-system.service.gov.uk/components/notification-banner/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Notas para lectores de pantalla",
+        "note": "Notification banner: equivalente elegido, no es un toast efímero"
+      }
+    },
+    "evidence": [
+      "https://design-system.service.gov.uk/components/button/",
+      "https://design-system.service.gov.uk/components/checkboxes/",
+      "https://design-system.service.gov.uk/components/",
+      "https://design-system.service.gov.uk/components/tabs/",
+      "https://design-system.service.gov.uk/components/select/",
+      "https://design-system.service.gov.uk/components/accordion/",
+      "https://design-system.service.gov.uk/components/text-input/",
+      "https://design-system.service.gov.uk/components/table/",
+      "https://design-system.service.gov.uk/components/notification-banner/"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://frontend.design-system.service.gov.uk",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://frontend.design-system.service.gov.uk/localise-govuk-frontend/",
+        "note": "Localise GOV.UK Frontend: cambiar el texto pasado al componente, el del HTML y el del JavaScript (opciones i18n, data-i18n, locale)"
+      }
+    ],
+    "note": "Ambiguo: la vía es una opción por componente, no un proveedor central ni paquetes de mensajes. El revisor decide entre documented y props. La página está en el sitio frontend.design-system.service.gov.uk, no en el sitio de componentes."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "feedback",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "tag",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Date input": {
+        "component": "date-input",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "file-upload",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Footer": {
+        "component": "footer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skip link": {
+        "component": "skip-link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "visually-hidden",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 19,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/govuk-frontend/-/govuk-frontend-6.6.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://design-system.service.gov.uk",
+    "page": "/components/",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Date input": null,
+      "Fieldset": null,
+      "File upload": null,
+      "Footer": null,
+      "Header": null,
+      "Label": null,
+      "Pagination": null,
+      "Select": null,
+      "Skip link": null,
+      "Table": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Visually hidden": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida"
   }
 }

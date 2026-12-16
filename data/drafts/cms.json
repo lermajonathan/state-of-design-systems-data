@@ -63,7 +63,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files but 12 locale bundle file(s) in the package; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 2 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 3 derived pair(s) in light, dark not detected; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "none",
@@ -403,11 +403,70 @@
     "source": "https://github.com/CMSgov/design-system/tree/269a1abeb3159824800e134064db8a7b35821ccd"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 2,
-    "light": null,
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 9.05,
+      "pairs": [
+        {
+          "text": "--color-base",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 15.13,
+          "apca": 102,
+          "text_source": {
+            "file": "dist/css/core-theme.css",
+            "line": 48
+          },
+          "background_source": {
+            "file": "dist/css/core-theme.css",
+            "line": 46
+          }
+        },
+        {
+          "text": "--color-muted",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.89,
+          "apca": 83.9,
+          "text_source": {
+            "file": "dist/css/core-theme.css",
+            "line": 69
+          },
+          "background_source": {
+            "file": "dist/css/core-theme.css",
+            "line": 46
+          }
+        },
+        {
+          "text": "--link__color",
+          "background": "--color-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.13,
+          "apca": 74.7,
+          "text_source": {
+            "file": "dist/css/core-theme.css",
+            "line": 401
+          },
+          "background_source": {
+            "file": "dist/css/core-theme.css",
+            "line": 46
+          }
+        }
+      ]
+    },
     "dark": null,
-    "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz"
+    "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz",
+    "read_from": "@cmsgov/design-system"
   },
   "C_docs": {
     "pages": {
@@ -558,5 +617,237 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://design.cms.gov",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://design.cms.gov/components/button/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "checkbox": {
+        "page": "https://design.cms.gov/components/checkbox/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "modal": {
+        "page": "https://design.cms.gov/components/modal-dialog/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (teclado y foco)"
+      },
+      "tabs": {
+        "page": "https://design.cms.gov/components/tabs/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (teclado, lectores)"
+      },
+      "select": {
+        "page": "https://design.cms.gov/components/dropdown/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility",
+        "note": "Dropdown"
+      },
+      "tooltip": {
+        "page": "https://design.cms.gov/components/tooltip/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "accordion": {
+        "page": "https://design.cms.gov/components/accordion/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "text-input": {
+        "page": "https://design.cms.gov/components/text-field/text-field/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "table": {
+        "page": "https://design.cms.gov/components/table/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "toast": {
+        "page": "https://design.cms.gov/components/alert/",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility",
+        "note": "Alert"
+      }
+    },
+    "evidence": [
+      "https://design.cms.gov/components/button/",
+      "https://design.cms.gov/components/checkbox/",
+      "https://design.cms.gov/components/modal-dialog/",
+      "https://design.cms.gov/components/tabs/",
+      "https://design.cms.gov/components/dropdown/",
+      "https://design.cms.gov/components/tooltip/",
+      "https://design.cms.gov/components/accordion/",
+      "https://design.cms.gov/components/text-field/text-field/",
+      "https://design.cms.gov/components/table/",
+      "https://design.cms.gov/components/alert/"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://design.cms.gov",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el menú (148 enlaces). Solo llms.txt menciona el logo en inglés o español. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "Accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "Alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "Button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "Card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "Autocomplete",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Date input": {
+        "component": "DateInput",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "Drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Dropdown menu": {
+        "component": "DropdownMenu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "Label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "List",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "Dialog",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "Pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "Dropdown",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "Spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "Table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Text input": {
+        "component": "TextInput",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 20,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@cmsgov/design-system/-/design-system-18.2.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://design.cms.gov",
+    "page": "/components/overview/",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Badge": null,
+      "Button": null,
+      "Card": null,
+      "Combobox": null,
+      "Date input": null,
+      "Drawer": null,
+      "Dropdown menu": null,
+      "Form": null,
+      "Label": null,
+      "List": null,
+      "Modal": null,
+      "Pagination": null,
+      "Select": null,
+      "Spinner": null,
+      "Table": null,
+      "Tabs": null,
+      "Text input": null,
+      "Tooltip": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida"
   }
 }

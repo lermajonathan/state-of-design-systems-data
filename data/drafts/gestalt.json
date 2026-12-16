@@ -731,5 +731,310 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://gestalt.pinterest.systems/v1/web/",
+    "shipped": 10,
+    "with_guidance": 8,
+    "without_guidance": 2,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "button",
+        "guidance": true,
+        "chars": 3105
+      },
+      "checkbox": {
+        "page": "checkbox",
+        "guidance": true,
+        "chars": 3275
+      },
+      "modal": {
+        "page": "modal",
+        "guidance": true,
+        "chars": 5116
+      },
+      "tabs": {
+        "page": "tabs",
+        "guidance": true,
+        "chars": 585
+      },
+      "select": {
+        "page": "selectlist",
+        "guidance": true,
+        "chars": 1859
+      },
+      "tooltip": {
+        "page": "tooltip",
+        "guidance": true,
+        "chars": 1813
+      },
+      "accordion": {
+        "page": "accordion",
+        "guidance": false,
+        "chars": 14,
+        "note": "Accessibility heading is empty; next section is Localization"
+      },
+      "text-input": {
+        "page": "textfield",
+        "guidance": true,
+        "chars": 1902
+      },
+      "table": {
+        "page": "table",
+        "guidance": true,
+        "chars": 5931
+      },
+      "toast": {
+        "page": "toast",
+        "guidance": false,
+        "chars": 773,
+        "note": "Accessibility section covers only duration (cognitive); no keyboard, ARIA or screen-reader notes"
+      }
+    },
+    "evidence": [
+      "button",
+      "checkbox",
+      "modal",
+      "tabs",
+      "selectlist",
+      "tooltip",
+      "accordion",
+      "textfield",
+      "table",
+      "toast"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://gestalt.pinterest.systems",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://gestalt.pinterest.systems/v1/web/utilities/defaultlabelprovider",
+        "note": "DefaultLabelProvider: proveedor de contexto con los textos por defecto de las etiquetas de los componentes, pensado para i18n"
+      }
+    ],
+    "note": "El proveedor exige dar todas las etiquetas compatibles juntas."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "Accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "Message",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "Avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "Badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "Button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "ButtonGroup",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "Checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Color picker": {
+        "component": "ColorPicker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "ComboBox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Fieldset": {
+        "component": "Fieldset",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Footer": {
+        "component": "Footer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "Header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Heading": {
+        "component": "Heading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "Icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "Image",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "Label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "Link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "List",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "Modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "Popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "RadioButton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "SegmentedControl",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "Dropdown",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "Divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "Spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "Table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "Tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "TextArea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "Toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "Switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "Tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Video": {
+        "component": "Video",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "VisuallyHidden",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 33,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/gestalt/-/gestalt-177.0.12.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://gestalt.pinterest.systems",
+    "page": "/web/component_status",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Button": null,
+      "Button group": null,
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": null,
+      "Fieldset": null,
+      "Footer": null,
+      "Header": null,
+      "Heading": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Popover": null,
+      "Radio button": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Spinner": null,
+      "Table": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "labelled": 0,
+    "note": "Tabla de estado por componente (redirige a /v1, documentacion marcada como legacy). Ninguno de los cubiertos lleva Experimental, Pilot ni Deprecated. ColorPicker, Footer, Header, SegmentedControl y VisuallyHidden no aparecen en la tabla"
   }
 }

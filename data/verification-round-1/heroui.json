@@ -1,0 +1,485 @@
+{
+  "id": "heroui",
+  "reviewed": "2026-12-04",
+  "pass": "verification",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "derived",
+    "light": [
+      {
+        "fg": "--foreground",
+        "bg": "--background",
+        "kind": "text",
+        "ratio": 16.25,
+        "apca": 98.6
+      },
+      {
+        "fg": "--foreground",
+        "bg": "--surface",
+        "kind": "text",
+        "ratio": 17.71,
+        "apca": 104.5
+      },
+      {
+        "fg": "--muted",
+        "bg": "--background",
+        "kind": "text",
+        "ratio": 4.43,
+        "apca": 67.6
+      },
+      {
+        "fg": "--muted",
+        "bg": "--surface",
+        "kind": "text",
+        "ratio": 4.83,
+        "apca": 73.5
+      }
+    ],
+    "dark": [
+      {
+        "fg": "--foreground",
+        "bg": "--background",
+        "kind": "text",
+        "ratio": 19.79,
+        "apca": -105.9
+      },
+      {
+        "fg": "--foreground",
+        "bg": "--surface",
+        "kind": "text",
+        "ratio": 17.27,
+        "apca": -104.8
+      },
+      {
+        "fg": "--muted",
+        "bg": "--background",
+        "kind": "text",
+        "ratio": 7.72,
+        "apca": -50.6
+      },
+      {
+        "fg": "--muted",
+        "bg": "--surface",
+        "kind": "text",
+        "ratio": 6.73,
+        "apca": -49.5
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://unpkg.com/@heroui/styles@3.2.7/dist/themes/default/variables.css",
+        "note": "oklch values; light on :root/.light, dark on .dark; --foreground is var(--eclipse) in light and var(--snow) in dark"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "present",
+    "tool": "@storybook/addon-a11y",
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/storybook/.storybook/main.ts",
+        "note": "addon-a11y registered"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/.github/workflows/QA.yaml",
+        "note": "CI runs build, lint, typecheck, browser and jsdom vitest; no step runs an accessibility check"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/package.json",
+        "note": "no axe-based test dependency"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/docs/react/components/button"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/docs/react/components/checkbox"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://heroui.com/docs/react/components/modal"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/docs/react/components/tabs"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://heroui.com/docs/react/components/select"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/docs/react/components/tooltip"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/docs/react/components/accordion"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/docs/react/components/text-field"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://heroui.com/docs/react/components/table"
+      },
+      "Toast": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://heroui.com/docs/react/components/toast"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/apps/docs/content/docs/en/react/components",
+        "note": "page sources; Modal, Select and Toast have Accessibility sections; others list only aria state selectors or aria props in tables"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": false,
+    "evidence": [
+      {
+        "url": "https://unpkg.com/@heroui/styles@3.2.7/dist/components/input-group.css",
+        "note": "prefers-reduced-motion"
+      },
+      {
+        "url": "https://unpkg.com/@heroui/styles@3.2.7/dist/themes/default/variables.css",
+        "note": "color-scheme light and dark"
+      },
+      {
+        "url": "https://unpkg.com/@heroui/styles@3.2.7/dist",
+        "note": "no forced-colors or -ms-high-contrast in either package or packages/ source"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "css",
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/themes/default/variables.css",
+        "note": "CSS custom properties written by hand"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://unpkg.com/@heroui/styles@3.2.7/dist/themes/default/variables.css",
+        "note": "primitives (--white, --snow, --eclipse, --black), semantic (--background, --foreground, --accent, --danger...), component-named (--field-*, --segment, --tooltip-delay, --skeleton-animation)"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/themes",
+        "note": "only the default theme with light and dark"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": false,
+      "spacing": true,
+      "sizing": false,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": false,
+      "breakpoints": false
+    },
+    "evidence": [
+      {
+        "url": "https://unpkg.com/@heroui/styles@3.2.7/dist/themes/default/variables.css",
+        "note": "colours, --spacing, --radius, --border-width, --surface-shadow/--field-shadow/--overlay-shadow"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/themes/shared/theme.css",
+        "note": "--ease-*, --animate-*, --radius-*, --shadow-*; typography, sizes, z-index and breakpoints come from Tailwind's theme, not from HeroUI"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/packages/styles/themes",
+        "note": "values written in CSS, no token source or generation step"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "ButtonGroup",
+      "Button",
+      "CloseButton",
+      "ToggleButtonGroup",
+      "ToggleButton",
+      "Dropdown",
+      "ListBox",
+      "TagGroup",
+      "ColorArea",
+      "ColorField",
+      "ColorPicker",
+      "ColorSlider",
+      "ColorSwatchPicker",
+      "ColorSwatch",
+      "Slider",
+      "Switch",
+      "Badge",
+      "Chip",
+      "Table",
+      "Calendar",
+      "DateField",
+      "DatePicker",
+      "DateRangePicker",
+      "RangeCalendar",
+      "TimeField",
+      "Alert",
+      "Meter",
+      "ProgressBar",
+      "ProgressCircle",
+      "Skeleton",
+      "Spinner",
+      "CheckboxGroup",
+      "Checkbox",
+      "Description",
+      "ErrorMessage",
+      "FieldError",
+      "Fieldset",
+      "Form",
+      "InputGroup",
+      "InputOTP",
+      "Input",
+      "Label",
+      "NumberField",
+      "RadioGroup",
+      "SearchField",
+      "TextArea",
+      "TextField",
+      "Card",
+      "Separator",
+      "Surface",
+      "Toolbar",
+      "AvatarGroup",
+      "Avatar",
+      "Accordion",
+      "Breadcrumbs",
+      "DisclosureGroup",
+      "Disclosure",
+      "Link",
+      "Pagination",
+      "Tabs",
+      "AlertDialog",
+      "Drawer",
+      "Modal",
+      "Popover",
+      "Sheet",
+      "Toast",
+      "Tooltip",
+      "Autocomplete",
+      "ComboBox",
+      "Select",
+      "Kbd",
+      "Typography",
+      "ScrollShadow"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": "ButtonGroup",
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": "ColorPicker",
+      "Combobox": "ComboBox",
+      "Date input": "DateField",
+      "Datepicker": "DatePicker",
+      "Drawer": "Drawer",
+      "Dropdown menu": "Dropdown",
+      "Empty state": null,
+      "Fieldset": "Fieldset",
+      "File": null,
+      "File upload": null,
+      "Footer": null,
+      "Form": "Form",
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": "Label",
+      "Link": "Link",
+      "List": null,
+      "Modal": "Modal",
+      "Navigation": null,
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "ProgressBar",
+      "Progress indicator": "Meter",
+      "Quote": null,
+      "Radio button": "RadioGroup",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": "SearchField",
+      "Segmented control": "ToggleButtonGroup",
+      "Select": "Select",
+      "Separator": "Separator",
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Slider",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": "NumberField",
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "TextField",
+      "Textarea": "TextArea",
+      "Toast": "Toast",
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://heroui.com/docs/react/components",
+        "note": "component pages"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/apps/docs/content/docs/en/react/components",
+        "note": "frontmatter icon labels are only 'new' or 'updated', not lifecycle statuses"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/CONTRIBUTING.md",
+        "note": "Breaking Changes: come with deprecations; deprecated APIs are removed no earlier than the following minor release"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://heroui.com/docs/react/releases/v3-2-7",
+        "note": "release notes v3.2.7 (packages/react/CHANGELOG.md stops at 3.0.1)"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/CONTRIBUTING.md",
+        "note": "contribution guide"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/heroui-inc/heroui/discussions",
+        "note": "Feature requests and Ideas categories; no RFC or decision category"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/",
+        "note": "no ADR or RFC folder in the pinned tree"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://heroui.com/docs/react/getting-started/frameworks",
+        "note": "Locale Setup: set dir with isRTL(lang) from @heroui/react"
+      },
+      {
+        "url": "https://unpkg.com/@heroui/styles@3.2.7/dist/heroui.min.css",
+        "note": "padding-inline, inset-inline-start and other logical properties"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://heroui.com/docs/react/getting-started/frameworks",
+        "note": "I18nProvider sets the locale used by React Aria for all components"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": true,
+    "mcp": true,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://heroui.com/llms.txt",
+        "note": "HTTP 200 text/plain on 2026-12-04"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/apps/docs/content/docs/en/react/getting-started/(ui-for-agents)/mcp-server.mdx",
+        "note": "official MCP server @heroui/react-mcp"
+      },
+      {
+        "url": "https://github.com/heroui-inc/heroui/blob/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2/apps/docs/content/docs/en/react/getting-started/(ui-for-agents)/agent-skills.mdx",
+        "note": "official agent skills; skills/heroui-react/SKILL.md"
+      }
+    ]
+  },
+  "notes": "Second pass (cross-verification). A1 uses the HeroUI reading in METHODOLOGY Limits (@heroui/styles@3.2.7). Doubtful: D3 rests on the deprecation rule in CONTRIBUTING (no major/minor/patch definitions); E3 documented on the strength of the Locale Setup section that sets dir with isRTL; B4 counts only HeroUI's own variables, so typography, sizing, z-index and breakpoints (Tailwind's theme) are false; D6 roadmap rests on the Feature requests category; C maps TextField to Text input, so Input stays unmapped (one component per pattern); Dropdown is a menu, not a select. Aliases listed under 'added' in component-patterns.json are applied."
+}

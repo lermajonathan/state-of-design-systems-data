@@ -67,7 +67,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 5 of 10 sample components have a page in the repository files (0 with accessibility guidance); the other 5 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files but 30 locale bundle file(s) in the package; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 42 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 12 derived pair(s) in light, dark not detected; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -338,9 +338,229 @@
     "source": "https://github.com/cds-snc/gcds-components/tree/79a0d28d02cc90b16a3c000c7da442acdcc80cec"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 57,
-    "light": null,
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 8.25,
+      "pairs": [
+        {
+          "text": "--gcds-text-primary",
+          "background": "--gcds-bg-white",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.63,
+          "apca": 98.7,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 26
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 12
+          }
+        },
+        {
+          "text": "--gcds-text-primary",
+          "background": "--gcds-bg-light",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.28,
+          "apca": 90.9,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 26
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 10
+          }
+        },
+        {
+          "text": "--gcds-text-secondary",
+          "background": "--gcds-bg-white",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7,
+          "apca": 84.3,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 27
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 12
+          }
+        },
+        {
+          "text": "--gcds-text-secondary",
+          "background": "--gcds-bg-light",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.25,
+          "apca": 76.5,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 27
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 10
+          }
+        },
+        {
+          "text": "--gcds-danger-text",
+          "background": "--gcds-bg-white",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.78,
+          "apca": 81.5,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 15
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 12
+          }
+        },
+        {
+          "text": "--gcds-danger-text",
+          "background": "--gcds-bg-light",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.06,
+          "apca": 73.8,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 15
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 10
+          }
+        },
+        {
+          "text": "--gcds-link-default",
+          "background": "--gcds-bg-white",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.16,
+          "apca": 90.8,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 21
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 12
+          }
+        },
+        {
+          "text": "--gcds-link-default",
+          "background": "--gcds-bg-light",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.18,
+          "apca": 83.1,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 21
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 10
+          }
+        },
+        {
+          "text": "--gcds-link-hover",
+          "background": "--gcds-bg-white",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.98,
+          "apca": 78.9,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 22
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 12
+          }
+        },
+        {
+          "text": "--gcds-link-hover",
+          "background": "--gcds-bg-light",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.34,
+          "apca": 71.1,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 22
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 10
+          }
+        },
+        {
+          "text": "--gcds-link-visited",
+          "background": "--gcds-bg-white",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.77,
+          "apca": 94.2,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 24
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 12
+          }
+        },
+        {
+          "text": "--gcds-link-visited",
+          "background": "--gcds-bg-light",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.62,
+          "apca": 86.5,
+          "text_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 24
+          },
+          "background_source": {
+            "file": "@gcds-core/tokens@1.6.0/build/web/css/global/color.css",
+            "line": 10
+          }
+        }
+      ]
+    },
     "dark": null,
     "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz",
     "companion_packages": [
@@ -387,5 +607,132 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://design-system.canada.ca",
+    "shipped": 6,
+    "with_guidance": 6,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 4,
+    "components": {
+      "button": {
+        "page": "https://design-system.canada.ca/en/components/button/design/",
+        "guidance": true,
+        "via": "Seccion 'Design and accessibility' y 'Coding and accessibility' (pestañas Design y Code)",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://design-system.canada.ca/en/components/checkboxes/design/",
+        "guidance": true,
+        "via": "Seccion 'Design and accessibility' y 'Coding and accessibility' (pestañas Design y Code)",
+        "shipped": true
+      },
+      "modal": {
+        "page": null,
+        "guidance": null,
+        "shipped": false,
+        "via": "Sin componente en el catalogo"
+      },
+      "tabs": {
+        "page": null,
+        "guidance": null,
+        "shipped": false,
+        "via": "Sin componente en el catalogo"
+      },
+      "select": {
+        "page": "https://design-system.canada.ca/en/components/select/design/",
+        "guidance": true,
+        "via": "Seccion 'Design and accessibility' y 'Coding and accessibility' (pestañas Design y Code)",
+        "shipped": true
+      },
+      "tooltip": {
+        "page": null,
+        "guidance": null,
+        "shipped": false,
+        "via": "Sin componente en el catalogo"
+      },
+      "accordion": {
+        "page": "https://design-system.canada.ca/en/components/details/design/",
+        "guidance": true,
+        "via": "Seccion 'Design and accessibility' y 'Coding and accessibility' (pestañas Design y Code)",
+        "shipped": true,
+        "note": "Details es el equivalente de acordeon; solo menciona tecnologia asistiva, sin ARIA ni teclado: borderline"
+      },
+      "text-input": {
+        "page": "https://design-system.canada.ca/en/components/input/design/",
+        "guidance": true,
+        "via": "Seccion 'Design and accessibility' y 'Coding and accessibility' (pestañas Design y Code)",
+        "shipped": true
+      },
+      "table": {
+        "page": "https://design-system.canada.ca/en/components/table/design/",
+        "guidance": true,
+        "via": "Seccion 'Design and accessibility' y 'Coding and accessibility' (pestañas Design y Code)",
+        "shipped": true
+      },
+      "toast": {
+        "page": null,
+        "guidance": null,
+        "shipped": false,
+        "via": "Sin componente en el catalogo",
+        "note": "Alert y Notice son avisos en linea, no toasts"
+      }
+    },
+    "evidence": [
+      "https://design-system.canada.ca/en/components/button/design/",
+      "https://design-system.canada.ca/en/components/checkboxes/design/",
+      "https://design-system.canada.ca/en/components/select/design/",
+      "https://design-system.canada.ca/en/components/details/design/",
+      "https://design-system.canada.ca/en/components/input/design/",
+      "https://design-system.canada.ca/en/components/table/design/"
+    ],
+    "note": "Secciones 'Design and accessibility' y 'Coding and accessibility' mezclan uso y accesibilidad; el revisor decide si cuentan como guia de teclado/ARIA/lector de pantalla"
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://design-system.canada.ca",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página sobre cómo traducir el texto de los componentes. El sitio dice que la biblioteca existe en inglés y francés, y hay un componente Language toggle; el repositorio trae 30 archivos de idioma. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "loader",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 3,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@gcds-core/components/-/components-1.7.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://design-system.canada.ca",
+    "page": "/en/components/",
+    "components": {
+      "Checkbox": null,
+      "Radio button": null,
+      "Spinner": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas de ciclo de vida"
   }
 }

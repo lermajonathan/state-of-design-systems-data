@@ -70,7 +70,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (6 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 1 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 4 derived pair(s) in light, 4 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "exists",
@@ -460,11 +460,170 @@
     "source": "https://github.com/heroui-inc/heroui/tree/8037a0198427faf1c1d09c6eb9e7bd09290ea3e2"
   },
   "A1": {
-    "measurable": false,
+    "measurable": true,
     "css_files": 1,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@heroui/react/-/react-3.2.7.tgz"
+    "light": {
+      "mean_ratio": 10.81,
+      "pairs": [
+        {
+          "text": "--foreground",
+          "background": "--background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.25,
+          "apca": 98.6,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 69
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 68
+          }
+        },
+        {
+          "text": "--foreground",
+          "background": "--surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.71,
+          "apca": 104.5,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 69
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 72
+          }
+        },
+        {
+          "text": "--muted",
+          "background": "--background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.43,
+          "apca": 67.6,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 85
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 68
+          }
+        },
+        {
+          "text": "--muted",
+          "background": "--surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.83,
+          "apca": 73.5,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 85
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 72
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 12.88,
+      "pairs": [
+        {
+          "text": "--foreground",
+          "background": "--background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 19.79,
+          "apca": -105.9,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 201
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 200
+          }
+        },
+        {
+          "text": "--foreground",
+          "background": "--surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 17.27,
+          "apca": -104.8,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 201
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 204
+          }
+        },
+        {
+          "text": "--muted",
+          "background": "--background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.72,
+          "apca": -50.6,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 217
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 200
+          }
+        },
+        {
+          "text": "--muted",
+          "background": "--surface",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.73,
+          "apca": -49.5,
+          "text_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 217
+          },
+          "background_source": {
+            "file": "@heroui/styles@3.2.7/dist/themes/default/variables.css",
+            "line": 204
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@heroui/react/-/react-3.2.7.tgz",
+    "companion_packages": [
+      {
+        "name": "@heroui/styles",
+        "version": "3.2.7",
+        "published": "2026-10-28T19:34:50.875Z"
+      }
+    ]
   },
   "E5_site": {
     "checked": "2026-11-13",
@@ -831,5 +990,338 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://heroui.com",
+    "shipped": 10,
+    "with_guidance": 3,
+    "without_guidance": 7,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://heroui.com/en/docs/react/components/button",
+        "guidance": false,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://heroui.com/en/docs/react/components/checkbox",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://heroui.com/en/docs/react/components/modal",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "tabs": {
+        "page": "https://heroui.com/en/docs/react/components/tabs",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo prop aria-label en la API"
+      },
+      "select": {
+        "page": "https://heroui.com/en/docs/react/components/select",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "tooltip": {
+        "page": "https://heroui.com/en/docs/react/components/tooltip",
+        "guidance": false,
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://heroui.com/en/docs/react/components/accordion",
+        "guidance": false,
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://heroui.com/en/docs/react/components/input",
+        "guidance": false,
+        "shipped": true
+      },
+      "table": {
+        "page": "https://heroui.com/en/docs/react/components/table",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo prop aria-label en la API"
+      },
+      "toast": {
+        "page": "https://heroui.com/en/docs/react/components/toast",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (WAI-ARIA)"
+      }
+    },
+    "evidence": [
+      "https://heroui.com/en/docs/react/components/button",
+      "https://heroui.com/en/docs/react/components/checkbox",
+      "https://heroui.com/en/docs/react/components/modal",
+      "https://heroui.com/en/docs/react/components/tabs",
+      "https://heroui.com/en/docs/react/components/select",
+      "https://heroui.com/en/docs/react/components/tooltip",
+      "https://heroui.com/en/docs/react/components/accordion",
+      "https://heroui.com/en/docs/react/components/input",
+      "https://heroui.com/en/docs/react/components/table",
+      "https://heroui.com/en/docs/react/components/toast"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://heroui.com",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el sitemap ni en llms.txt (545 URLs). Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Color picker": {
+        "component": "color-picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "combo-box",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Empty state": {
+        "component": "empty-state",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "menu",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "meter",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "toggle-button-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "separator",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toast": {
+        "component": "toast",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "switch",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 38,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@heroui/react/-/react-3.2.7.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://heroui.com",
+    "page": "/docs/react/components",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Checkbox": null,
+      "Color picker": null,
+      "Combobox": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Empty state": null,
+      "Fieldset": null,
+      "Form": null,
+      "Header": null,
+      "Label": null,
+      "Link": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Radio button": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Slider": null,
+      "Spinner": null,
+      "Table": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Toast": null,
+      "Toggle": null,
+      "Tooltip": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas en componentes (solo PREVIEW en Agent Skills y AGENTS.md)"
   }
 }

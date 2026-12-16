@@ -66,7 +66,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 8 of 10 sample components have a page in the repository files (2 with accessibility guidance); the other 2 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: 2 localisation page(s) match a translation mechanism by wording; read them to confirm they translate the components' own text (documented) and not only dates or numbers",
-    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 12 derived pair(s) in light, 12 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "exists",
@@ -335,11 +335,458 @@
     "source": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 0,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@clr/angular/-/angular-18.5.0.tgz"
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 11.68,
+      "pairs": [
+        {
+          "text": "--cds-alias-typography-color-200",
+          "background": "--cds-alias-object-container-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.47,
+          "apca": 82.1,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 660
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 441
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-200",
+          "background": "--cds-alias-object-app-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.34,
+          "apca": 80.7,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 660
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 438
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-300",
+          "background": "--cds-alias-object-container-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.82,
+          "apca": 95.1,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 661
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 441
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-300",
+          "background": "--cds-alias-object-app-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.59,
+          "apca": 93.6,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 661
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 438
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-400",
+          "background": "--cds-alias-object-container-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.11,
+          "apca": 99.4,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 662
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 441
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-400",
+          "background": "--cds-alias-object-app-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.84,
+          "apca": 97.9,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 662
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 438
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-450",
+          "background": "--cds-alias-object-container-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.63,
+          "apca": 101.4,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 663
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 441
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-450",
+          "background": "--cds-alias-object-app-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.33,
+          "apca": 100,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 663
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 438
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-500",
+          "background": "--cds-alias-object-container-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 21,
+          "apca": 106,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 664
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 441
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-500",
+          "background": "--cds-alias-object-app-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 20.56,
+          "apca": 104.6,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 664
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 438
+          }
+        },
+        {
+          "text": "--cds-alias-typography-link-color",
+          "background": "--cds-alias-object-container-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.81,
+          "apca": 72.8,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 687
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 441
+          }
+        },
+        {
+          "text": "--cds-alias-typography-link-color",
+          "background": "--cds-alias-object-app-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.71,
+          "apca": 71.3,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 687
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/module.tokens.css",
+            "line": 438
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 10.12,
+      "pairs": [
+        {
+          "text": "--cds-alias-typography-color-200",
+          "background": "--cds-alias-object-container-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.47,
+          "apca": -57.7,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 26
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 46
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-200",
+          "background": "--cds-alias-object-app-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.23,
+          "apca": -59.4,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 26
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 44
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-300",
+          "background": "--cds-alias-object-container-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 8.67,
+          "apca": -74.1,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 27
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 46
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-300",
+          "background": "--cds-alias-object-app-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.68,
+          "apca": -75.7,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 27
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 44
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-400",
+          "background": "--cds-alias-object-container-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.77,
+          "apca": -88.1,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 28
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 46
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-400",
+          "background": "--cds-alias-object-app-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.02,
+          "apca": -89.8,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 28
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 44
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-450",
+          "background": "--cds-alias-object-container-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 12.06,
+          "apca": -96.2,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 29
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 46
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-450",
+          "background": "--cds-alias-object-app-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.46,
+          "apca": -97.9,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 29
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 44
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-500",
+          "background": "--cds-alias-object-container-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.11,
+          "apca": -102.6,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 30
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 46
+          }
+        },
+        {
+          "text": "--cds-alias-typography-color-500",
+          "background": "--cds-alias-object-app-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.63,
+          "apca": -104.3,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 30
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 44
+          }
+        },
+        {
+          "text": "--cds-alias-typography-link-color",
+          "background": "--cds-alias-object-container-background",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.32,
+          "apca": -57,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 39
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 46
+          }
+        },
+        {
+          "text": "--cds-alias-typography-link-color",
+          "background": "--cds-alias-object-app-background",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.05,
+          "apca": -58.7,
+          "text_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 39
+          },
+          "background_source": {
+            "file": "@cds/core@6.17.0/styles/theme.dark.css",
+            "line": 44
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@clr/angular/-/angular-18.5.0.tgz",
+    "companion_packages": [
+      {
+        "name": "@cds/core",
+        "version": "6.17.0",
+        "published": "2026-02-02T11:56:59.549Z"
+      }
+    ]
   },
   "C_docs": {
     "pages": {
@@ -374,5 +821,107 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://clarity.design",
+    "shipped": 10,
+    "with_guidance": 3,
+    "without_guidance": 6,
+    "undecided": 1,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://clarity.design/documentation/button",
+        "guidance": false,
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://clarity.design/documentation/checkbox",
+        "guidance": false,
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://clarity.design/documentation/modal",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility and managing focus"
+      },
+      "tabs": {
+        "page": "https://clarity.design/documentation/tabs",
+        "guidance": false,
+        "shipped": true
+      },
+      "select": {
+        "page": "https://clarity.design/documentation/select",
+        "guidance": false,
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://clarity.design/documentation/tooltip",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nota de accesibilidad y roles ARIA"
+      },
+      "accordion": {
+        "page": "https://clarity.design/documentation/accordion",
+        "guidance": false,
+        "shipped": true
+      },
+      "text-input": {
+        "page": "https://clarity.design/documentation/input",
+        "guidance": false,
+        "shipped": true,
+        "note": "Solo mención genérica de teclado"
+      },
+      "table": {
+        "page": "https://clarity.design/documentation/datagrid",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (teclado y lectores)",
+        "note": "Datagrid"
+      },
+      "toast": {
+        "page": "https://clarity.design/documentation/alert",
+        "guidance": null,
+        "shipped": true,
+        "note": "Clarity no tiene toast; Alert es en línea y su página no tiene sección clara de accesibilidad"
+      }
+    },
+    "evidence": [
+      "https://clarity.design/documentation/button",
+      "https://clarity.design/documentation/checkbox",
+      "https://clarity.design/documentation/modal",
+      "https://clarity.design/documentation/tabs",
+      "https://clarity.design/documentation/select",
+      "https://clarity.design/documentation/tooltip",
+      "https://clarity.design/documentation/accordion",
+      "https://clarity.design/documentation/input",
+      "https://clarity.design/documentation/datagrid",
+      "https://clarity.design/documentation/alert"
+    ]
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 1,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@clr/angular/-/angular-18.5.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://clarity.design",
+    "page": null,
+    "components": null,
+    "labelled": 0,
+    "note": "La documentacion redirige a una introduccion sin lista de componentes. Sin leer"
   }
 }

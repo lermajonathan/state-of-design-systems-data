@@ -1,0 +1,552 @@
+{
+  "id": "zendesk-garden",
+  "reviewed": "2026-12-04",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "foreground.default",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 13.04,
+        "apca": 99.3
+      },
+      {
+        "fg": "foreground.default",
+        "bg": "background.raised",
+        "kind": "text",
+        "ratio": 13.04,
+        "apca": 99.3
+      },
+      {
+        "fg": "foreground.subtle",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 5.66,
+        "apca": 78.3
+      },
+      {
+        "fg": "foreground.subtle",
+        "bg": "background.raised",
+        "kind": "text",
+        "ratio": 5.66,
+        "apca": 78.3
+      },
+      {
+        "fg": "foreground.onEmphasis",
+        "bg": "background.emphasis",
+        "kind": "text",
+        "ratio": 5.66,
+        "apca": -83.6
+      },
+      {
+        "fg": "foreground.onEmphasis",
+        "bg": "background.primaryEmphasis",
+        "kind": "text",
+        "ratio": 5,
+        "apca": -79.6
+      },
+      {
+        "fg": "foreground.onEmphasis",
+        "bg": "background.successEmphasis",
+        "kind": "text",
+        "ratio": 5.04,
+        "apca": -79.7
+      },
+      {
+        "fg": "foreground.onEmphasis",
+        "bg": "background.warningEmphasis",
+        "kind": "text",
+        "ratio": 5,
+        "apca": -79.5
+      },
+      {
+        "fg": "foreground.onEmphasis",
+        "bg": "background.dangerEmphasis",
+        "kind": "text",
+        "ratio": 4.99,
+        "apca": -78.7
+      },
+      {
+        "fg": "foreground.successEmphasis",
+        "bg": "background.success",
+        "kind": "text",
+        "ratio": 11.58,
+        "apca": 92.7
+      },
+      {
+        "fg": "foreground.warningEmphasis",
+        "bg": "background.warning",
+        "kind": "text",
+        "ratio": 11.42,
+        "apca": 92
+      },
+      {
+        "fg": "foreground.dangerEmphasis",
+        "bg": "background.danger",
+        "kind": "text",
+        "ratio": 11.47,
+        "apca": 91.2
+      }
+    ],
+    "dark": [
+      {
+        "fg": "foreground.default",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 12.69,
+        "apca": -83.7
+      },
+      {
+        "fg": "foreground.default",
+        "bg": "background.raised",
+        "kind": "text",
+        "ratio": 11.63,
+        "apca": -82.7
+      },
+      {
+        "fg": "foreground.subtle",
+        "bg": "background.default",
+        "kind": "text",
+        "ratio": 6.26,
+        "apca": -46.7
+      },
+      {
+        "fg": "foreground.subtle",
+        "bg": "background.raised",
+        "kind": "text",
+        "ratio": 5.73,
+        "apca": -45.6
+      },
+      {
+        "fg": "foreground.onEmphasis",
+        "bg": "background.emphasis",
+        "kind": "text",
+        "ratio": 5.31,
+        "apca": 42
+      },
+      {
+        "fg": "foreground.onEmphasis",
+        "bg": "background.primaryEmphasis",
+        "kind": "text",
+        "ratio": 5.24,
+        "apca": 42
+      },
+      {
+        "fg": "foreground.onEmphasis",
+        "bg": "background.successEmphasis",
+        "kind": "text",
+        "ratio": 5.38,
+        "apca": 43
+      },
+      {
+        "fg": "foreground.onEmphasis",
+        "bg": "background.warningEmphasis",
+        "kind": "text",
+        "ratio": 5.26,
+        "apca": 42.3
+      },
+      {
+        "fg": "foreground.onEmphasis",
+        "bg": "background.dangerEmphasis",
+        "kind": "text",
+        "ratio": 5.22,
+        "apca": 42.3
+      },
+      {
+        "fg": "foreground.successEmphasis",
+        "bg": "background.success",
+        "kind": "text",
+        "ratio": 11.83,
+        "apca": -83.8
+      },
+      {
+        "fg": "foreground.warningEmphasis",
+        "bg": "background.warning",
+        "kind": "text",
+        "ratio": 11.77,
+        "apca": -83.5
+      },
+      {
+        "fg": "foreground.dangerEmphasis",
+        "bg": "background.danger",
+        "kind": "text",
+        "ratio": 11.73,
+        "apca": -83.1
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@zendeskgarden/react-buttons/-/react-buttons-9.16.1.tgz",
+        "note": "@zendeskgarden/react-theming@9.16.1/dist/esm/elements/theme/index.js"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "present",
+    "tool": "@storybook/addon-a11y",
+    "evidence": [
+      {
+        "url": "https://github.com/zendeskgarden/react-components/tree/2bdc8f86f0eb1db10f97c252f14dee353a0a842c",
+        "note": "workflows run Vitest; no test or step uses an accessibility tool"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://garden.zendesk.com/components/button"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://garden.zendesk.com/components/checkbox"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://garden.zendesk.com/components/modal"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://garden.zendesk.com/components/tabs"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://garden.zendesk.com/components/select"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://garden.zendesk.com/components/tooltip"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://garden.zendesk.com/components/accordion"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://garden.zendesk.com/components/input"
+      },
+      "Table": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://garden.zendesk.com/components/table"
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://garden.zendesk.com/components/accordion",
+        "note": "API section only says it follows the W3C Accordion pattern, plus the shared sentence on accessibility attributes; a bare pointer to an outside pattern is not guidance (CRITERIA, A3)"
+      },
+      {
+        "url": "https://garden.zendesk.com/components/table",
+        "note": "Scroll: assistive technologies and the W3C Grid pattern; Selection: keyboard logic (shift) for selecting rows; implementation notes on screen readers and SortableCell"
+      },
+      {
+        "url": "https://garden.zendesk.com/components/button",
+        "note": "only the shared disabled-state sentence (tab order, screenreader) repeated on Button, Checkbox, Select and Input; not counted"
+      },
+      {
+        "url": "https://garden.zendesk.com/components/select",
+        "note": "shared sentences: disabled state and 'applies state and accessibility attributes to its children'; not counted"
+      },
+      {
+        "url": "https://garden.zendesk.com/components/notifications",
+        "note": "no component named Toast; the Notifications page documents Notification and ToastProvider (a provider), so Toast is not shipped"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": false,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://github.com/zendeskgarden/react-components/tree/2bdc8f86f0eb1db10f97c252f14dee353a0a842c",
+        "note": "shipped source at the pinned commit"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/zendeskgarden/react-components/blob/2bdc8f86f0eb1db10f97c252f14dee353a0a842c/src/theming/elements/theme/index.ts",
+        "note": "typed theme object"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": false,
+    "evidence": [
+      {
+        "url": "https://github.com/zendeskgarden/react-components/blob/2bdc8f86f0eb1db10f97c252f14dee353a0a842c/src/theming/elements/theme/index.ts",
+        "note": "typed theme object"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": false,
+    "density": false,
+    "brands": false,
+    "evidence": [
+      {
+        "url": "https://github.com/zendeskgarden/react-components/blob/2bdc8f86f0eb1db10f97c252f14dee353a0a842c/src/theming/elements/theme/index.ts",
+        "note": "typed theme object"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": false,
+      "z_index": false,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/zendeskgarden/react-components/blob/2bdc8f86f0eb1db10f97c252f14dee353a0a842c/src/theming/elements/theme/index.ts",
+        "note": "typed theme object"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "code",
+    "evidence": [
+      {
+        "url": "https://github.com/zendeskgarden/react-components/blob/2bdc8f86f0eb1db10f97c252f14dee353a0a842c/src/theming/elements/theme/index.ts",
+        "note": "typed theme object"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "Accordion",
+      "Anchor",
+      "Avatar",
+      "Breadcrumbs",
+      "Button",
+      "Icon button",
+      "Split button",
+      "Toggle button",
+      "Toggle icon button",
+      "Code block",
+      "Color picker",
+      "Color swatch",
+      "Date picker",
+      "Draggable",
+      "Drawer",
+      "Checkbox",
+      "Combobox",
+      "File upload",
+      "Input",
+      "Input group",
+      "Radio",
+      "Range",
+      "Select",
+      "Textarea",
+      "Toggle",
+      "Grid",
+      "Dots",
+      "Inline",
+      "Progress",
+      "Skeleton",
+      "Spinner",
+      "Menu",
+      "Modal",
+      "Alert",
+      "Global alert",
+      "Notification",
+      "Pagination",
+      "Pane",
+      "Sheet",
+      "Status indicator",
+      "Stepper",
+      "Table",
+      "Tabs",
+      "Tags",
+      "Tiles",
+      "Timeline",
+      "Tooltip",
+      "Tooltip dialog",
+      "Code",
+      "Kbd",
+      "Lists",
+      "Paragraph",
+      "Span",
+      "Typography",
+      "Well"
+    ],
+    "experimental": [],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": "Avatar",
+      "Badge": "Tags",
+      "Breadcrumbs": "Breadcrumbs",
+      "Button": "Button",
+      "Button group": null,
+      "Card": null,
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": "Color picker",
+      "Combobox": "Combobox",
+      "Date input": null,
+      "Datepicker": "Date picker",
+      "Drawer": "Drawer",
+      "Dropdown menu": "Menu",
+      "Empty state": null,
+      "Fieldset": null,
+      "File": null,
+      "File upload": "File upload",
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": "Anchor",
+      "List": "Lists",
+      "Modal": "Modal",
+      "Navigation": null,
+      "Pagination": "Pagination",
+      "Popover": null,
+      "Progress bar": "Progress",
+      "Progress indicator": "Stepper",
+      "Quote": null,
+      "Radio button": "Radio",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": "Select",
+      "Separator": null,
+      "Skeleton": "Skeleton",
+      "Skip link": null,
+      "Slider": "Range",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": null,
+      "Table": "Table",
+      "Tabs": "Tabs",
+      "Text input": "Input",
+      "Textarea": "Textarea",
+      "Toast": null,
+      "Toggle": "Toggle",
+      "Tooltip": "Tooltip",
+      "Tree view": null,
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://garden.zendesk.com/components",
+        "note": "component list of the documentation"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://github.com/zendeskgarden/react-components/blob/2bdc8f86f0eb1db10f97c252f14dee353a0a842c/docs/versioning.md"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/zendeskgarden/react-components/blob/2bdc8f86f0eb1db10f97c252f14dee353a0a842c/CHANGELOG.md"
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/zendeskgarden/react-components/blob/2bdc8f86f0eb1db10f97c252f14dee353a0a842c/.github/CONTRIBUTING.md"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "records",
+    "evidence": [
+      {
+        "url": "https://github.com/zendeskgarden/react-components/tree/2bdc8f86f0eb1db10f97c252f14dee353a0a842c/docs/adrs"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://garden.zendesk.com/patterns/buttons/",
+        "note": "RTL section in pattern pages"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/zendeskgarden/react-components/blob/2bdc8f86f0eb1db10f97c252f14dee353a0a842c/src/elements/colorpicker/ColorPicker.tsx",
+        "note": "built-in labels replaced through a prop of each component"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": false,
+    "evidence": [
+      {
+        "url": "https://garden.zendesk.com/llms.txt",
+        "note": "404"
+      },
+      {
+        "url": "https://github.com/zendeskgarden/react-components/tree/2bdc8f86f0eb1db10f97c252f14dee353a0a842c",
+        "note": "no agent files for users; no server published under the system scope"
+      }
+    ]
+  },
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the second comparison (round 2): A3."
+}

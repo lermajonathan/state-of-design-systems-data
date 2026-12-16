@@ -160,7 +160,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (7 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 0 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 10 derived pair(s) in light, 10 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "exists",
@@ -813,5 +813,106 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://fluent2.microsoft.design",
+    "shipped": 9,
+    "with_guidance": 9,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 1,
+    "components": {
+      "button": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/button/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (ARIA, tooltips)"
+      },
+      "checkbox": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/checkbox/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility"
+      },
+      "modal": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/dialog/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (foco de teclado)",
+        "note": "Dialog"
+      },
+      "tabs": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/tablist/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (lectores de pantalla)",
+        "note": "Tablist"
+      },
+      "select": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/dropdown/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (lectores de pantalla)",
+        "note": "Dropdown"
+      },
+      "tooltip": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/tooltip/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (aria-describedby)"
+      },
+      "accordion": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/accordion/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (aria-expanded)"
+      },
+      "text-input": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/input/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (aria-label)"
+      },
+      "table": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/",
+        "shipped": false,
+        "note": "La documentación web/react/core de Fluent 2 no tiene página de tabla (table, datagrid y data-grid devuelven 'no se pudo cargar')"
+      },
+      "toast": {
+        "page": "https://fluent2.microsoft.design/components/web/react/core/toast/usage",
+        "guidance": true,
+        "shipped": true,
+        "via": "Sección Accessibility (aria-live, teclado)"
+      }
+    },
+    "evidence": [
+      "https://fluent2.microsoft.design/components/web/react/core/button/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/checkbox/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/dialog/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/tablist/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/dropdown/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/tooltip/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/accordion/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/input/usage",
+      "https://fluent2.microsoft.design/components/web/react/core/",
+      "https://fluent2.microsoft.design/components/web/react/core/toast/usage"
+    ]
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://fluent2.microsoft.design",
+    "level": null,
+    "evidence": [],
+    "note": "Sin página de localización en el menú del sitio (110 enlaces). No se revisó la documentación de React de Fluent fuera de fluent2.microsoft.design. Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {},
+    "covered": 0,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@fluentui/react-components/-/react-components-9.75.2.tgz"
   }
 }

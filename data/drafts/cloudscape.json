@@ -60,7 +60,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 1 of 10 sample components have a page in the repository files (1 with accessibility guidance); the other 9 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files but 20 locale bundle file(s) in the package; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 243 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 10 derived pair(s) in light, 10 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "none",
@@ -445,11 +445,346 @@
     "source": "https://github.com/cloudscape-design/components/tree/16955952ad5c86a8f90bfd94423744aadc77db3b"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 243,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz"
+    "measurable": true,
+    "css_files": 1,
+    "light": {
+      "mean_ratio": 8.78,
+      "pairs": [
+        {
+          "text": "color-text-body-default",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.49,
+          "apca": 105.1,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-body-secondary",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.44,
+          "apca": 91.9,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-heading-default",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.49,
+          "apca": 105.1,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-heading-secondary",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.44,
+          "apca": 91.9,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-link-default",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.97,
+          "apca": 73.5,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-error",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.23,
+          "apca": 73,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-success",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.08,
+          "apca": 74.4,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-warning",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.12,
+          "apca": 80.3,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-info",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 4.97,
+          "apca": 73.5,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-inactive",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.56,
+          "apca": 77.8,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 8.75,
+      "pairs": [
+        {
+          "text": "color-text-body-default",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.98,
+          "apca": -70.8,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-body-secondary",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 9.98,
+          "apca": -70.8,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-heading-default",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.27,
+          "apca": -93.4,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-heading-secondary",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.86,
+          "apca": -51.7,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-link-default",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.43,
+          "apca": -55.9,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-error",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.71,
+          "apca": -51.4,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-success",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.27,
+          "apca": -48.3,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-warning",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.68,
+          "apca": -80.4,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-info",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 7.43,
+          "apca": -55.9,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        },
+        {
+          "text": "color-text-status-inactive",
+          "background": "color-background-layout-main",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 6.86,
+          "apca": -51.7,
+          "text_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          },
+          "background_source": {
+            "file": "@cloudscape-design/design-tokens@3.0.117/index-visual-refresh.json"
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz",
+    "companion_packages": [
+      {
+        "name": "@cloudscape-design/design-tokens",
+        "version": "3.0.117",
+        "published": "2026-10-28T16:31:38.195Z"
+      }
+    ]
   },
   "C_docs": {
     "pages": {
@@ -669,5 +1004,356 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://cloudscape.design",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://cloudscape.design/components/button/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://cloudscape.design/components/checkbox/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://cloudscape.design/components/modal/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://cloudscape.design/components/tabs/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "select": {
+        "page": "https://cloudscape.design/components/select/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://cloudscape.design/components/tooltip/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://cloudscape.design/components/expandable-section/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true,
+        "note": "Expandable section: solo texto alternativo/roles (ARIA), sin teclado propio; borderline"
+      },
+      "text-input": {
+        "page": "https://cloudscape.design/components/input/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "table": {
+        "page": "https://cloudscape.design/components/table/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://cloudscape.design/components/flashbar/?tabId=usage",
+        "guidance": true,
+        "via": "Accessibility guidelines (Usage tab)",
+        "shipped": true,
+        "note": "Flashbar: regiones ARIA live; sin teclado específico"
+      }
+    },
+    "evidence": [
+      "https://cloudscape.design/components/button/?tabId=usage",
+      "https://cloudscape.design/components/checkbox/?tabId=usage",
+      "https://cloudscape.design/components/modal/?tabId=usage",
+      "https://cloudscape.design/components/tabs/?tabId=usage",
+      "https://cloudscape.design/components/select/?tabId=usage",
+      "https://cloudscape.design/components/tooltip/?tabId=usage",
+      "https://cloudscape.design/components/expandable-section/?tabId=usage",
+      "https://cloudscape.design/components/input/?tabId=usage",
+      "https://cloudscape.design/components/table/?tabId=usage",
+      "https://cloudscape.design/components/flashbar/?tabId=usage"
+    ],
+    "note": "Pagina renderizada en cliente; leida en DOM vivo. Parte general menciona teclado en todas las paginas, se miro lo especifico en los casos dudosos."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://cloudscape.design",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://cloudscape.design/get-started/for-developers/internationalization/",
+        "note": "I18nProvider y biblioteca de mensajes incluida, 13 idiomas"
+      }
+    ]
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Alert": {
+        "component": "alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Breadcrumbs": {
+        "component": "breadcrumbs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "tile",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "autosuggest",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Date input": {
+        "component": "date-input",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Datepicker": {
+        "component": "date-picker",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Drawer": {
+        "component": "drawer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Empty state": {
+        "component": "empty-state",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File upload": {
+        "component": "file-upload",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Popover": {
+        "component": "popover",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress bar": {
+        "component": "progress-bar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Progress indicator": {
+        "component": "steps",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio-button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Search input": {
+        "component": "search-input",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Segmented control": {
+        "component": "segmented-control",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "divider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skeleton": {
+        "component": "skeleton",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "slider",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Spinner": {
+        "component": "spinner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tabs": {
+        "component": "tabs",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Textarea": {
+        "component": "textarea",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "toggle",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tree view": {
+        "component": "tree-view",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Visually hidden": {
+        "component": "screenreader-only",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 39,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@cloudscape-design/components/-/components-3.0.1413.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://cloudscape.design",
+    "page": "/components/",
+    "components": {
+      "Alert": null,
+      "Badge": null,
+      "Breadcrumbs": null,
+      "Button": null,
+      "Button group": null,
+      "Card": null,
+      "Checkbox": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": null,
+      "Drawer": null,
+      "Empty state": null,
+      "File upload": null,
+      "Form": null,
+      "Header": null,
+      "Icon": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Popover": null,
+      "Progress bar": null,
+      "Progress indicator": null,
+      "Radio button": null,
+      "Search input": null,
+      "Segmented control": null,
+      "Select": null,
+      "Separator": null,
+      "Skeleton": null,
+      "Slider": null,
+      "Spinner": null,
+      "Table": null,
+      "Tabs": null,
+      "Textarea": null,
+      "Toggle": null,
+      "Tooltip": null,
+      "Tree view": null,
+      "Visually hidden": null
+    },
+    "labelled": 0,
+    "note": "Indice sin etiquetas en componentes cubiertos. Solo Charts (Legacy), que no esta cubierto"
   }
 }

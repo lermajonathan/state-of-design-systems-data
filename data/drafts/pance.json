@@ -69,7 +69,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 10 of 10 sample components have a page in the repository files (10 with accessibility guidance); the other 0 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: 12 derived pair(s) in light, 12 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
+    "A1: 8 derived pair(s) in light, 8 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -729,5 +729,150 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://pance-ds.jonathanlerma.com",
+    "shipped": 10,
+    "with_guidance": 10,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 0,
+    "components": {
+      "button": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "Contrato de teclado, ARIA y nombre accesible en la referencia"
+      },
+      "checkbox": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "aria-checked mixto y nombre accesible"
+      },
+      "modal": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "role=dialog, aria-modal, Escape y retorno del foco"
+      },
+      "tabs": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "aria-controls y nombre de la lista"
+      },
+      "select": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "Nombre accesible y aria-busy"
+      },
+      "tooltip": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "role=tooltip, aria-describedby, foco de teclado"
+      },
+      "accordion": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "aria-expanded y aria-controls"
+      },
+      "text-input": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "aria-describedby, aria-invalid, Field",
+        "note": "Input"
+      },
+      "table": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "aria-sort, encabezados y checkboxes con nombre",
+        "note": "DataTable"
+      },
+      "toast": {
+        "page": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "guidance": true,
+        "shipped": true,
+        "via": "Región con nombre para lectores de pantalla"
+      }
+    },
+    "evidence": [
+      "https://pance-ds.jonathanlerma.com/llms-full.txt"
+    ],
+    "note": "Pance se mide aparte. Fuente: llms-full.txt del sitio (referencia de cada componente con su contrato de teclado/ARIA); no se abrió una página por componente. Es la propia documentación de Jonathan: el revisor debe confirmarlo."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://pance-ds.jonathanlerma.com",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://pance-ds.jonathanlerma.com/llms-full.txt",
+        "note": "Textos propios por props y por las etiquetas de PanceProvider (labels.locale para meses y días), decisión DDR-DS-010"
+      }
+    ],
+    "note": "Es la documentación del propio autor de la auditoría: el revisor debe confirmarlo. Los textos integrados se traducen por props o por labels de PanceProvider. No hay página dedicada de localización: la evidencia está repartida en el llms-full.txt."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Alert": {
+        "component": "feedback",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Avatar": {
+        "component": "avatar",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 6,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@pance/react/-/react-1.6.0.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://pance-ds.jonathanlerma.com",
+    "page": "/en",
+    "components": {
+      "Alert": null,
+      "Avatar": null,
+      "Badge": null,
+      "Button": null,
+      "Navigation": null,
+      "Table": null
+    },
+    "labelled": 0,
+    "note": "Pagina de inicio sin etiquetas de ciclo de vida. Documentacion propia, la confirma el revisor"
   }
 }

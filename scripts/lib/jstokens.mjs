@@ -6,6 +6,27 @@ import { measureGovukTheme, measureUswdsTheme } from './scssthemes.mjs';
 import { measureSpectrumThemes } from './spectrum.mjs';
 import { measureUtrechtThemes } from './utrecht.mjs';
 import { measureAgdsTheme } from './agds.mjs';
+import { measureBaseWebThemes } from './baseweb.mjs';
+import { measureBlueprintThemes } from './blueprint.mjs';
+import { measureChakraThemes } from './chakra.mjs';
+import { measureMuiThemes } from './mui.mjs';
+import { measureOrbitTheme } from './orbit.mjs';
+import { measurePajamasThemes } from './pajamas.mjs';
+import { measureRadixThemes } from './radix.mjs';
+import { measureSaltTheme } from './salt.mjs';
+import { measureShadcnTheme } from './shadcn.mjs';
+import { measureWebAwesomeThemes } from './webawesome.mjs';
+import { measureWixTheme } from './wix.mjs';
+import { measureWonderBlocksThemes } from './wonderblocks.mjs';
+import { measureZendeskTheme } from './zendesk.mjs';
+import { measurePrimeuixThemes } from './primeuix.mjs';
+import { measureClarityThemes } from './clarity.mjs';
+import { measureCloudscapeThemes } from './cloudscape.mjs';
+import { measureCmsTheme } from './cms.mjs';
+import { measureGcdsTheme } from './gcds.mjs';
+import { measureHerouiThemes } from './heroui.mjs';
+import { measureDsfrThemes } from './dsfr.mjs';
+import { measureEuiThemes } from './eui.mjs';
 
 /** `export const name = 'value'` lines as name to value. Comments, imports and non-string exports are ignored. */
 export function parseExportedColors(text) {
@@ -129,10 +150,31 @@ export const THEME_OBJECTS = {
   spectrum: { kind: 'spectrum', package: '@adobe/spectrum-tokens', files: /^dist\/json\/variables\.json$/ },
   govuk: { kind: 'govuk', package: 'govuk-frontend', files: /^dist\/govuk\/settings\/_colours-(?:palette--internal|functional)\.scss$/ },
   uswds: { kind: 'uswds', package: '@uswds/uswds', files: /^packages\/uswds-core\/src\/styles\/(?:settings\/_settings-color|tokens\/color\/_[\w-]+)\.scss$/ },
+  eui: { kind: 'eui', package: '@elastic/eui-theme-borealis', files: /^lib\/eui_theme_borealis_(?:light|dark)\.json$/ },
+  dsfr: { kind: 'dsfr', package: '@gouvfr/dsfr', files: /^dist\/(?:core\/core|scheme\/scheme)\.css$/ },
+  heroui: { kind: 'heroui', package: '@heroui/styles', files: /^dist\/themes\/default\/variables\.css$/ },
+  gcds: { kind: 'gcds', package: '@gcds-core/tokens', files: /^build\/web\/css\/global\/color\.css$/ },
+  cms: { kind: 'cms', package: '@cmsgov/design-system', files: /^dist\/css\/core-theme\.css$/ },
+  cloudscape: { kind: 'cloudscape', package: '@cloudscape-design/design-tokens', files: /^index-visual-refresh\.json$/ },
+  clarity: { kind: 'clarity', package: '@cds/core', files: /^styles\/(?:module\.tokens|theme\.dark)\.css$/ },
+  primereact: { kind: 'primeuix', package: '@primeuix/themes', files: /^dist\/aura\/base\/index\.mjs$/ },
+  pajamas: { kind: 'pajamas', package: '@gitlab/ui', files: /^src\/tokens\/build\/css\/tokens(?:\.dark)?\.css$/ },
+  'radix-themes': { kind: 'radix', package: '@radix-ui/themes', files: /^tokens\/(?:base|colors\/(?:gray|indigo))\.css$/ },
+  'zendesk-garden': { kind: 'zendesk', package: '@zendeskgarden/react-theming', files: /^dist\/esm\/elements\/(?:palette|theme)\/index\.js$/ },
+  'wonder-blocks': { kind: 'wonderblocks', package: '@khanacademy/wonder-blocks-tokens', files: /^dist\/css\/vars\.css$/ },
+  wix: { kind: 'wix', package: '@wix/design-system', files: /^dist\/statics\/tokens-default\.global\.css$/ },
+  webawesome: { kind: 'webawesome', package: '@awesome.me/webawesome', files: /^dist\/styles\/(?:themes\/default|color\/palettes\/default|color\/variants\/(?:brand|neutral|success|warning|danger))\.css$/ },
+  shadcn: { kind: 'shadcn', source: 'repo', files: /^apps\/v4\/registry\/themes\.ts$/ },
+  salt: { kind: 'salt', package: '@salt-ds/theme', files: /^css\/theme\.css$/ },
+  orbit: { kind: 'orbit', package: '@kiwicom/orbit-design-tokens', files: /^dist\/index\.js$/ },
+  mui: { kind: 'mui', package: '@mui/material', files: /^(?:styles\/createPalette|colors\/(?:common|blue|purple|red|orange|lightBlue|green))\.js$/ },
+  chakra: { kind: 'chakra', package: '@chakra-ui/react', files: /^dist\/esm\/theme\/(?:semantic-)?tokens\/colors\.js$/ },
+  blueprint: { kind: 'blueprint', package: '@blueprintjs/core', files: /^lib\/css\/blueprint-design-tokens\.css$/ },
+  'base-web': { kind: 'baseweb', package: 'baseui', files: /^(?:tokens\/color-primitive-tokens|themes\/(?:light|dark)-theme\/color-(?:foundation|semantic)-tokens)\.js$/ },
   agds: { kind: 'agds', package: '@ag.ds-next/react', files: /^src\/core\/goldTheme\.ts$/ },
   nlds: { kind: 'utrecht', package: '@utrecht/design-tokens', files: /^dist\/(?:dark\/)?index\.css$/ },
   'fluent-2': { kind: 'fluent', package: '@fluentui/tokens', pin: '1.0.0-alpha.24', files: /^lib\/(?:global\/(?:colors|brandColors)|alias\/(?:light|dark)Color)\.js$/, brand: 'brandWeb' },
 };
 
-const MEASURERS = { fluent: measureFluentThemes, atlassian: measureAtlassianThemes, govuk: measureGovukTheme, spectrum: measureSpectrumThemes, uswds: measureUswdsTheme, utrecht: measureUtrechtThemes, agds: measureAgdsTheme, constants: measureThemeObjects };
+const MEASURERS = { fluent: measureFluentThemes, atlassian: measureAtlassianThemes, govuk: measureGovukTheme, spectrum: measureSpectrumThemes, uswds: measureUswdsTheme, utrecht: measureUtrechtThemes, agds: measureAgdsTheme, baseweb: measureBaseWebThemes, blueprint: measureBlueprintThemes, chakra: measureChakraThemes, mui: measureMuiThemes, orbit: measureOrbitTheme, pajamas: measurePajamasThemes, radix: measureRadixThemes, salt: measureSaltTheme, shadcn: measureShadcnTheme, webawesome: measureWebAwesomeThemes, wix: measureWixTheme, wonderblocks: measureWonderBlocksThemes, zendesk: measureZendeskTheme, primeuix: measurePrimeuixThemes, clarity: measureClarityThemes, cloudscape: measureCloudscapeThemes, cms: measureCmsTheme, gcds: measureGcdsTheme, heroui: measureHerouiThemes, dsfr: measureDsfrThemes, eui: measureEuiThemes, constants: measureThemeObjects };
 export const measureThemeFiles = (files, config) => MEASURERS[config.kind](files, config);

@@ -1,0 +1,2332 @@
+{
+  "id": "patternfly",
+  "reviewed": "2026-12-16",
+  "A1": {
+    "status": "measured",
+    "pair_rule": "declared",
+    "light": [
+      {
+        "fg": "border--color--on-secondary",
+        "bg": "background--color--secondary--default",
+        "kind": "non-text",
+        "ratio": 3,
+        "apca": 53.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-blue--clicked",
+        "bg": "color--nonstatus--blue--clicked",
+        "kind": "non-text",
+        "ratio": 9.09,
+        "apca": 67.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-blue--default",
+        "bg": "color--nonstatus--blue--default",
+        "kind": "non-text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-blue--hover",
+        "bg": "color--nonstatus--blue--hover",
+        "kind": "non-text",
+        "ratio": 9.09,
+        "apca": 67.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-gray--clicked",
+        "bg": "color--nonstatus--gray--clicked",
+        "kind": "non-text",
+        "ratio": 9.75,
+        "apca": 71.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-gray--default",
+        "bg": "color--nonstatus--gray--default",
+        "kind": "non-text",
+        "ratio": 12.49,
+        "apca": 85.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-gray--hover",
+        "bg": "color--nonstatus--gray--hover",
+        "kind": "non-text",
+        "ratio": 9.75,
+        "apca": 71.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-green--clicked",
+        "bg": "color--nonstatus--green--clicked",
+        "kind": "non-text",
+        "ratio": 10.56,
+        "apca": 75.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-green--default",
+        "bg": "color--nonstatus--green--default",
+        "kind": "non-text",
+        "ratio": 13.35,
+        "apca": 89.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-green--hover",
+        "bg": "color--nonstatus--green--hover",
+        "kind": "non-text",
+        "ratio": 10.56,
+        "apca": 75.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-orange--clicked",
+        "bg": "color--nonstatus--orange--clicked",
+        "kind": "non-text",
+        "ratio": 8.77,
+        "apca": 65.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-orange--default",
+        "bg": "color--nonstatus--orange--default",
+        "kind": "non-text",
+        "ratio": 11.05,
+        "apca": 78.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-orange--hover",
+        "bg": "color--nonstatus--orange--hover",
+        "kind": "non-text",
+        "ratio": 8.77,
+        "apca": 65.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-orangered--clicked",
+        "bg": "color--nonstatus--orangered--clicked",
+        "kind": "non-text",
+        "ratio": 7.81,
+        "apca": 60.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-orangered--default",
+        "bg": "color--nonstatus--orangered--default",
+        "kind": "non-text",
+        "ratio": 10.23,
+        "apca": 73.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-orangered--hover",
+        "bg": "color--nonstatus--orangered--hover",
+        "kind": "non-text",
+        "ratio": 7.81,
+        "apca": 60.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-purple--clicked",
+        "bg": "color--nonstatus--purple--clicked",
+        "kind": "non-text",
+        "ratio": 7.55,
+        "apca": 58.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-purple--default",
+        "bg": "color--nonstatus--purple--default",
+        "kind": "non-text",
+        "ratio": 10.18,
+        "apca": 73.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-purple--hover",
+        "bg": "color--nonstatus--purple--hover",
+        "kind": "non-text",
+        "ratio": 7.55,
+        "apca": 58.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-red--clicked",
+        "bg": "color--nonstatus--red--clicked",
+        "kind": "non-text",
+        "ratio": 8.79,
+        "apca": 65.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-red--default",
+        "bg": "color--nonstatus--red--default",
+        "kind": "non-text",
+        "ratio": 10.91,
+        "apca": 77.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-red--hover",
+        "bg": "color--nonstatus--red--hover",
+        "kind": "non-text",
+        "ratio": 8.79,
+        "apca": 65.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-teal--clicked",
+        "bg": "color--nonstatus--teal--clicked",
+        "kind": "non-text",
+        "ratio": 10.35,
+        "apca": 74.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-teal--default",
+        "bg": "color--nonstatus--teal--default",
+        "kind": "non-text",
+        "ratio": 12.09,
+        "apca": 83.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-teal--hover",
+        "bg": "color--nonstatus--teal--hover",
+        "kind": "non-text",
+        "ratio": 10.35,
+        "apca": 74.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-yellow--clicked",
+        "bg": "color--nonstatus--yellow--clicked",
+        "kind": "non-text",
+        "ratio": 10.91,
+        "apca": 77.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-yellow--default",
+        "bg": "color--nonstatus--yellow--default",
+        "kind": "non-text",
+        "ratio": 12.68,
+        "apca": 86.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-yellow--hover",
+        "bg": "color--nonstatus--yellow--hover",
+        "kind": "non-text",
+        "ratio": 10.91,
+        "apca": 77.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--accent--clicked",
+        "bg": "color--brand--accent--clicked",
+        "kind": "non-text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--accent--default",
+        "bg": "color--brand--accent--default",
+        "kind": "non-text",
+        "ratio": 5.57,
+        "apca": -82.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--accent--hover",
+        "bg": "color--brand--accent--hover",
+        "kind": "non-text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--clicked",
+        "bg": "color--brand--clicked",
+        "kind": "non-text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--default",
+        "bg": "color--brand--default",
+        "kind": "non-text",
+        "ratio": 5.57,
+        "apca": -82.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--hover",
+        "bg": "color--brand--hover",
+        "kind": "non-text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--subtle--clicked",
+        "bg": "color--brand--subtle--clicked",
+        "kind": "non-text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--subtle--default",
+        "bg": "color--brand--subtle--default",
+        "kind": "non-text",
+        "ratio": 14.19,
+        "apca": 93.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--subtle--hover",
+        "bg": "color--brand--subtle--hover",
+        "kind": "non-text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-custom--clicked",
+        "bg": "color--status--custom--clicked",
+        "kind": "non-text",
+        "ratio": 9.68,
+        "apca": -96.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-custom--default",
+        "bg": "color--status--custom--default",
+        "kind": "non-text",
+        "ratio": 5.27,
+        "apca": -81.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-custom--hover",
+        "bg": "color--status--custom--hover",
+        "kind": "non-text",
+        "ratio": 9.68,
+        "apca": -96.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-danger--clicked",
+        "bg": "color--status--danger--clicked",
+        "kind": "non-text",
+        "ratio": 10.91,
+        "apca": -98.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-danger--default",
+        "bg": "color--status--danger--default",
+        "kind": "non-text",
+        "ratio": 6.1,
+        "apca": -84.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-danger--hover",
+        "bg": "color--status--danger--hover",
+        "kind": "non-text",
+        "ratio": 10.91,
+        "apca": -98.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-info--clicked",
+        "bg": "color--status--info--clicked",
+        "kind": "non-text",
+        "ratio": 11.49,
+        "apca": -99.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-info--default",
+        "bg": "color--status--info--default",
+        "kind": "non-text",
+        "ratio": 7.11,
+        "apca": -89.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-info--hover",
+        "bg": "color--status--info--hover",
+        "kind": "non-text",
+        "ratio": 11.49,
+        "apca": -99.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-success--clicked",
+        "bg": "color--status--success--clicked",
+        "kind": "non-text",
+        "ratio": 9.89,
+        "apca": -96.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-success--default",
+        "bg": "color--status--success--default",
+        "kind": "non-text",
+        "ratio": 5.73,
+        "apca": -83.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-success--hover",
+        "bg": "color--status--success--hover",
+        "kind": "non-text",
+        "ratio": 9.89,
+        "apca": -96.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-warning--clicked",
+        "bg": "color--status--warning--clicked",
+        "kind": "non-text",
+        "ratio": 7.46,
+        "apca": 58.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-warning--default",
+        "bg": "color--status--warning--default",
+        "kind": "non-text",
+        "ratio": 10.91,
+        "apca": 77.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-warning--hover",
+        "bg": "color--status--warning--hover",
+        "kind": "non-text",
+        "ratio": 7.46,
+        "apca": 58.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--unread--on-attention--clicked",
+        "bg": "color--status--unread--attention--clicked",
+        "kind": "non-text",
+        "ratio": 10.91,
+        "apca": -98.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--unread--on-attention--default",
+        "bg": "color--status--unread--attention--default",
+        "kind": "non-text",
+        "ratio": 6.1,
+        "apca": -84.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--unread--on-attention--hover",
+        "bg": "color--status--unread--attention--hover",
+        "kind": "non-text",
+        "ratio": 10.91,
+        "apca": -98.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--unread--on-default--clicked",
+        "bg": "color--status--unread--clicked",
+        "kind": "non-text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--unread--on-default--default",
+        "bg": "color--status--unread--default",
+        "kind": "non-text",
+        "ratio": 5.57,
+        "apca": -82.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--unread--on-default--hover",
+        "bg": "color--status--unread--hover",
+        "kind": "non-text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-blue--clicked",
+        "bg": "color--nonstatus--blue--clicked",
+        "kind": "text",
+        "ratio": 10.07,
+        "apca": 69,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-blue--default",
+        "bg": "color--nonstatus--blue--default",
+        "kind": "text",
+        "ratio": 12.61,
+        "apca": 81.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-blue--hover",
+        "bg": "color--nonstatus--blue--hover",
+        "kind": "text",
+        "ratio": 10.07,
+        "apca": 69,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-gray--clicked",
+        "bg": "color--nonstatus--gray--clicked",
+        "kind": "text",
+        "ratio": 10.8,
+        "apca": 72.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-gray--default",
+        "bg": "color--nonstatus--gray--default",
+        "kind": "text",
+        "ratio": 13.83,
+        "apca": 86.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-gray--hover",
+        "bg": "color--nonstatus--gray--hover",
+        "kind": "text",
+        "ratio": 10.8,
+        "apca": 72.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-green--clicked",
+        "bg": "color--nonstatus--green--clicked",
+        "kind": "text",
+        "ratio": 11.7,
+        "apca": 77.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-green--default",
+        "bg": "color--nonstatus--green--default",
+        "kind": "text",
+        "ratio": 14.79,
+        "apca": 90.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-green--hover",
+        "bg": "color--nonstatus--green--hover",
+        "kind": "text",
+        "ratio": 11.7,
+        "apca": 77.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-orange--clicked",
+        "bg": "color--nonstatus--orange--clicked",
+        "kind": "text",
+        "ratio": 9.72,
+        "apca": 67.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-orange--default",
+        "bg": "color--nonstatus--orange--default",
+        "kind": "text",
+        "ratio": 12.24,
+        "apca": 79.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-orange--hover",
+        "bg": "color--nonstatus--orange--hover",
+        "kind": "text",
+        "ratio": 9.72,
+        "apca": 67.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-orangered--clicked",
+        "bg": "color--nonstatus--orangered--clicked",
+        "kind": "text",
+        "ratio": 8.65,
+        "apca": 61.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-orangered--default",
+        "bg": "color--nonstatus--orangered--default",
+        "kind": "text",
+        "ratio": 11.33,
+        "apca": 75.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-orangered--hover",
+        "bg": "color--nonstatus--orangered--hover",
+        "kind": "text",
+        "ratio": 8.65,
+        "apca": 61.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-purple--clicked",
+        "bg": "color--nonstatus--purple--clicked",
+        "kind": "text",
+        "ratio": 8.37,
+        "apca": 59.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-purple--default",
+        "bg": "color--nonstatus--purple--default",
+        "kind": "text",
+        "ratio": 11.28,
+        "apca": 75,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-purple--hover",
+        "bg": "color--nonstatus--purple--hover",
+        "kind": "text",
+        "ratio": 8.37,
+        "apca": 59.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-red--clicked",
+        "bg": "color--nonstatus--red--clicked",
+        "kind": "text",
+        "ratio": 9.73,
+        "apca": 67.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-red--default",
+        "bg": "color--nonstatus--red--default",
+        "kind": "text",
+        "ratio": 12.08,
+        "apca": 78.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-red--hover",
+        "bg": "color--nonstatus--red--hover",
+        "kind": "text",
+        "ratio": 9.73,
+        "apca": 67.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-teal--clicked",
+        "bg": "color--nonstatus--teal--clicked",
+        "kind": "text",
+        "ratio": 11.47,
+        "apca": 75.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-teal--default",
+        "bg": "color--nonstatus--teal--default",
+        "kind": "text",
+        "ratio": 13.39,
+        "apca": 84.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-teal--hover",
+        "bg": "color--nonstatus--teal--hover",
+        "kind": "text",
+        "ratio": 11.47,
+        "apca": 75.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-yellow--clicked",
+        "bg": "color--nonstatus--yellow--clicked",
+        "kind": "text",
+        "ratio": 12.09,
+        "apca": 79.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-yellow--default",
+        "bg": "color--nonstatus--yellow--default",
+        "kind": "text",
+        "ratio": 14.05,
+        "apca": 87.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-yellow--hover",
+        "bg": "color--nonstatus--yellow--hover",
+        "kind": "text",
+        "ratio": 12.09,
+        "apca": 79.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--accent--clicked",
+        "bg": "color--brand--accent--clicked",
+        "kind": "text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--accent--default",
+        "bg": "color--brand--accent--default",
+        "kind": "text",
+        "ratio": 5.57,
+        "apca": -82.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--accent--hover",
+        "bg": "color--brand--accent--hover",
+        "kind": "text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--clicked",
+        "bg": "color--brand--clicked",
+        "kind": "text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--default",
+        "bg": "color--brand--default",
+        "kind": "text",
+        "ratio": 5.57,
+        "apca": -82.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--hover",
+        "bg": "color--brand--hover",
+        "kind": "text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--subtle--clicked",
+        "bg": "color--brand--subtle--clicked",
+        "kind": "text",
+        "ratio": 12.61,
+        "apca": 81.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--subtle--default",
+        "bg": "color--brand--subtle--default",
+        "kind": "text",
+        "ratio": 15.72,
+        "apca": 94.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--subtle--hover",
+        "bg": "color--brand--subtle--hover",
+        "kind": "text",
+        "ratio": 12.61,
+        "apca": 81.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-highlight",
+        "bg": "background--color--highlight--default",
+        "kind": "text",
+        "ratio": 12.09,
+        "apca": 79.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-custom--clicked",
+        "bg": "color--status--custom--clicked",
+        "kind": "text",
+        "ratio": 9.68,
+        "apca": -96.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-custom--default",
+        "bg": "color--status--custom--default",
+        "kind": "text",
+        "ratio": 5.27,
+        "apca": -81.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-custom--hover",
+        "bg": "color--status--custom--hover",
+        "kind": "text",
+        "ratio": 9.68,
+        "apca": -96.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-danger--clicked",
+        "bg": "color--status--danger--clicked",
+        "kind": "text",
+        "ratio": 10.91,
+        "apca": -98.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-danger--default",
+        "bg": "color--status--danger--default",
+        "kind": "text",
+        "ratio": 6.1,
+        "apca": -84.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-danger--hover",
+        "bg": "color--status--danger--hover",
+        "kind": "text",
+        "ratio": 10.91,
+        "apca": -98.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-info--clicked",
+        "bg": "color--status--info--clicked",
+        "kind": "text",
+        "ratio": 11.49,
+        "apca": -99.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-info--default",
+        "bg": "color--status--info--default",
+        "kind": "text",
+        "ratio": 7.11,
+        "apca": -89.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-info--hover",
+        "bg": "color--status--info--hover",
+        "kind": "text",
+        "ratio": 11.49,
+        "apca": -99.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-success--clicked",
+        "bg": "color--status--success--clicked",
+        "kind": "text",
+        "ratio": 9.89,
+        "apca": -96.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-success--default",
+        "bg": "color--status--success--default",
+        "kind": "text",
+        "ratio": 5.73,
+        "apca": -83.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-success--hover",
+        "bg": "color--status--success--hover",
+        "kind": "text",
+        "ratio": 9.89,
+        "apca": -96.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-warning--clicked",
+        "bg": "color--status--warning--clicked",
+        "kind": "text",
+        "ratio": 8.27,
+        "apca": 59.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-warning--default",
+        "bg": "color--status--warning--default",
+        "kind": "text",
+        "ratio": 12.09,
+        "apca": 79.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-warning--hover",
+        "bg": "color--status--warning--hover",
+        "kind": "text",
+        "ratio": 8.27,
+        "apca": 59.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--unread--on-attention--clicked",
+        "bg": "color--status--unread--attention--clicked",
+        "kind": "text",
+        "ratio": 10.91,
+        "apca": -98.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--unread--on-attention--default",
+        "bg": "color--status--unread--attention--default",
+        "kind": "text",
+        "ratio": 6.1,
+        "apca": -84.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--unread--on-attention--hover",
+        "bg": "color--status--unread--attention--hover",
+        "kind": "text",
+        "ratio": 10.91,
+        "apca": -98.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--unread--on-default--clicked",
+        "bg": "color--status--unread--clicked",
+        "kind": "text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--unread--on-default--default",
+        "bg": "color--status--unread--default",
+        "kind": "text",
+        "ratio": 5.57,
+        "apca": -82.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--unread--on-default--hover",
+        "bg": "color--status--unread--hover",
+        "kind": "text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      }
+    ],
+    "dark": [
+      {
+        "fg": "border--color--on-secondary",
+        "bg": "background--color--secondary--default",
+        "kind": "non-text",
+        "ratio": 7.24,
+        "apca": -51.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-blue--clicked",
+        "bg": "color--nonstatus--blue--clicked",
+        "kind": "non-text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-blue--default",
+        "bg": "color--nonstatus--blue--default",
+        "kind": "non-text",
+        "ratio": 9.09,
+        "apca": 67.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-blue--hover",
+        "bg": "color--nonstatus--blue--hover",
+        "kind": "non-text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-gray--clicked",
+        "bg": "color--nonstatus--gray--clicked",
+        "kind": "non-text",
+        "ratio": 4.42,
+        "apca": -71.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-gray--default",
+        "bg": "color--nonstatus--gray--default",
+        "kind": "non-text",
+        "ratio": 7.55,
+        "apca": -85.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-gray--hover",
+        "bg": "color--nonstatus--gray--hover",
+        "kind": "non-text",
+        "ratio": 4.42,
+        "apca": -71.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-green--clicked",
+        "bg": "color--nonstatus--green--clicked",
+        "kind": "non-text",
+        "ratio": 13.35,
+        "apca": 89.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-green--default",
+        "bg": "color--nonstatus--green--default",
+        "kind": "non-text",
+        "ratio": 10.56,
+        "apca": 75.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-green--hover",
+        "bg": "color--nonstatus--green--hover",
+        "kind": "non-text",
+        "ratio": 13.35,
+        "apca": 89.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-orange--clicked",
+        "bg": "color--nonstatus--orange--clicked",
+        "kind": "non-text",
+        "ratio": 11.05,
+        "apca": 78.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-orange--default",
+        "bg": "color--nonstatus--orange--default",
+        "kind": "non-text",
+        "ratio": 8.77,
+        "apca": 65.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-orange--hover",
+        "bg": "color--nonstatus--orange--hover",
+        "kind": "non-text",
+        "ratio": 11.05,
+        "apca": 78.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-orangered--clicked",
+        "bg": "color--nonstatus--orangered--clicked",
+        "kind": "non-text",
+        "ratio": 10.23,
+        "apca": 73.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-orangered--default",
+        "bg": "color--nonstatus--orangered--default",
+        "kind": "non-text",
+        "ratio": 7.81,
+        "apca": 60.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-orangered--hover",
+        "bg": "color--nonstatus--orangered--hover",
+        "kind": "non-text",
+        "ratio": 10.23,
+        "apca": 73.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-purple--clicked",
+        "bg": "color--nonstatus--purple--clicked",
+        "kind": "non-text",
+        "ratio": 10.18,
+        "apca": 73.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-purple--default",
+        "bg": "color--nonstatus--purple--default",
+        "kind": "non-text",
+        "ratio": 7.55,
+        "apca": 58.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-purple--hover",
+        "bg": "color--nonstatus--purple--hover",
+        "kind": "non-text",
+        "ratio": 10.18,
+        "apca": 73.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-red--clicked",
+        "bg": "color--nonstatus--red--clicked",
+        "kind": "non-text",
+        "ratio": 10.91,
+        "apca": 77.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-red--default",
+        "bg": "color--nonstatus--red--default",
+        "kind": "non-text",
+        "ratio": 8.79,
+        "apca": 65.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-red--hover",
+        "bg": "color--nonstatus--red--hover",
+        "kind": "non-text",
+        "ratio": 10.91,
+        "apca": 77.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-teal--clicked",
+        "bg": "color--nonstatus--teal--clicked",
+        "kind": "non-text",
+        "ratio": 12.09,
+        "apca": 83.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-teal--default",
+        "bg": "color--nonstatus--teal--default",
+        "kind": "non-text",
+        "ratio": 10.35,
+        "apca": 74.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-teal--hover",
+        "bg": "color--nonstatus--teal--hover",
+        "kind": "non-text",
+        "ratio": 12.09,
+        "apca": 83.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-yellow--clicked",
+        "bg": "color--nonstatus--yellow--clicked",
+        "kind": "non-text",
+        "ratio": 12.68,
+        "apca": 86.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-yellow--default",
+        "bg": "color--nonstatus--yellow--default",
+        "kind": "non-text",
+        "ratio": 10.91,
+        "apca": 77.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--nonstatus--on-yellow--hover",
+        "bg": "color--nonstatus--yellow--hover",
+        "kind": "non-text",
+        "ratio": 12.68,
+        "apca": 86.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--accent--clicked",
+        "bg": "color--brand--accent--clicked",
+        "kind": "non-text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--accent--default",
+        "bg": "color--brand--accent--default",
+        "kind": "non-text",
+        "ratio": 9.09,
+        "apca": 67.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--accent--hover",
+        "bg": "color--brand--accent--hover",
+        "kind": "non-text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--clicked",
+        "bg": "color--brand--clicked",
+        "kind": "non-text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--default",
+        "bg": "color--brand--default",
+        "kind": "non-text",
+        "ratio": 9.09,
+        "apca": 67.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--hover",
+        "bg": "color--brand--hover",
+        "kind": "non-text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--subtle--clicked",
+        "bg": "color--brand--subtle--clicked",
+        "kind": "non-text",
+        "ratio": 7.44,
+        "apca": -84.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--subtle--default",
+        "bg": "color--brand--subtle--default",
+        "kind": "non-text",
+        "ratio": 11.26,
+        "apca": -92.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--on-brand--subtle--hover",
+        "bg": "color--brand--subtle--hover",
+        "kind": "non-text",
+        "ratio": 7.44,
+        "apca": -84.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-custom--clicked",
+        "bg": "color--status--custom--clicked",
+        "kind": "non-text",
+        "ratio": 10.35,
+        "apca": 74.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-custom--default",
+        "bg": "color--status--custom--default",
+        "kind": "non-text",
+        "ratio": 7.49,
+        "apca": 58.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-custom--hover",
+        "bg": "color--status--custom--hover",
+        "kind": "non-text",
+        "ratio": 10.35,
+        "apca": 74.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-danger--clicked",
+        "bg": "color--status--danger--clicked",
+        "kind": "non-text",
+        "ratio": 5.99,
+        "apca": 48.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-danger--default",
+        "bg": "color--status--danger--default",
+        "kind": "non-text",
+        "ratio": 4.75,
+        "apca": 40.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-danger--hover",
+        "bg": "color--status--danger--hover",
+        "kind": "non-text",
+        "ratio": 5.99,
+        "apca": 48.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-info--clicked",
+        "bg": "color--status--info--clicked",
+        "kind": "non-text",
+        "ratio": 10.18,
+        "apca": 73.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-info--default",
+        "bg": "color--status--info--default",
+        "kind": "non-text",
+        "ratio": 7.55,
+        "apca": 58.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-info--hover",
+        "bg": "color--status--info--hover",
+        "kind": "non-text",
+        "ratio": 10.18,
+        "apca": 73.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-success--clicked",
+        "bg": "color--status--success--clicked",
+        "kind": "non-text",
+        "ratio": 10.56,
+        "apca": 75.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-success--default",
+        "bg": "color--status--success--default",
+        "kind": "non-text",
+        "ratio": 7.31,
+        "apca": 57,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-success--hover",
+        "bg": "color--status--success--hover",
+        "kind": "non-text",
+        "ratio": 10.56,
+        "apca": 75.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-warning--clicked",
+        "bg": "color--status--warning--clicked",
+        "kind": "non-text",
+        "ratio": 12.68,
+        "apca": 86.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-warning--default",
+        "bg": "color--status--warning--default",
+        "kind": "non-text",
+        "ratio": 10.91,
+        "apca": 77.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--on-warning--hover",
+        "bg": "color--status--warning--hover",
+        "kind": "non-text",
+        "ratio": 12.68,
+        "apca": 86.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--unread--on-attention--clicked",
+        "bg": "color--status--unread--attention--clicked",
+        "kind": "non-text",
+        "ratio": 5.99,
+        "apca": 48.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--unread--on-attention--default",
+        "bg": "color--status--unread--attention--default",
+        "kind": "non-text",
+        "ratio": 4.75,
+        "apca": 40.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--unread--on-attention--hover",
+        "bg": "color--status--unread--attention--hover",
+        "kind": "non-text",
+        "ratio": 5.99,
+        "apca": 48.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--unread--on-default--clicked",
+        "bg": "color--status--unread--clicked",
+        "kind": "non-text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--unread--on-default--default",
+        "bg": "color--status--unread--default",
+        "kind": "non-text",
+        "ratio": 9.09,
+        "apca": 67.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "icon--color--status--unread--on-default--hover",
+        "bg": "color--status--unread--hover",
+        "kind": "non-text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-blue--clicked",
+        "bg": "color--nonstatus--blue--clicked",
+        "kind": "text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-blue--default",
+        "bg": "color--nonstatus--blue--default",
+        "kind": "text",
+        "ratio": 9.09,
+        "apca": 67.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-blue--hover",
+        "bg": "color--nonstatus--blue--hover",
+        "kind": "text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-gray--clicked",
+        "bg": "color--nonstatus--gray--clicked",
+        "kind": "text",
+        "ratio": 4.95,
+        "apca": -79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-gray--default",
+        "bg": "color--nonstatus--gray--default",
+        "kind": "text",
+        "ratio": 8.45,
+        "apca": -93.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-gray--hover",
+        "bg": "color--nonstatus--gray--hover",
+        "kind": "text",
+        "ratio": 4.95,
+        "apca": -79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-green--clicked",
+        "bg": "color--nonstatus--green--clicked",
+        "kind": "text",
+        "ratio": 13.35,
+        "apca": 89.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-green--default",
+        "bg": "color--nonstatus--green--default",
+        "kind": "text",
+        "ratio": 10.56,
+        "apca": 75.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-green--hover",
+        "bg": "color--nonstatus--green--hover",
+        "kind": "text",
+        "ratio": 13.35,
+        "apca": 89.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-orange--clicked",
+        "bg": "color--nonstatus--orange--clicked",
+        "kind": "text",
+        "ratio": 11.05,
+        "apca": 78.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-orange--default",
+        "bg": "color--nonstatus--orange--default",
+        "kind": "text",
+        "ratio": 8.77,
+        "apca": 65.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-orange--hover",
+        "bg": "color--nonstatus--orange--hover",
+        "kind": "text",
+        "ratio": 11.05,
+        "apca": 78.1,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-orangered--clicked",
+        "bg": "color--nonstatus--orangered--clicked",
+        "kind": "text",
+        "ratio": 10.23,
+        "apca": 73.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-orangered--default",
+        "bg": "color--nonstatus--orangered--default",
+        "kind": "text",
+        "ratio": 7.81,
+        "apca": 60.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-orangered--hover",
+        "bg": "color--nonstatus--orangered--hover",
+        "kind": "text",
+        "ratio": 10.23,
+        "apca": 73.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-purple--clicked",
+        "bg": "color--nonstatus--purple--clicked",
+        "kind": "text",
+        "ratio": 10.18,
+        "apca": 73.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-purple--default",
+        "bg": "color--nonstatus--purple--default",
+        "kind": "text",
+        "ratio": 7.55,
+        "apca": 58.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-purple--hover",
+        "bg": "color--nonstatus--purple--hover",
+        "kind": "text",
+        "ratio": 10.18,
+        "apca": 73.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-red--clicked",
+        "bg": "color--nonstatus--red--clicked",
+        "kind": "text",
+        "ratio": 10.91,
+        "apca": 77.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-red--default",
+        "bg": "color--nonstatus--red--default",
+        "kind": "text",
+        "ratio": 8.79,
+        "apca": 65.9,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-red--hover",
+        "bg": "color--nonstatus--red--hover",
+        "kind": "text",
+        "ratio": 10.91,
+        "apca": 77.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-teal--clicked",
+        "bg": "color--nonstatus--teal--clicked",
+        "kind": "text",
+        "ratio": 12.09,
+        "apca": 83.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-teal--default",
+        "bg": "color--nonstatus--teal--default",
+        "kind": "text",
+        "ratio": 10.35,
+        "apca": 74.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-teal--hover",
+        "bg": "color--nonstatus--teal--hover",
+        "kind": "text",
+        "ratio": 12.09,
+        "apca": 83.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-yellow--clicked",
+        "bg": "color--nonstatus--yellow--clicked",
+        "kind": "text",
+        "ratio": 12.68,
+        "apca": 86.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-yellow--default",
+        "bg": "color--nonstatus--yellow--default",
+        "kind": "text",
+        "ratio": 10.91,
+        "apca": 77.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--nonstatus--on-yellow--hover",
+        "bg": "color--nonstatus--yellow--hover",
+        "kind": "text",
+        "ratio": 12.68,
+        "apca": 86.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--accent--clicked",
+        "bg": "color--brand--accent--clicked",
+        "kind": "text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--accent--default",
+        "bg": "color--brand--accent--default",
+        "kind": "text",
+        "ratio": 9.09,
+        "apca": 67.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--accent--hover",
+        "bg": "color--brand--accent--hover",
+        "kind": "text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--clicked",
+        "bg": "color--brand--clicked",
+        "kind": "text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--default",
+        "bg": "color--brand--default",
+        "kind": "text",
+        "ratio": 9.09,
+        "apca": 67.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--hover",
+        "bg": "color--brand--hover",
+        "kind": "text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--subtle--clicked",
+        "bg": "color--brand--subtle--clicked",
+        "kind": "text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--subtle--default",
+        "bg": "color--brand--subtle--default",
+        "kind": "text",
+        "ratio": 12.61,
+        "apca": -101.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-brand--subtle--hover",
+        "bg": "color--brand--subtle--hover",
+        "kind": "text",
+        "ratio": 8.33,
+        "apca": -92.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--on-highlight",
+        "bg": "background--color--highlight--default",
+        "kind": "text",
+        "ratio": 12.68,
+        "apca": 86.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-custom--clicked",
+        "bg": "color--status--custom--clicked",
+        "kind": "text",
+        "ratio": 10.35,
+        "apca": 74.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-custom--default",
+        "bg": "color--status--custom--default",
+        "kind": "text",
+        "ratio": 7.49,
+        "apca": 58.2,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-custom--hover",
+        "bg": "color--status--custom--hover",
+        "kind": "text",
+        "ratio": 10.35,
+        "apca": 74.4,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-danger--clicked",
+        "bg": "color--status--danger--clicked",
+        "kind": "text",
+        "ratio": 5.99,
+        "apca": 48.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-danger--default",
+        "bg": "color--status--danger--default",
+        "kind": "text",
+        "ratio": 4.75,
+        "apca": 40.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-danger--hover",
+        "bg": "color--status--danger--hover",
+        "kind": "text",
+        "ratio": 5.99,
+        "apca": 48.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-info--clicked",
+        "bg": "color--status--info--clicked",
+        "kind": "text",
+        "ratio": 10.18,
+        "apca": 73.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-info--default",
+        "bg": "color--status--info--default",
+        "kind": "text",
+        "ratio": 7.55,
+        "apca": 58.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-info--hover",
+        "bg": "color--status--info--hover",
+        "kind": "text",
+        "ratio": 10.18,
+        "apca": 73.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-success--clicked",
+        "bg": "color--status--success--clicked",
+        "kind": "text",
+        "ratio": 10.56,
+        "apca": 75.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-success--default",
+        "bg": "color--status--success--default",
+        "kind": "text",
+        "ratio": 7.31,
+        "apca": 57,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-success--hover",
+        "bg": "color--status--success--hover",
+        "kind": "text",
+        "ratio": 10.56,
+        "apca": 75.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-warning--clicked",
+        "bg": "color--status--warning--clicked",
+        "kind": "text",
+        "ratio": 12.68,
+        "apca": 86.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-warning--default",
+        "bg": "color--status--warning--default",
+        "kind": "text",
+        "ratio": 10.91,
+        "apca": 77.6,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--on-warning--hover",
+        "bg": "color--status--warning--hover",
+        "kind": "text",
+        "ratio": 12.68,
+        "apca": 86.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--unread--on-attention--clicked",
+        "bg": "color--status--unread--attention--clicked",
+        "kind": "text",
+        "ratio": 5.99,
+        "apca": 48.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--unread--on-attention--default",
+        "bg": "color--status--unread--attention--default",
+        "kind": "text",
+        "ratio": 4.75,
+        "apca": 40.3,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--unread--on-attention--hover",
+        "bg": "color--status--unread--attention--hover",
+        "kind": "text",
+        "ratio": 5.99,
+        "apca": 48.8,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--unread--on-default--clicked",
+        "bg": "color--status--unread--clicked",
+        "kind": "text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--unread--on-default--default",
+        "bg": "color--status--unread--default",
+        "kind": "text",
+        "ratio": 9.09,
+        "apca": 67.5,
+        "declared_via": "name"
+      },
+      {
+        "fg": "text--color--status--unread--on-default--hover",
+        "bg": "color--status--unread--hover",
+        "kind": "text",
+        "ratio": 11.38,
+        "apca": 79.7,
+        "declared_via": "name"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz",
+        "note": "dist/styles/base.css shipped in the main package: --pf-t--global-* tokens; light = :root blocks, dark = :root:where(.pf-v6-theme-dark) over light; read as text"
+      },
+      {
+        "url": "https://registry.npmjs.org/@patternfly/react-tokens/-/react-tokens-6.7.0.tgz",
+        "note": "react-tokens values carry only one value per token (glass overrides on backgrounds, no dark values), so values were read from the shipped base.css; token names match"
+      },
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-tokens/scripts/generateTokens.mjs",
+        "note": "react-tokens generation drops dark-theme blocks, so it cannot give dark values"
+      },
+      {
+        "url": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz",
+        "note": "pairs declared by name (rule 1): text/icon --on-X tokens on the matching --color--X (brand, brand accent, brand subtle, status, nonstatus, unread) in default/hover/clicked, on-highlight on background highlight, border on-secondary on background secondary; on-disabled excluded; status--read--on-* left out because their values are background tokens"
+      }
+    ]
+  },
+  "A2": {
+    "status": "measured",
+    "level": "ci",
+    "tool": "@patternfly/patternfly-a11y (axe-core)",
+    "evidence": [
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/.github/workflows/documentation.yml",
+        "note": "on pull_request: \"Run accessibility tests\": yarn serve:docs & yarn test:a11y"
+      },
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-docs/package.json",
+        "note": "\"test:a11y\": \"patternfly-a11y --config patternfly-a11y.config\"; @patternfly/patternfly-a11y 5.2.1"
+      },
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-docs/patternfly-a11y.config.js",
+        "note": "runs axe checks on the component example pages"
+      }
+    ]
+  },
+  "A3": {
+    "status": "measured",
+    "components": {
+      "Button": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.patternfly.org/components/button/accessibility"
+      },
+      "Checkbox": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.patternfly.org/components/forms/checkbox/accessibility"
+      },
+      "Modal": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.patternfly.org/components/modal/accessibility"
+      },
+      "Tabs": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.patternfly.org/components/tabs/accessibility"
+      },
+      "Select": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://www.patternfly.org/components/menus/select"
+      },
+      "Tooltip": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.patternfly.org/components/tooltip/accessibility"
+      },
+      "Accordion": {
+        "shipped": true,
+        "guidance": true,
+        "url": "https://www.patternfly.org/components/accordion/accessibility"
+      },
+      "Text input": {
+        "shipped": true,
+        "guidance": false,
+        "url": "https://www.patternfly.org/components/forms/text-input"
+      },
+      "Table": {
+        "shipped": false
+      },
+      "Toast": {
+        "shipped": false
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://www.patternfly.org/components/button/accessibility",
+        "note": "Accessibility tab: Enter/Space activation, isAriaDisabled for focusable disabled buttons"
+      },
+      {
+        "url": "https://www.patternfly.org/components/modal/accessibility",
+        "note": "focus returns to the last focused item on close; keyboard and ARIA guidance"
+      },
+      {
+        "url": "https://www.patternfly.org/components/menus/select",
+        "note": "tabs React, CSS variables, React templates, Design guidelines; no Accessibility tab; keyboard and aria notes only inside prop tables; design guidelines have none"
+      },
+      {
+        "url": "https://www.patternfly.org/components/forms/text-input",
+        "note": "tabs React, CSS variables, Design guidelines; only the aria-label prop description; /accessibility returned a client error"
+      },
+      {
+        "url": "https://www.patternfly.org/components/table",
+        "note": "Table ships in @patternfly/react-table, outside the packages listed in data/systems.json: not shipped"
+      },
+      {
+        "url": "https://www.patternfly.org/components/alert",
+        "note": "toasts are Alert groups in toast mode, not a Toast component"
+      }
+    ]
+  },
+  "A4": {
+    "status": "measured",
+    "reduced_motion": true,
+    "color_scheme": true,
+    "forced_colors": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz",
+        "note": "dist/styles/base.css: @media screen and (prefers-reduced-motion: no-preference); color-scheme: light on :where(:root) and dark on .pf-v6-theme-dark"
+      },
+      {
+        "url": "https://www.patternfly.org/foundations-and-styles/theming/high-contrast-handbook/",
+        "note": "documented high contrast mode (.pf-v6-theme-high-contrast); no forced-colors rule in react-core or react-styles"
+      }
+    ]
+  },
+  "B1": {
+    "status": "measured",
+    "level": "structured",
+    "evidence": [
+      {
+        "url": "https://github.com/patternfly/design-tokens/tree/8495b5f8f0d5accae6d2226a72be66e0304ad15a/packages/module/tokens",
+        "note": "official token source: JSON with \"type\" and \"value\" (not $value), built with style-dictionary (config.*.json)"
+      },
+      {
+        "url": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz",
+        "note": "shipped tokens in dist/styles/base.css; the Sass token files carry \"Do not edit directly / Generated on\" headers"
+      }
+    ]
+  },
+  "B2": {
+    "status": "measured",
+    "primitive": true,
+    "semantic": true,
+    "component": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@patternfly/react-tokens/-/react-tokens-6.7.0.tgz",
+        "note": "primitive palette (t_color_blue_50...), semantic t_global_* (text, background, border, status), component c_* tokens (c_button_*, c_alert_*)"
+      }
+    ]
+  },
+  "B3": {
+    "status": "measured",
+    "light_dark": true,
+    "high_contrast": true,
+    "density": false,
+    "brands": true,
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz",
+        "note": "base.css theme blocks: .pf-v6-theme-dark, .pf-v6-theme-high-contrast, .pf-v6-theme-felt, .pf-v6-theme-glass and combinations; no density or compact mode"
+      },
+      {
+        "url": "https://www.patternfly.org/foundations-and-styles/theming",
+        "note": "two pre-built themes, Default and Project Felt (alternative, not a replacement); light/dark; contrast modes default, high contrast, glass"
+      }
+    ]
+  },
+  "B4": {
+    "status": "measured",
+    "categories": {
+      "colour": true,
+      "typography": true,
+      "spacing": true,
+      "sizing": true,
+      "radius": true,
+      "border_width": true,
+      "shadow": true,
+      "motion": true,
+      "z_index": true,
+      "breakpoints": true
+    },
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz",
+        "note": "base.css --pf-t--global--: color, font--size, spacer, icon--size, border--radius, border--width, box-shadow, duration/motion, z-index, breakpoint"
+      }
+    ]
+  },
+  "B5": {
+    "status": "measured",
+    "level": "generated",
+    "evidence": [
+      {
+        "url": "https://github.com/patternfly/design-tokens/tree/8495b5f8f0d5accae6d2226a72be66e0304ad15a/packages/module",
+        "note": "one JSON token source built by style-dictionary into the Sass/CSS token files"
+      },
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-tokens/scripts/generateTokens.mjs",
+        "note": "react-tokens generated from the CSS tokens"
+      }
+    ]
+  },
+  "C": {
+    "status": "measured",
+    "components": [
+      "About modal",
+      "Accordion",
+      "Action list",
+      "Alert",
+      "Avatar",
+      "Back to top",
+      "Backdrop",
+      "Background image",
+      "Badge",
+      "Banner",
+      "Brand",
+      "Breadcrumb",
+      "Button",
+      "Calendar month",
+      "Card",
+      "Checkbox",
+      "Clipboard copy",
+      "Code block",
+      "Content",
+      "Data list",
+      "Date picker",
+      "Description list",
+      "Divider",
+      "Drawer",
+      "Dropdown",
+      "Dual list selector",
+      "Empty state",
+      "Expandable section",
+      "File upload",
+      "Multiple file upload",
+      "Form",
+      "Form select",
+      "Helper text",
+      "Hint",
+      "Icon",
+      "Input group",
+      "Jump links",
+      "Label",
+      "List",
+      "Login page",
+      "Masthead",
+      "Menu",
+      "Menu toggle",
+      "Modal",
+      "Navigation",
+      "Notification badge",
+      "Notification drawer",
+      "Number input",
+      "Overflow menu",
+      "Page",
+      "Pagination",
+      "Panel",
+      "Popover",
+      "Progress",
+      "Progress stepper",
+      "Radio",
+      "Search input",
+      "Select",
+      "Sidebar",
+      "Simple list",
+      "Skeleton",
+      "Skip to content",
+      "Slider",
+      "Spinner",
+      "Switch",
+      "Tabs",
+      "Text area",
+      "Text input",
+      "Text input group",
+      "Time picker",
+      "Timestamp",
+      "Title",
+      "Toggle group",
+      "Toolbar",
+      "Tooltip",
+      "Tree view",
+      "Truncate",
+      "Wizard"
+    ],
+    "experimental": [
+      "Compass",
+      "Hero"
+    ],
+    "mapping": {
+      "Accordion": "Accordion",
+      "Alert": "Alert",
+      "Avatar": "Avatar",
+      "Badge": "Badge",
+      "Breadcrumbs": "Breadcrumb",
+      "Button": "Button",
+      "Button group": null,
+      "Card": "Card",
+      "Carousel": null,
+      "Checkbox": "Checkbox",
+      "Color picker": null,
+      "Combobox": null,
+      "Date input": null,
+      "Datepicker": "Date picker",
+      "Drawer": "Drawer",
+      "Dropdown menu": "Dropdown",
+      "Empty state": "Empty state",
+      "Fieldset": null,
+      "File": null,
+      "File upload": "File upload",
+      "Footer": null,
+      "Form": "Form",
+      "Header": "Masthead",
+      "Heading": "Title",
+      "Hero": null,
+      "Icon": "Icon",
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": "List",
+      "Modal": "Modal",
+      "Navigation": "Navigation",
+      "Pagination": "Pagination",
+      "Popover": "Popover",
+      "Progress bar": "Progress",
+      "Progress indicator": "Progress stepper",
+      "Quote": null,
+      "Radio button": "Radio",
+      "Rating": null,
+      "Rich text editor": null,
+      "Search input": "Search input",
+      "Segmented control": "Toggle group",
+      "Select": "Select",
+      "Separator": "Divider",
+      "Skeleton": "Skeleton",
+      "Skip link": "Skip to content",
+      "Slider": "Slider",
+      "Spinner": "Spinner",
+      "Stack": null,
+      "Stepper": "Number input",
+      "Table": null,
+      "Tabs": "Tabs",
+      "Text input": "Text input",
+      "Textarea": "Text area",
+      "Toast": null,
+      "Toggle": "Switch",
+      "Tooltip": "Tooltip",
+      "Tree view": "Tree view",
+      "Video": null,
+      "Visually hidden": null
+    },
+    "evidence": [
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-core/src/components",
+        "note": "component pages from examples/*.md (section: components); Compass and Hero carry beta: true; deprecated/ components excluded; page \"Simple file upload\" documents FileUpload"
+      },
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-core/src/layouts",
+        "note": "Bullseye, Flex, Gallery, Grid, Level, Split, Stack are filed under foundations-and-styles/layouts: not component pages"
+      },
+      {
+        "url": "https://www.patternfly.org/components/toolbar",
+        "note": "Toolbar holds filters and bulk actions: not a Button group; Label is a tag, not the form Label; Table is in @patternfly/react-table, not a listed package"
+      },
+      {
+        "url": "https://www.patternfly.org/components/number-input",
+        "note": "Number input has its own minus and plus buttons: Stepper"
+      }
+    ]
+  },
+  "D3": {
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://www.patternfly.org/releases/overview/",
+        "note": "major = planned breaking changes (X.0.0), minor = quarterly non-breaking (X.Y.0), patch = critical fixes (X.Y.Z)"
+      }
+    ]
+  },
+  "D4": {
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-core/CHANGELOG.md",
+        "note": "entry \"6.7.0 (2026-10-15)\""
+      }
+    ]
+  },
+  "D5": {
+    "status": "measured",
+    "present": true,
+    "evidence": [
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/CONTRIBUTING.md",
+        "note": "contribution guide"
+      }
+    ]
+  },
+  "D6": {
+    "status": "measured",
+    "level": "roadmap",
+    "evidence": [
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/CONTRIBUTING.md",
+        "note": "\"Creating issues for new components\": described proposal process (issue, design documentation, decision tree); public project board"
+      },
+      {
+        "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/",
+        "note": "no ADR, RFC or decision-record folder in the repository"
+      }
+    ]
+  },
+  "E3": {
+    "status": "measured",
+    "level": "documented",
+    "evidence": [
+      {
+        "url": "https://www.patternfly.org/developer-guides/right-to-left-handbook/",
+        "note": "right-to-left handbook"
+      },
+      {
+        "url": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz",
+        "note": "base.css .pf-v6-m-dir-rtl and [dir=rtl] rules"
+      }
+    ]
+  },
+  "E4": {
+    "status": "measured",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://registry.npmjs.org/@patternfly/react-core/-/react-core-6.7.0.tgz",
+        "note": "built-in English strings per component (ModalBoxCloseButton aria-label \"Close\", Pagination titles \"Items per page\", \"Go to next page\") replaced through props; no provider or global message configuration in react-core"
+      }
+    ]
+  },
+  "E5": {
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": true,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://www.patternfly.org/llms.txt",
+        "note": "request failed with a client error; not served"
+      },
+      {
+        "url": "https://www.patternfly.org/ai/patternfly-mcp",
+        "note": "PatternFly MCP server, @patternfly/patternfly-mcp"
+      },
+      {
+        "url": "https://www.patternfly.org/ai/ai-assisted-development/marketplace/",
+        "note": "AI Helpers marketplace offered on the documentation site: plugins with skills for React development, migration and review, for people who use PatternFly"
+      }
+    ]
+  },
+  "notes": "Independent third pass of the cross-verification, measured blind from @patternfly/react-core and react-tokens 6.7.0, the pinned commit and the public site. A1 uses pairs PatternFly declares through on-X names, read from the base.css shipped in react-core. Table is not counted: it ships in @patternfly/react-table, outside the listed packages."
+}

@@ -55,3 +55,23 @@ test('APCA matches the published reference values', () => {
   near(apcaLc('#888', '#fff'), 63.06, 0.01);
   near(apcaLc('#fff', '#888'), -68.54, 0.01);
 });
+
+const to255 = ({ r, g, b }) => [r, g, b].map((x) => Math.round(x * 255));
+
+test('parses CIE lab(), as browsers report computed colours', () => {
+  assert.deepEqual(to255(parseColor('lab(100 0 0)')), [255, 255, 255]);
+  assert.deepEqual(to255(parseColor('lab(54.2905 80.8049 69.891)')), [255, 0, 0]);
+});
+
+test('parses oklab() with an alpha', () => {
+  const c = parseColor('oklab(0.627955 0.224863 0.125846 / 0.22)');
+  assert.deepEqual(to255(c), [255, 0, 0]);
+  assert.equal(c.a, 0.22);
+});
+
+test('parses color(display-p3) into sRGB, and color(srgb) as it is', () => {
+  assert.deepEqual(to255(parseColor('color(display-p3 1 1 1)')), [255, 255, 255]);
+  assert.deepEqual(to255(parseColor('color(display-p3 0.917488 0.200287 0.138561)')), [255, 0, 0]);
+  const c = parseColor('color(srgb 1 0 0 / 0.5)');
+  assert.deepEqual([...to255(c), c.a], [255, 0, 0, 0.5]);
+});

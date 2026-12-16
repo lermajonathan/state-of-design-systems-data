@@ -72,7 +72,7 @@
     "C: matched by name only; check that each component is stable and documented before scoring",
     "A3: 9 of 10 sample components have a page in the repository files (9 with accessibility guidance); the other 1 are unread, not zero, because their documentation may live in a separate repository or the documentation site",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 258 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero"
+    "A1: 18 derived pair(s) in light, 18 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice"
   ],
   "D4": {
     "level": "covers_latest",
@@ -430,11 +430,668 @@
     "source": "https://github.com/GouvernementFR/dsfr/tree/f18688f7292dc3c45322a1e203923291b18b7022"
   },
   "A1": {
-    "measurable": false,
-    "css_files": 258,
-    "light": null,
-    "dark": null,
-    "source": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz"
+    "measurable": true,
+    "css_files": 2,
+    "light": {
+      "mean_ratio": 9.75,
+      "pairs": [
+        {
+          "text": "--text-default-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.37,
+          "apca": 96.3,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 358
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.52,
+          "apca": 90.9,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 358
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-title-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.09,
+          "apca": 104.8,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 383
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-title-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.74,
+          "apca": 99.4,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 383
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-label-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.09,
+          "apca": 104.8,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 386
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-label-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.74,
+          "apca": 99.4,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 386
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-mention-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.74,
+          "apca": 78.8,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 409
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-mention-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.31,
+          "apca": 73.4,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 409
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-action-high-blue-france",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 14.9,
+          "apca": 99.4,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 364
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-action-high-blue-france",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 13.79,
+          "apca": 94,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 364
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-error",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": 76.1,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 362
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-error",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.32,
+          "apca": 70.7,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 362
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-success",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": 78.4,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 360
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-success",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.32,
+          "apca": 73,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 360
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-info",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": 78,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 359
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-info",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.32,
+          "apca": 72.6,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 359
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-warning",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": 77.8,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 361
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-warning",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.32,
+          "apca": 72.4,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 361
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        }
+      ]
+    },
+    "dark": {
+      "mean_ratio": 8.79,
+      "pairs": [
+        {
+          "text": "--text-default-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 11.49,
+          "apca": -76,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 358
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 10.59,
+          "apca": -75,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 358
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-title-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.09,
+          "apca": -107,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 383
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-title-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.67,
+          "apca": -106,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 383
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-label-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 18.09,
+          "apca": -107,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 386
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-label-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 16.67,
+          "apca": -106,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 386
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-mention-grey",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.81,
+          "apca": -42.7,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 409
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-mention-grey",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.35,
+          "apca": -41.8,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 409
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-action-high-blue-france",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": -42.5,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 364
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-action-high-blue-france",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.3,
+          "apca": -41.6,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 364
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-error",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.78,
+          "apca": -43.6,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 362
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-error",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.33,
+          "apca": -42.7,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 362
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-success",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.75,
+          "apca": -42.8,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 360
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-success",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.3,
+          "apca": -41.9,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 360
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-info",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.79,
+          "apca": -42.9,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 359
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-info",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.33,
+          "apca": -42,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 359
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        },
+        {
+          "text": "--text-default-warning",
+          "background": "--background-default-grey",
+          "background_role": "page",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.77,
+          "apca": -43.6,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 361
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 36
+          }
+        },
+        {
+          "text": "--text-default-warning",
+          "background": "--background-alt-grey",
+          "background_role": "surface",
+          "kind": "text",
+          "pair_rule": "declared",
+          "declared_via": "name",
+          "ratio": 5.32,
+          "apca": -42.7,
+          "text_source": {
+            "file": "dist/core/core.css",
+            "line": 361
+          },
+          "background_source": {
+            "file": "dist/core/core.css",
+            "line": 39
+          }
+        }
+      ]
+    },
+    "source": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz",
+    "read_from": "@gouvfr/dsfr"
   },
   "C_docs": {
     "pages": {
@@ -737,5 +1394,312 @@
       "count": 0,
       "candidate": false
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://www.systeme-de-design.gouv.fr",
+    "shipped": 9,
+    "with_guidance": 9,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 1,
+    "components": {
+      "button": {
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/button/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
+      },
+      "checkbox": {
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/checkbox/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
+      },
+      "modal": {
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/modal/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
+      },
+      "tabs": {
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/tab/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
+      },
+      "select": {
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/select/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
+      },
+      "tooltip": {
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/tooltip/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
+      },
+      "accordion": {
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/accordion/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
+      },
+      "text-input": {
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/input/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
+      },
+      "table": {
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/table/_part/doc/accessibility/index.md",
+        "guidance": true,
+        "shipped": true,
+        "via": "Seccion Accessibilite: Interactions clavier y Regles d accessibilite (lectores de pantalla, ARIA, RGAA)"
+      },
+      "toast": {
+        "page": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/",
+        "shipped": false,
+        "note": "DSFR no tiene toast. Alerte es un aviso estatico, no un toast"
+      }
+    },
+    "evidence": [
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/button/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/checkbox/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/modal/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/tab/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/select/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/tooltip/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/accordion/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/input/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/table/_part/doc/accessibility/index.md",
+      "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/"
+    ],
+    "note": "Leido desde las fuentes Markdown del sitio en el repositorio, en el commit fijado (src/dsfr/component/*/_part/doc), porque el sitio responde con Cloudflare 403 y no se rodeo. Es el mismo contenido que publica el sitio"
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://www.systeme-de-design.gouv.fr",
+    "level": "props",
+    "evidence": [
+      {
+        "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/src/dsfr/component/toggle/_part/doc/code/index.md",
+        "note": "Interruptor: atributos data-fr-checked-label y data-fr-unchecked-label en el label para que esos textos puedan traducirse"
+      }
+    ],
+    "note": "Leido desde las fuentes Markdown del sitio en el repositorio, en el commit fijado (src/dsfr/component/*/_part/doc), porque el sitio responde con Cloudflare 403 y no se rodeo. Es el mismo contenido que publica el sitio. Sin pagina de localizacion. Dudoso: casi todo el texto se escribe en el HTML, asi que podria ser not_applicable"
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Accordion": {
+        "component": "accordion",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Alert": {
+        "component": "alert",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Badge": {
+        "component": "badge",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Card": {
+        "component": "card",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Checkbox": {
+        "component": "checkbox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Combobox": {
+        "component": "combobox",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Fieldset": {
+        "component": "fieldset",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "File": {
+        "component": "download",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Footer": {
+        "component": "footer",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Form": {
+        "component": "form",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Header": {
+        "component": "header",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Heading": {
+        "component": "heading",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Hero": {
+        "component": "banner",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Image": {
+        "component": "image",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Label": {
+        "component": "label",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "List": {
+        "component": "list",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Modal": {
+        "component": "modal",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Navigation": {
+        "component": "navigation",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Pagination": {
+        "component": "pagination",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Quote": {
+        "component": "quote",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Radio button": {
+        "component": "radio",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Search input": {
+        "component": "search",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Select": {
+        "component": "select",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Skip link": {
+        "component": "skiplink",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Slider": {
+        "component": "range-input",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Stepper": {
+        "component": "stepper",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Table": {
+        "component": "table",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Toggle": {
+        "component": "toggle",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Tooltip": {
+        "component": "tooltip",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 32,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@gouvfr/dsfr/-/dsfr-1.15.4.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://www.systeme-de-design.gouv.fr",
+    "page": "src/dsfr/component/_part/doc/index.md y paginas de cada componente (fuentes del sitio en el repo)",
+    "components": {
+      "Accordion": null,
+      "Alert": null,
+      "Badge": null,
+      "Button": null,
+      "Card": null,
+      "Checkbox": null,
+      "Combobox": "beta",
+      "Fieldset": null,
+      "File": null,
+      "Footer": null,
+      "Form": null,
+      "Header": null,
+      "Heading": null,
+      "Hero": null,
+      "Icon": null,
+      "Image": null,
+      "Label": null,
+      "Link": null,
+      "List": null,
+      "Modal": null,
+      "Navigation": null,
+      "Pagination": null,
+      "Quote": null,
+      "Radio button": null,
+      "Search input": null,
+      "Select": null,
+      "Skip link": null,
+      "Slider": null,
+      "Stepper": null,
+      "Table": null,
+      "Toggle": null,
+      "Tooltip": null
+    },
+    "labelled": 1,
+    "note": "Leido desde las fuentes Markdown del sitio en el repositorio, en el commit fijado (src/dsfr/component/*/_part/doc), porque el sitio responde con Cloudflare 403 y no se rodeo. Es el mismo contenido que publica el sitio. Combobox (liste deroulante riche) dice estar en version beta. Dropdown, Tabnav y User tambien, pero no estan cubiertos"
   }
 }

@@ -19,7 +19,7 @@
     "B3 brands: no folder of several named brands or themes in the package or repository file names; this is unread, not zero, because brands may be set by configuration in code",
     "C: matched by name only; check that each component is stable and documented before scoring",
     "E4: no localisation page in the repository files; the documentation site may have one, so this is unread, not zero",
-    "A1: no system-level text/page-background token pair in the 27 .css file(s) of the package (component tokens are not used; tokens may live in another package or in preprocessor sources): unread by this method, not zero",
+    "A1: 11 derived pair(s) in light, 11 in dark; system-level tokens only (page background and default surface). Declared pairs come first in the rubric and are not read here; a reviewer must check the pairs are the ones the system intends and that light and dark are not the same rule read twice",
     "repo checks missing: no public repository at the capture date"
   ],
   "tokens": {
@@ -581,5 +581,148 @@
       "evidence": [],
       "note": "Looked at https://atlassian.design/ (navigation only; no sitemap) for roadmap, RFC, decision or proposal pages and found none: unread, not zero."
     }
+  },
+  "A3_site": {
+    "confirmed": false,
+    "seen": "2026-11-20",
+    "base": "https://atlassian.design",
+    "shipped": 9,
+    "with_guidance": 9,
+    "without_guidance": 0,
+    "undecided": 0,
+    "not_shipped": 1,
+    "components": {
+      "button": {
+        "page": "https://atlassian.design/components/button/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "checkbox": {
+        "page": "https://atlassian.design/components/checkbox/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "modal": {
+        "page": "https://atlassian.design/components/modal-dialog/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "tabs": {
+        "page": "https://atlassian.design/components/tabs/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "select": {
+        "page": "https://atlassian.design/components/select/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "tooltip": {
+        "page": "https://atlassian.design/components/tooltip/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "accordion": {
+        "page": "https://atlassian.design/components/accordion/usage",
+        "guidance": null,
+        "shipped": false,
+        "via": "/components/accordion devuelve 404",
+        "note": "No encontrado en el sitio; confirmar contra el indice de componentes"
+      },
+      "text-input": {
+        "page": "https://atlassian.design/components/textfield/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "table": {
+        "page": "https://atlassian.design/components/dynamic-table/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true
+      },
+      "toast": {
+        "page": "https://atlassian.design/components/flag/usage",
+        "guidance": true,
+        "via": "Seccion 'Accessibility' de la pestaña Usage",
+        "shipped": true,
+        "note": "Equivalente: Flag; ARIA/tecnologia asistiva, sin teclado"
+      }
+    },
+    "evidence": [
+      "https://atlassian.design/components/button/usage",
+      "https://atlassian.design/components/checkbox/usage",
+      "https://atlassian.design/components/modal-dialog/usage",
+      "https://atlassian.design/components/tabs/usage",
+      "https://atlassian.design/components/select/usage",
+      "https://atlassian.design/components/tooltip/usage",
+      "https://atlassian.design/components/accordion/usage",
+      "https://atlassian.design/components/textfield/usage",
+      "https://atlassian.design/components/dynamic-table/usage",
+      "https://atlassian.design/components/flag/usage"
+    ],
+    "note": "No hay pestaña Accessibility propia; la guia esta en la seccion Accessibility de Usage."
+  },
+  "E4_site": {
+    "confirmed": false,
+    "seen": "2026-11-24",
+    "base": "https://atlassian.design",
+    "level": null,
+    "evidence": [],
+    "note": "Solo guía de contenido y de accesibilidad (probar con contenido traducido) y la prop locale para fechas. No hay página sobre traducir el texto de los componentes (revisados llms.txt y 7 archivos llms-*). Sin leer, no cero."
+  },
+  "C_stable_pkg": {
+    "components": {
+      "Button": {
+        "component": "button",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Button group": {
+        "component": "button-group",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Icon": {
+        "component": "icon",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Link": {
+        "component": "link",
+        "lifecycle": null,
+        "evidence": null
+      },
+      "Separator": {
+        "component": "divider",
+        "lifecycle": null,
+        "evidence": null
+      }
+    },
+    "covered": 5,
+    "marked": 0,
+    "confirmed": false,
+    "source": "https://registry.npmjs.org/@atlaskit/button/-/button-25.8.1.tgz"
+  },
+  "C_stable_site": {
+    "confirmed": false,
+    "seen": "2026-11-25",
+    "base": "https://atlassian.design",
+    "page": "/components",
+    "components": {
+      "Button": null,
+      "Button group": null,
+      "Icon": "beta",
+      "Link": null,
+      "Separator": null
+    },
+    "labelled": 1,
+    "note": "Indice con etiquetas Beta y Deprecated bajo el nombre. De los 5 cubiertos solo Icon lleva Beta"
   }
 }
