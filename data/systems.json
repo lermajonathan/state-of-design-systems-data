@@ -258,6 +258,7 @@
       "main_package": "@skyscanner/backpack-web",
       "head_seen": "2445895 2026-08-05",
       "npm_latest_seen": "43.19.0 2026-08-04",
+      "archived": "2026-08-05",
       "note": "repository archived on 2026-08-05 per its README; last npm release 43.19.0 on 2026-08-04; still meets the five criteria on the capture day (decision 120)"
     },
     {
