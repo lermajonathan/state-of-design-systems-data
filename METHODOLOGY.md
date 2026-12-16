@@ -383,7 +383,7 @@ together, the whole group is re-measured.
   files `styles/module.tokens.css` (light, `:root`) and `styles/theme.dark.css`
   (dark, `[cds-theme~=dark]`), plain CSS custom properties read as text. The main
   package, `@clr/angular@18.5.0`, ships no CSS: its styles come from `@clr/ui`
-  (a peer dependency that is not in the package list), so A1 reads the listed
+  (a peer dependency listed for A4 only, decision 119), so A1 reads the listed
   package that carries the same colour tokens. The companion-package rule
   (a name with `tokens`, `primitives`, `theme` or `css`) is extended to this one
   package. `@cds/core` is older (February 2026) than the Angular package
@@ -503,7 +503,7 @@ together, the whole group is re-measured.
   `paletteCloudLight` depend on that reading of the page. If Orbit publishes a
   pair table, it replaces this reading (`declared_via: docs`).
 - A1 reads Pajamas from `@gitlab/ui@140.0.2` (newest stable on the capture day,
-  the main package; Pajamas has no public repository the audit can reach), files
+  the main package; the token files are read from the package), files
   `src/tokens/build/css/tokens.css` (light) and `tokens.dark.css` (dark): plain CSS
   custom properties with `var()` references, parsed as text, each file resolved on
   its own. The generic name derivation does not apply because the names put the

@@ -2,8 +2,8 @@
   "id": "pajamas",
   "captured": "2026-11-12",
   "window_start": "2025-11-12",
-  "repository": null,
-  "commit": null,
+  "repository": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com",
+  "commit": "90a1552aa95a4b1c0617179ba97ff6f6f20d0f84",
   "main_package": "@gitlab/ui",
   "version": "140.0.2",
   "version_published": "2026-11-11T13:52:00.921Z",
@@ -20,6 +20,6 @@
   "sources": {
     "registry": "https://registry.npmjs.org/@gitlab%2fui",
     "tarball": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
-    "repository": null
+    "repository": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com"
   }
 }

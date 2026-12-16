@@ -160,12 +160,13 @@
       "repository": "https://github.com/vmware-clarity/ng-clarity",
       "packages": [
         "@clr/angular",
-        "@cds/core"
+        "@cds/core",
+        "@clr/ui"
       ],
       "main_package": "@clr/angular",
       "head_seen": "9d223a9 2026-11-12",
       "npm_latest_seen": "18.5.0 2026-11-04",
-      "note": ""
+      "note": "@clr/ui (required peer of the main package, built from the same repository) added for A4 only (decision 119)"
     },
     {
       "id": "orbit",
@@ -194,7 +195,7 @@
       "main_package": "@skyscanner/backpack-web",
       "head_seen": "2445895 2026-08-05",
       "npm_latest_seen": "43.19.0 2026-08-04",
-      "note": ""
+      "note": "repository archived on 2026-08-05 per its README; last npm release 43.19.0 on 2026-08-04; still meets the five criteria on the capture day (decision 120)"
     },
     {
       "id": "blueprint",
@@ -274,14 +275,14 @@
       "name": "Pajamas",
       "group": "company",
       "maintainer": "GitLab",
-      "repository": null,
+      "repository": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com",
       "packages": [
         "@gitlab/ui"
       ],
       "main_package": "@gitlab/ui",
-      "head_seen": null,
+      "head_seen": "90a1552 2026-11-12",
       "npm_latest_seen": "140.0.2 2026-11-11",
-      "note": "source on GitLab.com, not reachable from the audit environment; measured from the npm package and docs"
+      "note": "source in the design.gitlab.com monorepo on GitLab.com (gitlab-org/gitlab-ui is archived), pinned with git; site pages, npm package and repository read (decision 121)"
     },
     {
       "id": "zendesk-garden",

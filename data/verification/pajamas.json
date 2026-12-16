@@ -244,8 +244,27 @@
     ]
   },
   "A2": {
-    "status": "not_measurable",
-    "reason": "data/capture pins no repository for Pajamas (repository null, no commit): the source lives on GitLab.com and is not a source of this audit, so its CI configuration cannot be opened. The published package.json declares axe-playwright and @storybook/addon-a11y in devDependencies, but no workflow can be followed to tell ci from present."
+    "status": "measured",
+    "level": "ci",
+    "tool": "axe-playwright",
+    "evidence": [
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/.gitlab-ci.yml",
+        "note": "root pipeline includes packages/gitlab-ui/.gitlab-ci.yml on the default branch and on merge requests that touch the package"
+      },
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/packages/gitlab-ui/.gitlab-ci.yml",
+        "note": "test-stage jobs ui:visual, ui:visual_vue3 and ui:visual_hybrid_vue run yarn test:visual (default branch, merge requests, merge trains)"
+      },
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/packages/gitlab-ui/package.json",
+        "note": "test:visual runs bin/run-visual-tests.sh with test-storybook (Storybook test runner, config test-runner-jest.config.js); axe-playwright and @storybook/addon-a11y in devDependencies"
+      },
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/packages/gitlab-ui/.storybook/test-runner.ts",
+        "note": "postVisit hook calls injectAxe and checkA11y (axe-playwright) on every story titled base/, chart/ or dashboard/ unless a11y is disabled for that story"
+      }
+    ]
   },
   "A3": {
     "status": "measured",
@@ -576,12 +595,28 @@
     ]
   },
   "D3": {
-    "status": "not_measurable",
-    "reason": "The site has no versioning page for @gitlab/ui (release notes, release process and breaking changes cover only the Figma UI Kit; contributing and lifecycle pages state no policy), and data/capture pins no repository for Pajamas (repository null, no commit): the source lives on GitLab.com and is not a source of this audit, so its root and docs folder cannot be opened."
+    "status": "measured",
+    "policy_stated": true,
+    "evidence": [
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/doc/changesets.md",
+        "note": "docs folder at the root: follow semantic versioning, major for breaking changes, minor for non-breaking new features, patch for bug fixes and performance improvements; major changesets must describe the breaking change and how to adapt"
+      },
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/packages/gitlab-ui/doc/contributing/breaking_changes_to_components.md",
+        "note": "the major version of GitLab UI is incremented with any breaking change"
+      }
+    ]
   },
   "D4": {
-    "status": "not_measurable",
-    "reason": "The package ships no changelog and the site release notes cover only the Figma UI Kit; the GitLab UI changelog the site refers to is in the repository, and data/capture pins no repository for Pajamas (repository null, no commit): the source lives on GitLab.com and is not a source of this audit."
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/packages/gitlab-ui/CHANGELOG.md",
+        "note": "entry \"## 140.0.2\" (Patch Changes) at the top of the @gitlab/ui changelog"
+      }
+    ]
   },
   "D5": {
     "status": "measured",
@@ -636,8 +671,28 @@
     ]
   },
   "E5": {
-    "status": "not_measurable",
-    "reason": "No llms.txt (https://design.gitlab.com/llms.txt redirects to a GitLab sign-in page, which was not followed), no MCP server or agent skill on the site or in the package; the repository is a listed place and data/capture pins no repository for Pajamas (repository null, no commit): the source lives on GitLab.com and is not a source of this audit."
+    "status": "measured",
+    "llms_txt": false,
+    "mcp": false,
+    "skill": true,
+    "evidence": [
+      {
+        "url": "https://design.gitlab.com/llms.txt",
+        "note": "redirects to a GitLab sign-in page (not followed); not served. No llms.txt file or route in the site source (site/static, site/server)"
+      },
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/tree/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84",
+        "note": "the agent skills folder at the root (also linked as .agents/skills) holds a pajamas skill for anyone building or reviewing UI that follows Pajamas, whether or not in this repository; the other skills there (changesets, icons, Code Connect, CSS, Bootstrap Vue migration) guide work on the repository"
+      },
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/90a1552aa95a4b1c0617179ba97ff6f6f20d0f84/packages/gitlab-create-ui/README.md",
+        "note": "the @gitlab/create-ui starter copies the pajamas skill into generated projects; its template AGENTS.md points app builders to it"
+      },
+      {
+        "url": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
+        "note": "no skill, agent instructions or MCP files in the 140.0.2 tarball; no MCP server in the repository or on the site (only an mcp icon and contributor notes on third-party servers)"
+      }
+    ]
   },
-  "notes": "Independent third pass of the cross-verification, measured blind from @gitlab/ui 140.0.2 and the public site design.gitlab.com. The capture pins no repository, so repository-only places are not_measurable; values present in the package or on the site are recorded."
+  "notes": "Independent third pass of the cross-verification, measured blind from @gitlab/ui 140.0.2 and the public site design.gitlab.com. The capture pins no repository, so repository-only places are not_measurable; values present in the package or on the site are recorded. A2, D3, D4 and E5 were re-read blind at the pinned commit 90a1552 of design.gitlab.com once the repository was pinned."
 }
