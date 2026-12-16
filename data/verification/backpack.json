@@ -556,7 +556,7 @@
   },
   "D4": {
     "status": "not_measurable",
-    "reason": "No changelog file in the repository or the package and no release-notes page on skyscanner.design; release notes are in GitHub Releases, and the v43.19.0 release page (https://github.com/Skyscanner/backpack/releases/tag/v43.19.0) could not be read: the fetch service hit its rate limit on github.com on all four tries in the third pass (after two in the earlier pass), the releases feed is disallowed for the fetch service by robots.txt, and direct requests to github.com are refused (403) in this environment."
+    "reason": "No changelog file in the repository or the package and no release-notes page on skyscanner.design; release notes are in GitHub Releases, and the v43.19.0 release page (https://github.com/Skyscanner/backpack/releases/tag/v43.19.0) could not be read: the fetch service hit its rate limit on github.com on all eight tries (six in earlier passes, then two more spaced four minutes apart), the releases feed is disallowed for the fetch service by robots.txt, and direct requests to github.com are refused (403) in this environment."
   },
   "D5": {
     "status": "measured",
