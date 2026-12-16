@@ -238,9 +238,7 @@
         "url": "https://clarity.design/documentation/input"
       },
       "Table": {
-        "shipped": true,
-        "guidance": false,
-        "url": "https://clarity.design/documentation/table"
+        "shipped": false
       },
       "Toast": {
         "shipped": false
@@ -248,8 +246,44 @@
     },
     "evidence": [
       {
-        "url": "https://github.com/vmware-clarity/ng-clarity/tree/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos",
-        "note": "page sources read: Button (aria-label for icon buttons), Checkbox (labels required for accessibility), Modal ('Accessibility and managing focus'), Tabs ('Accessibility' section), Tooltip (do not rely on tooltips; ARIA roles); Select, Accordion, Input and Table only API tables or validation notes; no toast component"
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/buttons/buttons.demo.html#L427",
+        "note": "icon buttons need an aria-label that describes the action for screen readers"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/checkboxes/checkboxes.demo.html#L403",
+        "note": "accessibility behaviours: labels are required, keyboard and screen reader notes"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/modal/modal.demo.html#L104",
+        "note": "section Accessibility and managing focus"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/tabs/tabs.demo.html#L81",
+        "note": "aria-controls, aria-selected and aria-labelledby guidance (also line 123)"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/tooltips/tooltips.demo.html#L126",
+        "note": "do not rely on tooltips to meet accessibility requirements; ARIA roles"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/select/select.demo.html",
+        "note": "accessibility text repeated unchanged across the form control pages, plus a nesting table"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/accordion/accordion.demo.html",
+        "note": "only a nesting table, no component-specific prose"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/input/input.demo.html",
+        "note": "same repeated form text and nesting table"
+      },
+      {
+        "url": "https://clarity.design/documentation/accordion",
+        "note": "live page tabs Overview, Code, API and an agent tab; read in full"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/tables/tables.demo.html",
+        "note": "Table is a CSS-only component from @clr/ui, outside the listed packages; no Toast component"
       }
     ]
   },
@@ -339,42 +373,38 @@
       "Badge",
       "Breadcrumbs",
       "Button",
-      "Button group",
+      "Button Group",
       "Card",
       "Checkbox",
       "Combobox",
       "Datagrid",
       "Datalist",
-      "Datepicker",
-      "Date range picker",
+      "Date Picker",
+      "Date Range Picker",
       "Dropdown",
-      "File picker",
+      "File Picker",
       "Header",
-      "Icon",
       "Input",
       "Label",
-      "List",
-      "Login",
       "Modal",
       "Password",
       "Popover",
-      "Progress",
-      "Radio",
-      "Range",
+      "Progress Bar",
+      "Radio Button",
+      "Range Input",
       "Select",
-      "Side panel",
+      "Side Panel",
       "Signpost",
       "Spinner",
-      "Stack view",
+      "Stack View",
       "Stepper",
-      "Table",
       "Tabs",
       "Textarea",
-      "Toggle switch",
+      "Toggle Switch",
       "Tooltip",
       "Timeline",
-      "Tree view",
-      "Vertical nav",
+      "Tree View",
+      "Vertical Nav",
       "Wizard"
     ],
     "experimental": [],
@@ -385,38 +415,38 @@
       "Badge": "Badge",
       "Breadcrumbs": "Breadcrumbs",
       "Button": "Button",
-      "Button group": "Button group",
+      "Button group": "Button Group",
       "Card": "Card",
       "Carousel": null,
       "Checkbox": "Checkbox",
       "Color picker": null,
       "Combobox": "Combobox",
       "Date input": null,
-      "Datepicker": "Datepicker",
-      "Drawer": "Side panel",
+      "Datepicker": "Date Picker",
+      "Drawer": "Side Panel",
       "Dropdown menu": "Dropdown",
       "Empty state": null,
       "Fieldset": null,
       "File": null,
-      "File upload": "File picker",
+      "File upload": "File Picker",
       "Footer": null,
       "Form": null,
       "Header": "Header",
       "Heading": null,
       "Hero": null,
-      "Icon": "Icon",
+      "Icon": null,
       "Image": null,
       "Label": null,
       "Link": null,
-      "List": "List",
+      "List": null,
       "Modal": "Modal",
-      "Navigation": "Vertical nav",
+      "Navigation": "Vertical Nav",
       "Pagination": null,
       "Popover": "Popover",
-      "Progress bar": "Progress",
+      "Progress bar": "Progress Bar",
       "Progress indicator": "Timeline",
       "Quote": null,
-      "Radio button": "Radio",
+      "Radio button": "Radio Button",
       "Rating": null,
       "Rich text editor": null,
       "Search input": null,
@@ -425,25 +455,45 @@
       "Separator": null,
       "Skeleton": null,
       "Skip link": null,
-      "Slider": "Range",
+      "Slider": "Range Input",
       "Spinner": "Spinner",
       "Stack": null,
       "Stepper": null,
-      "Table": "Table",
+      "Table": null,
       "Tabs": "Tabs",
       "Text input": "Input",
       "Textarea": "Textarea",
       "Toast": null,
-      "Toggle": "Toggle switch",
+      "Toggle": "Toggle Switch",
       "Tooltip": "Tooltip",
-      "Tree view": "Tree view",
+      "Tree view": "Tree View",
       "Video": null,
       "Visually hidden": null
     },
     "evidence": [
       {
-        "url": "https://clarity.design/documentation",
-        "note": "component list of the documentation"
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/settings/componentlist.json",
+        "note": "entries of type component on clarity.design"
+      },
+      {
+        "url": "https://registry.npmjs.org/@clr/angular/-/angular-18.5.0.tgz",
+        "note": "types: Clr* classes exported for each listed component (toggle switch through ClrCheckbox with clrToggle, date range through ClrDateContainer)"
+      },
+      {
+        "url": "https://clarity.design/llms.txt",
+        "note": "Label is the emphasis tag, not a form label; Stepper is a multi-step form, not increment controls"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/tables/tables.demo.html",
+        "note": "Table, List and Login Page are CSS-only (@clr/ui, not a listed package), so left out; Datagrid kept"
+      },
+      {
+        "url": "https://clarity.design/storybook/core",
+        "note": "the @cds/core web components link from its README returns 404, so they are undocumented and left out"
+      },
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/blob/9d223a9a1eed96dc997d9637fff81f5892b5b15f/projects/website/src/app/documentation/demos/themes/themes.demo.html",
+        "note": "no beta, experimental or preview labels on component pages"
       }
     ]
   },
@@ -527,5 +577,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, C, D6."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, C, D6. Revised after the second comparison (round 2): A3, C."
 }

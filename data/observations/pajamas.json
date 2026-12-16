@@ -363,6 +363,7 @@
     "components": [
       "Accordion",
       "Alert",
+      "Animated Number",
       "Attribute list",
       "Avatar",
       "Avatar group",
@@ -372,44 +373,52 @@
       "Broadcast message",
       "Button",
       "Button group",
-      "Sorting",
       "Card",
-      "Collapse",
-      "Dashboard panel",
-      "Drawer",
-      "Disclosure",
-      "Combobox",
       "Character count",
       "Checkbox",
+      "Collapse",
+      "Combobox",
+      "Dashboard panel",
       "Date picker",
+      "Disclosure",
+      "Drawer",
       "Filter",
       "Form combobox",
       "Form fields",
       "Form group",
       "Form input group",
-      "Multi-step form template",
-      "Password input",
-      "Radio button",
-      "Search",
-      "Select",
-      "Textarea",
-      "Text input",
-      "Token",
+      "Friendly Wrap",
+      "Infinite scroll",
+      "Intersection Observer",
+      "Intersperse",
       "Label",
       "Link",
       "Modal",
+      "Multi-step form template",
       "Nav item",
       "Pagination",
+      "Password input",
       "Path",
       "Popover",
       "Progress bar",
+      "Radio button",
+      "Search",
+      "Segmented control",
+      "Select",
       "Skeleton loader",
+      "Sorting",
       "Spinner",
+      "Sprintf",
       "Table",
       "Tabs",
+      "Text input",
+      "Textarea",
       "Toast",
       "Toggle",
-      "Tooltip"
+      "Token",
+      "Tooltip",
+      "Truncate",
+      "Truncate Text"
     ],
     "experimental": [],
     "mapping": {
@@ -454,7 +463,7 @@
       "Rating": null,
       "Rich text editor": null,
       "Search input": "Search",
-      "Segmented control": null,
+      "Segmented control": "Segmented control",
       "Select": "Select",
       "Separator": null,
       "Skeleton": "Skeleton loader",
@@ -476,20 +485,16 @@
     },
     "evidence": [
       {
-        "url": "https://design.gitlab.com/components/accordion",
-        "note": "site navigation; each page's code reference checked against the package exports"
+        "url": "https://design.gitlab.com/components",
+        "note": "component pages listed in the site navigation"
       },
       {
-        "url": "https://unpkg.com/@gitlab/ui@140.0.2/src/components/index.js",
-        "note": "exports of the main package"
+        "url": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
+        "note": "dist/index.js exports a Gl* component for each listed component"
       },
       {
-        "url": "https://design.gitlab.com/components/dropdown-menu",
-        "note": "Menu is marked Experimental and GlMenuDropdown is not exported: left out"
-      },
-      {
-        "url": "https://design.gitlab.com/components/infinite-scroll",
-        "note": "Component deprecated: left out"
+        "url": "https://registry.npmjs.org/@gitlab/ui/-/ui-140.0.2.tgz",
+        "note": "Menu (GlMenuDropdown) and Tree have site pages but no export in 140.0.2, so they are left out; Label is a coloured tag, not a form label, so it is left unmapped"
       }
     ]
   },
@@ -552,5 +557,5 @@
     "status": "not_measurable",
     "reason": "unknown paths of the documentation site, including llms.txt, redirect to a page behind a human verification"
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: B3, C, D6."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: B3, C, D6. Revised after the second comparison (round 2): C."
 }

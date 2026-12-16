@@ -186,36 +186,39 @@
       "Autocomplete",
       "Badge",
       "Button",
+      "Calendar Picker",
       "Card",
       "Checkbox",
-      "Calendar Picker",
-      "Multi Input Date Field",
-      "Single Input Date Field",
+      "DateField",
+      "Dialog",
       "Drawer",
       "Dropdown",
-      "Filter Chip",
+      "FilterChip",
+      "HelpDrawer",
+      "HhsLogo",
       "Hint",
       "Icon",
-      "Idle Timeout",
-      "Inline Error",
-      "Inset",
+      "IdleTimeout",
+      "InlineError",
       "Label",
-      "Modal Dialog",
-      "Month Picker",
-      "Note Box",
+      "LabelMaskedField",
+      "MaskedField",
+      "MonthPicker",
+      "NoteBox",
       "Pagination",
-      "Radio Button",
+      "Radio",
       "Review",
-      "Skip Nav",
+      "SingleInputDateField",
+      "SkipNav",
       "Spinner",
-      "Step List",
+      "StepList",
       "Table",
       "Tabs",
-      "Text Field",
-      "Third Party External Link",
+      "TextField",
+      "ThirdPartyExternalLink",
       "Tooltip",
-      "Usa Banner",
-      "Vertical Navigation"
+      "UsaBanner",
+      "VerticalNav"
     ],
     "experimental": [],
     "mapping": {
@@ -231,7 +234,7 @@
       "Checkbox": "Checkbox",
       "Color picker": null,
       "Combobox": "Autocomplete",
-      "Date input": null,
+      "Date input": "DateField",
       "Datepicker": null,
       "Drawer": "Drawer",
       "Dropdown menu": null,
@@ -249,14 +252,14 @@
       "Label": "Label",
       "Link": null,
       "List": null,
-      "Modal": "Modal Dialog",
-      "Navigation": "Vertical Navigation",
+      "Modal": "Dialog",
+      "Navigation": "VerticalNav",
       "Pagination": "Pagination",
       "Popover": null,
       "Progress bar": null,
-      "Progress indicator": "Step List",
+      "Progress indicator": "StepList",
       "Quote": null,
-      "Radio button": "Radio Button",
+      "Radio button": "Radio",
       "Rating": null,
       "Rich text editor": null,
       "Search input": null,
@@ -264,14 +267,14 @@
       "Select": "Dropdown",
       "Separator": null,
       "Skeleton": null,
-      "Skip link": "Skip Nav",
+      "Skip link": "SkipNav",
       "Slider": null,
       "Spinner": "Spinner",
       "Stack": null,
       "Stepper": null,
       "Table": "Table",
       "Tabs": "Tabs",
-      "Text input": "Text Field",
+      "Text input": "TextField",
       "Textarea": null,
       "Toast": null,
       "Toggle": null,
@@ -282,8 +285,16 @@
     },
     "evidence": [
       {
-        "url": "https://design.cms.gov/components/overview",
-        "note": "component list of the documentation"
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/design-system/src/components/index.ts",
+        "note": "exports of the main package"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/docs/content/components",
+        "note": "one documentation page per component, all with status level use; Inset (HC.gov), Stars (M.gov), headers, footers and the Healthcare.gov and Medicare.gov logos belong to child packages and are left out"
+      },
+      {
+        "url": "https://design.cms.gov/components/date-field/date-picker/",
+        "note": "the calendar picker is a mode of SingleInputDateField; no component under a registered Datepicker name"
       }
     ]
   },
@@ -299,11 +310,19 @@
   },
   "D3": {
     "status": "measured",
-    "policy_stated": true,
+    "policy_stated": false,
     "evidence": [
       {
         "url": "https://design.cms.gov/guidelines/support-policies/",
-        "note": "states what minor updates contain"
+        "note": "support policy for the current and previous major; does not say what a major, minor or patch change means"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/README.md",
+        "note": "no versioning section"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/packages/docs/content/migration-guides/migrating-to-v2.mdx",
+        "note": "links to a SemVer guideline file that no longer exists in the repository"
       }
     ]
   },
@@ -332,6 +351,10 @@
     "evidence": [
       {
         "url": "https://github.com/CMSgov/design-system/discussions/categories/rfcs"
+      },
+      {
+        "url": "https://github.com/CMSgov/design-system/discussions/3259",
+        "note": "formal RFC with background and problem sections (rationale), in the RFCs category of GitHub Discussions"
       }
     ]
   },
@@ -373,5 +396,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the second comparison (round 2): C, D3, D6."
 }

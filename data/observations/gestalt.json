@@ -6,53 +6,146 @@
     "pair_rule": "derived",
     "light": [
       {
-        "fg": "--color-text-link",
-        "bg": "--color-background-default",
-        "kind": "text",
-        "ratio": 8.14,
-        "apca": 87.3
-      },
-      {
-        "fg": "--color-text-warning",
-        "bg": "--color-background-default",
-        "kind": "text",
-        "ratio": 4.5,
-        "apca": 70.6
-      },
-      {
-        "fg": "--color-text-error",
-        "bg": "--color-background-default",
-        "kind": "text",
-        "ratio": 5.88,
-        "apca": 76.5
-      },
-      {
-        "fg": "--color-text-success",
-        "bg": "--color-background-default",
-        "kind": "text",
-        "ratio": 7.75,
-        "apca": 86.4
-      },
-      {
-        "fg": "--color-text-subtle",
-        "bg": "--color-background-default",
-        "kind": "text",
-        "ratio": 4.54,
-        "apca": 71.6
-      },
-      {
-        "fg": "--color-text-default",
-        "bg": "--color-background-default",
+        "fg": "color-text-default",
+        "bg": "color-background-default",
         "kind": "text",
         "ratio": 18.88,
-        "apca": 105.4
+        "apca": 105.4,
+        "fg_at": "dist/css/classic/variables.css:436",
+        "bg_at": "dist/css/classic/variables.css:409"
+      },
+      {
+        "fg": "color-text-subtle",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 4.54,
+        "apca": 71.6,
+        "fg_at": "dist/css/classic/variables.css:435",
+        "bg_at": "dist/css/classic/variables.css:409"
+      },
+      {
+        "fg": "color-text-success",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 7.75,
+        "apca": 86.4,
+        "fg_at": "dist/css/classic/variables.css:434",
+        "bg_at": "dist/css/classic/variables.css:409"
+      },
+      {
+        "fg": "color-text-error",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 5.88,
+        "apca": 76.5,
+        "fg_at": "dist/css/classic/variables.css:432",
+        "bg_at": "dist/css/classic/variables.css:409"
+      },
+      {
+        "fg": "color-text-warning",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 4.5,
+        "apca": 70.6,
+        "fg_at": "dist/css/classic/variables.css:431",
+        "bg_at": "dist/css/classic/variables.css:409"
+      },
+      {
+        "fg": "color-text-shopping",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 4.5,
+        "apca": 70.4,
+        "fg_at": "dist/css/classic/variables.css:427",
+        "bg_at": "dist/css/classic/variables.css:409"
+      },
+      {
+        "fg": "color-text-link",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 8.14,
+        "apca": 87.3,
+        "fg_at": "dist/css/classic/variables.css:426",
+        "bg_at": "dist/css/classic/variables.css:409"
       }
     ],
-    "dark": null,
+    "dark": [
+      {
+        "fg": "color-text-default",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 18.88,
+        "apca": -107.4,
+        "fg_at": "dist/css/classic/variables-dark.css:345",
+        "bg_at": "dist/css/classic/variables-dark.css:320"
+      },
+      {
+        "fg": "color-text-subtle",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 7.66,
+        "apca": -53,
+        "fg_at": "dist/css/classic/variables-dark.css:344",
+        "bg_at": "dist/css/classic/variables-dark.css:320"
+      },
+      {
+        "fg": "color-text-success",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 9.67,
+        "apca": -64.9,
+        "fg_at": "dist/css/classic/variables-dark.css:343",
+        "bg_at": "dist/css/classic/variables-dark.css:320"
+      },
+      {
+        "fg": "color-text-error",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 6.69,
+        "apca": -47.7,
+        "fg_at": "dist/css/classic/variables-dark.css:341",
+        "bg_at": "dist/css/classic/variables-dark.css:320"
+      },
+      {
+        "fg": "color-text-warning",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 7.2,
+        "apca": -50.7,
+        "fg_at": "dist/css/classic/variables-dark.css:340",
+        "bg_at": "dist/css/classic/variables-dark.css:320"
+      },
+      {
+        "fg": "color-text-shopping",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 9.57,
+        "apca": -64,
+        "fg_at": "dist/css/classic/variables-dark.css:336",
+        "bg_at": "dist/css/classic/variables-dark.css:320"
+      },
+      {
+        "fg": "color-text-link",
+        "bg": "color-background-default",
+        "kind": "text",
+        "ratio": 7.12,
+        "apca": -50.2,
+        "fg_at": "dist/css/classic/variables-dark.css:335",
+        "bg_at": "dist/css/classic/variables-dark.css:320"
+      }
+    ],
     "evidence": [
       {
-        "url": "https://registry.npmjs.org/gestalt/-/gestalt-177.0.12.tgz",
-        "note": "dist/gestalt.css"
+        "url": "https://registry.npmjs.org/gestalt-design-tokens/-/gestalt-design-tokens-177.0.12.tgz",
+        "note": "dist/css/classic/variables.css (light) and dist/css/classic/variables-dark.css (dark), the default classic theme (useDesignTokens falls back to classic); var() chains resolved as text. No on-X or X-foreground names and no pair table, so pairs are derived: every color-text-* token except disabled and the formfield component tokens, on color-background-default (page). No surface token with a surface, container or panel role exists. File and line of each token stored in fg_at and bg_at"
+      },
+      {
+        "url": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt/src/contexts/useDesignTokens.tsx",
+        "note": "default theme is classic; visualrefresh and calico01 only under experiments"
+      },
+      {
+        "url": "https://registry.npmjs.org/gestalt-design-tokens/-/gestalt-design-tokens-177.0.12.tgz",
+        "note": "color-text-inverse, color-text-light and color-text-dark are for fixed or inverted backgrounds and are not paired with the page (CRITERIA, A1)"
       }
     ]
   },
@@ -193,6 +286,10 @@
       {
         "url": "https://github.com/pinterest/gestalt/tree/7c1f32cb621ac75edfad1d549c0306348bcc64ec/packages/gestalt-design-tokens/tokens",
         "note": "JSON token source"
+      },
+      {
+        "url": "https://registry.npmjs.org/gestalt/-/gestalt-177.0.12.tgz",
+        "note": "dist/gestalt.css declares --g-border-width, --g-border-width-lg, --g-size-sm and --g-size-md on :root"
       }
     ]
   },
@@ -432,5 +529,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: C."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: C. Revised after the second comparison (round 2): A1, B4."
 }

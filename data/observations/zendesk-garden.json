@@ -197,61 +197,75 @@
   "A3": {
     "status": "measured",
     "components": {
-      "button": {
+      "Button": {
         "shipped": true,
         "guidance": false,
         "url": "https://garden.zendesk.com/components/button"
       },
-      "checkbox": {
+      "Checkbox": {
         "shipped": true,
         "guidance": false,
         "url": "https://garden.zendesk.com/components/checkbox"
       },
-      "modal": {
+      "Modal": {
         "shipped": true,
         "guidance": false,
         "url": "https://garden.zendesk.com/components/modal"
       },
-      "tabs": {
+      "Tabs": {
         "shipped": true,
         "guidance": false,
         "url": "https://garden.zendesk.com/components/tabs"
       },
-      "select": {
+      "Select": {
         "shipped": true,
         "guidance": false,
         "url": "https://garden.zendesk.com/components/select"
       },
-      "tooltip": {
+      "Tooltip": {
         "shipped": true,
         "guidance": false,
         "url": "https://garden.zendesk.com/components/tooltip"
       },
-      "accordion": {
+      "Accordion": {
         "shipped": true,
         "guidance": false,
         "url": "https://garden.zendesk.com/components/accordion"
       },
-      "text-input": {
+      "Text input": {
         "shipped": true,
         "guidance": false,
         "url": "https://garden.zendesk.com/components/input"
       },
-      "table": {
+      "Table": {
         "shipped": true,
         "guidance": true,
         "url": "https://garden.zendesk.com/components/table"
       },
-      "toast": {
-        "shipped": true,
-        "guidance": false,
-        "url": "https://garden.zendesk.com/components/notifications"
+      "Toast": {
+        "shipped": false
       }
     },
     "evidence": [
       {
-        "url": "https://garden.zendesk.com/components/",
-        "note": "component pages of the documentation site"
+        "url": "https://garden.zendesk.com/components/accordion",
+        "note": "API section only says it follows the W3C Accordion pattern, plus the shared sentence on accessibility attributes; a bare pointer to an outside pattern is not guidance (CRITERIA, A3)"
+      },
+      {
+        "url": "https://garden.zendesk.com/components/table",
+        "note": "Scroll: assistive technologies and the W3C Grid pattern; Selection: keyboard logic (shift) for selecting rows; implementation notes on screen readers and SortableCell"
+      },
+      {
+        "url": "https://garden.zendesk.com/components/button",
+        "note": "only the shared disabled-state sentence (tab order, screenreader) repeated on Button, Checkbox, Select and Input; not counted"
+      },
+      {
+        "url": "https://garden.zendesk.com/components/select",
+        "note": "shared sentences: disabled state and 'applies state and accessibility attributes to its children'; not counted"
+      },
+      {
+        "url": "https://garden.zendesk.com/components/notifications",
+        "note": "no component named Toast; the Notifications page documents Notification and ToastProvider (a provider), so Toast is not shipped"
       }
     ]
   },
@@ -534,5 +548,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the second comparison (round 2): A3."
 }

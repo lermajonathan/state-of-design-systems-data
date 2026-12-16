@@ -376,13 +376,15 @@
   },
   "D6": {
     "status": "measured",
-    "level": "roadmap",
+    "level": "records",
     "evidence": [
       {
-        "url": "https://design-system.service.gov.uk/community/roadmap/"
+        "url": "https://github.com/alphagov/govuk-design-system-architecture",
+        "note": "public repository of proposals and decision records for GOV.UK Frontend and the Design System"
       },
       {
-        "url": "https://design-system.service.gov.uk/community/propose-a-component-or-pattern/"
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/docs/contributing/versioning.md",
+        "note": "breaking changes may first be proposed in the architecture repository"
       }
     ]
   },
@@ -426,5 +428,5 @@
       }
     ]
   },
-  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, B2, E4."
+  "notes": "First pass; judgement calls are logged in DECISIONES.md. Revised after the cross-verification comparison: A3, B2, E4. Revised after the second comparison (round 2): D6."
 }
