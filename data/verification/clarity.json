@@ -572,8 +572,14 @@
     ]
   },
   "D4": {
-    "status": "not_measurable",
-    "reason": "CHANGELOG.md in the pinned repository only points to GitHub Releases, the package has no changelog and the site has no release-notes page; the GitHub release page for v18.5.0 could not be read: the fetch service hit its rate limit on github.com on two tries and direct requests to github.com are refused (403) in this environment."
+    "status": "measured",
+    "level": "covers_latest",
+    "evidence": [
+      {
+        "url": "https://github.com/vmware-clarity/ng-clarity/releases/tag/v18.5.0",
+        "note": "GitHub release \"v18.5.0\" with notes \"18.5.0 (2026-11-04)\", Bug Fixes; CHANGELOG.md in the repository only points to GitHub Releases"
+      }
+    ]
   },
   "D5": {
     "status": "measured",
