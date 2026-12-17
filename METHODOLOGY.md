@@ -647,6 +647,12 @@ together, the whole group is re-measured.
   are stored, never their values.
 - Presence checks (A2, A4, D5, D6, E3 to E5) report what was found. "None
   found" is not proof of absence.
+- Sub-scores read in the repository use the pinned commit, the head of the main
+  branch on the capture day; sub-scores read in the package and on the site use
+  the newest stable package. For most systems both describe the same release
+  line. Bootstrap is the exception: its package is 5.3.9 and the head of `main`
+  is already the 6.0 alpha, so its repository sub-scores describe the next major
+  version.
 - Coverage counts names. It does not measure the quality of a component.
 - "Stable" in C is read in two places. In the pinned npm package
   (`C_stable_pkg`): a lifecycle word in the component's path (labs, beta,

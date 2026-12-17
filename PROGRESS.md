@@ -99,3 +99,4 @@ Bloque 2b: revisar los borradores (campo `review` de cada uno) y escribir las ob
 - 2026-12-16: Clarity lista `@clr/ui` para A4, Backpack se queda y se anota que está archivado, y Pajamas se mide desde su repositorio en GitLab (A2, D3, D4 y E5, con segunda lectura a ciegas). La verificación cruzada queda en 3,8 %; 351 pruebas (decisiones 119 a 121).
 - 2026-12-16: primera pasada de los otros 31 sistemas: los 41 tienen registro de observación; Atlassian lista el paquete de cada componente para A3 y C; 45 alias nuevos; una sola lectura de D3; 351 pruebas (decisiones 122 a 127).
 - 2026-12-16: resultados de los 41 generados (medianas A 86, B 80,5, C 54, D 90, E 76); los resultados marcan a Backpack como archivado; 353 pruebas (decisión 128).
+- 2026-12-17: revisadas las decisiones marcadas para revisar; se mantienen todas las lecturas y los alias, sin cambios en notas ni resultados; Bootstrap anotado en Limits (decisión 129).
